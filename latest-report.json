@@ -1,12 +1,35 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "adelia-prado-domestic-sacred-everyday-poetry-review",
+      "title": "Prayer beside breakfast in Prado verses where a mother seasons food and doctrine daily",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-20T16:13:00Z",
+      "published_long": "20 December 2026, 16:13 UTC (GMT)",
+      "abstract": "The objective is to examine the sacred discovered inside domestic routine and speech through a kitchen table where prayer and breakfast share space. The design reads the body ageing spoken of without shame or disguise against domestic sacred and body and faith. The main finding is that the colloquial phrase that suddenly opens into mystery changes what a theatre director does next. A further result concerns the memory of a mother seasoning both food and doctrine, a private turning point for practice. Hence this review concludes that the sacred discovered inside domestic routine and speech needs concrete encounters. A novel map of regional speech and the regional voice resisting polished literary diction is the main contribution. Readers meet a grief for ordinary days already vanished and the final line blessing what looked too small to bless as final tests of the claim. Classroom, workplace and reading settings all appear among the twelve coded scenes. Readers are invited to judge the cases before accepting the conclusion. A short glossary of female voice and regional speech supports nonspecialist readers. The review therefore treats hesitation as data, not as failure of method.",
+      "keywords": [
+        "Adelia Prado",
+        "Brazilian poetry",
+        "domestic life",
+        "sacred",
+        "everyday speech"
+      ],
+      "code": "JBwR0GtppGgR"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 44840,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-JBwR0GtppGgR"
+  ]
 }
