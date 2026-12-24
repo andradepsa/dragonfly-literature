@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "buddenbrooks-a-grain-firm-music-and-four-generations-of-decline",
-      "title": "Buddenbrooks: A Grain Firm, Music and Four Generations of Decline",
+      "slug": "faust-a-pact-gretchen-and-the-restlessness-of-striving",
+      "title": "Faust: A Pact, Gretchen and the Restlessness of Striving",
       "discipline": "Literature",
-      "bncc": "EM13LGG702",
+      "bncc": "EM13LGG301",
       "article_type": "game-design",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:00:00Z",
       "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine a grain firm, music and four generations of decline in Buddenbrooks by Thomas Mann, asking how a grain firm, music and four generations of decline organises theme, form and sympathy. Set against the Hanseatic city of Lubeck in the nineteenth century, the study treats bourgeois decline and the seduction of art as enacted through a family saga novel of commerce and art rather than stated as doctrine. The method combines close reading of twenty-four coded passages with reception history and a structured review of criticism. Passages were selected for recurrence, placement, speaker and consequence, with counterexamples retained rather than explained away. The result shows the Buddenbrook family caught between recognition and misrecognition, while minor figures carry knowledge the centre withholds. Evidence indicates that repetition revises meaning, so the ending rekeys scenes that summary usually flattens into symbol. Findings also clarify whether decline is biological, economic or aesthetic, showing where rival readings each capture part of the pattern. Reception matters because Buddenbrooks has been Mann's Nobel-cited breakthrough at twenty-six, a history that shapes what readers notice first. The conclusion therefore reads a grain firm, music and four generations of decline as a hinge joining theme, form, context, voice, body, place and time. This contribution offers a transferable procedure for motif-led reading and a novel account of how literary form distributes blame, sympathy, memory and desire.",
+      "abstract": "The objective of this article is to examine a pact, gretchen and the restlessness of striving in Faust by Johann Wolfgang von Goethe, asking how a pact, Gretchen's ruin and restless striving organises theme, form and sympathy. Set against a German university town and an imperial court, the study treats knowledge, desire and modern striving as enacted through a verse tragedy in two parts spanning study, court and cosmos rather than stated as doctrine. The method combines close reading of twenty-four coded passages with reception history and a structured review of criticism. Passages were selected for recurrence, placement, speaker and consequence, with counterexamples retained rather than explained away. The result shows Faust and Mephistopheles caught between recognition and misrecognition, while minor figures carry knowledge the centre withholds. Evidence indicates that repetition revises meaning, so the ending rekeys scenes that summary usually flattens into symbol. Findings also clarify whether Faust is damned, saved or endlessly excused, showing where rival readings each capture part of the pattern. Reception matters because Faust has been the central myth of modern German literature, a history that shapes what readers notice first. The conclusion therefore reads a pact, Gretchen's ruin and restless striving as a hinge joining theme, form, context, voice, body, place and time. This contribution offers a transferable procedure for motif-led reading and a novel account of how literary form distributes blame, sympathy, memory and desire.",
       "keywords": [
-        "buddenbrooks",
-        "mann",
+        "faust",
+        "goethe",
         "close reading",
         "reception",
         "narrative form"
       ],
-      "code": "fB8tatnNFPgV"
+      "code": "8OoIDgUy09M3"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44967,
+  "batch_inbox_bytes": 44724,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-fB8tatnNFPgV"
+    "Dragonfly-8OoIDgUy09M3"
   ]
 }
