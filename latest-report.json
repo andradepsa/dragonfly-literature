@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "reservoir-13-thirteen-years-of-seasons-around-a-missing-girl",
-      "title": "Reservoir 13: Thirteen Years of Seasons Around a Missing Girl",
+      "slug": "arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire",
+      "title": "Arrow of God: A Moon Calendar and a Priest Caught by Empire",
       "discipline": "Literature",
-      "bncc": "EM13LGG105",
+      "bncc": "EM13LGG301",
       "article_type": "game-design",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:00:00Z",
       "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine thirteen years of seasons around a missing girl in Reservoir 13 by Jon McGregor, asking how a missing girl, seasons, bats, badgers and village routines organises theme, form and sympathy. Set against a Derbyshire village of reservoirs and quarries, the study treats absence, routine and a village that continues as enacted through a novel of thirteen years in cyclical, communal narration rather than stated as doctrine. The method combines close reading of twenty-four coded passages with reception history and a structured review of criticism. Passages were selected for recurrence, placement, speaker and consequence, with counterexamples retained rather than explained away. The result shows the village and Rebecca Shaw caught between recognition and misrecognition, while minor figures carry knowledge the centre withholds. Evidence indicates that repetition revises meaning, so the ending rekeys scenes that summary usually flattens into symbol. Findings also clarify whether the missing girl is centre or pretext for the village, showing where rival readings each capture part of the pattern. Reception matters because Reservoir 13 has been a Goldsmiths winner praised for formal patience, a history that shapes what readers notice first. The conclusion therefore reads a missing girl, seasons, bats, badgers and village routines as a hinge joining theme, form, context, voice, body, place and time. This contribution offers a transferable procedure for motif-led reading and a novel account of how literary form distributes blame, sympathy, memory and desire.",
+      "abstract": "The objective of this article is to examine a moon calendar and a priest caught by empire in Arrow of God by Chinua Achebe, asking how a chief priest, a moon calendar and a colonial officer organises theme, form and sympathy. Set against Igboland under British indirect rule in the 1920s, the study treats priestly authority against empire and internal rivals as enacted through a historical novel of ritual time and political rivalry rather than stated as doctrine. The method combines close reading of twenty-four coded passages with reception history and a structured review of criticism. Passages were selected for recurrence, placement, speaker and consequence, with counterexamples retained rather than explained away. The result shows Ezeulu caught between recognition and misrecognition, while minor figures carry knowledge the centre withholds. Evidence indicates that repetition revises meaning, so the ending rekeys scenes that summary usually flattens into symbol. Findings also clarify whether Ezeulu's pride serves his god or himself, showing where rival readings each capture part of the pattern. Reception matters because Arrow of God has been admired as Achebe's most complex historical novel, a history that shapes what readers notice first. The conclusion therefore reads a chief priest, a moon calendar and a colonial officer as a hinge joining theme, form, context, voice, body, place and time. This contribution offers a transferable procedure for motif-led reading and a novel account of how literary form distributes blame, sympathy, memory and desire.",
       "keywords": [
-        "reservoir 13",
-        "mcgregor",
+        "arrow of god",
+        "achebe",
         "close reading",
         "reception",
         "narrative form"
       ],
-      "code": "RMdS1WtFSDUz"
+      "code": "mMMMvjHQtz73"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45209,
+  "batch_inbox_bytes": 43905,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-RMdS1WtFSDUz"
+    "Dragonfly-mMMMvjHQtz73"
   ]
 }
