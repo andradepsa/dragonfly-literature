@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "arrow-of-god-a-moon-calendar-and-a-priest-caught-by-empire",
-      "title": "Arrow of God: A Moon Calendar and a Priest Caught by Empire",
+      "slug": "buddenbrooks-a-grain-firm-music-and-four-generations-of-decline",
+      "title": "Buddenbrooks: A Grain Firm, Music and Four Generations of Decline",
       "discipline": "Literature",
-      "bncc": "EM13LGG301",
+      "bncc": "EM13LGG702",
       "article_type": "game-design",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:00:00Z",
       "published_long": "24 December 2026, 21:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine a moon calendar and a priest caught by empire in Arrow of God by Chinua Achebe, asking how a chief priest, a moon calendar and a colonial officer organises theme, form and sympathy. Set against Igboland under British indirect rule in the 1920s, the study treats priestly authority against empire and internal rivals as enacted through a historical novel of ritual time and political rivalry rather than stated as doctrine. The method combines close reading of twenty-four coded passages with reception history and a structured review of criticism. Passages were selected for recurrence, placement, speaker and consequence, with counterexamples retained rather than explained away. The result shows Ezeulu caught between recognition and misrecognition, while minor figures carry knowledge the centre withholds. Evidence indicates that repetition revises meaning, so the ending rekeys scenes that summary usually flattens into symbol. Findings also clarify whether Ezeulu's pride serves his god or himself, showing where rival readings each capture part of the pattern. Reception matters because Arrow of God has been admired as Achebe's most complex historical novel, a history that shapes what readers notice first. The conclusion therefore reads a chief priest, a moon calendar and a colonial officer as a hinge joining theme, form, context, voice, body, place and time. This contribution offers a transferable procedure for motif-led reading and a novel account of how literary form distributes blame, sympathy, memory and desire.",
+      "abstract": "The objective of this article is to examine a grain firm, music and four generations of decline in Buddenbrooks by Thomas Mann, asking how a grain firm, music and four generations of decline organises theme, form and sympathy. Set against the Hanseatic city of Lubeck in the nineteenth century, the study treats bourgeois decline and the seduction of art as enacted through a family saga novel of commerce and art rather than stated as doctrine. The method combines close reading of twenty-four coded passages with reception history and a structured review of criticism. Passages were selected for recurrence, placement, speaker and consequence, with counterexamples retained rather than explained away. The result shows the Buddenbrook family caught between recognition and misrecognition, while minor figures carry knowledge the centre withholds. Evidence indicates that repetition revises meaning, so the ending rekeys scenes that summary usually flattens into symbol. Findings also clarify whether decline is biological, economic or aesthetic, showing where rival readings each capture part of the pattern. Reception matters because Buddenbrooks has been Mann's Nobel-cited breakthrough at twenty-six, a history that shapes what readers notice first. The conclusion therefore reads a grain firm, music and four generations of decline as a hinge joining theme, form, context, voice, body, place and time. This contribution offers a transferable procedure for motif-led reading and a novel account of how literary form distributes blame, sympathy, memory and desire.",
       "keywords": [
-        "arrow of god",
-        "achebe",
+        "buddenbrooks",
+        "mann",
         "close reading",
         "reception",
         "narrative form"
       ],
-      "code": "mMMMvjHQtz73"
+      "code": "fB8tatnNFPgV"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43905,
+  "batch_inbox_bytes": 44967,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-mMMMvjHQtz73"
+    "Dragonfly-fB8tatnNFPgV"
   ]
 }
