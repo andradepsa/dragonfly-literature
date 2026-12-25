@@ -1,57 +1,36 @@
 {
   "approved": [
     {
-      "slug": "akaky-new-overcoat-copying-clerk-city-cold-gogol",
-      "title": "Akaky and the new overcoat copying work cold streets and stolen dignity in Gogol",
+      "slug": "toy-unboxing-child-influencer-open-play-want-ask",
+      "title": "The Box Opens Before the Toy: Child Influencer Unboxing and the Lesson of Wanting",
       "discipline": "Literature",
-      "bncc": "EM13LP052",
-      "article_type": "review",
+      "bncc": "EM13CHS303",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:41:00Z",
-      "published_long": "25 December 2026, 20:41 UTC (GMT)",
-      "abstract": "The objective of this review is to examine Akaky and the new overcoat in Gogol, where copying work, cold streets and stolen dignity turn a minor clerk into a lasting literary problem. The method combines close reading of the story with criticism on the little man, bureaucratic rank, comic narration and the material life of clothing in the imperial capital. Results show that the overcoat is never only a garment, because it gathers wages saved, hunger endured, status imagined and warmth finally possessed before theft exposes how little protection dignity receives. The analysis also shows that copying, usually treated as empty repetition, becomes the one place where Akaky experiences order, skill and quiet pleasure. In conclusion, Gogol contributes a novel account of work and recognition, where a stolen coat reveals a city that can price cloth precisely while failing to value the person inside it. The coat, the desk, the tailor, the party, the dark square and the bridge form a chain of evidence that teachers and general readers can follow without specialist training in Russian history or bureaucratic rank.",
+      "published_at": "2026-12-25T21:48:52Z",
+      "published_long": "25 December 2026, 21:48 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how a child influencer unboxing video teaches wanting before any toy is really played with, and why the box opens before the toy in the imagination of millions of watching children. The approach follows one invented unboxing scene, one sealed toy box, and four careful rewrites of the same bedroom table. Play theory, children and media research, consumer culture scholarship, and influencer studies supply the tools for that reading. Findings show that open, play, want, and ask are four different jobs hidden inside one cheerful video. A famous child rarely proves that a toy is durable, fairly priced, or needed at all. Therefore the conclusion rejects a simple choice between blaming unboxing for every request and celebrating every video as harmless play. A novel open, play, want, and ask framework is the original contribution offered here. For literary education, it gives students a protocol for auditing box, hands, and bedroom, separating the pictured toy from the played toy, and rewriting the scene until wanting can be questioned honestly together.",
       "keywords": [
-        "Gogol",
-        "The Overcoat",
-        "Akaky",
-        "copying clerk",
-        "little man",
-        "dignity and work"
+        "toy unboxing",
+        "child influencer",
+        "wanting",
+        "play",
+        "advertising disclosure",
+        "children and media"
       ],
-      "code": "D1ISViDQjJaN"
-    },
-    {
-      "slug": "grandmother-reads-flood-marks-doorframe-river-tale",
-      "title": "A grandmother reads flood marks on a doorframe in a river tale",
-      "discipline": "Literature",
-      "bncc": "EM13LP052",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:06:00Z",
-      "published_long": "25 December 2026, 21:06 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how a grandmother reads flood marks on a doorframe in a river tale, and how those marks organise memory, warning and belonging. The method reviews ecocriticism, place theory and narrative studies, then applies a declared protocol to a composite river tale built from recurring motifs. The result is that the doorframe works as a household archive, a measuring instrument and a moral ledger at once. Evidence shows that each mark joins a water height to a birth, a marriage, a loss or a meal shared in the dry rooms above. The conclusion is that flood memory survives best when measurement stays attached to kinship and daily care. Therefore writers and teachers should read marks as sentences in a family grammar of risk. This contribution offers a new framework for domestic climate archives in literature. The doorframe, read mark by mark, becomes a school for living with a river.",
-      "keywords": [
-        "flood marks",
-        "river tales",
-        "memory",
-        "doorframe",
-        "climate narrative"
-      ],
-      "code": "m1xnNuhD7Atn"
+      "code": "yjX4C954d2tq"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 87938,
+  "batch_inbox_bytes": 55392,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-D1ISViDQjJaN",
-    "Dragonfly-m1xnNuhD7Atn"
+    "Dragonfly-yjX4C954d2tq"
   ]
 }
