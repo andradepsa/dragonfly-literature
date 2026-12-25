@@ -1,20 +1,80 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "neighbourhood-mutual-aid-rebuilding-neighbour-house-after-fire-clear-carry-build-keep",
+      "title": "After the Fire, the Street Rebuilds: A Neighbour House and Mutual Aid",
+      "discipline": "Literature",
+      "bncc": "EM13CHS501",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:17:03Z",
+      "published_long": "25 December 2026, 23:17 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how students should read a street that rebuilds a neighbour house after the fire, through mutual aid, without turning ash into a warm poster. The method follows one invented neighbour, one burned house, and four careful rewrites of the same rebuilding week. Mutual aid studies, social capital theory, and disaster research supply the tools for that reading. Results show that clearing, carrying, building, and keeping are four different jobs hidden inside one generous weekend. A finished roof rarely proves whose wages bought the tiles, whose back carried the blocks, or which relatives never entered the yard. Therefore the conclusion rejects a simple choice between celebrating the street as pure solidarity and dismissing it as only unpaid labour. A novel clear, carry, build, and keep framework is the original contribution offered here. For literary education, it gives students a protocol for auditing lists, ladders, receipts, and photographs, separating the rebuilding story from the lived street, and rewriting the scene until solidarity can be questioned honestly together.",
+      "keywords": [
+        "mutual aid",
+        "neighbour house fire",
+        "clear carry build keep",
+        "neighbourhood rebuilding",
+        "disaster recovery",
+        "ethics of care"
+      ],
+      "code": "mn5WYw8m1fbF"
+    },
+    {
+      "slug": "valve-radio-working-family-living-room-1955-tune-gather-listen-remember",
+      "title": "The Valve Radio in the Living Room: A Working Family at Home, 1955",
+      "discipline": "Literature",
+      "bncc": "EM13CHS104",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:11:33Z",
+      "published_long": "25 December 2026, 23:11 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how students should read the valve radio in the living room of a working family in Brazil in 1955 without turning warm valves into mere nostalgia. The method follows one invented household, one wooden cabinet, and four careful rewrites of the same evening listening scene. Radio studies, material culture, and memory theory supply the tools for that reading. Results show that tuning, gathering, listening, and remembering are four different jobs hidden inside one glowing dial. A beloved serial rarely proves whose wages bought the set, whose hands repaired it, or which neighbours never entered the room. Therefore the conclusion rejects a simple choice between celebrating the valve radio as pure togetherness and dismissing it as only entertainment. A novel tune, gather, listen, and remember framework is the original contribution offered here. For literary education, it gives students a protocol for auditing dials, chairs, voices, and archives, separating the broadcast voice from the lived living room, and rewriting the scene until togetherness can be questioned honestly together.",
+      "keywords": [
+        "valve radio",
+        "working family living room",
+        "tune gather listen remember",
+        "Brazil 1955",
+        "radio sociability",
+        "cultural memory"
+      ],
+      "code": "AH968yteKvc5"
+    }
+  ],
   "rejected": [
     {
-      "file": "varzea-team-chronicle-collective-reading-name-pass-cheer-remember.json",
+      "file": "beowulf-grendel-dragon-heroic-age-old-english.json",
       "reasons": [
-        "title too similar to published 'collective-reading-neighbourhood-football-chronicle-review' (title word overlap 55%/38%, must be under 50%; shared words: ['a', 'chronicle', 'neighbourhood', 'of', 'reading', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'beowulf-mead-hall-grendel-arm-and-dragon-hoard' (title word overlap 62%/33%, must be under 50%; shared words: ['and', 'beowulf', 'dragon', 'grendel', 'hall']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: varzea-team-chronicle-collective-reading-name-pass-cheer-remember | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'collective-reading-neighbourhood-football-chronicle-review' (title word overlap 55%/38%, must be under 50%; shared words: ['a', 'chronicle', 'neighbourhood', 'of', 'reading', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: beowulf-grendel-dragon-heroic-age-old-english | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'beowulf-mead-hall-grendel-arm-and-dragon-hoard' (title word overlap 62%/33%, must be under 50%; shared words: ['and', 'beowulf', 'dragon', 'grendel', 'hall']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "passage-to-india-adela-aziz-caves-forster.json",
+      "reasons": [
+        "title too similar to published 'adela-cave-echo-and-aziz-trial-in-a-passage-to-india' (title word overlap 91%/71%, must be under 50%; shared words: ['a', 'adela', 'and', 'aziz', 'cave', 'echo', 'in', 'india', 'passage', 'to']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: passage-to-india-adela-aziz-caves-forster | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'adela-cave-echo-and-aziz-trial-in-a-passage-to-india' (title word overlap 91%/71%, must be under 50%; shared words: ['a', 'adela', 'and', 'aziz', 'cave', 'echo', 'in', 'india', 'passage', 'to']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tess-durbervilles-alec-angel-hardy.json",
+      "reasons": [
+        "title too similar to published 'akutagawa-rashomon-gate-rain-servant' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'in', 'the', 'woman']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tess-durbervilles-alec-angel-hardy | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'akutagawa-rashomon-gate-rain-servant' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'in', 'the', 'woman']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 53447,
+  "batch_inbox_bytes": 227400,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-mn5WYw8m1fbF",
+    "Dragonfly-AH968yteKvc5"
+  ]
 }
