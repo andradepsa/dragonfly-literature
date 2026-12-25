@@ -1,58 +1,78 @@
 {
   "approved": [
     {
-      "slug": "deaf-community-libras-interpreter-public-hearing-arrive-sign-interpret-minute",
-      "title": "Hands Raised in the Chamber: A Deaf Community Demands a Libras Interpreter at a Public Hearing",
+      "slug": "retired-tram-conductor-writes-quatrains-old-route-maps",
+      "title": "A retired tram conductor writes quatrains on old route maps",
       "discipline": "Literature",
-      "bncc": "EM13CHS401",
+      "bncc": "EM13LP054",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T22:18:00Z",
+      "published_long": "25 December 2026, 22:18 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a retired tram conductor who writes quatrains on old route maps and to ask how a working document becomes a poem. The method reviews theories of lyric form, material texts, everyday creativity and urban memory, then applies a declared coding protocol to a composite archive of annotated maps, depot notebooks and family recollections. The result is a new framework called route-map poetics, in which stops supply sequence, line colours supply imagery, timetable margins supply metre, and crossings supply the turn where private memory answers public history. Evidence shows verses lengthening at termini, shortening near crowded junctions, and changing when a demolished stop survives only in rhyme. The conclusion is that the conductor does not decorate a map with verse. He reads the city through the one text his hands knew by heart, and the quatrain becomes a small vehicle still running after the tram has stopped.",
+      "keywords": [
+        "tram conductor",
+        "quatrain",
+        "route map",
+        "authorial creation",
+        "urban memory"
+      ],
+      "code": "FRQaLwQv4Gdh"
+    },
+    {
+      "slug": "river-pilot-tells-flood-story-changing-every-crossing",
+      "title": "A river pilot tells a flood story that changes at every crossing",
+      "discipline": "Literature",
+      "bncc": "EM13LP052",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T22:24:00Z",
+      "published_long": "25 December 2026, 22:24 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a river pilot who tells a flood story that changes at every crossing, and to ask whether variation is a failure of memory or the very form of the tale. The method reviews oral poetry, formulaic composition, performance and cultural memory, then applies a declared coding protocol to a composite season of crossings, passenger questions and river marks. The result is a new framework called crossing variation, in which the flood core stays stable, episodes expand or shrink with water level and audience, place names anchor the tale to the bank in view, and the ending judges whoever currently neglects the river. Evidence shows the drowned church appearing only at high water, the rescued goat growing funnier for children, and the moral sharpening when officials ride aboard. The conclusion is that the story is not decaying from an original. It is navigating, like the boat, by adjusting to current, cargo and shore. Teachers who compare tellings instead of freezing one learn to hear stability inside change, and archives that record audience and water level preserve the warning.",
+      "keywords": [
+        "river pilot",
+        "flood story",
+        "oral narrative",
+        "variation",
+        "riverside memory"
+      ],
+      "code": "zuDTaEkvbeLx"
+    },
+    {
+      "slug": "teacher-recording-lessons-home-answering-students-midnight-record-reply-rest-bound",
+      "title": "The Kitchen Table Classroom: A Teacher Recording Lessons at Home and Answering Students until Midnight",
+      "discipline": "Literature",
+      "bncc": "EM13CHS403",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:26:43Z",
-      "published_long": "25 December 2026, 22:26 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks what changes when a deaf community demands a Libras interpreter at a public hearing in the city council chamber, with hands raised before any vote begins. The method follows one invented hearing, one absent interpreter, and four careful rewrites of that same evening in the chamber. Deaf studies, sign language linguistics, interpreting studies, and democratic theory supply the tools for that reading. Results show that arrive, sign, interpret, and minute are four different jobs hidden inside one accessibility request. A ramp at the door rarely proves that a deaf citizen may speak, object, and decide as an equal. Therefore the conclusion rejects a simple choice between celebrating every accessible building and condemning every council as hopeless. A novel arrive, sign, interpret, and minute framework is the original contribution offered here. For literary education, it gives students a protocol for auditing agendas, microphones, sight lines, and official minutes, separating the welcomed body from the heard citizen, and rewriting the scene until participation can be questioned honestly together.",
+      "published_at": "2026-12-25T22:38:00Z",
+      "published_long": "25 December 2026, 22:38 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how students should read a teacher who records lessons at a kitchen table and answers student messages until midnight. The method follows one invented teacher, one home classroom, and four careful rewrites of the same working evening. Education studies, labour theory, and literary theory supply the tools for that reading. Results show that recording, replying, resting, and bounding are four different jobs hidden inside one warm word, dedication. A glowing phone at midnight rarely proves that a teacher rests enough, earns fairly, or decides freely. Therefore the conclusion rejects a simple choice between celebrating every late reply as devotion and condemning every platform as exploitation. A novel record, reply, rest, and bound framework is the original contribution offered here. For literary education, it gives students a protocol for auditing lessons, messages, timetables, and kitchen tables, separating the photographed classroom from the lived working evening, and rewriting availability until fairness can be questioned honestly together.",
       "keywords": [
-        "deaf community",
-        "Libras interpreter",
-        "public hearing",
-        "city council",
-        "sign language",
-        "accessibility"
+        "teacher recording lessons at home",
+        "answering students until midnight",
+        "record reply rest bound",
+        "digital labour",
+        "teacher availability",
+        "literary education"
       ],
-      "code": "yXZa9OX8NiTO"
+      "code": "e4PQXzk6N1Zs"
     }
   ],
-  "rejected": [
-    {
-      "file": "neighbourhood-income-map-centre-five-times-periphery-shade-scale-story-spend.json",
-      "reasons": [
-        "title too similar to published 'collective-reading-neighbourhood-football-chronicle-review' (title word overlap 55%/27%, must be under 50%; shared words: ['a', 'more', 'neighbourhood', 'reading', 'than', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neighbourhood-income-map-centre-five-times-periphery-shade-scale-story-spend | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'collective-reading-neighbourhood-football-chronicle-review' (title word overlap 55%/27%, must be under 50%; shared words: ['a', 'more', 'neighbourhood', 'reading', 'than', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "night-porters-read-serial-novel-aloud-hospital-corridor.json",
-      "reasons": [
-        "title too similar to published 'a-chorus-of-night-cleaners-in-a-hospital-drama' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'hospital', 'in', 'night']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: night-porters-read-serial-novel-aloud-hospital-corridor | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'a-chorus-of-night-cleaners-in-a-hospital-drama' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'hospital', 'in', 'night']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sewing-cooperative-shared-industrial-machine-sew-share-schedule-split.json",
-      "reasons": [
-        "paper page off-pattern TOP 2: old menu/share still present >Share<"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sewing-cooperative-shared-industrial-machine-sew-share-schedule-split | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. paper page off-pattern TOP 2: old menu/share still present >Share<\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 199858,
+  "batch_inbox_bytes": 137305,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-yXZa9OX8NiTO"
+    "Dragonfly-FRQaLwQv4Gdh",
+    "Dragonfly-zuDTaEkvbeLx",
+    "Dragonfly-e4PQXzk6N1Zs"
   ]
 }
