@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "pronoun-three-lines-back-character-chronicle-anchor-distance-rival-return",
-      "title": "He, Three Lines Later: The Pronoun That Retrieves a Character in the Chronicle",
+      "slug": "photo-caption-changes-image-meaning-reportage-see-name-frame-check",
+      "title": "The Same Queue, Another Story: How a Photo Caption Changes the Image",
       "discipline": "Literature",
       "bncc": "EM13LP002",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:22:11Z",
-      "published_long": "25 December 2026, 21:22 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how a pronoun can retrieve a character named three lines earlier without making readers stop and search backwards. The approach reads one invented chronicle about a watch repairer, beside three careful rewrites of the same rainy morning. Cohesion theory, anaphora research, genre studies, and literacy research supply the tools for that reading. Findings show that anchor, distance, rival, and return are four different jobs hidden inside one small, apparently effortless pronoun. A merely repeated name rarely proves which character survives the intervening lines, which rival threatens the reference, or why the return feels like recognition. Therefore the conclusion rejects a simple choice between repeating names everywhere and trusting pronouns everywhere. A novel anchor, distance, rival, and return framework is the original contribution offered here. For literary education, it gives students a protocol for auditing pronouns, separating earned retrieval from lucky guessing, and rereading a chronicle until name and pronoun finally agree.",
+      "published_at": "2026-12-25T21:27:31Z",
+      "published_long": "25 December 2026, 21:27 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how a photo caption changes the image in a report while the same queue, the same gate, and the same dawn remain visible. The approach reads one invented reportage photograph beside four careful captions written for that single scene. Image and text theory, framing research, photojournalism studies, and news discourse analysis supply the tools for that reading. Findings show that see, name, frame, and check are four different jobs hidden inside one short caption under a photograph. A merely descriptive caption rarely proves who waits, where the queue formed, which story the image should tell, or whether the words deserve trust. Therefore the conclusion rejects a simple choice between trusting every caption and ignoring every caption. A novel see, name, frame, and check framework is the original contribution offered here. For literary education, it gives students a protocol for auditing captions, separating visible evidence from editorial suggestion, and rewriting a report until photograph and caption finally tell another story honestly together.",
       "keywords": [
-        "pronoun",
-        "antecedent",
-        "chronicle",
+        "photo caption",
+        "reportage",
+        "image",
+        "framing",
         "cohesion",
-        "anaphora",
-        "rereading"
+        "verification"
       ],
-      "code": "lpsDseqIXKjs"
+      "code": "HA1SKDJgoA0v"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48131,
+  "batch_inbox_bytes": 50027,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-lpsDseqIXKjs"
+    "Dragonfly-HA1SKDJgoA0v"
   ]
 }
