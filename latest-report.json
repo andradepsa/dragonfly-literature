@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "opposition-connective-turns-editorial-argument-grant-turn-ground-verdict",
-      "title": "However, the Library Stays Open: How an Opposition Connective Turns an Editorial",
+      "slug": "villain-monologue-heckled-school-theatre-audience",
+      "title": "The Villain Monologue Gets Heckled by a School Theatre Audience",
       "discipline": "Literature",
-      "bncc": "EM13LP002",
-      "article_type": "theoretical",
+      "bncc": "EM13LP049",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:14:27Z",
-      "published_long": "25 December 2026, 21:14 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how one opposition connective can turn an editorial argument, even when the facts on both sides stay exactly the same. The approach reads one invented editorial about closing a neighbourhood library on Saturdays, beside three careful rewrites of the same budget dispute. Cohesion theory, argumentation theory, discourse studies, and literacy research supply the tools for that reading. Findings show that grant, turn, ground, and verdict are four different jobs hidden inside one small word such as however. A decorative however rarely proves what was conceded, what changed direction, who counted the readers, or where the newspaper finally stands. Therefore the conclusion rejects a simple choice between neutral listing and one-sided shouting. A novel grant, turn, ground, and verdict framework is the original contribution offered here. For literary education, it gives students a protocol for auditing editorials, separating honest concession from polite decoration, and rewriting an argument so that the terminal, the library, and the verdict finally agree.",
+      "published_at": "2026-12-25T20:36:00Z",
+      "published_long": "25 December 2026, 20:36 UTC (GMT)",
+      "abstract": "The objective of this article is to examine what happens when a villain monologue gets heckled by a school theatre audience that has been invited to answer back. The method combines close reading of a declared model school play, three audience rules, and comparison of performances in which spectators stayed silent, heckled only at marked pauses, or heckled whenever the villain boasted. The result shows that heckling at marked pauses produced the strongest attention, the best recall of the plot, and the most thoughtful discussion afterwards, while silence produced politeness without memory and free heckling produced noise that swallowed the text. The villain who must survive answers becomes a better villain, and the audience that answers becomes a chorus. The conclusion is that schools should stage the heckle rather than fear it. This novel contribution treats interruption as a literary form with rules, timing, and manners that a school audience can learn, practise, and carry into every later encounter with a persuasive speaker.",
       "keywords": [
-        "opposition connective",
-        "editorial",
-        "argumentation",
-        "concession",
-        "cohesion",
-        "reading"
+        "villain monologue",
+        "school theatre",
+        "heckling",
+        "audience chorus",
+        "drama education",
+        "interruption"
       ],
-      "code": "NmKlIZ9KTdBH"
+      "code": "BWmGgPfxpmkX"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50947,
+  "batch_inbox_bytes": 43682,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-NmKlIZ9KTdBH"
+    "Dragonfly-BWmGgPfxpmkX"
   ]
 }
