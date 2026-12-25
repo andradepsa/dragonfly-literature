@@ -1,128 +1,36 @@
 {
   "approved": [
     {
-      "slug": "heart-of-darkness-marlow-kurtz-ivory-empire-conrad",
-      "title": "Heart of Darkness and the Ivory Account: Marlow, Kurtz, and Empire Audited from the River",
+      "slug": "neighborhood-fanzine-short-stories-residents-writing-place",
+      "title": "Stapled Streets: A Neighborhood Fanzine of Short Stories Written by Its Own Residents",
       "discipline": "Literature",
-      "bncc": "",
-      "article_type": "review",
+      "bncc": "EM13LP054",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:07:43Z",
-      "published_long": "24 December 2026, 21:07 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Heart of Darkness audits empire through ivory, from Brussels offices to Kurtz's station. The method combines close reading of Marlow's framed narration with a review of criticism on race, imperialism, and modernist form. The result shows ivory functioning as the single entry that balances every account: labour, violence, and idealism are converted into tusks. Kurtz, the eloquent agent turned raider, is therefore the empire's truest product rather than its accidental aberration. The conclusion is that Conrad condemns imperial rapacity while remaining implicated in the gaze he exposes. Its contribution is a novel framework linking ivory, narration, and empire for teaching the novella. Readers therefore judge the company, the pilgrims, and the Intended's drawing room, not only Kurtz's final horror. Marlow's lie to the Intended finally preserves the very illusion his journey was meant to destroy, which is the novella's bleakest entry in the imperial ledger.",
+      "published_at": "2026-12-25T17:40:56Z",
+      "published_long": "25 December 2026, 17:40 UTC (GMT)",
+      "abstract": "The objective of this article is to examine a neighborhood fanzine made of short stories written by the residents of one neighborhood. The fanzine studied here is a model assembled for analysis, joining a stapled photocopied booklet to stories about a bakery queue, a flooded corner, a bus stop, and a courtyard tree. The approach combines close reading of voice, place naming, editing, layout, and circulation with scholarship on zines, local literacies, and short fiction. The results identify five linked tests for reading such a fanzine responsibly. Evidence from those tests shows that the booklet does more than collect amateur tales. It edits a neighborhood into a shared literary place, deciding whose voice sounds local, which corners deserve a story, and what may be said about neighbors in print. The conclusion argues that a resident fanzine is a small publishing act with large civic weight. It turns familiar streets into readable fiction, and it contributes a new framework for judging how community writing earns trust.",
       "keywords": [
-        "heart of darkness",
-        "conrad",
-        "marlow",
-        "kurtz",
-        "empire"
+        "fanzine",
+        "short stories",
+        "neighborhood",
+        "community writing",
+        "DIY publishing",
+        "place"
       ],
-      "code": "SLcWYCltoJKE"
-    },
-    {
-      "slug": "metamorphosis-gregor-samsa-family-work-kafka",
-      "title": "The Metamorphosis and the Family Economy: Gregor Samsa, Work, and the Withdrawal of Care",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:07:43Z",
-      "published_long": "24 December 2026, 21:07 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how The Metamorphosis withdraws care from Gregor Samsa when his work stops. The method combines close reading of the apartment's rooms and routines with a review of criticism on modernism, family, and translation. The result shows the family reorganising around wages, rent, and lodgers while Gregor's room becomes storage for unwanted things. His sister Grete's violin playing briefly restores a claim to beauty that the household can no longer afford to hear. The conclusion is that Kafka's horror is economic before it is entomological, since love is rationed by earning power. Its contribution is a novel framework linking work, care, and family economy for teaching the novella. Readers therefore judge the Samsa household's accounting, not only the unexplained insect body in the locked room. The family's final tram ride into spring sunshine finally reveals relief purchased by a death they had learned, room by room and meal by meal, to desire.",
-      "keywords": [
-        "metamorphosis",
-        "kafka",
-        "gregor samsa",
-        "family",
-        "work"
-      ],
-      "code": "CLNB8VSLb0EG"
-    },
-    {
-      "slug": "wuthering-heights-heathcliff-catherine-houses-revenge-bronte",
-      "title": "Wuthering Heights and the Two Houses: Catherine, Heathcliff, and Revenge as Inheritance",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:07:43Z",
-      "published_long": "24 December 2026, 21:07 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Wuthering Heights turns revenge into a form of inheritance passed between two houses. The method combines close reading of the nested narration with a review of criticism on gender, property, and the Gothic. The result shows Heathcliff answering exclusion by acquiring, through marriage, debt, and guardianship, the very houses that refused him. Catherine's divided loyalty between moor and parlour becomes the wound through which property and passion infect each other. The conclusion is that the second generation breaks the cycle only by converting inheritance back into education and consent. Its contribution is a novel framework linking houses, revenge, and inheritance for teaching the novel. Readers therefore judge the property system that made Heathcliff, not only the cruelty with which he repaid it. The moors finally offer weather, not absolution, while the quiet graves ask whether any house built on exclusion can ever become a home for the excluded.",
-      "keywords": [
-        "wuthering heights",
-        "emily bronte",
-        "heathcliff",
-        "catherine",
-        "revenge"
-      ],
-      "code": "kup76PUK9H3G"
+      "code": "Dbx6VmAWjY5b"
     }
   ],
-  "rejected": [
-    {
-      "file": "caption-written-today-old-family-photograph-shoebox.json",
-      "reasons": [
-        "title too similar to published 'beckett-molloy-bicycle-mother-quest' (title word overlap 50%/21%, must be under 50%; shared words: ['a', 'for', 'on', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: caption-written-today-old-family-photograph-shoebox | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'beckett-molloy-bicycle-mother-quest' (title word overlap 50%/21%, must be under 50%; shared words: ['a', 'for', 'on', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "floor-plan-family-novel-rooms-remember-three-generations.json",
-      "reasons": [
-        "title too similar to published 'family-novel-three-generations-same-house-review' (title word overlap 50%/32%, must be under 50%; shared words: ['family', 'generations', 'novel', 'of', 'the', 'three']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'a-haunted-bakery-novel-where-recipes-remember-the-dead-bakers' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'novel', 'remember', 'the', 'where']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: floor-plan-family-novel-rooms-remember-three-generations | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'family-novel-three-generations-same-house-review' (title word overlap 50%/32%, must be under 50%; shared words: ['family', 'generations', 'novel', 'of', 'the', 'three']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'a-haunted-bakery-novel-where-recipes-remember-the-dead-bakers' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'novel', 'remember', 'the', 'where']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "great-gatsby-jay-gatsby-daisy-dream-wealth-fitzgerald.json",
-      "reasons": [
-        "title too similar to published 'the-great-gatsby-green-light-wealth-and-longing-in-f-scott-fitzgerald' (title word overlap 67%/50%, must be under 50%; shared words: ['and', 'gatsby', 'great', 'green', 'light', 'longing', 'the', 'wealth']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: great-gatsby-jay-gatsby-daisy-dream-wealth-fitzgerald | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'the-great-gatsby-green-light-wealth-and-longing-in-f-scott-fitzgerald' (title word overlap 67%/50%, must be under 50%; shared words: ['and', 'gatsby', 'great', 'green', 'light', 'longing', 'the', 'wealth']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "inherited-sewing-machine-manual-grandmother-memory-repair.json",
-      "reasons": [
-        "PDF missing title: expected text 'The Inherited Sewing Machine Manual: Instruction, Memory, and Repair in a Grandm' not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: inherited-sewing-machine-manual-grandmother-memory-repair | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text 'The Inherited Sewing Machine Manual: Instruction, Memory, and Repair in a Grandm' not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "madame-bovary-emma-bovary-desire-debt-flaubert.json",
-      "reasons": [
-        "title too similar to published 'diadorim-secret-rereading-riobaldo-desire-review' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'desire', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: madame-bovary-emma-bovary-desire-debt-flaubert | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'diadorim-secret-rereading-riobaldo-desire-review' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'desire', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "odyssey-odysseus-disguise-storytelling-ithaca-penelope-homer.json",
-      "reasons": [
-        "title too similar to published 'endgame-and-the-bins-the-ladder-and-the-end-of-storytelling-in-beckett' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'in', 'of', 'storytelling', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: odyssey-odysseus-disguise-storytelling-ithaca-penelope-homer | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'endgame-and-the-bins-the-ladder-and-the-end-of-storytelling-in-beckett' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'in', 'of', 'storytelling', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "old-traveller-letter-bus-journey-chronicle-comparison.json",
-      "reasons": [
-        "title too similar to published 'old-traveller-letter-bus-chronicle-comparison-review' (title word overlap 67%/40%, must be under 50%; shared words: ['a', 'an', 'beside', 'bus', 'chronicle', 'letter', 'old', 'traveller']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: old-traveller-letter-bus-journey-chronicle-comparison | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'old-traveller-letter-bus-chronicle-comparison-review' (title word overlap 67%/40%, must be under 50%; shared words: ['a', 'an', 'beside', 'bus', 'chronicle', 'letter', 'old', 'traveller']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 429160,
+  "batch_inbox_bytes": 40192,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-SLcWYCltoJKE",
-    "Dragonfly-CLNB8VSLb0EG",
-    "Dragonfly-kup76PUK9H3G"
+    "Dragonfly-Dbx6VmAWjY5b"
   ]
 }
