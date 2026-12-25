@@ -1,45 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "letters-became-messages-epistolary-form-intertextual-rewriting-intimacy",
-      "title": "Letters That Became Messages: Epistolary Form, Intertextual Rewriting, and Intimacy in Contemporary Narrative",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T13:53:15Z",
-      "published_long": "25 December 2026, 13:53 UTC (GMT)",
-      "abstract": "The objective of this article is to examine how letters that became messages reshape epistolary form, intertextual rewriting, and intimacy in contemporary narrative. The approach is a structured comparative review of epistolary theory, adaptation studies, and recent scholarship on post-letter writing, applied to letter novels, email fiction, chat narratives, fan rewriting, and open-letter nonfiction. Five variables organize the analysis: address, delay, materiality, archive, and audience. The findings show that digital messages do not simply accelerate the old letter. They redistribute its work. Delay moves from postal transit to hesitation, typing signals, read receipts, and withheld replies. Materiality moves from paper and handwriting to interfaces, screenshots, drafts, and searchable threads. Intimacy therefore depends less on confession alone than on who may read, reread, forward, or answer, and when. Intertextual rewriting makes this redistribution visible, because a known letter plot retold through messages exposes every changed assumption about privacy and reply. The conclusion is that contemporary narrative keeps the epistolary scene of address across distance, while changing the evidence by which readers judge closeness, sincerity, and power. This framework contributes a portable vocabulary for comparing print letters with born-digital correspondence without treating either form as a deficient copy of the other.",
-      "keywords": [
-        "epistolary form",
-        "intertextual rewriting",
-        "digital messages",
-        "intimacy",
-        "contemporary narrative",
-        "address"
-      ],
-      "code": "RmezMfb7LhJt"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "chapter-titles-second-plot-tables-contents-architecture-expectation-novel.json",
-      "reasons": [
-        "title too similar to published 'family-novel-three-generations-same-house-review' (title word overlap 50%/29%, must be under 50%; shared words: ['architecture', 'as', 'in', 'novel', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'walden-and-a-bean-field-hoed-as-philosophy-in-thoreau' (title word overlap 50%/25%, must be under 50%; shared words: ['a', 'and', 'as', 'in', 'plot']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chapter-titles-second-plot-tables-contents-architecture-expectation-novel | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'family-novel-three-generations-same-house-review' (title word overlap 50%/29%, must be under 50%; shared words: ['architecture', 'as', 'in', 'novel', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'walden-and-a-bean-field-hoed-as-philosophy-in-thoreau' (title word overlap 50%/25%, must be under 50%; shared words: ['a', 'and', 'as', 'in', 'plot']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 78865,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-RmezMfb7LhJt"
-  ]
+  "code_check": []
 }
