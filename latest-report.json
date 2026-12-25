@@ -1,36 +1,44 @@
 {
   "approved": [
     {
-      "slug": "blender-complaint-email-first-week-failure-remedy",
-      "title": "It Broke in the First Week: Cohesion, Evidence and Remedy in a Blender Complaint Email",
+      "slug": "film-review-thesis-examples-conclusion-without-retelling-plot",
+      "title": "Do Not Retell the Plot: Thesis, Examples and Conclusion in a Film Review",
       "discipline": "Literature",
       "bncc": "EM13LP002",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:33:16Z",
-      "published_long": "25 December 2026, 20:33 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how cohesion, evidence, and remedy make a complaint email about a blender that broke in its first week persuasive without becoming abusive. The approach reads one invented complaint beside three careful rewrites of the same facts. Text linguistics, genre theory, pragmatics, and appraisal studies supply the tools for that reading. Findings show that chronology, reference, evidence, and remedy are four different questions hidden inside one short message. Anger rarely changes the purchase date, the smell of smoke, or the stopped motor. It can still bury the one request that a support agent could grant. Therefore the conclusion rejects a simple choice between writing furiously and writing politely. A novel chronology, reference, evidence, and remedy framework is the original contribution offered here. For literary education, it gives students a protocol for auditing everyday complaints, separating feeling from proof, and rewriting a message so that a broken appliance meets a clear, answerable request.",
+      "published_at": "2026-12-25T20:38:41Z",
+      "published_long": "25 December 2026, 20:38 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how thesis, examples, and conclusion make a film review persuasive without retelling the whole plot. The approach reads one invented plot retelling beside three careful rewrites of the same film. Text linguistics, genre theory, film studies, and appraisal research supply the tools for that reading. Findings show that claim, example, craft, and verdict are four different questions hidden inside one short review. A synopsis rarely proves why a scene matters, how form creates meaning, or who should watch. It can still bury the one judgement that a reader could test. Therefore the conclusion rejects a simple choice between summarising everything and saying almost nothing. A novel claim, example, craft, and verdict framework is the original contribution offered here. For literary education, it gives students a protocol for auditing film reviews, separating story from proof, and rewriting a review so that an invented ferry film meets a clear, answerable judgement.",
       "keywords": [
-        "complaint email",
+        "film review",
+        "thesis",
         "cohesion",
-        "evidence",
-        "remedy",
-        "genre",
-        "politeness"
+        "examples",
+        "conclusion",
+        "spoilers"
       ],
-      "code": "JqtWyUuN6f30"
+      "code": "xuoRSbm10I8M"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "who-speaks-first-last-page-library-reading-circle.json",
+      "reasons": [
+        "title too similar to published 'neighbourhood-library-reading-circle-open-ending-story-review' (title word overlap 60%/38%, must be under 50%; shared words: ['a', 'circle', 'in', 'library', 'reading', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: who-speaks-first-last-page-library-reading-circle | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'neighbourhood-library-reading-circle-open-ending-story-review' (title word overlap 60%/38%, must be under 50%; shared words: ['a', 'circle', 'in', 'library', 'reading', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48672,
+  "batch_inbox_bytes": 99431,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-JqtWyUuN6f30"
+    "Dragonfly-xuoRSbm10I8M"
   ]
 }
