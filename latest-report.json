@@ -1,12 +1,58 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "let-dough-rest-before-rolling-recipe-modalization",
+      "title": "Let the Dough Rest: Imperatives, Patience, and the Grammar of a Recipe",
+      "discipline": "Literature",
+      "bncc": "EM13LP007",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T19:45:57Z",
+      "published_long": "25 December 2026, 19:45 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks what a recipe does when it orders the dough to rest before the rolling pin opens it. The approach reads one invented recipe and its rewrites through modality theory, genre studies, and research on tacit knowledge and craft. Findings show that the imperative carries four burdens at once. It commands the cook, grants time to the dough, hides expert judgement inside a short verb, and still promises that patience will be rewarded at the table. Writers in the model instruct well when they name the sign of readiness, separate clock time from touch, and give the beginner a way back from error. Therefore the conclusion rejects a simple choice between obeying the recipe blindly and treating every command as oppression in the kitchen. A novel four rests framework is the original contribution offered here. For literary education, it gives students a protocol for auditing instructional texts, separating command from care, and rewriting a recipe without losing the knowledge that hands have carried for generations.",
+      "keywords": [
+        "dough",
+        "recipe",
+        "imperative",
+        "deontic modality",
+        "tacit knowledge",
+        "patience"
+      ],
+      "code": "OQUMc97VZX8d"
+    },
+    {
+      "slug": "suspect-would-have-fled-woods-news-modalization",
+      "title": "Would Have Fled into the Woods: The Conditional Suspect and the Grammar of Uncertain News",
+      "discipline": "Literature",
+      "bncc": "EM13LP007",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T19:39:36Z",
+      "published_long": "25 December 2026, 19:39 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks what a news sentence does when it writes that the suspect would have fled into the woods. The approach reads one invented news paragraph and its rewrites through modality theory, evidentiality studies, and critical analysis of news discourse. Findings show that the conditional verb carries four burdens at once. It reports a source, lowers certainty, protects the writer, and still pictures a guilty man running between trees. Writers in the model inform when they name the source, separate what was seen from what was inferred, and give the unnamed person a reply, a time, and a route back into the story. Therefore the conclusion rejects a simple choice between believing the police version and calling every cautious verb a lie. A novel four lock framework is the original contribution offered here. For literary education, it gives students a protocol for auditing uncertain news, separating evidence from atmosphere, and rewriting a chase without convicting a person in grammar before any court has heard a single witness speak aloud.",
+      "keywords": [
+        "suspect",
+        "conditional mood",
+        "evidentiality",
+        "modalization",
+        "news writing",
+        "presumption of innocence"
+      ],
+      "code": "XtXDbkCWwbXL"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 84825,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-OQUMc97VZX8d",
+    "Dragonfly-XtXDbkCWwbXL"
+  ]
 }
