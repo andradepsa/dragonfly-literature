@@ -1,36 +1,35 @@
 {
   "approved": [
     {
-      "slug": "venezuelan-immigrants-food-fair-boa-vista-square-cook-sell-taste-belong",
-      "title": "Arepas in the Square: Venezuelan Immigrants, a Food Fair, and Belonging in Boa Vista",
+      "slug": "school-cooks-trade-verses-peeling-cassava-lunch",
+      "title": "School cooks trade verses while peeling cassava for lunch",
       "discipline": "Literature",
-      "bncc": "EM13CHS401",
-      "article_type": "theoretical",
+      "bncc": "EM13LP054",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:11:51Z",
-      "published_long": "25 December 2026, 22:11 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks what changes when Venezuelan immigrants mount a food fair in a public square in Boa Vista, and to whom that square really belongs once arepas, empanadas, and tequenos begin to sell. The approach follows one invented square, one fair, and four careful rewrites of the same Saturday morning. Contact theory, migration studies, food studies, and Brazilian urban research supply the tools for that reading. Findings show that cook, sell, taste, and belong are four different jobs hidden inside one familiar fair morning. Tasting a neighbour's food for one hour rarely proves that the cook may stay, work, and celebrate as an equal. Therefore the conclusion rejects a simple choice between celebrating every food fair as integration and condemning every fair as folklore for sale. A novel cook, sell, taste, and belong framework is the original contribution offered here. For literary education, it gives students a protocol for auditing stalls, menus, prices, and photographs, separating the welcomed flavour from the admitted neighbour, and rewriting the scene until belonging can be questioned honestly together.",
+      "published_at": "2026-12-25T22:01:00Z",
+      "published_long": "25 December 2026, 22:01 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how school cooks trade verses while peeling cassava for lunch and what that trading teaches about literary creation. The method reviews oral poetry, performance theory, situated learning and critical pedagogy, then applies a declared coding protocol to a composite kitchen morning of call, answer, correction, verdict and refrain. The result is a new framework called worktable poetics, in which peeling rhythm and lunch deadline shape verse form, correction joins rhyme repair to food safety, and laughter judges aptness while cassava moves from sack to serving trays. Evidence shows a new cook joining through refrain, experienced cooks turning patience imagery toward wages and respect, and repertoire surviving after service. The conclusion is that cooks are authors and teachers whose collective creation deserves recognition, payment and control, so schools should widen authorship beyond the classroom page and into the kitchen where lunch, language and dignity are prepared together before the first bell rings for children.",
       "keywords": [
-        "venezuelan immigrants",
-        "food fair",
-        "boa vista",
-        "public square",
-        "arepas",
-        "belonging"
+        "school cooks",
+        "cassava",
+        "verse trading",
+        "worktable poetics",
+        "oral creation"
       ],
-      "code": "OuhHNJKaxfqa"
+      "code": "QtO3602zAgvW"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50082,
+  "batch_inbox_bytes": 45881,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-OuhHNJKaxfqa"
+    "Dragonfly-QtO3602zAgvW"
   ]
 }
