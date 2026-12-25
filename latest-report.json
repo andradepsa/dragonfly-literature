@@ -1,44 +1,80 @@
 {
   "approved": [
     {
-      "slug": "bank-queue-chronicle-character-relay-cohesion-thematic-progression",
-      "title": "Passing the Ticket: Character Relay and Cohesion in a Bank-Queue Chronicle",
+      "slug": "bicycle-inner-tube-tutorial-reference-chain-anchor-refer-verify-release",
+      "title": "Hold the Valve, Pass the Lever: Reference Chains in a Bicycle Inner-Tube Tutorial",
       "discipline": "Literature",
       "bncc": "EM13LP002",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:42:08Z",
-      "published_long": "25 December 2026, 20:42 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how a bank-queue chronicle advances from one character to another without losing cohesion, thematic progression, or the reader waiting inside the scene. The approach reads one invented chronicle beside three careful rewrites of the same morning queue. Text linguistics, chronicle criticism, genre theory, and narratology supply the tools for that reading. Findings show that anchor, relay, echo, and exit are four different jobs hidden inside one short chronicle. A list of strangers rarely proves why attention moves, how a ticket links lives, or when a character may leave. It can still bury the one handoff that a reader could test. Therefore the conclusion rejects a simple choice between following everybody and following nobody. A novel anchor, relay, echo, and exit framework is the original contribution offered here. For literary education, it gives students a protocol for auditing chronicles, separating sequence from progression, and rewriting a queue so that passing the ticket becomes a clear, answerable act of cohesion.",
+      "published_at": "2026-12-25T20:51:24Z",
+      "published_long": "25 December 2026, 20:51 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how a bicycle inner-tube tutorial can hold the valve, pass the lever, and still leave a beginner able to finish the repair alone. The approach reads one invented step-by-step tutorial beside three careful rewrites of the same front-wheel puncture. Cohesion theory, genre criticism, procedural discourse, and literacy studies supply the tools for that reading. Findings show that anchor, refer, verify, and release are four different jobs hidden inside one reference chain. A list of parts rarely proves which object a pronoun carries, which state must be checked, or when the wheel may roll again. It can still bury the one hand-over that a reader could test. Therefore the conclusion rejects a simple choice between naming everything and trusting every pronoun. A novel anchor, refer, verify, and release framework is the original contribution offered here. For literary education, it gives students a protocol for auditing tutorials, separating sequence from reference, and rewriting a repair so that each step becomes a clear, answerable act of form.",
       "keywords": [
-        "chronicle",
-        "bank queue",
+        "tutorial",
+        "inner tube",
+        "reference chain",
         "cohesion",
         "thematic progression",
-        "character relay",
-        "narrative"
+        "procedural text"
       ],
-      "code": "lGn7fXCrPY8d"
-    }
-  ],
-  "rejected": [
+      "code": "JURzp1kzx2Ad"
+    },
     {
-      "file": "stopped-clock-short-story-farewell-hour-stop-mark-withhold-release.json",
-      "reasons": [
-        "title too similar to published 'stopped-clock-farewell-short-story-time-review' (title word overlap 73%/53%, must be under 50%; shared words: ['a', 'and', 'clock', 'farewell', 'hour', 'stopped', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "bus-journey-account-time-place-markers-anchor-stitch-shift-arrive",
+      "title": "At Dawn, Past the Market, By Noon: Time and Place in a Bus Journey",
+      "discipline": "Literature",
+      "bncc": "EM13LP002",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:57:25Z",
+      "published_long": "25 December 2026, 20:57 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how time and place markers can stitch one bus journey account together without turning the road into a timetable. The approach reads one invented bus journey beside three careful rewrites of the same dawn departure. Cohesion theory, genre criticism, narrative discourse, and literacy studies supply the tools for that reading. Findings show that anchor, stitch, shift, and arrive are four different jobs hidden inside one chain of markers. A list of stops rarely proves when the light changed, which town mattered, or why the passenger finally stepped down changed. It can still bury the one hand-over that a reader could test. Therefore the conclusion rejects a simple choice between naming every stop and trusting every then. A novel anchor, stitch, shift, and arrive framework is the original contribution offered here. For literary education, it gives students a protocol for auditing travel accounts, separating sequence from reference, and rewriting a journey so that each marker becomes a clear, answerable act of form.",
+      "keywords": [
+        "bus journey",
+        "travel account",
+        "time marker",
+        "place marker",
+        "cohesion",
+        "thematic progression"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: stopped-clock-short-story-farewell-hour-stop-mark-withhold-release | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'stopped-clock-farewell-short-story-time-review' (title word overlap 73%/53%, must be under 50%; shared words: ['a', 'and', 'clock', 'farewell', 'hour', 'stopped', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "UVYd1gjuU5Nz"
+    },
+    {
+      "slug": "carrot-cake-recipe-pronouns-name-carry-transform-taste",
+      "title": "Beat Them, Pour It, Taste the Cake: Pronouns in a Carrot Cake Recipe",
+      "discipline": "Literature",
+      "bncc": "EM13LP002",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:54:13Z",
+      "published_long": "25 December 2026, 20:54 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how pronouns in a carrot cake recipe can beat them, pour it, and still let a beginner taste the cake with confidence. The approach reads one invented carrot cake recipe beside three careful rewrites of the same Saturday kitchen. Cohesion theory, genre criticism, procedural discourse, and literacy studies supply the tools for that reading. Findings show that name, carry, transform, and taste are four different jobs hidden inside one pronoun chain. A list of ingredients rarely proves which mixture a pronoun carries, which state must change, or when the crumb may leave the oven. It can still bury the one hand-over that a reader could test. Therefore the conclusion rejects a simple choice between naming everything and trusting every pronoun. A novel name, carry, transform, and taste framework is the original contribution offered here. For literary education, it gives students a protocol for auditing recipes, separating sequence from reference, and rewriting a cake so that each pronoun becomes a clear, answerable act of form.",
+      "keywords": [
+        "carrot cake",
+        "recipe",
+        "pronoun",
+        "cohesion",
+        "thematic progression",
+        "procedural text"
+      ],
+      "code": "qJNTyKB3X3at"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 90195,
+  "batch_inbox_bytes": 140398,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-lGn7fXCrPY8d"
+    "Dragonfly-JURzp1kzx2Ad",
+    "Dragonfly-UVYd1gjuU5Nz",
+    "Dragonfly-qJNTyKB3X3at"
   ]
 }
