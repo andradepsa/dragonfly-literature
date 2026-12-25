@@ -1,35 +1,80 @@
 {
   "approved": [
     {
-      "slug": "school-cooks-trade-verses-peeling-cassava-lunch",
-      "title": "School cooks trade verses while peeling cassava for lunch",
+      "slug": "app-workers-gas-station-support-point-toilet-outlet-stop-charge-wash-gather",
+      "title": "A Toilet, an Outlet, a Corner of Shade: App Workers Build a Support Point",
       "discipline": "Literature",
-      "bncc": "EM13LP054",
-      "article_type": "review",
+      "bncc": "EM13CHS401",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:01:00Z",
-      "published_long": "25 December 2026, 22:01 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how school cooks trade verses while peeling cassava for lunch and what that trading teaches about literary creation. The method reviews oral poetry, performance theory, situated learning and critical pedagogy, then applies a declared coding protocol to a composite kitchen morning of call, answer, correction, verdict and refrain. The result is a new framework called worktable poetics, in which peeling rhythm and lunch deadline shape verse form, correction joins rhyme repair to food safety, and laughter judges aptness while cassava moves from sack to serving trays. Evidence shows a new cook joining through refrain, experienced cooks turning patience imagery toward wages and respect, and repertoire surviving after service. The conclusion is that cooks are authors and teachers whose collective creation deserves recognition, payment and control, so schools should widen authorship beyond the classroom page and into the kitchen where lunch, language and dignity are prepared together before the first bell rings for children.",
+      "published_at": "2026-12-25T22:19:37Z",
+      "published_long": "25 December 2026, 22:19 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks what changes when app workers build a support point at a gas station, with a toilet, an outlet, and a corner of shade. The approach follows one invented corner, one long afternoon, and four careful rewrites of that same pause. Platform labour studies, urban theory, infrastructure research, and the ethics of care supply the tools for that reading. Findings show that stop, charge, wash, and gather are four different jobs hidden inside one small shelter. A phone battery refilled for ten minutes rarely proves that a rider may rest, urinate, and organise as an equal. Therefore the conclusion rejects a simple choice between celebrating every shelter as solidarity and condemning every platform as pure extraction. A novel stop, charge, wash, and gather framework is the original contribution offered here. For literary education, it gives students a protocol for auditing corners, sockets, queues, and notices, separating the welcomed delivery from the admitted worker, and rewriting the scene until rest can be questioned honestly together.",
       "keywords": [
-        "school cooks",
-        "cassava",
-        "verse trading",
-        "worktable poetics",
-        "oral creation"
+        "app workers",
+        "gas station",
+        "support point",
+        "platform labour",
+        "toilet access",
+        "urban commons"
       ],
-      "code": "QtO3602zAgvW"
+      "code": "1T5kNTmZVBxf"
+    },
+    {
+      "slug": "interracial-family-choosing-daughter-school-racism-choose-visit-ask-belong",
+      "title": "Which School Will See Her Whole? An Interracial Family Chooses a School for Their Daughter",
+      "discipline": "Literature",
+      "bncc": "EM13CHS401",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T22:23:32Z",
+      "published_long": "25 December 2026, 22:23 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks what changes when an interracial family discusses where to enrol their daughter so that she will not suffer racism at school. The method follows one invented family, two school visits, and four careful rewrites of that same kitchen-table decision. Brazilian race studies, culturally relevant pedagogy, curriculum theory, and the sociology of education supply the tools for that reading. Results show that choose, visit, ask, and belong are four different jobs hidden inside one enrolment form. A smiling brochure photograph rarely proves that a Black daughter may learn, complain, and shine as an equal. Therefore the conclusion rejects a simple choice between trusting every diverse photograph and condemning every school as hopeless. A novel choose, visit, ask, and belong framework is the original contribution offered here. For literary education, it gives students a protocol for auditing brochures, corridors, libraries, and complaint rules, separating the welcomed image from the admitted child, and rewriting the scene until belonging can be questioned honestly together.",
+      "keywords": [
+        "interracial family",
+        "school choice",
+        "racism",
+        "daughter",
+        "belonging",
+        "Brazilian education"
+      ],
+      "code": "mFa6gvzDPMpD"
+    },
+    {
+      "slug": "periphery-youth-public-university-dress-speech-codes-enter-dress-speak-stay",
+      "title": "The Gate Opens, the Code Remains: A Young Man from the Periphery Enters a Public University",
+      "discipline": "Literature",
+      "bncc": "EM13CHS401",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T22:15:48Z",
+      "published_long": "25 December 2026, 22:15 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks what changes when a young man from the periphery wins a place at a public university, and which unwritten codes of dress and speech still decide whether he may stay. The approach follows one invented student, one first morning, and four careful rewrites of that same arrival. Cultural capital theory, sociolinguistics, first-generation student research, and Brazilian education studies supply the tools for that reading. Findings show that enter, dress, speak, and stay are four different jobs hidden inside one celebrated admission. Passing an entrance examination for one morning rarely proves that the newcomer may dress, talk, and remain as an equal. Therefore the conclusion rejects a simple choice between celebrating every admission as inclusion and condemning every university as a closed club. A novel enter, dress, speak, and stay framework is the original contribution offered here. For literary education, it gives students a protocol for auditing gates, clothes, jokes, and syllabi, separating the welcomed result from the admitted neighbour, and rewriting the scene until belonging can be questioned honestly together.",
+      "keywords": [
+        "periphery youth",
+        "public university",
+        "dress codes",
+        "speech codes",
+        "first generation",
+        "belonging"
+      ],
+      "code": "PtcdIo02mi9h"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45881,
+  "batch_inbox_bytes": 154990,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-QtO3602zAgvW"
+    "Dragonfly-1T5kNTmZVBxf",
+    "Dragonfly-mFa6gvzDPMpD",
+    "Dragonfly-PtcdIo02mi9h"
   ]
 }
