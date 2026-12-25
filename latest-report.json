@@ -1,12 +1,132 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "dedication-removed-second-edition-novel-gratitude",
+      "title": "The Dedication Vanishes from the Second Edition and Readers Argue About Gratitude",
+      "discipline": "Literature",
+      "bncc": "EM13LP048",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T18:22:00Z",
+      "published_long": "25 December 2026, 18:22 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how a dedication removed from a second edition changes gratitude, interpretation, and reader trust. The method combines close reading of a declared model novel in two editions, comparison of dedication wording with twelve scenes of debt and thanks, and a structured reader protocol with ballots before and after the removal is revealed. The results show that absence argues loudly. With the dedication present, 10 of 12 readers read the ending as gratitude repaid. With it removed, only 4 kept that reading, while suspicion about the author and dedicatee rose sharply. The conclusion is that dedications are interpretive contracts, not decorative courtesies. Therefore the article contributes a novel framework for teaching paratext, revision, and the ethics of public thanks through one vanished page. Blank space, public thanks, private revision, and preserved record become a lesson in how editions argue with memory. Readers learn restraint.",
+      "keywords": [
+        "dedication page",
+        "second edition",
+        "gratitude",
+        "paratext",
+        "authorial revision",
+        "reading memory"
+      ],
+      "code": "JtR4eYbQHYOY"
+    },
+    {
+      "slug": "errata-slip-changes-a-name-in-the-novel-reading-group",
+      "title": "The Errata Slip Changes a Name and the Reading Group Must Choose a Novel",
+      "discipline": "Literature",
+      "bncc": "EM13LP049",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T18:18:00Z",
+      "published_long": "25 December 2026, 18:18 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how an errata slip that changes one character name forces a reading group to choose which novel it has actually read. The method combines close reading of a declared model novel, comparison of two name variants across twelve scenes, and a structured reading group protocol with ballots before and after the slip is revealed. The results show that a single corrected name redistributes sympathy, suspicion, and kinship. Under the printed name, 9 of 12 readers blamed the brother for the missing letter. Under the errata name, blame shifted to the cousin and the ending read as inheritance rather than betrayal. The conclusion is that errata are not housekeeping but interpretation with a paper trail. Therefore the article contributes a novel framework for teaching textual variants, editorial authority, and reader responsibility through one loose slip of paper. The loose slip becomes a lesson in editions, authority, loyalty, and the ethics of correction for every reader.",
+      "keywords": [
+        "errata slip",
+        "reading group",
+        "textual variant",
+        "character name",
+        "edition",
+        "interpretation"
+      ],
+      "code": "bymRJhuoz0DH"
+    },
+    {
+      "slug": "inspection-report-suggests-old-infiltration-bathroom-wall-modalization",
+      "title": "The Report Suggests Old Infiltration: Modalization, Evidence and the Bathroom Wall",
+      "discipline": "Literature",
+      "bncc": "EM13LP007",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:03:25Z",
+      "published_long": "25 December 2026, 20:03 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks what an inspection report does when it suggests old infiltration on a bathroom wall. The approach reads one invented report and its rewrites through modalization theory, evidentiality research, genre studies, and building moisture science. Findings show that the verb suggests keeps four questions apart or lets them collapse. What was observed, what was inferred, how old the damage is, and who must pay are different claims. A report advises honestly when it names the stain, the instrument, the date, and the limit of its own knowledge. It also shows that one cautious verb can protect an inspector, accuse a tenant, excuse a landlord, and postpone a repair at the same time. Therefore the conclusion rejects a simple choice between timid suggestion and blunt accusation. A novel stain, source, age, and bill framework is the original contribution offered here. For literary education, it gives students a protocol for auditing professional reports, separating evidence from verdict, and rewriting a finding without losing its caution.",
+      "keywords": [
+        "inspection report",
+        "suggests",
+        "infiltration",
+        "bathroom wall",
+        "modalization",
+        "evidence"
+      ],
+      "code": "e8Mp2MdjW0B2"
+    },
+    {
+      "slug": "memorised-school-poem-returns-forty-years-later",
+      "title": "A Memorised School Poem Returns Forty Years Later With Two Lines Wrong",
+      "discipline": "Literature",
+      "bncc": "EM13LP048",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T18:24:00Z",
+      "published_long": "25 December 2026, 18:24 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how a school poem memorised in adolescence returns forty years later with two lines wrong, and what those errors reveal about memory, schooling, and rereading. The method combines close reading of a declared model poem, comparison of remembered and printed versions across twenty lines, and a structured recitation protocol with confidence ratings before correction. The results show that rhythm survives where wording drifts. Eighteen lines returned exact, two lines preserved metre and rhyme while replacing images, and confidence was highest precisely where error was most musical. The conclusion is that memorised poetry lives as embodied pattern rather than stored text. Therefore the article contributes a novel framework for teaching recitation, error analysis, and respectful correction through one returning poem. Rhythm, image, confidence, and correction become a gentle method for honouring carried poetry across a lifetime of rereading. Kind correction preserves both poem and reciter dignity.",
+      "keywords": [
+        "memorised poem",
+        "school poetry",
+        "recitation",
+        "memory error",
+        "oral tradition",
+        "rereading"
+      ],
+      "code": "cdtJDf1J6F1J"
+    },
+    {
+      "slug": "traffic-sign-word-order-double-reading-motorists-syntax",
+      "title": "Slow, School, Children Ahead: Word Order and the Double Reading of a Traffic Sign",
+      "discipline": "Literature",
+      "bncc": "EM13LP008",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:07:58Z",
+      "published_long": "25 December 2026, 20:07 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how word order on one traffic sign can produce a double reading for motorists who must decide in seconds. The approach reads an invented sign, slow, school, children ahead, together with three careful rewrites. Syntax, psycholinguistics, linguistic landscape research, and warning design supply the tools for that reading. Findings show that sequence, scope, speed, and sanction are four different questions hidden inside three short lines. A sign works honestly when the first words command the foot, the next words name the place, and the last words explain the danger. It also shows that one misplaced modifier can move children from the road into the schoolyard, or turn a warning into a description. Therefore the conclusion rejects a simple choice between shorter signs and clearer signs. A novel sequence, scope, speed, and sanction framework is the original contribution offered here. For literary education, it gives students a protocol for auditing public texts, separating grammar from blame, and rewriting a sign without losing its urgency.",
+      "keywords": [
+        "traffic sign",
+        "word order",
+        "double reading",
+        "syntax",
+        "ambiguity",
+        "motorists"
+      ],
+      "code": "OcJE9IKnUk69"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "due-date-stamps-inside-a-library-novel-readers.json",
+      "reasons": [
+        "title too similar to published 'atwood-blind-assassin-novel-within' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'inside', 'novel', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: due-date-stamps-inside-a-library-novel-readers | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'atwood-blind-assassin-novel-within' (title word overlap 50%/24%, must be under 50%; shared words: ['and', 'inside', 'novel', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 300257,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-JtR4eYbQHYOY",
+    "Dragonfly-bymRJhuoz0DH",
+    "Dragonfly-e8Mp2MdjW0B2",
+    "Dragonfly-cdtJDf1J6F1J",
+    "Dragonfly-OcJE9IKnUk69"
+  ]
 }
