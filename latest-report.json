@@ -1,36 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "families-discussion-phones-stored-during-lesson-argument",
-      "title": "The Phone in the Pouch: Families, Stored Phones, and the Argument over Attention in Class",
-      "discipline": "Literature",
-      "bncc": "EM13LP005",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:36:01Z",
-      "published_long": "25 December 2026, 19:36 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how families should argue when a school proposes that phones stay stored during every lesson. The approach reads one invented family discussion, with two opposing messages and one school reply, through argumentation theory, attention research, and studies of parenting with digital media. Findings show that the pouch on the classroom wall bundles four disputes together. They concern attention, urgent contact, trust and fairness, and the minutes lost to collection rituals. Writers in the model persuade when they name who needs contact, answer the strongest objection, and accept a reversible trial with published counts and a review date. Therefore the conclusion rejects a simple choice between banning phones and surrendering the lesson. A novel four door framework is the original contribution offered here. For literary education, it gives students a protocol for auditing family arguments about stored phones, separating evidence from fear, and drafting exception rules that a real school could test, review, and reverse in practice.",
-      "keywords": [
-        "family discussion",
-        "stored phones",
-        "classroom attention",
-        "argumentation",
-        "school rules",
-        "digital trust"
-      ],
-      "code": "Y5uxDmlRjrIU"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43399,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-Y5uxDmlRjrIU"
-  ]
+  "code_check": []
 }
