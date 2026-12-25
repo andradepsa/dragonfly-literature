@@ -1,64 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "enriquez-dangers-smoking-bed-ghost-children",
-      "title": "Ghost Children in the Garden in Mariana Enriquez",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:11:54Z",
-      "published_long": "21 December 2026, 18:11 UTC (GMT)",
-      "abstract": "The objective of this article is to examine ghost Children in the Garden in Mariana Enriquez through the linked motifs of cigarette burns as a private ritual and a building with a buried past. The method combines close analysis of decisive scenes, including the narrator describing her burns, with short-story theory, narratology and recent scholarship. The central finding is that a woman who burns herself smoking in bed summons the dead children of the building, so private self-harm opens onto a city's buried violence. Evidence from the narrator who smokes in bed and the ghost children who appear shows how children who should not be in the garden redistributes sympathy, knowledge and blame across a Buenos Aires apartment and its garden. The article also answers the counter-reading that the reading that the horror is imported genre machinery, which its Argentine history of violence refutes, by tracking repetition, timing and cost rather than isolated symbols. Results therefore support an original contribution: a scene-by-scene account in which cigarette burns as a private ritual explains the relation between private feeling and public order in The Dangers of Smoking in Bed. The conclusion is that Mariana Enriquez makes cigarette burns as a private ritual think, and that readers, teachers and translators should follow a building with a buried past and Buenos Aires heat and insomnia before settling the meaning of the narrator who smokes in bed or the ending.",
-      "keywords": [
-        "ghost children",
-        "smoking in bed",
-        "Buenos Aires",
-        "haunting",
-        "garden"
-      ],
-      "code": "KQWP7tees5eq"
-    },
-    {
-      "slug": "enriquez-things-lost-fire-bonfires",
-      "title": "Women who burn themselves: protest and horror in Enriquez",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine how Things We Lost in the Fire by Mariana Enriquez turns protest against self-destruction into narrative form. The approach is a close analysis of five scenes, four devices and three tensions, read against narrative theory and the history of the short story. The analysis follows the subway beggar, the Burning Women and fire as inheritance to show how structure, voice and ending cooperate rather than merely succeed one another. The results show that Enriquez turns protest into horror without cancelling its logic: if men burn women, women seize the fire, and the narrator's fear measures the slogan's cost. Evidence from horror as social realism and the burned body as sign supports this finding, while a counter-reading centred on visibility against the price of being seen tests its limits. The conclusion therefore contributes a novel account of how this short story makes femicide and protest inseparable from questions of silence, letter, departure, tenderness. It also offers a transferable method for reading comparable works without reducing them to theme or biography.",
-      "keywords": [
-        "Mariana Enriquez",
-        "Things We Lost in the Fire",
-        "femicide",
-        "protest",
-        "horror"
-      ],
-      "code": "0XHNtxxHGRnY"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "enriquez-things-we-lost-in-the-fire-urban-gothic.json",
+      "file": "heart-of-darkness-and-marlow-narration-aboard-a-yawl-on-the-thames-in-conrad.json",
       "reasons": [
-        "title too similar to published 'enriquez-dangers-smoking-bed-ghost-children' (title word overlap 57%/24%, must be under 50%; shared words: ['enriquez', 'in', 'mariana', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'frame-narration-and-imperial-darkness-in-heart-of-darkness-by-joseph-conrad' (title word overlap 64%/39%, must be under 50%; shared words: ['and', 'conrad', 'darkness', 'heart', 'in', 'narration', 'of']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: enriquez-things-we-lost-in-the-fire-urban-gothic | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'enriquez-dangers-smoking-bed-ghost-children' (title word overlap 57%/24%, must be under 50%; shared words: ['enriquez', 'in', 'mariana', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: heart-of-darkness-and-marlow-narration-aboard-a-yawl-on-the-thames-in-conrad | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'frame-narration-and-imperial-darkness-in-heart-of-darkness-by-joseph-conrad' (title word overlap 64%/39%, must be under 50%; shared words: ['and', 'conrad', 'darkness', 'heart', 'in', 'narration', 'of']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 127380,
+  "batch_inbox_bytes": 47805,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-KQWP7tees5eq",
-    "Dragonfly-0XHNtxxHGRnY"
-  ]
+  "code_check": []
 }
