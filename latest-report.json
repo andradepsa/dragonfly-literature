@@ -1,34 +1,56 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "beloved-morrison-haunting-rememory-slavery-house-124.json",
-      "reasons": [
-        "title too similar to published 'beloved-rememory-haunting-and-maternal-loss-in-toni-morrison' (title word overlap 78%/41%, must be under 50%; shared words: ['and', 'beloved', 'haunting', 'in', 'morrison', 'rememory', 'toni']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "ensemble-novel-inconvenience-other-people",
+      "title": "The inconvenience of others: ensemble narration and the ethics of adjacency",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This article examines ensemble narration and adjacency through the linked problems of adjacency, ensemble, and inconvenience. Its objective is to test whether ensemble form makes ethics a problem of adjacency, where lives touch without becoming one another's lesson. The method combines close analysis of contrasting scenes, comparison with rival critical accounts, and attention to touch and opacity. Cases include neighbours sharing a stairwell across chapters and passengers whose stories intersect once, chosen because they resist easy celebration. The results show that adjacency gains force only when coincidence and care remain visible as costs. Evidence from the readings also indicates that adjacency may avoid responsibility, a limit the argument incorporates rather than denies. The conclusion therefore offers a new framework for ensemble narration and adjacency, joining appreciation, suspicion, and accountability. It contributes to literary theory by specifying conditions under which nonsovereignty can be claimed without turning interpretation into advocacy. Attention to adjacency keeps the discussion answerable to wording, sequence, address, and institutional setting rather than to taste alone. Attention to ensemble keeps the discussion answerable to wording, sequence, address, and institutional setting rather than to taste alone.",
+      "keywords": [
+        "adjacency",
+        "ensemble",
+        "inconvenience",
+        "literary theory",
+        "close reading"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: beloved-morrison-haunting-rememory-slavery-house-124 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'beloved-rememory-haunting-and-maternal-loss-in-toni-morrison' (title word overlap 78%/41%, must be under 50%; shared words: ['and', 'beloved', 'haunting', 'in', 'morrison', 'rememory', 'toni']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "yZAd6v5gcIhO"
     },
     {
-      "file": "borges-ficciones-labyrinth-library-infinite-books.json",
-      "reasons": [
-        "PDF missing title: expected text \"Borges's Ficciones: Labyrinths, Libraries, and the Terror of Infinite Books\" not found in extracted PDF text"
+      "slug": "ensemble-novel-television-serial-point-of-view",
+      "title": "Ensemble Novels as Television Serials: Rotating Point of View and the City of Characters",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "case-study",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:00:00Z",
+      "published_long": "21 December 2026, 13:00 UTC (GMT)",
+      "abstract": "This article examines ensemble novel through the city as connective tissue, episode focalisation and cliffhangers, casting an ensemble and star gravity and finales and distributed resolution. Its objective is to separate mechanism from slogan where television serial and point of view are concerned. The method is comparative close analysis, pairing formal observation with questions about labour, access, ownership and reward. Four concepts organise the comparison: rotating focalisation, star gravity, social system and choral resolution. Results show that ensemble novel becomes explanatory only when a visible decision can be named and a beneficiary identified. Evidence also indicates that pleasure, attachment and craft are mechanisms to explain rather than embarrassments to hide. A rival explanation is tested for each case, so celebration and suspicion must both answer to detail. The conclusion contributes a bounded account of ensemble novel that teachers, reviewers, makers and communities can dispute productively. Therefore the article treats adaptation as a problem of evidence, distribution and judgement together. The title terms ensemble, novels, television, serials, rotating, point are treated as claims to test rather than conclusions to repeat.",
+      "keywords": [
+        "ensemble novel",
+        "television serial",
+        "point of view",
+        "adaptation",
+        "character"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: borges-ficciones-labyrinth-library-infinite-books | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Borges's Ficciones: Labyrinths, Libraries, and the Terror of Infinite Books\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "brecht-epic-theatre-alienation-gestus-mother-courage.json",
-      "reasons": [
-        "title too similar to published 'mother-courage-war-economy-and-alienation-in-bertolt-brecht-theatre' (title word overlap 70%/44%, must be under 50%; shared words: ['alienation', 'and', 'brecht', 'courage', 'in', 'mother', 'theatre']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: brecht-epic-theatre-alienation-gestus-mother-courage | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'mother-courage-war-economy-and-alienation-in-bertolt-brecht-theatre' (title word overlap 70%/44%, must be under 50%; shared words: ['alienation', 'and', 'brecht', 'courage', 'in', 'mother', 'theatre']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "dAIO2Tu2yaHs"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 136114,
+  "batch_inbox_bytes": 90330,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-yZAd6v5gcIhO",
+    "Dragonfly-dAIO2Tu2yaHs"
+  ]
 }
