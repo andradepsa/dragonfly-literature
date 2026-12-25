@@ -1,34 +1,20 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "middlemarch-and-a-town-web-of-debts-marriages-and-vocations-in-eliot",
-      "title": "Middlemarch and a town web of debts marriages and vocations in Eliot",
-      "discipline": "Literature",
-      "bncc": "EM13LGG501",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T11:00:00Z",
-      "published_long": "23 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine middlemarch and a town web of debts marriages and vocations in Eliot, where interdependence and moral gradualism compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in the provincial town of Middlemarch, coded against the solitary heroic vocation and weighed against published criticism. Attention falls on Dorothea Brooke, Tertius Lydgate and Nicholas Bulstrode, on provincial town and marriage settlement, and on the contrast between interdependence and moral gradualism under pressure. The result is a finding of uneven pressure, with interdependence holding in 11 of 18 variants and the solitary heroic vocation recovering in the remainder. Evidence from the coded scenes shows timing, audience and medical practice deciding whether moral gradualism strengthens or dissolves. The conclusion is that Middlemarch and its town web of debts, marriages and vocations should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing interdependence, moral gradualism and the solitary heroic vocation in ordinary settings. The discussion also follows social shoes, vivid occasions and wolfish cycles as they translate around marriage settlement.",
-      "keywords": [
-        "interdependence",
-        "moral gradualism",
-        "provincial town",
-        "literary analysis"
+      "file": "the-canterbury-tales-and-roadside-tales-trading-social-rank-in-chaucer.json",
+      "reasons": [
+        "title too similar to published 'canterbury-tales-pilgrimage-frame-and-estates-satire-in-chaucer' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'canterbury', 'chaucer', 'in', 'tales']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "Ci6unj1dqL95"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: the-canterbury-tales-and-roadside-tales-trading-social-rank-in-chaucer | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'canterbury-tales-pilgrimage-frame-and-estates-satire-in-chaucer' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'canterbury', 'chaucer', 'in', 'tales']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50169,
+  "batch_inbox_bytes": 47785,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-Ci6unj1dqL95"
-  ]
+  "code_check": []
 }
