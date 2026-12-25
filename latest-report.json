@@ -1,72 +1,58 @@
 {
   "approved": [
     {
-      "slug": "bras-cubas-dead-narrator-worm-whim-machado",
-      "title": "The Posthumous Memoirs of Brás Cubas: A Dead Narrator, a Dedication to the Worm, and Whim as a System",
+      "slug": "affectionate-nickname-friends-insult-stranger-mouth",
+      "title": "The Same Name, Another Mouth: How an Affectionate Nickname Among Friends Becomes an Insult from a Stranger",
       "discipline": "Literature",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:13:35Z",
-      "published_long": "24 December 2026, 21:13 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how Machado de Assis's Posthumous Memoirs of Brás Cubas lets a dead narrator dedicate his book to the worm that gnawed his corpse, converting whim, adultery, and failed ambition into a system for judging Brazil's slaveholding elite. The method combines close reading of the dedication, the delirium, the Virgília affair, and the Humanitism chapters with a review of criticism on Machado's irony and peripheral realism. The result shows Brás Cubas confessing everything and repenting nothing, so that candour itself becomes the elite's last privilege. Quincas Borba's Humanitism, to the victor the potatoes, parodies philosophies that dress appetite as law. The conclusion is that Machado's dead narrator is Brazil's ruling class auditing itself and acquitting itself in the same sentence. Its contribution is a novel framework linking whim, dedication, and negative balance for teaching Machado. Readers therefore judge each confession by what it costs the confessor, which is nothing. The novel finally asks whether a life with a small negative balance, no children transmitted, is Machado's mercy or his most damning verdict.",
-      "keywords": [
-        "bras cubas",
-        "machado de assis",
-        "dead narrator",
-        "virgilia",
-        "brazilian novel"
-      ],
-      "code": "hfvbENirrNIN"
-    },
-    {
-      "slug": "commented-playlist-city-songs-urban-poems-sequence",
-      "title": "A City You Can Press Play On: The Commented Playlist Linking Songs About the City to Urban Poems",
-      "discipline": "Literature",
-      "bncc": "EM13LP054",
+      "bncc": "EM13LP006",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T17:44:26Z",
-      "published_long": "25 December 2026, 17:44 UTC (GMT)",
-      "abstract": "The objective of this article is to examine a commented playlist that links songs about the city to urban poems, treating the sequence and its written notes as a literary work in its own right. The playlist studied here is a model assembled for analysis, joining eight invented pairings of track and poem to short commentaries on avenues, bus windows, night markets, and river bridges. The approach combines close reading of order, transition, and commentary with scholarship on playlists, everyday listening, intermediality, and urban space. The results identify five linked tests for judging such a playlist responsibly. Evidence from those tests shows that sequencing does more than arrange pleasant listening. It edits a city into an argument, deciding which street opens the walk, which voice answers which refrain, and where silence is allowed to fall. The conclusion argues that a commented playlist is a small act of urban authorship. It turns private listening into a shareable map, and it contributes a framework for teaching how songs and poems read one another.",
+      "published_at": "2026-12-25T17:47:53Z",
+      "published_long": "25 December 2026, 17:47 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how an affectionate nickname used among friends can become an insult when the same word is spoken by a stranger. The nickname studied here is a model, invented for analysis, in which a small group of friends calls one of its members Biscuit after a shared accident in a school kitchen, while a stranger later uses the same name in a bus queue. The approach combines close reading of that model scene with scholarship on speech acts, politeness, indexicality, and identity in interaction. The results identify five linked tests for judging when a nickname carries affection and when it wounds. Evidence from those tests shows that the word itself settles very little. Licence, tone, audience, power, and repair decide what the name does, and each of them can change while the spelling stays exactly the same. The conclusion argues that a nickname is a small literary form, a compressed story that only its licensed tellers may safely retell.",
       "keywords": [
-        "playlist",
-        "urban poetry",
-        "city songs",
-        "sequencing",
-        "commentary",
-        "intermediality"
+        "nickname",
+        "affection",
+        "insult",
+        "indexicality",
+        "politeness",
+        "speech acts"
       ],
-      "code": "2LKUg4mVWieb"
+      "code": "95JxQMWobrSh"
     }
   ],
   "rejected": [
     {
-      "file": "dorian-gray-portrait-basil-lord-henry-wilde.json",
+      "file": "grande-sertao-veredas-riobaldo-diadorim-rosa.json",
       "reasons": [
-        "title too similar to published 'portrait-decay-and-aesthetic-doctrine-in-the-picture-of-dorian-gray' (title word overlap 64%/35%, must be under 50%; shared words: ['and', 'dorian', 'gray', 'of', 'picture', 'portrait', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'diadorim-secret-rereading-riobaldo-desire-review' (title word overlap 50%/19%, must be under 50%; shared words: ['and', 'diadorim', 'riobaldo', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dorian-gray-portrait-basil-lord-henry-wilde | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'portrait-decay-and-aesthetic-doctrine-in-the-picture-of-dorian-gray' (title word overlap 64%/35%, must be under 50%; shared words: ['and', 'dorian', 'gray', 'of', 'picture', 'portrait', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: grande-sertao-veredas-riobaldo-diadorim-rosa | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'diadorim-secret-rereading-riobaldo-desire-review' (title word overlap 50%/19%, must be under 50%; shared words: ['and', 'diadorim', 'riobaldo', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "dracula-mina-harker-letters-count-stoker.json",
+      "file": "invisible-man-ellison-narrator-brotherhood-light.json",
       "reasons": [
-        "PDF missing title: expected text \"Dracula in Letters and Telegrams: Mina Harker's Archive, the Count's Invasion, a\" not found in extracted PDF text"
+        "title too similar to published 'invisible-man-ellison-basement-lights-and-social-blindness' (title word overlap 50%/20%, must be under 50%; shared words: ['and', 'ellison', 'invisible', 'man']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dracula-mina-harker-letters-count-stoker | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Dracula in Letters and Telegrams: Mina Harker's Archive, the Count's Invasion, a\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: invisible-man-ellison-narrator-brotherhood-light | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'invisible-man-ellison-basement-lights-and-social-blindness' (title word overlap 50%/20%, must be under 50%; shared words: ['and', 'ellison', 'invisible', 'man']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "jane-eyre-bertha-attic-rochester-voice-bronte.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xeb in position 14034: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: jane-eyre-bertha-attic-rochester-voice-bronte | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xeb in position 14034: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 169362,
+  "batch_inbox_bytes": 170228,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-hfvbENirrNIN",
-    "Dragonfly-2LKUg4mVWieb"
+    "Dragonfly-95JxQMWobrSh"
   ]
 }
