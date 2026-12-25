@@ -1,51 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "invented-dish-names-neighbourhood-restaurant-menu-simple-food",
-      "title": "Grand Names for Humble Plates: Invented Dish Names on a Neighbourhood Restaurant Menu",
-      "discipline": "Literature",
-      "bncc": "EM13LP006",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T17:52:46Z",
-      "published_long": "25 December 2026, 17:52 UTC (GMT)",
-      "abstract": "The objective of this article is to examine invented dish names on a neighbourhood restaurant menu, where grand names dress humble plates of simple food. The menu studied here is a model, invented for analysis, in which rice and beans, chicken soup, fried fish, mashed potato, salad, and bean stew receive names such as The Mayor's Feast and Little Clouds. The approach combines close reading of that model menu with scholarship on food language, metaphor, taste expectation, and menu design. The results identify five linked tests for judging when an invented name delights and when it deceives. Evidence from those tests shows that a name is a promise made before the first bite. Picture, provenance, price, and plain truth decide whether the plate can keep that promise. The conclusion argues that invented dish names are small literary titles, and that a neighbourhood restaurant menu deserves the same careful reading as a table of contents.",
-      "keywords": [
-        "menu",
-        "dish names",
-        "metaphor",
-        "expectation",
-        "taste",
-        "transparency"
-      ],
-      "code": "4QZu2wizHSqY"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "macbeth-witches-prophecy-equivocation-lady-macbeth-shakespeare.json",
+      "file": "paradise-lost-satan-eve-free-will-milton.json",
       "reasons": [
-        "title too similar to published 'macbeth-witches-heath-dagger-and-lady-macbeth-sleepwalking' (title word overlap 57%/29%, must be under 50%; shared words: ['and', 'lady', 'macbeth', 'witches']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "PDF missing title: expected text \"Paradise Lost and the Argument for Freedom: Satan's Rhetoric, Eve's Reasoning, a\" not found in extracted PDF text"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: macbeth-witches-prophecy-equivocation-lady-macbeth-shakespeare | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'macbeth-witches-heath-dagger-and-lady-macbeth-sleepwalking' (title word overlap 57%/29%, must be under 50%; shared words: ['and', 'lady', 'macbeth', 'witches']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "middlemarch-dorothea-casaubon-web-eliot.json",
-      "reasons": [
-        "PDF missing title: expected text \"Middlemarch and the Provincial Web: Dorothea Brooke, Casaubon's Key, and Lives T\" not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: middlemarch-dorothea-casaubon-web-eliot | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Middlemarch and the Provincial Web: Dorothea Brooke, Casaubon's Key, and Lives T\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: paradise-lost-satan-eve-free-will-milton | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Paradise Lost and the Argument for Freedom: Satan's Rhetoric, Eve's Reasoning, a\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 125610,
+  "batch_inbox_bytes": 42249,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-4QZu2wizHSqY"
-  ]
+  "code_check": []
 }
