@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "headline-irony-revealed-full-reading-echo-gap-reveal-reread",
-      "title": "A Perfectly Dry Square: Headline Irony Revealed Only by Full Reading",
+      "slug": "pronoun-three-lines-back-character-chronicle-anchor-distance-rival-return",
+      "title": "He, Three Lines Later: The Pronoun That Retrieves a Character in the Chronicle",
       "discipline": "Literature",
       "bncc": "EM13LP002",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:17:21Z",
-      "published_long": "25 December 2026, 21:17 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how headline irony can stay invisible until full reading turns a perfectly dry square into a flooded one. The approach reads one invented report about a renovated market square, beside three careful rewrites of the same leaking fountain. Irony theory, headline studies, discourse analysis, and literacy research supply the tools for that reading. Findings show that echo, gap, reveal, and re-read are four different jobs hidden inside one apparently sincere headline. A merely sarcastic headline rarely proves whose praise is echoed, which fact breaks it, or why the ending sends readers back. Therefore the conclusion rejects a simple choice between trusting headlines and mocking every official promise. A novel echo, gap, reveal, and re-read framework is the original contribution offered here. For literary education, it gives students a protocol for auditing headlines, separating earned irony from cheap sarcasm, and rereading a square until headline and body finally agree.",
+      "published_at": "2026-12-25T21:22:11Z",
+      "published_long": "25 December 2026, 21:22 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how a pronoun can retrieve a character named three lines earlier without making readers stop and search backwards. The approach reads one invented chronicle about a watch repairer, beside three careful rewrites of the same rainy morning. Cohesion theory, anaphora research, genre studies, and literacy research supply the tools for that reading. Findings show that anchor, distance, rival, and return are four different jobs hidden inside one small, apparently effortless pronoun. A merely repeated name rarely proves which character survives the intervening lines, which rival threatens the reference, or why the return feels like recognition. Therefore the conclusion rejects a simple choice between repeating names everywhere and trusting pronouns everywhere. A novel anchor, distance, rival, and return framework is the original contribution offered here. For literary education, it gives students a protocol for auditing pronouns, separating earned retrieval from lucky guessing, and rereading a chronicle until name and pronoun finally agree.",
       "keywords": [
-        "headline irony",
-        "full reading",
-        "echo",
-        "news discourse",
+        "pronoun",
+        "antecedent",
+        "chronicle",
         "cohesion",
+        "anaphora",
         "rereading"
       ],
-      "code": "bMpDmC4wrDGY"
+      "code": "lpsDseqIXKjs"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47427,
+  "batch_inbox_bytes": 48131,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-bMpDmC4wrDGY"
+    "Dragonfly-lpsDseqIXKjs"
   ]
 }
