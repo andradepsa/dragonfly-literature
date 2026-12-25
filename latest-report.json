@@ -1,78 +1,45 @@
 {
   "approved": [
     {
-      "slug": "oblomov-receiving-visitors-from-his-sofa-in-a-novel-by-ivan-goncharov",
-      "title": "Oblomov receiving visitors from his sofa in a novel by Ivan Goncharov",
+      "slug": "letters-became-messages-epistolary-form-intertextual-rewriting-intimacy",
+      "title": "Letters That Became Messages: Epistolary Form, Intertextual Rewriting, and Intimacy in Contemporary Narrative",
       "discipline": "Literature",
-      "bncc": "EM13LGG501",
-      "article_type": "review",
+      "bncc": "",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine oblomov receiving visitors from his sofa in a novel by Ivan Goncharov, where the sofa as a philosophy of postponed life and a reading of laziness as simple vice compete for interpretive authority. Its method is comparative analysis of declared scenarios in the dusty apartment in Saint Petersburg, coded against a reading of laziness as simple vice and weighed against published criticism. Attention falls on the worn dressing gown, on the sofa of afternoons, and on their contrast under pressure. The result is a finding of uneven pressure, with the sofa as a philosophy of postponed life holding in most coded scenarios and weakening where the friend Stolz dominates the scene. Evidence from the letter from the estate shows that timing, audience and local knowledge reshape the pattern in ways a purely formal account cannot predict. The conclusion is that the sofa as a philosophy of postponed life rewards slow reading, that a reading of laziness as simple vice remains a necessary partner rather than a defeated rival, and that teaching should name the servant Zakhar explicitly. This original contribution offers a novel framework for readers meeting the pattern in the dusty apartment in Saint Petersburg and beyond it.",
+      "published_at": "2026-12-25T13:53:15Z",
+      "published_long": "25 December 2026, 13:53 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how letters that became messages reshape epistolary form, intertextual rewriting, and intimacy in contemporary narrative. The approach is a structured comparative review of epistolary theory, adaptation studies, and recent scholarship on post-letter writing, applied to letter novels, email fiction, chat narratives, fan rewriting, and open-letter nonfiction. Five variables organize the analysis: address, delay, materiality, archive, and audience. The findings show that digital messages do not simply accelerate the old letter. They redistribute its work. Delay moves from postal transit to hesitation, typing signals, read receipts, and withheld replies. Materiality moves from paper and handwriting to interfaces, screenshots, drafts, and searchable threads. Intimacy therefore depends less on confession alone than on who may read, reread, forward, or answer, and when. Intertextual rewriting makes this redistribution visible, because a known letter plot retold through messages exposes every changed assumption about privacy and reply. The conclusion is that contemporary narrative keeps the epistolary scene of address across distance, while changing the evidence by which readers judge closeness, sincerity, and power. This framework contributes a portable vocabulary for comparing print letters with born-digital correspondence without treating either form as a deficient copy of the other.",
       "keywords": [
-        "oblomov",
-        "sofa",
-        "inertia",
-        "goncharov"
+        "epistolary form",
+        "intertextual rewriting",
+        "digital messages",
+        "intimacy",
+        "contemporary narrative",
+        "address"
       ],
-      "code": "8KQ0UkU4Qh3t"
-    },
-    {
-      "slug": "scheherazade-pausing-a-tale-at-daybreak-in-one-thousand-and-one-nights",
-      "title": "Scheherazade pausing a tale at daybreak in One Thousand and One Nights",
-      "discipline": "Literature",
-      "bncc": "EM13LGG501",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine scheherazade pausing a tale at daybreak in One Thousand and One Nights, where the dawn pause as storytelling against execution and a reading of the frame as mere ornament compete for interpretive authority. Its method is comparative analysis of declared scenarios in the royal bedchamber before dawn, coded against a reading of the frame as mere ornament and weighed against published criticism. Attention falls on the unfinished tale, on the sister listening nearby, and on their contrast under pressure. The result is a finding of uneven pressure, with the dawn pause as storytelling against execution holding in most coded scenarios and weakening where the king who postpones the sentence dominates the scene. Evidence from the first light at the window shows that timing, audience and local knowledge reshape the pattern in ways a purely formal account cannot predict. The conclusion is that the dawn pause as storytelling against execution rewards slow reading, that a reading of the frame as mere ornament remains a necessary partner rather than a defeated rival, and that teaching should name the merchants and djinn of the story explicitly. This original contribution offers a novel framework for readers meeting the pattern in the royal bedchamber before dawn and beyond it.",
-      "keywords": [
-        "scheherazade",
-        "frame tale",
-        "suspense",
-        "arabian nights"
-      ],
-      "code": "4wsDqSPtybce"
+      "code": "RmezMfb7LhJt"
     }
   ],
   "rejected": [
     {
-      "file": "as-i-lay-dying-and-a-coffin-carried-through-flood-and-fire-in-faulkner.json",
+      "file": "chapter-titles-second-plot-tables-contents-architecture-expectation-novel.json",
       "reasons": [
-        "title too similar to published 'addie-burial-wagon-river-crossing-and-buzzards-in-as-i-lay-dying' (title word overlap 50%/32%, must be under 50%; shared words: ['and', 'as', 'dying', 'i', 'in', 'lay']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'family-novel-three-generations-same-house-review' (title word overlap 50%/29%, must be under 50%; shared words: ['architecture', 'as', 'in', 'novel', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'walden-and-a-bean-field-hoed-as-philosophy-in-thoreau' (title word overlap 50%/25%, must be under 50%; shared words: ['a', 'and', 'as', 'in', 'plot']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: as-i-lay-dying-and-a-coffin-carried-through-flood-and-fire-in-faulkner | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'addie-burial-wagon-river-crossing-and-buzzards-in-as-i-lay-dying' (title word overlap 50%/32%, must be under 50%; shared words: ['and', 'as', 'dying', 'i', 'in', 'lay']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "the-scarlet-letter-and-a-scaffold-revisited-under-changing-light-in-hawthorne.json",
-      "reasons": [
-        "title too similar to published 'public-shame-scenes-and-an-embroidered-letter-in-the-scarlet-letter-by-nathaniel-hawthorne' (title word overlap 50%/32%, must be under 50%; shared words: ['and', 'hawthorne', 'in', 'letter', 'scarlet', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'the-scarlet-letter-and-hester-needlework-on-a-platform-in-puritan-boston-in-hawthorne' (title word overlap 58%/39%, must be under 50%; shared words: ['a', 'and', 'hawthorne', 'in', 'letter', 'scarlet', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: the-scarlet-letter-and-a-scaffold-revisited-under-changing-light-in-hawthorne | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'public-shame-scenes-and-an-embroidered-letter-in-the-scarlet-letter-by-nathaniel-hawthorne' (title word overlap 50%/32%, must be under 50%; shared words: ['and', 'hawthorne', 'in', 'letter', 'scarlet', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'the-scarlet-letter-and-hester-needlework-on-a-platform-in-puritan-boston-in-hawthorne' (title word overlap 58%/39%, must be under 50%; shared words: ['a', 'and', 'hawthorne', 'in', 'letter', 'scarlet', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "the-sun-also-rises-and-a-fiesta-that-exposes-every-wound-in-hemingway.json",
-      "reasons": [
-        "title too similar to published 'the-aleph-in-borges-and-a-point-that-contains-every-other-point' (title word overlap 55%/33%, must be under 50%; shared words: ['a', 'and', 'every', 'in', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway' (title word overlap 54%/37%, must be under 50%; shared words: ['also', 'and', 'hemingway', 'in', 'rises', 'sun', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: the-sun-also-rises-and-a-fiesta-that-exposes-every-wound-in-hemingway | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'the-aleph-in-borges-and-a-point-that-contains-every-other-point' (title word overlap 55%/33%, must be under 50%; shared words: ['a', 'and', 'every', 'in', 'that', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'the-sun-also-rises-and-bullring-rituals-watched-through-wine-and-wounds-in-hemingway' (title word overlap 54%/37%, must be under 50%; shared words: ['also', 'and', 'hemingway', 'in', 'rises', 'sun', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chapter-titles-second-plot-tables-contents-architecture-expectation-novel | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'family-novel-three-generations-same-house-review' (title word overlap 50%/29%, must be under 50%; shared words: ['architecture', 'as', 'in', 'novel', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'walden-and-a-bean-field-hoed-as-philosophy-in-thoreau' (title word overlap 50%/25%, must be under 50%; shared words: ['a', 'and', 'as', 'in', 'plot']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 217419,
+  "batch_inbox_bytes": 78865,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-8KQ0UkU4Qh3t",
-    "Dragonfly-4wsDqSPtybce"
+    "Dragonfly-RmezMfb7LhJt"
   ]
 }
