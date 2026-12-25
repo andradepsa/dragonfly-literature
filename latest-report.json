@@ -1,36 +1,58 @@
 {
   "approved": [
     {
-      "slug": "sports-headline-result-before-team-name-syntax",
-      "title": "Three-One, Then the Name: Result First in a Sports Headline",
+      "slug": "note-asking-to-watch-afternoon-film-verb-government-syntax",
+      "title": "To Watch, With or Without the Preposition: A Note Asking for the Afternoon Film",
       "discipline": "Literature",
       "bncc": "EM13LP008",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:11:28Z",
-      "published_long": "25 December 2026, 20:11 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks what changes when a sports headline puts the result first, three-one before any team name appears. The approach reads one invented headline, three-one then the name of the winners, beside three careful rewrites of the same match. Syntax, headline studies, news discourse, and sports media research supply the tools for that reading. Findings show that score, subject, suspense, and standing are four different questions hidden inside one short line. A result placed first turns a report into a small drama, because the reader knows the ending before knowing the hero. It also redistributes praise and blame, since the losing side can vanish from the sentence altogether. Therefore the conclusion rejects a simple choice between neutral order and exciting order. A novel score, subject, suspense, and standing framework is the original contribution offered here. For literary education, it gives students a protocol for auditing headlines, separating grammar from allegiance, and rewriting a result without stealing its tension.",
+      "published_at": "2026-12-25T20:18:26Z",
+      "published_long": "25 December 2026, 20:18 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks what changes when a short note asks to watch the afternoon film without the preposition that the standard norm expects. The approach reads one invented note, written on a kitchen table, beside three careful rewrites of the same request. Verb government, construction grammar, speech act theory, and literacy studies supply the tools for that reading. Findings show that government, sense, voice, and permission are four different questions hidden inside one small sheet of paper. A missing preposition rarely blocks understanding, because the film, the afternoon, and the asking itself carry the message. It can still redistribute respect, since some readers judge the writer before answering the request. Therefore the conclusion rejects a simple choice between correcting every note and celebrating every omission. A novel government, sense, voice, and permission framework is the original contribution offered here. For literary education, it gives students a protocol for auditing everyday requests, separating grammar from contempt, and rewriting a note without losing its warmth.",
       "keywords": [
-        "sports headline",
-        "word order",
-        "result first",
+        "request note",
+        "verb government",
+        "afternoon film",
         "syntax",
-        "team name",
-        "suspense"
+        "preposition",
+        "politeness"
       ],
-      "code": "hxMZdr8sCaB4"
+      "code": "r5G2EikWHwmn"
+    },
+    {
+      "slug": "promotional-poster-swapped-agreement-tshirt-price-syntax",
+      "title": "Colourful in the Singular: Swapped Agreement on a T-Shirt Poster",
+      "discipline": "Literature",
+      "bncc": "EM13LP008",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:15:23Z",
+      "published_long": "25 December 2026, 20:15 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks what changes when a promotional poster swaps agreement beside the price of t-shirts. The approach reads one invented shop poster, plural shirts with a singular adjective, beside three careful rewrites of the same offer. Syntax, agreement research, advertising discourse, and linguistic landscape studies supply the tools for that reading. Findings show that form, meaning, standing, and sale are four different questions hidden inside one bright sheet of card. A swapped ending rarely blocks understanding, because price, colour, and the shirts themselves carry the message. It can still redistribute respect, since some readers judge the writer before judging the bargain. Therefore the conclusion rejects a simple choice between correcting every poster and celebrating every error. A novel form, meaning, standing, and sale framework is the original contribution offered here. For literary education, it gives students a protocol for auditing public writing, separating grammar from contempt, and rewriting an offer without losing its warmth.",
+      "keywords": [
+        "promotional poster",
+        "agreement",
+        "t-shirt price",
+        "syntax",
+        "linguistic landscape",
+        "trust"
+      ],
+      "code": "x5uoS0Z10Zgu"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45235,
+  "batch_inbox_bytes": 94810,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-hxMZdr8sCaB4"
+    "Dragonfly-r5G2EikWHwmn",
+    "Dragonfly-x5uoS0Z10Zgu"
   ]
 }
