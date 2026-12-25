@@ -1,36 +1,72 @@
 {
   "approved": [
     {
-      "slug": "neighborhood-fanzine-short-stories-residents-writing-place",
-      "title": "Stapled Streets: A Neighborhood Fanzine of Short Stories Written by Its Own Residents",
+      "slug": "bras-cubas-dead-narrator-worm-whim-machado",
+      "title": "The Posthumous Memoirs of Brás Cubas: A Dead Narrator, a Dedication to the Worm, and Whim as a System",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T21:13:35Z",
+      "published_long": "24 December 2026, 21:13 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how Machado de Assis's Posthumous Memoirs of Brás Cubas lets a dead narrator dedicate his book to the worm that gnawed his corpse, converting whim, adultery, and failed ambition into a system for judging Brazil's slaveholding elite. The method combines close reading of the dedication, the delirium, the Virgília affair, and the Humanitism chapters with a review of criticism on Machado's irony and peripheral realism. The result shows Brás Cubas confessing everything and repenting nothing, so that candour itself becomes the elite's last privilege. Quincas Borba's Humanitism, to the victor the potatoes, parodies philosophies that dress appetite as law. The conclusion is that Machado's dead narrator is Brazil's ruling class auditing itself and acquitting itself in the same sentence. Its contribution is a novel framework linking whim, dedication, and negative balance for teaching Machado. Readers therefore judge each confession by what it costs the confessor, which is nothing. The novel finally asks whether a life with a small negative balance, no children transmitted, is Machado's mercy or his most damning verdict.",
+      "keywords": [
+        "bras cubas",
+        "machado de assis",
+        "dead narrator",
+        "virgilia",
+        "brazilian novel"
+      ],
+      "code": "hfvbENirrNIN"
+    },
+    {
+      "slug": "commented-playlist-city-songs-urban-poems-sequence",
+      "title": "A City You Can Press Play On: The Commented Playlist Linking Songs About the City to Urban Poems",
       "discipline": "Literature",
       "bncc": "EM13LP054",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T17:40:56Z",
-      "published_long": "25 December 2026, 17:40 UTC (GMT)",
-      "abstract": "The objective of this article is to examine a neighborhood fanzine made of short stories written by the residents of one neighborhood. The fanzine studied here is a model assembled for analysis, joining a stapled photocopied booklet to stories about a bakery queue, a flooded corner, a bus stop, and a courtyard tree. The approach combines close reading of voice, place naming, editing, layout, and circulation with scholarship on zines, local literacies, and short fiction. The results identify five linked tests for reading such a fanzine responsibly. Evidence from those tests shows that the booklet does more than collect amateur tales. It edits a neighborhood into a shared literary place, deciding whose voice sounds local, which corners deserve a story, and what may be said about neighbors in print. The conclusion argues that a resident fanzine is a small publishing act with large civic weight. It turns familiar streets into readable fiction, and it contributes a new framework for judging how community writing earns trust.",
+      "published_at": "2026-12-25T17:44:26Z",
+      "published_long": "25 December 2026, 17:44 UTC (GMT)",
+      "abstract": "The objective of this article is to examine a commented playlist that links songs about the city to urban poems, treating the sequence and its written notes as a literary work in its own right. The playlist studied here is a model assembled for analysis, joining eight invented pairings of track and poem to short commentaries on avenues, bus windows, night markets, and river bridges. The approach combines close reading of order, transition, and commentary with scholarship on playlists, everyday listening, intermediality, and urban space. The results identify five linked tests for judging such a playlist responsibly. Evidence from those tests shows that sequencing does more than arrange pleasant listening. It edits a city into an argument, deciding which street opens the walk, which voice answers which refrain, and where silence is allowed to fall. The conclusion argues that a commented playlist is a small act of urban authorship. It turns private listening into a shareable map, and it contributes a framework for teaching how songs and poems read one another.",
       "keywords": [
-        "fanzine",
-        "short stories",
-        "neighborhood",
-        "community writing",
-        "DIY publishing",
-        "place"
+        "playlist",
+        "urban poetry",
+        "city songs",
+        "sequencing",
+        "commentary",
+        "intermediality"
       ],
-      "code": "Dbx6VmAWjY5b"
+      "code": "2LKUg4mVWieb"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "dorian-gray-portrait-basil-lord-henry-wilde.json",
+      "reasons": [
+        "title too similar to published 'portrait-decay-and-aesthetic-doctrine-in-the-picture-of-dorian-gray' (title word overlap 64%/35%, must be under 50%; shared words: ['and', 'dorian', 'gray', 'of', 'picture', 'portrait', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dorian-gray-portrait-basil-lord-henry-wilde | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'portrait-decay-and-aesthetic-doctrine-in-the-picture-of-dorian-gray' (title word overlap 64%/35%, must be under 50%; shared words: ['and', 'dorian', 'gray', 'of', 'picture', 'portrait', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "dracula-mina-harker-letters-count-stoker.json",
+      "reasons": [
+        "PDF missing title: expected text \"Dracula in Letters and Telegrams: Mina Harker's Archive, the Count's Invasion, a\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dracula-mina-harker-letters-count-stoker | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Dracula in Letters and Telegrams: Mina Harker's Archive, the Count's Invasion, a\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 40192,
+  "batch_inbox_bytes": 169362,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Dbx6VmAWjY5b"
+    "Dragonfly-hfvbENirrNIN",
+    "Dragonfly-2LKUg4mVWieb"
   ]
 }
