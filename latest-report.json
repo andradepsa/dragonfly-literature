@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "photo-caption-changes-image-meaning-reportage-see-name-frame-check",
-      "title": "The Same Queue, Another Story: How a Photo Caption Changes the Image",
+      "slug": "dubbed-foreign-series-slang-brazilian-teenagers-hear-map-adopt-bend",
+      "title": "Say It Like the Series: Dubbed Slang and Brazilian Teenage Speech",
       "discipline": "Literature",
-      "bncc": "EM13LP002",
+      "bncc": "EM13CHS303",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:27:31Z",
-      "published_long": "25 December 2026, 21:27 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how a photo caption changes the image in a report while the same queue, the same gate, and the same dawn remain visible. The approach reads one invented reportage photograph beside four careful captions written for that single scene. Image and text theory, framing research, photojournalism studies, and news discourse analysis supply the tools for that reading. Findings show that see, name, frame, and check are four different jobs hidden inside one short caption under a photograph. A merely descriptive caption rarely proves who waits, where the queue formed, which story the image should tell, or whether the words deserve trust. Therefore the conclusion rejects a simple choice between trusting every caption and ignoring every caption. A novel see, name, frame, and check framework is the original contribution offered here. For literary education, it gives students a protocol for auditing captions, separating visible evidence from editorial suggestion, and rewriting a report until photograph and caption finally tell another story honestly together.",
+      "published_at": "2026-12-25T21:31:53Z",
+      "published_long": "25 December 2026, 21:31 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how a dubbed foreign series changes the slang Brazilian teenagers use at school, at home, and in group chats. The approach follows one invented dubbed catchphrase through four careful rewrites of the same Monday schoolyard scene. Audiovisual translation, slang studies, youth language research, and television flow theory supply the tools for that reading. Findings show that hear, map, adopt, and bend are four different jobs hidden inside one borrowed expression. A funny dubbed line rarely proves who invented the slang, which friends may use it, or when it stops sounding young. Therefore the conclusion rejects a simple choice between blaming dubbing for corruption and celebrating every borrowed word. A novel hear, map, adopt, and bend framework is the original contribution offered here. For literary education, it gives students a protocol for auditing dubbed dialogue, separating translation choices from peer invention, and rewriting a scene until the borrowed slang finally belongs to its new speakers honestly together.",
       "keywords": [
-        "photo caption",
-        "reportage",
-        "image",
-        "framing",
-        "cohesion",
-        "verification"
+        "dubbed series",
+        "dubbing slang",
+        "foreign series",
+        "Brazilian teenagers",
+        "translation",
+        "register"
       ],
-      "code": "HA1SKDJgoA0v"
+      "code": "IhxjQsHLqMYg"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50027,
+  "batch_inbox_bytes": 49731,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-HA1SKDJgoA0v"
+    "Dragonfly-IhxjQsHLqMYg"
   ]
 }
