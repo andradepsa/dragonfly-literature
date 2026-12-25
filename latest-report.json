@@ -1,80 +1,58 @@
 {
   "approved": [
     {
-      "slug": "app-workers-gas-station-support-point-toilet-outlet-stop-charge-wash-gather",
-      "title": "A Toilet, an Outlet, a Corner of Shade: App Workers Build a Support Point",
+      "slug": "deaf-community-libras-interpreter-public-hearing-arrive-sign-interpret-minute",
+      "title": "Hands Raised in the Chamber: A Deaf Community Demands a Libras Interpreter at a Public Hearing",
       "discipline": "Literature",
       "bncc": "EM13CHS401",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:19:37Z",
-      "published_long": "25 December 2026, 22:19 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks what changes when app workers build a support point at a gas station, with a toilet, an outlet, and a corner of shade. The approach follows one invented corner, one long afternoon, and four careful rewrites of that same pause. Platform labour studies, urban theory, infrastructure research, and the ethics of care supply the tools for that reading. Findings show that stop, charge, wash, and gather are four different jobs hidden inside one small shelter. A phone battery refilled for ten minutes rarely proves that a rider may rest, urinate, and organise as an equal. Therefore the conclusion rejects a simple choice between celebrating every shelter as solidarity and condemning every platform as pure extraction. A novel stop, charge, wash, and gather framework is the original contribution offered here. For literary education, it gives students a protocol for auditing corners, sockets, queues, and notices, separating the welcomed delivery from the admitted worker, and rewriting the scene until rest can be questioned honestly together.",
+      "published_at": "2026-12-25T22:26:43Z",
+      "published_long": "25 December 2026, 22:26 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks what changes when a deaf community demands a Libras interpreter at a public hearing in the city council chamber, with hands raised before any vote begins. The method follows one invented hearing, one absent interpreter, and four careful rewrites of that same evening in the chamber. Deaf studies, sign language linguistics, interpreting studies, and democratic theory supply the tools for that reading. Results show that arrive, sign, interpret, and minute are four different jobs hidden inside one accessibility request. A ramp at the door rarely proves that a deaf citizen may speak, object, and decide as an equal. Therefore the conclusion rejects a simple choice between celebrating every accessible building and condemning every council as hopeless. A novel arrive, sign, interpret, and minute framework is the original contribution offered here. For literary education, it gives students a protocol for auditing agendas, microphones, sight lines, and official minutes, separating the welcomed body from the heard citizen, and rewriting the scene until participation can be questioned honestly together.",
       "keywords": [
-        "app workers",
-        "gas station",
-        "support point",
-        "platform labour",
-        "toilet access",
-        "urban commons"
+        "deaf community",
+        "Libras interpreter",
+        "public hearing",
+        "city council",
+        "sign language",
+        "accessibility"
       ],
-      "code": "1T5kNTmZVBxf"
-    },
-    {
-      "slug": "interracial-family-choosing-daughter-school-racism-choose-visit-ask-belong",
-      "title": "Which School Will See Her Whole? An Interracial Family Chooses a School for Their Daughter",
-      "discipline": "Literature",
-      "bncc": "EM13CHS401",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:23:32Z",
-      "published_long": "25 December 2026, 22:23 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks what changes when an interracial family discusses where to enrol their daughter so that she will not suffer racism at school. The method follows one invented family, two school visits, and four careful rewrites of that same kitchen-table decision. Brazilian race studies, culturally relevant pedagogy, curriculum theory, and the sociology of education supply the tools for that reading. Results show that choose, visit, ask, and belong are four different jobs hidden inside one enrolment form. A smiling brochure photograph rarely proves that a Black daughter may learn, complain, and shine as an equal. Therefore the conclusion rejects a simple choice between trusting every diverse photograph and condemning every school as hopeless. A novel choose, visit, ask, and belong framework is the original contribution offered here. For literary education, it gives students a protocol for auditing brochures, corridors, libraries, and complaint rules, separating the welcomed image from the admitted child, and rewriting the scene until belonging can be questioned honestly together.",
-      "keywords": [
-        "interracial family",
-        "school choice",
-        "racism",
-        "daughter",
-        "belonging",
-        "Brazilian education"
-      ],
-      "code": "mFa6gvzDPMpD"
-    },
-    {
-      "slug": "periphery-youth-public-university-dress-speech-codes-enter-dress-speak-stay",
-      "title": "The Gate Opens, the Code Remains: A Young Man from the Periphery Enters a Public University",
-      "discipline": "Literature",
-      "bncc": "EM13CHS401",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:15:48Z",
-      "published_long": "25 December 2026, 22:15 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks what changes when a young man from the periphery wins a place at a public university, and which unwritten codes of dress and speech still decide whether he may stay. The approach follows one invented student, one first morning, and four careful rewrites of that same arrival. Cultural capital theory, sociolinguistics, first-generation student research, and Brazilian education studies supply the tools for that reading. Findings show that enter, dress, speak, and stay are four different jobs hidden inside one celebrated admission. Passing an entrance examination for one morning rarely proves that the newcomer may dress, talk, and remain as an equal. Therefore the conclusion rejects a simple choice between celebrating every admission as inclusion and condemning every university as a closed club. A novel enter, dress, speak, and stay framework is the original contribution offered here. For literary education, it gives students a protocol for auditing gates, clothes, jokes, and syllabi, separating the welcomed result from the admitted neighbour, and rewriting the scene until belonging can be questioned honestly together.",
-      "keywords": [
-        "periphery youth",
-        "public university",
-        "dress codes",
-        "speech codes",
-        "first generation",
-        "belonging"
-      ],
-      "code": "PtcdIo02mi9h"
+      "code": "yXZa9OX8NiTO"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "neighbourhood-income-map-centre-five-times-periphery-shade-scale-story-spend.json",
+      "reasons": [
+        "title too similar to published 'collective-reading-neighbourhood-football-chronicle-review' (title word overlap 55%/27%, must be under 50%; shared words: ['a', 'more', 'neighbourhood', 'reading', 'than', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neighbourhood-income-map-centre-five-times-periphery-shade-scale-story-spend | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'collective-reading-neighbourhood-football-chronicle-review' (title word overlap 55%/27%, must be under 50%; shared words: ['a', 'more', 'neighbourhood', 'reading', 'than', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "night-porters-read-serial-novel-aloud-hospital-corridor.json",
+      "reasons": [
+        "title too similar to published 'a-chorus-of-night-cleaners-in-a-hospital-drama' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'hospital', 'in', 'night']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: night-porters-read-serial-novel-aloud-hospital-corridor | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'a-chorus-of-night-cleaners-in-a-hospital-drama' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'hospital', 'in', 'night']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sewing-cooperative-shared-industrial-machine-sew-share-schedule-split.json",
+      "reasons": [
+        "paper page off-pattern TOP 2: old menu/share still present >Share<"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sewing-cooperative-shared-industrial-machine-sew-share-schedule-split | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. paper page off-pattern TOP 2: old menu/share still present >Share<\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 154990,
+  "batch_inbox_bytes": 199858,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-1T5kNTmZVBxf",
-    "Dragonfly-mFa6gvzDPMpD",
-    "Dragonfly-PtcdIo02mi9h"
+    "Dragonfly-yXZa9OX8NiTO"
   ]
 }
