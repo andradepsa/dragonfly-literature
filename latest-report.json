@@ -1,71 +1,27 @@
 {
-  "approved": [
-    {
-      "slug": "flora-ulysses-squirrel-poetry-superhero",
-      "title": "The Squirrel Who Writes Poems: Flora, Ulysses and Incandesto",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:22:00Z",
-      "published_long": "21 December 2026, 16:22 UTC (GMT)",
-      "abstract": "The Squirrel Who Writes Poems: Flora, Ulysses and Incandesto is the focus here: an inquiry into comic panels inside prose about a superhero squirrel, Flora Belle Buckman and Ulysses and the social world of a suburb of vacuum cleaners, doughnuts and giant squirrels. The goal is an account of poetry that keeps pleasure, difficulty and superheroes in the same frame. The approach pairs sequential close reading with theory of voice, power, visual design and reading promotion. Results show an arc from exposure toward judgement, in which early vulnerability is neither erased nor converted into a simple triumph. Rereading sharpens the unresolved issue of whether hope is naïve when family pain remains unresolved, instead of dissolving it into a lesson. Therefore the article contributes a new framework linking comic panels inside prose about a superhero squirrel to mediation, rereading and discussion. It extends discussion for teachers, librarians and caregivers who must decide when to explain, when to pause and when to let disagreement stand. The reading honours difficulty and delight together, refusing to separate literary form from childhood experience.",
-      "keywords": [
-        "superheroes",
-        "poetry",
-        "comics",
-        "cynicism",
-        "squirrels"
-      ],
-      "code": "mnQ7qlDuPxJ1"
-    },
-    {
-      "slug": "florilegium-medieval-excerpt-collection-teaching",
-      "title": "The Florilegium and Teaching Literature Through Gathered Excerpts",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:00:00Z",
-      "published_long": "21 December 2026, 18:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine the Florilegium and Teaching Literature Through Gathered Excerpts through the linked motifs of gathered excerpts and memory as garden. The method combines close analysis of decisive scenes, including a compiler copying golden sentences, with classic theory, recent criticism and documented teaching practice. The central finding is that the florilegium gathers flowers of text into a memory garden that teaches by excerpt and arrangement. Evidence from the medieval compiler and the student memorizing flowers shows how arrangement as argument redistributes sympathy, knowledge and blame across the medieval florilegium. The article also answers the counter-reading that represents the fragment view that excerpts are only broken pieces of wholes, by tracking repetition, timing and cost rather than isolated symbols. Results therefore support an original contribution: a scene-by-scene account in which gathered excerpts explains the relation between private feeling and public order in The Book of Memory. The conclusion is that Mary Carruthers makes gathered excerpts think, and that readers, teachers and translators should follow memory as garden and commonplace gathering before settling the meaning of the medieval compiler or the ending.",
-      "keywords": [
-        "florilegium",
-        "excerpt",
-        "memory",
-        "medieval",
-        "teaching"
-      ],
-      "code": "xYnQEAB4VT6k"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "florbela-charneca-flor-sonnets-alentejo.json",
+      "file": "flup-festa-literaria-periferias-festival-city.json",
       "reasons": [
-        "PDF must be 10-15 pages: 9"
+        "title too similar to published 'coloniality-power-quijano-race-literary-canon' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'canon', 'literary', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: florbela-charneca-flor-sonnets-alentejo | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: flup-festa-literaria-periferias-festival-city | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'coloniality-power-quijano-race-literary-canon' (title word overlap 56%/36%, must be under 50%; shared words: ['and', 'canon', 'literary', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "florestan-fernandes-integracao-negro.json",
+      "file": "focalization-genette-who-sees-who-speaks.json",
       "reasons": [
         "PDF must be 10-15 pages: 9"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: florestan-fernandes-integracao-negro | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: focalization-genette-who-sees-who-speaks | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 162676,
+  "batch_inbox_bytes": 82839,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-mnQ7qlDuPxJ1",
-    "Dragonfly-xYnQEAB4VT6k"
-  ]
+  "code_check": []
 }
