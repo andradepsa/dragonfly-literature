@@ -1,83 +1,204 @@
 {
   "approved": [
     {
-      "slug": "elevator-collective-diary-landing-entry-margin-reply",
-      "title": "The Elevator Collective Diary: Writing Together by Landing, Entry, Margin, and Reply",
+      "slug": "library-due-date-slip-stamp-interval-trace-handover",
+      "title": "The Library Due-Date Slip: Reading Shared Meanings by Stamp, Interval, Trace, and Handover",
       "discipline": "Literature",
-      "bncc": "EM13LP054",
+      "bncc": "EM13LP046",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T11:11:23Z",
-      "published_long": "26 December 2026, 11:11 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how residents should write an elevator collective diary without turning shared authorship into anonymous scribble beside the lift. The method follows one invented collective diary, four diary versions, and four careful readings of the same landing, entry, margin, and reply. Reading studies, diary studies, material culture, and Brazilian literary criticism supply the tools for that reading. Results show that landing, entry, margin, and reply are four different jobs hidden inside one building diary. A neat entry rarely proves that a neighbour was heard, and a quick reply rarely proves that anybody read carefully. Students, teachers, grandmothers, and young residents all appear as writers there. Therefore the conclusion rejects a simple choice between praising the elevator diary as cosy and dismissing collective writing as mere scribble alone. A novel contribution is offered here: a new model called landing, entry, margin, and reply. For literary education, it gives students a protocol for auditing landings, entries, margins, and replies, separating diary nostalgia from writing work, and rereading collective diaries until every quiet writer can answer honestly.",
+      "published_at": "2026-12-26T11:30:50Z",
+      "published_long": "26 December 2026, 11:30 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how readers should read a library due-date slip without turning the borrowers who came before them into anonymous routine beside the desk. The method follows one invented due-date slip collection, four due-date slip versions, and four careful readings of the same stamp, interval, trace, and handover. Reading studies, genre studies, material culture, and Brazilian literary criticism supply the tools for that reading. Results show that stamp, interval, trace, and handover are four different jobs hidden inside one small due-date slip. A neat stamp rarely proves that the previous borrower was heard, and a quiet pocket rarely proves that anybody read carefully. Students, teachers, grandmothers, and young borrowers all appear as readers there. Therefore the conclusion rejects a simple choice between praising the library desk as cosy and dismissing due-date slip reading as mere routine alone. A novel contribution is offered here: a new model called stamp, interval, trace, and handover. For literary education, it gives students a protocol for auditing stamps, intervals, traces, and handovers, separating library nostalgia from reading work, and rereading library due-date slips until every quiet borrower can answer honestly.",
       "keywords": [
-        "elevator collective diary writing",
-        "authorial creation senses work",
-        "landing entry margin reply",
-        "diary studies and neighbour work",
-        "archive memory provenance",
+        "library due-date slip reading",
+        "shared meanings literary reading",
+        "stamp interval trace handover",
+        "previous borrowers co-readers",
+        "loan interval handover",
         "literary education"
       ],
-      "code": "LGUe2MOXHlL1"
+      "code": "pJvXNsShD3OY"
     },
     {
-      "slug": "lost-property-tag-tale-claim-shelf",
-      "title": "The Lost-Property Tag Tale: Writing Unclaimed Objects by Tag, Tale, Claim, and Shelf",
+      "slug": "literature-translation-essay-museums-assessment-and-feedback-26",
+      "title": "Translation and Essay in Museums: Assessment And Feedback",
       "discipline": "Literature",
-      "bncc": "EM13LP054",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T03:00:00Z",
+      "published_long": "25 December 2026, 03:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine translation and essay in museums through the lens of assessment and feedback. The method reviews established literature in literary reading, compares contrasting cases, and analyses how concepts, evidence and practice interact in museums. The result shows that translation and essay are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in museums should plan translation and essay together, sequence activities deliberately, assess understanding formatively, and revisit assessment and feedback when designing future work. The article contributes a structured synthesis involving indicates, demanded, good and client, practical implications and questions for further study of collection, janeiro, construction and servants in literary reading. Attention to translation also supports equity and sustained participation in museums. Careful work with essay strengthens motivation, confidence and progression for participants in museums.",
+      "keywords": [
+        "translation",
+        "essay",
+        "assessment",
+        "literature"
+      ],
+      "code": "Bah4j0p7ftox"
+    },
+    {
+      "slug": "night-train-conductor-collects-lost-bookmarks-reader-journeys",
+      "title": "A night train conductor collects lost bookmarks and reconstructs reader journeys",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T11:00:00Z",
+      "published_long": "26 December 2026, 11:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a night train conductor collects lost bookmarks and reconstructs reader journeys from paper, cloth, metal and plastic left between seats. The method reviews scholarship on marginal writing, paratexts, material texts and reading uses, then codes a declared composite collection of fifty six bookmarks across four night routes. The result shows that a bookmark can reveal taste, travel rhythm, thrift, gift relations and reading pace, but rarely proves who owned it or which book it marked. Careful grading of inference protects passengers while still letting small objects narrate mobility, insomnia, courtship, study and return. The conclusion argues that lost bookmarks form a fragile literary archive governed by privacy, consent, return and restraint. Its contribution is a practical model for reading found ephemera without turning strangers into characters or a conductor into a detective. Evidence from material, wear, findspot and season shows why collective patterns are stronger than imagined owner stories, and why return, redaction and modest captions keep the archive trustworthy for passengers, conductors, librarians and teachers.",
+      "keywords": [
+        "night train conductor",
+        "lost bookmarks",
+        "reader journeys",
+        "found ephemera",
+        "material text"
+      ],
+      "code": "WstOrQjIC2tB"
+    },
+    {
+      "slug": "obituary-notice-name-date-kin-silence",
+      "title": "The Small-Town Obituary Notice: Reading Micro-Biographies by Name, Date, Kin, and Silence",
+      "discipline": "Literature",
+      "bncc": "EM13LP049",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T11:17:41Z",
-      "published_long": "26 December 2026, 11:17 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how property clerks should write a lost-property tag tale without turning invented biography into anonymous scribble beside the counter. The method follows one invented tag tale collection, four tag tale versions, and four careful readings of the same tag, tale, claim, and shelf. Reading studies, object biography studies, material culture, and Brazilian literary criticism supply the tools for that reading. Results show that tag, tale, claim, and shelf are four different jobs hidden inside one terminal tag tale. A neat tale rarely proves that an owner was heard, and a quick shelf rarely proves that anybody read carefully. Students, teachers, grandmothers, and young claimants all appear as writers there. Therefore the conclusion rejects a simple choice between praising the lost-property office as cosy and dismissing tag tale writing as mere scribble alone. A novel contribution is offered here: a new model called tag, tale, claim, and shelf. For literary education, it gives students a protocol for auditing tags, tales, claims, and shelves, separating shelf nostalgia from writing work, and rereading unclaimed-object tag tales until every quiet writer can answer honestly.",
+      "published_at": "2026-12-26T11:22:18Z",
+      "published_long": "26 December 2026, 11:22 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how readers should read a small-town obituary notice without turning a whole life into anonymous routine beside the newspaper desk. The method follows one invented obituary notice collection, four obituary notice versions, and four careful readings of the same name, date, kin, and silence. Reading studies, genre studies, material culture, and Brazilian literary criticism supply the tools for that reading. Results show that name, date, kin, and silence are four different jobs hidden inside one small obituary notice. A neat date rarely proves that a family was heard, and a quiet column rarely proves that anybody read carefully. Students, teachers, grandmothers, and young mourners all appear as readers there. Therefore the conclusion rejects a simple choice between praising the obituary desk as cosy and dismissing obituary notice reading as mere routine alone. A novel contribution is offered here: a new model called name, date, kin, and silence. For literary education, it gives students a protocol for auditing names, dates, kin lists, and silences, separating column nostalgia from reading work, and rereading small-town obituary notices until every quiet life can answer honestly.",
       "keywords": [
-        "lost-property tag tale writing",
-        "authorial creation senses work",
-        "tag tale claim shelf",
-        "object biography and clerk work",
+        "small-town obituary notice reading",
+        "literary genres micro-biography",
+        "name date kin silence",
+        "genre structure and clerk work",
         "archive memory provenance",
         "literary education"
       ],
-      "code": "9XxkbJvzbYyC"
+      "code": "56aVV1JJENvE"
+    },
+    {
+      "slug": "orchard-pruner-carves-line-verse-wooden-gatepost",
+      "title": "An orchard pruner carves one line of verse into each wooden gatepost",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T11:00:00Z",
+      "published_long": "26 December 2026, 11:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how an orchard pruner carves one line of verse into each wooden gatepost and turns seasonal labour into a walkable poem. The method reviews scholarship on marginal writing, paratexts, material texts and reading uses, then codes a declared composite orchard with forty eight gateposts across four seasons. The result shows that short carved lines gain force from pruning cuts, weather, gate movement, fruit variety and the order in which walkers meet them. Lines that name a task, a tree or a remembered person survive better than abstract mottoes, because work and memory renew their meaning each visit. The conclusion argues that gatepost verse is neither decoration nor graffiti, but a slow literary form governed by consent, legibility, repair and restraint. Its contribution is a practical model for reading writing placed on working wood without romanticising labour or damaging trees, fences and shared paths.",
+      "keywords": [
+        "orchard pruner",
+        "gatepost verse",
+        "wooden gatepost",
+        "seasonal labour",
+        "material text"
+      ],
+      "code": "WY2MPjIuIubZ"
+    },
+    {
+      "slug": "pawnshop-pledge-ticket-object-sum-date-return",
+      "title": "The Pawnshop Pledge Ticket: Reading Micro-Narratives by Object, Sum, Date, and Return",
+      "discipline": "Literature",
+      "bncc": "EM13LP049",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T11:26:04Z",
+      "published_long": "26 December 2026, 11:26 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how readers should read a pawnshop pledge ticket without turning a pledged wedding ring into anonymous routine beside the counter. The method follows one invented pledge ticket collection, four pledge ticket versions, and four careful readings of the same object, sum, date, and return. Reading studies, genre studies, material culture, and Brazilian literary criticism supply the tools for that reading. Results show that object, sum, date, and return are four different jobs hidden inside one small pledge ticket. A neat sum rarely proves that the owner was heard, and a quiet drawer rarely proves that anybody read carefully. Students, teachers, grandmothers, and young redeemers all appear as readers there. Therefore the conclusion rejects a simple choice between praising the pawnshop counter as cosy and dismissing pledge ticket reading as mere routine alone. A novel contribution is offered here: a new model called object, sum, date, and return. For literary education, it gives students a protocol for auditing objects, sums, dates, and returns, separating counter nostalgia from reading work, and rereading pawnshop pledge tickets until every pledged object can answer honestly.",
+      "keywords": [
+        "pawnshop pledge ticket reading",
+        "literary genres micro-narrative",
+        "object sum date return",
+        "genre structure and counter work",
+        "pledge value redemption",
+        "literary education"
+      ],
+      "code": "xNp8NdlNTFRP"
+    },
+    {
+      "slug": "puppet-maker-stitches-proverbs-lining-festival-coats",
+      "title": "A puppet maker stitches proverbs into the lining of festival coats",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T11:00:00Z",
+      "published_long": "26 December 2026, 11:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a puppet maker stitches proverbs into the lining of festival coats and turns hidden cloth into a literary archive. The method reviews scholarship on marginal writing, paratexts, material texts and reading uses, then codes a declared composite wardrobe of forty two festival coats across five seasons. The result shows that stitched proverbs gain force from touch, sweat, repair, character role and the moment when a lining is glimpsed, read aloud or kept secret. Short sayings survive best when they guide the performer, honour the maker and respect the community that supplied them. The conclusion argues that lining proverbs are neither decoration nor superstition, but a concealed literary form governed by consent, attribution, repair and restraint. Its contribution is a practical model for reading textile writing without exposing private belief or turning festival labour into a museum label. Evidence from source, placement, repair and consent shows why collective attribution is stronger than a single maker signature, and why modest description keeps the wardrobe trustworthy for performers, dressers, families and festival audiences.",
+      "keywords": [
+        "puppet maker",
+        "stitched proverbs",
+        "festival coats",
+        "hidden lining",
+        "textile writing"
+      ],
+      "code": "4d3huy3Lx5WL"
     }
   ],
   "rejected": [
     {
-      "file": "literature-character-essay-adult-education-concepts-and-misconceptions-18.json",
+      "file": "literature-canon-essay-maker-spaces-concepts-and-misconceptions-24.json",
       "reasons": [
         "title too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'essay', 'in', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper",
         "abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-character-essay-adult-education-concepts-and-misconceptions-18 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'essay', 'in', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-canon-essay-maker-spaces-concepts-and-misconceptions-24 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'essay', 'in', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "literature-plot-essay-tutoring-programmes-concepts-and-misconceptions-19.json",
+      "file": "literature-intertextuality-essay-open-courses-concepts-and-misconceptions-23.json",
       "reasons": [
         "title too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'essay', 'in', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper",
         "abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-plot-essay-tutoring-programmes-concepts-and-misconceptions-19 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'essay', 'in', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-intertextuality-essay-open-courses-concepts-and-misconceptions-23 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'essay', 'in', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "literature-setting-essay-summer-schools-concepts-and-misconceptions-20.json",
+      "file": "literature-reception-essay-extension-programmes-concepts-and-misconceptions-25.json",
       "reasons": [
         "title too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'essay', 'in', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper",
         "abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-setting-essay-summer-schools-concepts-and-misconceptions-20 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'essay', 'in', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-reception-essay-extension-programmes-concepts-and-misconceptions-25 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'essay', 'in', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "literature-space-essay-urban-neighbourhoods-concepts-and-misconceptions-22.json",
+      "reasons": [
+        "title too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'essay', 'in', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-space-essay-urban-neighbourhoods-concepts-and-misconceptions-22 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'essay', 'in', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "literature-time-essay-secondary-schools-concepts-and-misconceptions-21.json",
+      "reasons": [
+        "title too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'essay', 'in', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-time-essay-secondary-schools-concepts-and-misconceptions-21 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'essay', 'in', 'misconceptions']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 244537,
+  "batch_inbox_bytes": 576398,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-LGUe2MOXHlL1",
-    "Dragonfly-9XxkbJvzbYyC"
+    "Dragonfly-pJvXNsShD3OY",
+    "Dragonfly-Bah4j0p7ftox",
+    "Dragonfly-WstOrQjIC2tB",
+    "Dragonfly-56aVV1JJENvE",
+    "Dragonfly-WY2MPjIuIubZ",
+    "Dragonfly-xNp8NdlNTFRP",
+    "Dragonfly-4d3huy3Lx5WL"
   ]
 }
