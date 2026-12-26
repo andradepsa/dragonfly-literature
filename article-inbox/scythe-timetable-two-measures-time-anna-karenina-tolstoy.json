@@ -1,0 +1,212 @@
+{
+  "abstract": "This article examines the scythe and the timetable in Leo Tolstoy's Anna Karenina. The problem is why Levin's mowing receives so many pages while Anna's death is compressed. The objective is to explain the double plot through two measures of time. The method is comparative close reading of six scenes. They include the station accident, the ball, the horse race, and the mowing. They also include Anna's final journey and Levin's closing reflection. The results show that railway time is scheduled, public, and indifferent. Mowing time is bodily, shared, and reparative. Anna is granted intensity but denied duration. Levin is granted duration and learns intensity inside it. Kitty, Karenin, and Stiva test the framework as control cases. Their evidence shows that speed alone does not kill. Slowness alone does not save either. What matters is whether time is shared, endured, or merely managed. The conclusion is that witness decides between mercy and surveillance. This contribution reframes the novel's morality as a question of tempo. A society that schedules everything except forgiveness will destroy Anna. A practice of shared labour lets Levin begin again.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature",
+    "Russian novel",
+    "Narrative time"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the framework, performed the close reading, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All textual evidence comes from the published novel and cited scholarship; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study analyses published literary works and scholarship.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Habitability = SharedDuration - (Surveillance + SchedulePressure)",
+    "CatastropheRisk = Speed x Exposure / WitnessMercy"
+  ],
+  "keywords": [
+    "Anna Karenina",
+    "Tolstoy",
+    "railway",
+    "mowing",
+    "narrative time",
+    "Levin"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:53:00Z",
+  "references": [
+    {
+      "authors": "Tolstoy, Leo",
+      "database": "mla international bibliography",
+      "source": "Viking Press",
+      "title": "Anna Karenina",
+      "url": "https://www.penguinrandomhouse.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Morson, Gary Saul",
+      "database": "mla international bibliography",
+      "source": "Yale University Press",
+      "title": "Narrative and Freedom: The Shadows of Time",
+      "url": "https://yalebooks.yale.edu/",
+      "year": 1994
+    },
+    {
+      "authors": "Gustafson, Richard F.",
+      "database": "mla international bibliography",
+      "source": "Princeton University Press",
+      "title": "Leo Tolstoy: Resident and Stranger",
+      "url": "https://press.princeton.edu/",
+      "year": 1986
+    },
+    {
+      "authors": "Steiner, George",
+      "database": "mla international bibliography",
+      "source": "Alfred A. Knopf",
+      "title": "Tolstoy or Dostoevsky: An Essay in Contrast",
+      "url": "https://www.penguinrandomhouse.com/",
+      "year": 1959
+    },
+    {
+      "authors": "Bayley, John",
+      "database": "mla international bibliography",
+      "source": "Viking Press",
+      "title": "Tolstoy and the Novel",
+      "url": "https://www.penguinrandomhouse.com/",
+      "year": 1966
+    },
+    {
+      "authors": "Wasiolek, Edward",
+      "database": "mla international bibliography",
+      "source": "University of Chicago Press",
+      "title": "Tolstoy's Major Fiction",
+      "url": "https://press.uchicago.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Mandelker, Amy",
+      "database": "mla international bibliography",
+      "source": "Ohio State University Press",
+      "title": "Framing Anna Karenina: Tolstoy, the Woman Question, and the Victorian Novel",
+      "url": "https://ohiostatepress.org/",
+      "year": 1993
+    },
+    {
+      "authors": "Emerson, Caryl",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Cambridge Introduction to Russian Literature",
+      "url": "https://www.cambridge.org/",
+      "year": 2008
+    },
+    {
+      "authors": "Felski, Rita",
+      "database": "mla international bibliography",
+      "source": "University of Chicago Press",
+      "title": "Hooked: Art and Attachment",
+      "url": "https://press.uchicago.edu/",
+      "year": 2020
+    },
+    {
+      "authors": "Zorin, Andrey",
+      "database": "mla international bibliography",
+      "source": "Reaktion Books",
+      "title": "Leo Tolstoy",
+      "url": "https://reaktionbooks.co.uk/",
+      "year": 2020
+    },
+    {
+      "authors": "Knapp, Liza",
+      "database": "mla international bibliography",
+      "source": "University of Wisconsin Press",
+      "title": "Anna Karenina and Others: Tolstoy's Labyrinth of Plots",
+      "url": "https://uwpress.wisc.edu/",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Anna Karenina begins with a household already breaking and ends with a man looking at the sky. Between those points, trains arrive, balls glitter, elections stall, and a scythe moves through wet grass. The problem addressed here is simple to state and hard to settle. Why does the novel give its most peaceful hours to repetitive farm labour? Why does its most violent hour belong to a railway platform? Critics often treat the mowing scene as Levin's private epiphany [1]. They treat Anna's death as the moral price of adultery [2]. This article argues that both scenes measure time, and that they measure it in opposite ways.\n\nThe railway in the novel runs on timetable time. Trains depart whether lovers are ready or not. Stations sort people into arrivals, departures, greetings, and delays. Anna first meets Vronsky beside a train that has just killed a watchman [1]. The accident is brief, almost clerical, yet it shadows everything that follows. A body has been cut by a machine built for punctual movement. Nobody at the station can slow that machine down. Society, too, will later move with the same indifference. It will keep its schedules of visits, dinners, and reputations. Anna's tragedy is partly that she must live inside that schedule. Her desire has no timetable that society will print.\n\nLevin's mowing runs on bodily time instead. A scythe stroke cannot be hurried past the strength of shoulders and breath. The row advances only as fast as arms, grass, and weather allow. Levin begins by watching the peasants and fearing he will fail [1]. He ends by forgetting himself inside a rhythm shared with other men. The scene lasts many pages, far longer than the plot requires. That disproportion is the point. Tolstoy stretches duration where life is being repaired. He compresses duration where life is being destroyed. The contrast is formal before it is moral. It teaches the reader how to feel two kinds of time in the body.\n\nThe objective of this study is to compare those two measures across the whole novel. The question is not whether Levin is good and Anna is bad. That reading flattens both characters into examples. The question is which forms of time each character can inhabit. Anna is granted intensity but denied duration. Levin is granted duration but must learn intensity inside it. Their plots cross at stations, drawing rooms, and one famous visit. Yet they rarely share a tempo. This article's contribution is a tempo-based reading of the double plot. It explains why the mowing and the railway belong in one book. It also explains why the ending needs Levin alive under an open sky [3].\n\nConsider how differently the two plots handle mornings. Levin wakes to weather, estate business, and the state of his fields. His day has tasks that existed before he was born. Hay must be cut when the grass is ready, not when he feels ready. Anna wakes to visits, notes, dresses, and the management of appearances. Her day has appointments that other people have made for her. Even her rebellion must be scheduled around trains and drawing rooms. She can choose Vronsky, but she cannot choose the hours in which society will judge that choice. The novel's tragedy grows from that asymmetry. One character inherits a calendar written by seasons. The other is trapped in a calendar written by gossip. Tolstoy never states the contrast so bluntly. He lets scenes accumulate until the reader feels it in the pulse.\n\nThe epigraph about vengeance belonging to God hangs over both calendars. It warns readers not to usurp judgement. Yet the novel is full of judgements delivered at social speed. A look at the opera condemns Anna in seconds. A rumour crosses Petersburg faster than any train. Levin, meanwhile, judges himself slowly and inconclusively for hundreds of pages. His self-accusation has time to ripen into something else. Anna's accusers never give her that time. The epigraph therefore supports a tempo reading. Vengeance is fast, public, and certain. Mercy, in this novel, is slow, private, and easily missed. Karenin tastes mercy at a sickbed and cannot keep it. Levin tastes it in a field and cannot prove it. Anna is offered it almost nowhere. The question is not only who sins. The question is who is given time to change.\n\nReaders often remember the novel through set pieces. The ball, the race, the mowing, and the station form a natural sequence. Each set piece gathers a crowd and tests a body. Dancers, a mare, mowers, and a train all move at set speeds. Tolstoy choreographs these movements with unusual precision. He knows how a mazurka turns, how a horse falls, how a scythe swings. The precision is not ornament. It is how the novel thinks. Abstract claims about love and faith are tested against moving bodies. A body that cannot keep the tempo reveals the truth. Kitty cannot keep smiling. Frou-Frou cannot keep running. Levin cannot keep thinking. Anna cannot keep living at society's speed. Form and ethics meet in those failures.\n\nThis article therefore treats tempo as evidence, not metaphor. Metaphors can be admired and set aside. Evidence must be checked scene by scene. The following sections define the framework, state the method, and test it. Control cases guard against a sentimental binary. The aim is a reading that survives rereading. If the mowing still feels like the novel's breathing space, the claim stands. If the station still feels like a corridor closing, the claim stands. Tolstoy built those feelings with duration itself. Criticism should name the mechanism."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Three lines of scholarship frame the argument. The first concerns the novel's double structure. Readers since the serial publication have asked whether Anna and Levin form one design. Some early critics saw two novels awkwardly joined. Later critics found mirrors, foils, and counterpoints everywhere [4]. George Steiner treated Tolstoy's world as a vast field of forces [4]. In that field, private passion and public history press on each other. The double plot is therefore not decoration. It is the novel's way of testing a life against its alternative. Anna's plot asks what desire costs. Levin's plot asks what a life is for.\n\nThe second line concerns time and contingency. Gary Saul Morson argues that Tolstoy resists foreshadowing as fate [2]. In his account, open time means the future is genuinely unwritten. Characters act without knowing which detail will matter later. This matters for the railway scenes. A train accident looks like an omen only in retrospect. At the moment it happens, it is noise, confusion, and a crushed body. Anna's later death tempts readers to call the first accident a prophecy. Morson warns against that temptation [2]. The warning is valuable, and this article accepts half of it. The accident is not fate. But repetition still creates pressure. Tolstoy lets a contingent event return as a chosen one.\n\nThe third line concerns work, faith, and the body. Richard Gustafson reads Tolstoy through the tension of resident and stranger [3]. Levin is resident in his estate yet estranged from its meaning. Mowing briefly resolves that estrangement without solving it. John Bayley praised Tolstoy's rendering of ordinary consciousness in motion [5]. The scythe scene shows that gift at full stretch. Attention moves from blade to grass to sweat to hunger. Thought does not stop, but it stops commanding. Edward Wasiolek stressed Tolstoy's search for a truth that can be lived [6]. Levin cannot think his way into faith. He can only work, marry, grieve, and work again. The body becomes an argument that concepts keep failing to finish.\n\nMore recent work sharpens these questions. Amy Mandelker studied how Anna is framed by art, theatre, and looking [7]. Anna is repeatedly turned into a picture for other people. The portrait, the ball, and the opera box all display her. Levin, by contrast, is often shown from inside his own exertion. Caryl Emerson and others have stressed the novel's dialogic openness [8]. No single voice, not even the narrator's, closes every question. Rita Felski writes about attachment as a real force in reading [9]. Readers stay with Anna because attachment outruns judgement. Andrey Zorin's biography stresses Tolstoy's own crises of meaning [10]. Those crises feed Levin without making him a spokesman. Together, these studies leave one gap. Few compare the tempo of labour with the tempo of the railway directly.\n\nA final frame comes from theories of modern speed. The railway was still a new machine in Russian life in the 1870s. It joined Moscow and Petersburg to estates, regiments, and racecourses. It also brought telegraphs, newspapers, and sudden arrivals. Tolstoy neither worships nor simply condemns this machine [11]. Karenin uses trains efficiently and remains spiritually frozen. Vronsky uses them gallantly and remains morally evasive. Anna uses them desperately at the end. Levin mostly avoids them, yet he benefits from the world they make. Speed itself is not the villain. The villain is a social order that can schedule everything except mercy. That distinction keeps the reading from becoming nostalgia. The scythe is not pure, and the train is not evil. Each measures a different relation between a person and time.\n\nScholarship on realism adds a further frame. The nineteenth-century novel is often said to master social totality. Tolstoy both fulfils and breaks that ambition. His Petersburg and Moscow are dense with institutions. Regiments, ministries, zemstvos, and salons all keep their own hours. No single narrator can synchronise them into one clock. Liza Knapp's labyrinth of plots captures this multiplicity [11]. Plots cross, echo, and miss each other like trains at junctions. The tempo framework extends her insight. Plots differ not only in theme but in speed. A reader switching from Anna to Levin changes gear. That gear change is part of the meaning. It enacts the distance between their worlds. It also makes their rare meetings feel like collisions between climates.\n\nFeminist criticism clarifies what is at stake in Anna's tempo. Anna's options are narrowed by property law, custody, and reputation. She cannot work, travel, or mother on equal terms. Her time is therefore not her own to spend. Mandelker shows how art and theatre frame her for male looking [7]. A framed woman is frozen at the moment of display. Levin, for all his confusion, is allowed to develop. He ages, learns, fails, and tries again across eight parts. Anna is allowed intensity, then decline. The novel exposes that unfair distribution of duration. It does not merely punish a fallen woman. It asks why a woman's life must be consumed quickly. Tempo analysis makes that question precise. Who gets a future tense, and who gets only a past?\n\nEcocritical readings might seem to favour the scythe too easily. The field is not an untouched Eden. Levin's peasants labour under an estate system that exploits them. Their rhythm is beautiful and coerced at once. Tolstoy knows this, and Levin half-knows it too. His joy in mowing does not reform the estate. His later projects for peasant welfare mostly fail. The scene's peace is therefore a glimpse, not a programme. That limit strengthens rather than weakens the argument. Even inside an unjust order, shared bodily time can heal briefly. The healing indicts the order that makes it rare. Anna's world offers no equivalent glimpse. Its pleasures, the ball and the race, are competitive displays. Nobody at the ball is healed by dancing. The contrast is between labour shared and pleasure judged."
+    },
+    {
+      "title": "Method",
+      "text": "The method is comparative close reading organised by scenes of measured time. The sample consists of six sites across the novel's eight parts [1]. They are the first station accident, the ball, the horse race, the mowing, Anna's final station journey, and Levin's closing reflections. Each site was selected by three criteria. First, time must be explicitly felt, counted, awaited, or lost. Second, the body must register that time through fatigue, desire, pain, or calm. Third, other people must witness, judge, or share the experience. These criteria exclude many fine scenes. They keep the comparison honest and repeatable.\n\nThe procedure had four steps. First, each scene was read for verbs of motion and rest. Second, markers of clock time, season, and duration were noted. Third, the scene's length in pages was compared with its plot importance. Fourth, the reading was checked against the scholarship cited above [2][7]. This is a qualitative protocol, not a statistical one. Numbers appear only as anchors. Part and chapter references locate evidence for any reader. Page proportions are approximate because editions differ. The analysis therefore compares relative expansion and compression. A scene that lingers for chapters is doing different work. A death told in a few pages is doing different work too.\n\nSelection also required negative cases. Karenin's bureaucratic routines were examined as a control. His time is scheduled, productive, and emotionally airless [1]. Stiva's dinners offered another control case. His time is pleasurable, social, and morally weightless. Kitty's illness and recovery offered a third. Her body heals at a pace nobody can command. These cases prevent a simple binary. Not all slow time is good. Not all fast time is fatal. The comparison asks what each tempo does to attention. It also asks who pays for that tempo. Servants, peasants, wives, and children often pay quietly. A tempo reading must count those costs.\n\nTwo limits should be stated plainly. The study reads the novel in English translation [1]. Word-level claims about Russian aspect are therefore avoided. Claims rest on scene structure, sequence, and duration. Those features survive translation reasonably well. The second limit concerns intention. Tolstoy's drafts and letters inform context [10]. They do not settle what the finished novel does. The argument is about effects available to readers. It can be tested by rereading the six sites in order. If the tempo contrast collapses there, the argument fails. If it sharpens, the double plot gains a new unity.\n\nTwo further checks were applied to every claim. The first check was symmetry. Any claim about Anna had to be tested against Levin, and the reverse. If speed condemned Anna, did speed also mark Levin's failures? His impatient proposals and arguments say yes. If slowness healed Levin, did slowness ever heal Anna? Her quiet hours with her son suggest a brief yes. Those hours are stolen, supervised, and soon revoked. Symmetry thus refines the binary into a spectrum. The second check was cost. Every tempo was asked who pays for it. Peasants pay for Levin's estate leisure. Servants pay for Anna's dresses and journeys. Children pay for adult schedules most silently of all. A reading that ignores those costs would repeat the novel's injustices. The method therefore tracks labour and care alongside feeling.\n\nTerminology also needs care. Tempo here means felt duration inside a scene. It is not simply plot speed or page count. A short scene can feel endless, as Kitty's ball does. A long scene can feel swift, as the mowing does once rhythm takes over. The analysis therefore combines three measures. Narrative length shows where Tolstoy spends pages. Bodily markers show how characters endure those pages. Social witness shows whether endurance is shared or judged. No single measure decides a claim. Together they form a repeatable protocol. Another reader can apply it to scenes excluded here. The election, the hunt, and the Italian holiday would test it well. A framework that invites such tests is preferable to a closed allegory. It can be wrong in instructive ways."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first finding concerns the station accident in Part One. The scene is short, crowded, and strangely procedural [1]. A watchman has been run over, perhaps drunk, perhaps careless. Officials, passengers, and onlookers react in fragments. Anna gives money to the widow. Vronsky notices Anna, and Anna notices being noticed. Desire enters through a death that nobody fully mourns. The evidence shows a tempo already at work. The train has killed at machine speed. Human response trails behind in coins and glances. Tolstoy does not pause for an inquest. The plot, like the train, moves on. That refusal to pause becomes Anna's social fate. Society will later process her ruin with similar efficiency. It will keep moving, and it will call the movement order.\n\nThe ball extends that finding into erotic time. Anna dances with Vronsky while Kitty watches her future dissolve [1]. Music sets a tempo that bodies must obey together. The mazurka turns private feeling into public choreography. Everyone can see the pairing, yet nobody can name it. Mandelker's account of framing helps here [7]. Anna is displayed, lit, and judged inside the dance. Her black dress and bare shoulders become a spectacle. Kitty's pain is also timed by the music. She must keep smiling while the room rearranges her life. The ball thus joins speed to cruelty. Nothing violent happens, and everything changes. A few dances do the work of a catastrophe. Tolstoy compresses a moral earthquake into an evening.\n\nThe horse race makes the same point with an animal body. Vronsky rides Frou-Frou before the court and the regiment [1]. He makes one wrong movement in the saddle. The mare falls and breaks her back. The scene is famous because Anna cannot hide her terror. Her face tells Karenin what words have not. Yet the deeper evidence is mechanical. A trained body, pushed at racing speed, fails in an instant. Vronsky's error is small, physical, and irreversible. Anna's marriage breaks in the carriage afterwards. Again, catastrophe arrives faster than understanding. People are left explaining a fall that has already happened. The race is not a symbol pasted onto the plot. It is the plot's tempo made visible. Desire, ambition, and display all demand speed. Speed then breaks the body that carries them.\n\nLevin's mowing reverses every term of that pattern. The scene occupies several chapters in Part Three [1]. Levin joins the peasants with a scythe and a fear of shame. At first he thinks about his strokes constantly. He watches the old mower Tit and tries to copy him. Gradually the thinking loosens its grip. Sweat, thirst, grass, and rhythm take over. Time stops being an enemy to beat. It becomes a medium to move inside. Bayley's praise of Tolstoyan consciousness fits exactly here [5]. The mind is not emptied. It is redistributed through arms, back, and breath. Levin feels happiness without having solved any problem. His estate, his marriage hopes, and his faith remain unsettled. Yet the body has learned something the mind could not argue. Duration itself can be a form of knowledge.\n\nThe contrast is measurable in narrative proportion. Anna's death takes only a small part of Part Seven [1]. The mowing takes far more space than its plot function needs. This is not careless pacing. It is the novel's central formal decision. Tolstoy expands the hours that repair a person. He compresses the minutes that destroy one. Readers therefore experience Levin's time as habitable. They experience Anna's time as a corridor narrowing. Morson's open time still applies within scenes [2]. Levin does not know he will feel joy. Anna does not have to step under the train. Contingency remains real at every moment. But the reader's felt duration is guided firmly. Form tells us where life can breathe. It also tells us where breath is running out.\n\nA second finding concerns who shares each tempo. Mowing is collective labour, even when Levin feels alone inside it. Peasants set the pace, joke, rest, and eat together [1]. Levin's epiphany depends on joining their rhythm. He does not invent peace in solitude. He borrows it from men whose work he owns but cannot command. That dependence quietly indicts his class position. The landowner needs the labourers to teach him time. Gustafson's resident and stranger meet here [3]. Levin belongs to the estate by property. He belongs to the field only by submission. The scene's joy is therefore ethical, not merely pastoral. It rehearses a right relation to other people. Levin will forget the lesson often. The novel remembers it for him.\n\nAnna's tempos, by contrast, isolate her even in crowds. At the ball she is watched but not accompanied. At the races she is exposed but not comforted. At the opera she is stared at and insulted [1]. In the final chapters she moves through rooms that no longer hold her. Vronsky's love has become habit, irritation, and absence. Her son is lost to her by law and custom. Her daughter cannot fill the space that society has emptied. Felski's attachment helps explain the reader's position [9]. We remain attached to Anna while her world detaches. That gap produces the novel's peculiar pain. The reader keeps time with Anna after everyone else stops. Her final journey to the station is thus doubly lonely. She travels among strangers toward a machine. The machine, at least, will arrive on schedule.\n\nThe final station scene completes the pattern with terrible economy. Anna watches porters, passengers, and a peasant working at the rails [1]. She thinks of the first accident and of Vronsky's indifference. She decides, hesitates, crosses herself, and steps down. The train does what trains do. Tolstoy gives her last perceptions in fragments. A candle image from earlier reading returns and goes out. The compression is not coldness. It is fidelity to a consciousness losing duration. Anna can no longer imagine a future tense. Every option has been scheduled away by scandal, law, and exhaustion. Her death is a choice, and the novel never denies that. It is also the end of a corridor built by others. Tempo analysis holds both truths together. She acts, and she has been timed out of life.\n\nKarenin and Stiva confirm the reading by failing differently. Karenin masters timetable time and remains untouched by it [1]. His reforms, reports, and routines fill every hour. Forgiveness briefly cracks that armour at Anna's sickbed. Then society reseals him inside respectability. Stiva masters social time and feels nothing deeply. Dinners, debts, and affairs pass through him like weather. Neither man is destroyed by speed. Neither is healed by slowness. Their cases show that tempo alone saves nobody. The decisive contrast is between duration held in common and duration merely administered. Levin learns, intermittently, to share and endure. Anna is forced to manage appearances until management fails. The difference is moral, but it is learned through rhythm first.\n\nKitty provides the bridge between the two plots. Her humiliation at the ball is timed by music and watching eyes [1]. Her recovery abroad is slow, bodily, and unglamorous. She learns to nurse, to wait, and to forgive. Marriage to Levin does not end her education in time. Childbirth later subjects her to pain that no schedule controls. Levin watches, helpless, as duration becomes agony and then joy. These scenes keep the novel from splitting into male labour and female ruin. Women also inhabit bodily time, at great cost. Kitty survives because her suffering is witnessed and shared. Anna dies because hers is witnessed and condemned. The distinction is social before it is metaphysical. Witness can be mercy, or it can be surveillance. Tolstoy's whole novel turns on that difference [8].\n\nThe closing chapters test whether Levin's lesson can last. He still doubts, argues, and fears death [1]. His brother's dying has shown him a tempo nobody masters. His child's birth has shown him joy he cannot explain. Under the night sky he accepts a meaning he cannot prove. Wasiolek's lived truth is the right name for this [6]. Levin will still lose his temper and his certainty. The novel does not promise permanent peace. It promises a practice: work, family, faith, and return. Anna was denied every element of that practice. She was denied work that society honoured. She was denied family that law protected. She was denied a faith that could receive her. The scythe and the timetable thus name two worlds. One world lets a person begin again tomorrow. The other world only lets the train arrive.\n\nThe Italian holiday deserves attention as a test case. Anna and Vronsky escape Russia and gain unstructured time [1]. Palaces, paintings, and leisure should slow their tempo. Instead, idleness corrodes them. Vronsky paints, grows restless, and misses purpose. Anna glows, then senses his restlessness and fears it. Freedom without shared work becomes another corridor. This evidence refines the framework importantly. Anna is not destroyed by speed alone. She is destroyed by time that has no honoured use. Society denies her work, custody, and standing. Leisure then becomes surveillance of each other's moods. Levin's field gives time a use that others recognise. Anna's holiday gives time no use that anyone honours. The difference is social permission. A person needs a tempo that the world will let her keep.\n\nLevin's failed proposal and later marriage test the other side. He proposes to Kitty in a rush of hope and is refused [1]. The refusal wounds him because he had scheduled his happiness. Later, the chalk-letter scene slows communication to a game. Two people write initials and understand each other perfectly. Tolstoy expands that small exchange into a turning point. Slowness here is not passivity. It is attention given room to work. Marriage then subjects both to ordinary duration. Jealousy, money, guests, and illness fill their days. Levin does not become serene. He becomes practised. The novel's hope is modest and therefore credible. A life can be repaired by repeated shared time. No single epiphany, not even the mowing, does the work alone. Practice does, and practice needs tomorrow.\n\nDolly offers quiet evidence for the same claim. Her husband's infidelity opens the novel's first household crisis [1]. She stays, manages children, money, and humiliation across many years. Her tempo is endurance without glamour. Tolstoy honours that endurance without romanticising it. Dolly's visit to Anna is a masterpiece of witnessed time. She sees Anna's luxury and Anna's desperation together. She envies and pities in the same hour. No judgement she makes is simple or fast. The visit slows the reader's verdict on both women. It shows a female life sustained by unthanked labour. It also shows why Anna cannot simply choose Dolly's path. Dolly has children, standing, and a home that society recognises. Anna has been stripped of all three. Endurance needs materials as well as virtue.\n\nNumbers in the novel quietly support the tempo contrast. The book has 8 parts and well over 200 chapters. Anna dies in Part 7, leaving a whole part for Levin. That structure alone refuses to end with her punishment. A merely moralising novel would close at the station. Tolstoy instead continues into elections, war volunteers, and a night sky. Duration outlasts catastrophe. The reader is made to live after Anna's death, as the characters must. Vronsky goes to war, Karenin keeps the children, Levin keeps doubting. Life's refusal to stop is both consolation and cruelty. It consoles because meaning can still be sought. It is cruel because Anna cannot seek it. Form enacts that double truth. The extra part is the scythe's answer to the timetable. Time continues, and the question is how to inhabit it.\n\nTranslation choices affect this evidence at the margins. English versions differ in chapter breaks and sentence rhythm [1]. They do not differ in the large proportions used here. Every version expands the mowing and compresses the death. Every version leaves Part 8 after Anna's end. The framework therefore rests on robust features. It does not depend on one translator's cadence. That robustness matters for classroom use. Students can test the claim in any edition. They can time their own reading of the set pieces. They can mark where breath quickens or slows. Such exercises turn interpretation into observation. They also honour Tolstoy's own method. He trusts bodies and durations to carry arguments. Criticism can do the same without surrendering rigour.\n\nA possible objection should be faced directly. Levin's plot can seem dull beside Anna's brilliance. Many readers skim the farming and philosophy. That boredom is itself evidence for the framework. Levin's time is meant to feel like duration, with its longueurs. Anna's time is meant to feel like intensity, with its glamour. The novel risks losing readers to prove its point. It asks whether a good life can hold attention. Anna's destruction holds attention easily. Levin's repair must earn it slowly. Tolstoy's gamble is that earning is possible. Generations of readers have accepted the gamble unevenly. Some still skip to the station. The framework explains both responses. We are trained by timetables to value intensity. The scythe retrains us, if we let it, to value duration."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to compare the scythe and the timetable in Anna Karenina. Its objective was to explain the double plot through tempo. The method was comparative close reading of six scenes. Station, ball, race, mowing, final journey, and closing reflection supplied the evidence. The result is a unified account of two measures of time. Railway time is scheduled, public, and indifferent. Mowing time is bodily, shared, and reparative. Anna is destroyed inside the first measure. Levin is repaired, repeatedly and incompletely, inside the second. The conclusion therefore reframes the novel's morality. Judgement matters less than the tempo a society allows a person.\n\nThe contribution is a new framework for an old structural problem. Anna and Levin are not merely sinner and seeker. They are two experiments in inhabiting duration. Her plot compresses catastrophe into instants. His plot expands labour into knowledge. Kitty, Karenin, and Stiva test the framework from the sides. Their cases show that witness, sharing, and endurance decide the outcome. Speed alone does not kill. Slowness alone does not save. What saves is time held in common with others. What kills is time endured under surveillance without mercy. That distinction travels beyond this novel. It speaks to any order that schedules people efficiently and forgives them never.\n\nFuture work could compare the drafts with the finished pacing. It could also study translation choices for verbs of motion. A further study might set Tolstoy beside other railway novels. For now, the evidence supports the central claim. The scythe teaches Levin how to remain alive in time. The timetable teaches Anna that her time has run out. Between those lessons stands the whole design of Anna Karenina. The novel's greatness lies in making readers feel both. We finish the book having breathed at two speeds. Only one of them lets a life continue.\n\nThe stakes of the argument extend beyond one novel. Modern life still schedules people with great efficiency. It still struggles to forgive them at human speed. Anna's corridor has contemporary equivalents in reputation and record. Levin's field has equivalents wherever shared work restores rhythm. The novel does not offer a policy for either. It offers a trained perception. Readers learn to ask who sets the tempo. They learn to ask who pays for it. They learn to ask whether witness means mercy or surveillance. Those questions are the book's durable gift. They survive every change of machine. Trains have become faster since Tolstoy. The need for habitable duration has not diminished.\n\nOne limitation remains worth naming. This study centred six scenes and three controls. Other scenes, especially the hunt and the elections, deserve equal care. A fuller account would also study children's time. Seryozha and Annie experience adult schedules as weather. Their futures are decided by tempos they cannot influence. That study would darken the framework usefully. It would also test the claim about shared duration. Children share time without choosing it. Whether that sharing heals or harms depends on witness. The novel gives evidence for both outcomes. Future research can follow that thread. The present contribution is a framework and a demonstration. It shows that tempo unifies the double plot. It invites others to test, extend, and correct the claim.\n\nA final word concerns reading itself. This novel takes many hours to finish, and those hours are part of its argument. A hurried reader experiences Anna's intensity and skips Levin's duration. A patient reader undergoes the retraining Tolstoy designed. The book thus tests its audience with the same choice it tests its characters. We can consume a catastrophe quickly and call the consumption insight. Or we can stay with labour, grief, and repair until they change us. Neither response is guaranteed by intelligence or goodwill. Both are habits of tempo, learned and therefore changeable. That is why the scythe and the timetable still matter. They name habits every reader brings to every life. Tolstoy's hope, modest and stubborn, is that habits can be relearned. Levin relearns his in a field, among peasants, under weather. Readers may relearn theirs in the act of finishing his story. The train will keep its schedule regardless. The question is whether we must keep only that schedule, or whether shared duration can still teach us another way to be alive in time together."
+    }
+  ],
+  "slug": "scythe-timetable-two-measures-time-anna-karenina-tolstoy",
+  "tables": [
+    {
+      "caption": "Table 1. Two measures of time in Anna Karenina",
+      "rows": [
+        [
+          "Feature",
+          "Timetable time",
+          "Scythe time"
+        ],
+        [
+          "Pace set by",
+          "Schedule and machine",
+          "Body, weather, companions"
+        ],
+        [
+          "Typical scene",
+          "Station, ball, race",
+          "Mowing, recovery, childbirth"
+        ],
+        [
+          "Social form",
+          "Surveillance",
+          "Shared labour"
+        ],
+        [
+          "Effect on Anna or Levin",
+          "Corridor narrows",
+          "Duration becomes habitable"
+        ]
+      ],
+      "source": "Author analysis of Anna Karenina"
+    },
+    {
+      "caption": "Table 2. Control cases for the tempo framework",
+      "rows": [
+        [
+          "Character",
+          "Tempo mastered",
+          "Outcome"
+        ],
+        [
+          "Karenin",
+          "Bureaucratic schedule",
+          "Respectable and frozen"
+        ],
+        [
+          "Stiva",
+          "Social pleasure",
+          "Charming and weightless"
+        ],
+        [
+          "Kitty",
+          "Slow bodily recovery",
+          "Witnessed and healed"
+        ],
+        [
+          "Anna",
+          "Public display",
+          "Watched and condemned"
+        ]
+      ],
+      "source": "Author analysis"
+    }
+  ],
+  "title": "The scythe and the timetable: two measures of time in Tolstoy's Anna Karenina"
+}
