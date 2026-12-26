@@ -1,50 +1,71 @@
 {
   "approved": [
     {
-      "slug": "feminist-killjoy-ahmed-happiness-literature-class",
-      "title": "The Feminist Killjoy and Happiness Scripts in the Literature Class",
+      "slug": "fernanda-torres-fim-novel-ageing-men",
+      "title": "Fernanda Torres and Fim: Five Men at the End of Their Stories",
       "discipline": "Literature",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:00:00Z",
-      "published_long": "21 December 2026, 18:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine the Feminist Killjoy and Happiness Scripts in the Literature Class through the linked motifs of happiness scripts and killjoy refusal. The method combines close analysis of decisive scenes, including a dinner scene where nobody laughs, with classic theory, recent criticism and documented teaching practice. The central finding is that the feminist killjoy exposes happiness as a script that asks some readers to smile through harm. Evidence from the killjoy student and the happy family in the novel shows how affective labour redistributes sympathy, knowledge and blame across the happiness classroom. The article also answers the counter-reading that represents the harmony view that treats objection as spoiling literature, by tracking repetition, timing and cost rather than isolated symbols. Results therefore support an original contribution: a scene-by-scene account in which happiness scripts explains the relation between private feeling and public order in The Promise of Happiness. The conclusion is that Sara Ahmed makes happiness scripts think, and that readers, teachers and translators should follow killjoy refusal and the table turned tense before settling the meaning of the killjoy student or the ending.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how Fim by Fernanda Torres uses the end as narrator and male vanity audited to argue about contemporary Brazilian life. The approach combines close reading of selected episodes with scholarship on Brazilian celebrity authorship tested by serious literary craft, tracking motifs, scenes and shifts of address across the novel. The analysis shows that friendship among ruins is not decoration but structure, organising sympathy, silence and judgement in Rio de Janeiro apartments, hospitals and memories of a generation of friends. Evidence from the episodes examined indicates that rotating first-person chapters with comic, brutal timing carries the book's central claim about who may speak, remember and be believed. The findings also reveal a counter-archive in ordinary spaces, where Rio remembered preserves what official or family narratives edit out. Therefore the article contributes a new framework for reading Fernanda Torres beyond summary, linking motif, form and social pressure in one account. The conclusion is that Fim endures because it makes its readers practise attention: to the end as narrator, to male vanity audited, and to the rooms where Brazilian lives are negotiated.",
       "keywords": [
-        "feminist killjoy",
-        "Ahmed",
-        "happiness",
-        "affect",
-        "classroom"
+        "Fernanda Torres",
+        "Fim",
+        "ageing",
+        "masculinity",
+        "Rio de Janeiro"
       ],
-      "code": "yQVqnpQ9eMwI"
+      "code": "RlbFSNUjWdG3"
+    },
+    {
+      "slug": "fernando-bonassi-passaporte-minifiction-city",
+      "title": "Fernando Bonassi and Passaporte: Minifictions of the Global City",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:43:00Z",
+      "published_long": "21 December 2026, 15:43 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how Passaporte by Fernando Bonassi uses the passport as identity and suspicion and numbered fragments as itinerary to argue about mobility and identity in Brazilian contemporary fiction. The approach combines close reading of five key episodes with scholarship on Brazilian minimal narrative and writing produced through international residencies, tracking motifs, scenes, place and shifts of address across this minifiction collection. The analysis shows that global brands in local streets is not decoration but structure, organising sympathy, silence and judgement in airports, streets and cities of a globalised world seen by a Brazilian traveller. Evidence indicates that the book's form carries its claim about violence more exactly than thematic summary can. Results further reveal that consumption changes hands as the narrative proceeds, redistributing attention among the central figures. The article argues that minifiction matches globalisation's form: brief, numbered, mobile, and unable to make the world cohere. In conclusion, the contribution is a novel framework linking motif, scene and context, an original advance for reading mobility, estrangement and form together.",
+      "keywords": [
+        "Fernando Bonassi",
+        "Passaporte",
+        "minifiction",
+        "globalisation",
+        "travel"
+      ],
+      "code": "EdYPfszlGamf"
     }
   ],
   "rejected": [
     {
-      "file": "feminist-criticism-gynocritics-madwoman-attic.json",
+      "file": "ferdowsi-shahnameh-rostam-sohrab-father-son.json",
       "reasons": [
-        "title too similar to published 'dear-esther-island-voiceover-walking-game' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'and', 'as', 'the', 'woman']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi' (title word overlap 50%/29%, must be under 50%; shared words: ['ferdowsi', 'in', 'rostam', 'shahnameh', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: feminist-criticism-gynocritics-madwoman-attic | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'dear-esther-island-voiceover-walking-game' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'and', 'as', 'the', 'woman']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ferdowsi-shahnameh-rostam-sohrab-father-son | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'rostam-recognising-a-dying-son-too-late-in-the-shahnameh-by-ferdowsi' (title word overlap 50%/29%, must be under 50%; shared words: ['ferdowsi', 'in', 'rostam', 'shahnameh', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "feminist-narratology-plot-marriage.json",
+      "file": "fernanda-trias-pink-slime-pollution-care-port-city.json",
       "reasons": [
-        "PDF must be 10-15 pages: 9"
+        "PDF missing title: expected text \"Pink algae and care work in Fernanda Trias's Pink Slime\" not found in extracted PDF text"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: feminist-narratology-plot-marriage | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fernanda-trias-pink-slime-pollution-care-port-city | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Pink algae and care work in Fernanda Trias's Pink Slime\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 118738,
+  "batch_inbox_bytes": 168011,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-yQVqnpQ9eMwI"
+    "Dragonfly-RlbFSNUjWdG3",
+    "Dragonfly-EdYPfszlGamf"
   ]
 }
