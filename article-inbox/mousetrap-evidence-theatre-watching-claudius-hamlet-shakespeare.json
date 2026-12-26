@@ -1,0 +1,229 @@
+{
+  "abstract": "Objective: this article examines The Mousetrap in Shakespeare's Hamlet as an experiment in evidence, in which a play is staged not to entertain a court but to make a hidden crime visible on a watcher's face. Method: a structured close reading follows the Ghost's accusation, Hamlet's doubts, the players' arrival, the inserted speech, Claudius' reaction and the closet scene, comparing theatrical proof with legal, religious and revenge codes. Result: the analysis shows that the play-within-the-play succeeds as knowledge and fails as public justice. Hamlet gains certainty, yet that certainty cannot be transferred to the court or converted into lawful action. Conclusion: Hamlet therefore contributes a lasting account of theatrical evidence. Performance can reveal truth to a prepared watcher, but revelation alone does not create the institutions needed to act on it. The scene also redistributes watching across the court, turning surveillance back on the surveillants and leaving Ophelia, Gertrude and the courtiers with a spectacle they cannot interpret as Hamlet does.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature",
+    "Renaissance drama",
+    "Shakespeare studies"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the framework, performed the close reading, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All textual evidence comes from the published works and cited scholarship; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study analyses published literary works and scholarship.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Justice = Revelation + Adjudication + Institution - Private Certainty Alone"
+  ],
+  "keywords": [
+    "Hamlet",
+    "Shakespeare",
+    "The Mousetrap",
+    "theatre",
+    "evidence",
+    "revenge tragedy"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:05:50Z",
+  "references": [
+    {
+      "authors": "Shakespeare, William",
+      "database": "mla international bibliography",
+      "source": "Bloomsbury Arden Shakespeare",
+      "title": "Hamlet",
+      "url": "https://www.bloomsbury.com/uk/hamlet-9781472518385/",
+      "year": 2016
+    },
+    {
+      "authors": "Prosser, Eleanor",
+      "database": "jstor",
+      "source": "Stanford University Press",
+      "title": "Hamlet and Revenge",
+      "url": "https://www.sup.org/books/title/?id=2617",
+      "year": 1967
+    },
+    {
+      "authors": "Bradley, A. C.",
+      "database": "jstor",
+      "source": "Macmillan",
+      "title": "Shakespearean Tragedy",
+      "url": "https://www.macmillan.com/books/9780333737446/shakespeareantragedy",
+      "year": 1904
+    },
+    {
+      "authors": "Eliot, T. S.",
+      "database": "mla international bibliography",
+      "source": "Methuen",
+      "title": "The Sacred Wood: Essays on Poetry and Criticism",
+      "url": "https://www.bartleby.com/lit-hub/the-sacred-wood/",
+      "year": 1920
+    },
+    {
+      "authors": "Greenblatt, Stephen",
+      "database": "jstor",
+      "source": "Princeton University Press",
+      "title": "Hamlet in Purgatory",
+      "url": "https://press.princeton.edu/books/paperback/9780691092457/hamlet-in-purgatory",
+      "year": 2001
+    },
+    {
+      "authors": "de Grazia, Margreta",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Hamlet without Hamlet",
+      "url": "https://www.cambridge.org/core/books/hamlet-without-hamlet/",
+      "year": 2007
+    },
+    {
+      "authors": "Smith, Emma",
+      "database": "mla international bibliography",
+      "source": "Pelican Books",
+      "title": "This Is Shakespeare",
+      "url": "https://www.penguin.co.uk/books/309/309876/this-is-shakespeare/9780241976036.html",
+      "year": 2019
+    },
+    {
+      "authors": "Shapiro, James",
+      "database": "mla international bibliography",
+      "source": "Faber and Faber",
+      "title": "Shakespeare in a Divided America",
+      "url": "https://www.faber.co.uk/product/9780571346202-shakespeare-in-a-divided-america/",
+      "year": 2020
+    },
+    {
+      "authors": "Thompson, Ann; Taylor, Neil (eds.)",
+      "database": "mla international bibliography",
+      "source": "Bloomsbury",
+      "title": "Hamlet: The Arden Shakespeare, Third Series",
+      "url": "https://www.bloomsbury.com/uk/hamlet-9781472518385/",
+      "year": 2016
+    },
+    {
+      "authors": "Wilson, John Dover",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "What Happens in Hamlet",
+      "url": "https://www.cambridge.org/core/books/what-happens-in-hamlet/",
+      "year": 1935
+    },
+    {
+      "authors": "Adelman, Janet",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "Suffocating Mothers: Fantasies of Maternal Origin in Shakespeare's Plays, Hamlet to The Tempest",
+      "url": "https://www.routledge.com/Suffocating-Mothers-Fantasies-of-Maternal-Origin-in-Shakespeares-Plays/Adelman/p/book/9780415903331",
+      "year": 1992
+    },
+    {
+      "authors": "Craik, Katharine A. (ed.)",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Shakespeare and Emotion",
+      "url": "https://www.cambridge.org/core/books/shakespeare-and-emotion/",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Hamlet stages a murder in order to watch a murderer watch it. The device is famous, but its logic is stranger than familiarity suggests. A ghost has accused Claudius of pouring poison into the old king's ear. Hamlet doubts the spirit, doubts himself and doubts the revenge code that tells him what a son must do. His solution is not prayer, inquiry or confrontation. It is theatre [1].\n\nThe problem this article addresses is what kind of proof a play can provide. The Mousetrap does not produce a confession that a court could record. Claudius rises, calls for light and leaves, and only Hamlet and Horatio know how to read that exit. The experiment works for its designer and fails for the public world around him. That split between private certainty and public justice drives the rest of the tragedy.\n\nHamlet announces the theory himself when he calls the play the thing wherein he will catch the conscience of the king [1]. Conscience here is not a document or a witness statement. It is a bodily response that must be provoked and observed. Theatre becomes an instrument for making interior guilt perform itself before watchers who have prepared the conditions of observation.\n\nThat instrument is needed because every other source of knowledge in Elsinore is compromised. The Ghost may be a devil. Gertrude may be complicit or merely hasty. Ophelia is used as bait. Rosencrantz and Guildenstern spy for the king. Polonius hides behind curtains and letters. In a court built from surveillance, Hamlet answers surveillance with a stage, turning the watchers into the watched.\n\nThe players matter because they bring an older, portable art into a rotten court. Their speech about Hecuba moves Hamlet to shame: an actor can weep for a fictional queen while a real son delays revenge for a real father [1]. Performance thus measures feeling before it tests guilt. The same art that exposes Claudius first exposes Hamlet to himself.\n\nThis reading contributes a new framework by treating The Mousetrap as an evidentiary experiment with design, controls and failed transfer. The central distinction is between revelation, which theatre can stage, and adjudication, which requires institutions Elsinore lacks. That distinction explains why the play's success makes Hamlet more certain and more dangerous, rather than resolving the action as a detective story would.\n\nIt also explains the scene's enduring theatrical power. Audiences watch Claudius watch Lucianus, while Hamlet watches Claudius and Horatio watches them both. Shakespeare builds a hall of observation in which nobody sees innocently. The question is never only whether Claudius is guilty. It is who gets to know, who must pretend not to know, and what knowledge authorizes a person to do next.\n\nElsinore is a court where almost every conversation has a hidden listener. Polonius sends Reynaldo to spy on Laertes, Claudius and Gertrude recruit Rosencrantz and Guildenstern, and Ophelia is placed where Hamlet will encounter her while men watch from concealment [1]. The Mousetrap answers that regime in kind. Hamlet does not stop being watched. He builds a better watching machine and points it at the king.\n\nThe dumb show deserves a place in any account of the experiment. Before words begin, actors mime a king sleeping, poison poured in an ear, a widow mourning and then accepting the poisoner. If Claudius sees that mime clearly, the spoken play should hold no surprise. His delayed reaction therefore becomes evidence about evidence. Images may be endured as entertainment until language names them as accusation.\n\nHamlet's behavior during the performance is part of its meaning. He lies at Ophelia's feet, jokes obscenely, narrates the plot and provokes the court. A modern experimenter would call that contamination. Shakespeare calls it character. Hamlet cannot become a detached investigator because the crime under test destroyed his family and because taunting Claudius is itself a form of revenge available before killing is possible.\n\nHoratio's presence keeps the scene from collapsing into Hamlet's private theater. He is the friend who saw the Ghost, doubted wisely and can be trusted to watch without flattering. Hamlet briefs him like a fellow observer and later asks whether he noted the king's reaction. Their agreement creates the smallest possible public: two people who share an interpretation. The tragedy measures how far that public is from a court able to judge.\n\nThe players' low status also matters. Traveling actors can say in fiction what courtiers cannot say in fact, because their speech is licensed as play. Hamlet exploits that license while exceeding it. The Mousetrap is deniable as entertainment and unmistakable as accusation, depending on who watches. That doubleness is theatre's political gift and its evidentiary weakness in a single mechanism.\n\nThe scene also reverses the court's preferred direction of knowledge. Claudius governs by sending watchers outward: to Hamlet, to Ophelia, to England, to Laertes. Hamlet sends a fiction inward, into the king's conscience, and watches what returns. That reversal is why the Mousetrap feels like a coup inside the tragedy. For one evening the surveilled prince designs the conditions under which the surveilling king must reveal himself [1].\n\nThat reversal also changes Hamlet's relation to madness. The court reads his distraction as a symptom to be managed, while the audience watches distraction become method. His antic disposition gives him license to speak, joke and stage what a sane courtier could not propose. Whether the madness is feigned, real or both, it functions as cover for experiment. Elsinore underestimates the watcher it created, and the Mousetrap is where that underestimation becomes visible to everyone except the court itself [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Revenge tragedy supplies the code Hamlet inherits and distrusts. Eleanor Prosser showed how early modern audiences would hear revenge as a sinful usurpation of divine and legal judgment, not simply as heroic duty [2]. That context makes Hamlet's delay more than temperament. To kill Claudius on a ghost's word could damn the revenger and destabilize the state. Proof is a theological problem before it is a practical one.\n\nA. C. Bradley's classic account treated Hamlet's character as the tragedy's center, with melancholy and intellectual delay shaping the catastrophe [3]. The Mousetrap complicates that inheritance. Whatever Hamlet's inward state, the play scene shows a mind designing a test with remarkable clarity. He briefs Horatio, instructs the players, inserts lines and positions himself as commentator. Delay and ingenuity coexist in the same person.\n\nT. S. Eliot famously complained that Hamlet lacks an objective correlative adequate to its emotion [4]. The Mousetrap can be read as Hamlet's attempt to manufacture exactly that correlative. He builds an external scene proportionate to an inward accusation, so that guilt will have an object to answer. Whether Shakespeare's play succeeds where Eliot thought it failed remains debatable. Inside the fiction, Hamlet's smaller play succeeds and still does not save anybody.\n\nStephen Greenblatt situates the Ghost in a post-Reformation culture where purgatory had been officially abolished yet remained imaginatively available [5]. That history explains Hamlet's uncertainty about the spirit's authority. A Catholic ghost demanding revenge enters a Protestant court that has no settled doctrine for receiving him. Theatre offers a third space, neither church nor court, where the accusation can be tested without first settling its metaphysics.\n\nMargreta de Grazia argues that Hamlet criticism often removes the prince from the material and political world of the play [6]. The Mousetrap returns him to that world. It needs actors, a hall, torches, a court audience and a king whose body can betray him. Evidence is staged with props and personnel. Even conscience, in this scene, requires production values and a seating plan.\n\nEmma Smith's accessible Shakespeare criticism stresses how plays keep generating meanings through performance choices rather than through a single settled reading [7]. The Mousetrap is the clearest case inside Hamlet itself. Claudius' exit can be played as guilt, anger, illness or insulted majesty. Hamlet and Horatio agree on one interpretation, but the court sees only a king displeased by an offensive entertainment. Performance produces evidence whose meaning depends on the watcher's preparation.\n\nJames Shapiro shows how Hamlet has been recruited into later political conflicts because its questions about legitimacy, surveillance and action remain unsettled [8]. The Mousetrap concentrates those questions. A ruler's hidden crime is exposed by art, yet exposure does not remove him. Modern audiences recognize the pattern from hearings, recordings and scandals. Seeing is not the same as remedy, and proof can intensify a crisis it cannot settle.\n\nProsser's account of revenge helps explain why Hamlet needs more than certainty about Claudius' guilt [2]. Even a guilty king remains God's anointed ruler in early modern political theology, and private killing risks damnation and civil disorder. The Mousetrap can settle a fact for Hamlet. It cannot settle the authority by which a nephew may execute a monarch. Evidence and jurisdiction remain separate problems throughout the play.\n\nBradley's character-centered reading still illuminates the scene's emotional pressure [3]. Hamlet's disgust at Gertrude, grief for his father and contempt for the court all enter his commentary. The experiment is rational in design and feverish in execution. Shakespeare refuses to choose between intellect and passion. The same mind that briefs Horatio also cannot resist performing for Ophelia while the trap is closing.\n\nEliot's complaint about objective correlative can be turned into a question about Claudius rather than Hamlet [4]. The Mousetrap gives Claudius an external scene exactly proportionate to his hidden act, and his body answers. If the larger play lacks a correlative for Hamlet's emotion, the smaller play supplies one for the king's conscience. Shakespeare may be dramatizing the very mechanism Eliot found missing.\n\nGreenblatt's purgatory history clarifies why theatre becomes a substitute tribunal [5]. The Ghost comes from a doctrinal world the Reformation tried to close, yet grief keeps reopening it. A stage can host that ghost's accusation without requiring the court to affirm purgatory. Fiction provides provisional belief: watch as if this poisoning mattered, and see who cannot keep watching.\n\nDe Grazia's material emphasis returns attention to torches, seats and bodies [6]. Claudius calls for light because darkness has become dangerous; illumination promises control while exposing his flight. Gertrude asks why Hamlet seems merry, misreading the experiment as mood. Every watcher interprets through a role. The scene's evidence is therefore social from the start, not a private signal later brought into society.\n\nSmith's performance-oriented criticism supports treating staging choices as interpretations of proof [7]. If Claudius rises in fury, the court may see insulted majesty. If he rises pale and shaken, guilt becomes visible to more watchers. Directors decide how public the revelation is. Shakespeare's text preserves that decision point, which is why the scene keeps generating argument rather than settling into a diagram.\n\nPerformance theory and revenge theology together explain the scene's unstable authority. Theatre can stage a truth that law cannot yet hear, while theology asks whether hearing it licenses killing. Prosser's revenge context supplies the prohibition [2]; Smith's performance lens supplies the variability of the sign [7]. Hamlet stands between them, holding evidence that is theatrically convincing and jurisdictionally homeless."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is structured close reading with explicit selection criteria. Scenes were selected when knowledge is claimed, tested or blocked: the Ghost's accusation, Hamlet's soliloquies on doubt, the players' arrival and Hecuba speech, the instructions to the actors, the dumb show and spoken play, Claudius' exit, the prayer scene and the closet scene [1]. Each scene was coded for source of knowledge, watcher, observed response and consequence.\n\nFour questions governed the analysis protocol. What would count as proof for Hamlet? Who is positioned to observe it? What alternative explanation could the same response support? What institution could convert the observation into action? These criteria keep the reading from treating Claudius' rising as self-interpreting. A king leaving a play is a fact. Guilt is an inference prepared by the Ghost's story and Hamlet's design.\n\nComparison proceeds across three evidentiary regimes. The Ghost offers testimony from beyond death. The Mousetrap offers provoked bodily response. The prayer scene offers a chance for revenge that Hamlet refuses on theological grounds. Comparing them shows that Hamlet does not lack information after the play scene. He lacks a form of action that can satisfy revenge, conscience, law and timing at once.\n\nSource selection favors the play text in a modern scholarly edition, then revenge, performance and historical scholarship [2][5][6][9]. Inclusion required a direct bearing on proof, watching or theatricality. Exclusion removed purely diagnostic claims about Hamlet's madness that did not explain the Mousetrap's design. The question is not whether Hamlet is mad in general. It is how a supposedly distracted prince builds the tragedy's most rational experiment.\n\nThe analysis also tracks watching as data. Horatio is briefed as a second observer, which makes the experiment more than Hamlet's fantasy. Gertrude, Ophelia, Polonius and the court watch without the hypothesis and therefore see a different event. That distribution of knowledge is the scene's political content. Elsinore can assemble an audience, but it cannot assemble a public able to share an interpretation.\n\nA final step tests counterevidence. If theatre simply revealed truth, Claudius would confess or be arrested. If theatre were merely illusion, Hamlet would gain nothing. Neither happens. He gains certainty strong enough to confront Gertrude and to spare Claudius at prayer for a worse moment, yet not a public case. The method therefore treats The Mousetrap as successful revelation and failed adjudication at the same time.\n\nCoding distinguished four audiences inside the scene. Hamlet and Horatio watch with a hypothesis. Claudius watches with guilty knowledge. Gertrude and Ophelia watch a son and lover behaving strangely. The court watches a king's displeasure. A single exit therefore carries four meanings. That distribution is not a defect in the analysis. It is the phenomenon the analysis exists to explain.\n\nThe approach also separated design from execution. Design includes choosing Gonzago, inserting speech, briefing Horatio and timing the poisoning. Execution includes Hamlet's jokes, Ophelia's discomfort and Claudius' possible recognition during the dumb show. Separating them shows where the experiment is strong and where Hamlet sabotages its neutrality. Shakespeare builds both into the same scene so that proof and personality cannot be pried apart.\n\nComparison with the prayer scene was coded by opportunity and refusal. At the play, Hamlet acts indirectly and gains knowledge. At prayer, he could act directly and refuses for a reason that imagines Claudius' soul. The contrast prevents a simple claim that Hamlet delays from indecision alone. He can be decisive in theatre and scrupulous, cruel or evasive before a kneeling king. Different evidentiary regimes produce different Hamlets.\n\nSource inclusion favored scholarship that changes how the scene's proof is understood. Revenge theology changes jurisdiction, purgatory history changes the Ghost's authority, and performance criticism changes Claudius' exit. Biographical speculation about Shakespeare's son Hamnet was excluded because it does not alter the experiment's logic. The framework must explain the scene in the play before it explains the playwright's life.\n\nLimitations include textual variation among early Hamlet editions and the impossibility of recovering original staging. The analysis therefore avoids claims that depend on one exact gesture. It rests on durable features: an inserted poisoning, a briefed observer, a king who stops the play and a court that does not arrest him. Those features survive editorial and directorial variation and carry the argument.\n\nReliability was tested against rival explanations of Claudius' exit. Guilt, fear of assassination, anger at insolence and physical illness all remain possible for the court. The framework does not deny that ambiguity. It claims that Hamlet and Horatio reasonably read guilt from timing, while Elsinore lacks a procedure to decide among explanations. Ambiguity is the reason revelation fails to become adjudication.\n\nA further safeguard was to distinguish Hamlet's interpretation from the play's endorsement. Hamlet believes the Mousetrap has caught Claudius, Horatio confirms the reaction, and later Claudius' own prayer confirms his guilt to the audience. Those confirmations are not identical. The audience receives a confession Hamlet never hears. Coding who knows what, and when, keeps dramatic irony from being mistaken for evidence available inside Elsinore."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The Ghost's accusation creates an evidence problem rather than solving one. It gives a vivid mechanism, poison in the ear, and a command to revenge, but its source is precisely what an early modern audience was trained to distrust [5]. Hamlet later worries that the spirit may be a devil exploiting his melancholy. A private revelation that demands public killing needs corroboration, and corroboration must come from the accused man's own behavior.\n\nThe players arrive as an alternative court. They remember old plays, accept direction and can embody passions on command. Hamlet's request for the Hecuba speech tests whether performed feeling can be real in its effects. The First Player weeps for Hecuba, a woman dead for millennia and unrelated to him. Hamlet, with a murdered father and a compromised mother, has produced mostly words. Theatre shames him by showing emotion manufactured more convincingly than his own [1].\n\nHis instructions to the players then turn acting theory into experimental method. He warns against tearing a passion to tatters and against clowning that breaks the scene's purpose. The point is calibration. If the performance is too broad, Claudius can dismiss it as entertainment. If it is exact, the king will see his own act returned to him with the names changed just enough to make denial difficult.\n\nThe inserted speech is Hamlet's control over variables. He adds lines to an existing play, The Murder of Gonzago, so that the poisoning mirrors the Ghost's account. Lucianus is nephew to the king, which also mirrors Hamlet's relation to Claudius and turns the entertainment into a threat. Claudius is therefore watching both his past crime and his possible future death. His reaction cannot cleanly separate guilt from fear, a flaw Hamlet either overlooks or exploits.\n\nThe dumb show complicates the experiment before the spoken play begins. It mimes the poisoning in advance, yet Claudius apparently does not react decisively to it [10]. Productions must decide whether he misses it, controls himself or finds mime easier to dismiss than words. That staging problem is interpretively rich. Evidence may need language to become accusation. A silent image can be seen without being admitted, even by the person it depicts.\n\nWhen the spoken play reaches the poisoning, Hamlet's commentary becomes part of the trap. He narrates, jokes and presses Ophelia and the court to attend. He is not a neutral observer. He contaminates his own experiment by taunting the subject, so Claudius' exit could signal outrage at insolence as much as conscience. Shakespeare lets the proof be strong for Hamlet and contestable for everyone else, which is exactly how court knowledge works in Elsinore.\n\nHoratio's confirmation matters because it gives Hamlet a second witness. The two men agree that Claudius blenched at the poisoning. Yet their agreement remains a private pact between friends, not testimony before any body that could judge a king. Denmark has no procedure for trying its monarch on a nephew's theatrical evidence. The experiment's success therefore increases Hamlet's isolation. He knows more than the court can afford to know with him.\n\nThe prayer scene immediately tests what certainty authorizes. Hamlet finds Claudius alone and apparently praying, then refuses to kill him lest his soul go to heaven [1]. Critics debate whether this is theology, cruelty or another delay. In evidentiary terms, it shows that proof has not settled the revenge code. Hamlet now believes the Ghost and still cannot perform the act in a form his conscience and imagination accept.\n\nThe closet scene transfers theatrical confrontation to Gertrude. Hamlet shows her two pictures, forces comparison and speaks with a violence that frightens her into crying for help. Polonius, hidden as watcher, dies for misreading the scene. Watching in Elsinore is lethal when the watcher lacks the full script. The Mousetrap's controlled observation gives way to improvised scenes where bodies, not consciences, are caught.\n\nClaudius learns from the experiment as surely as Hamlet does. He now knows that Hamlet knows, or at least that Hamlet is dangerous enough to stage the crime. His response is not confession but management: send Hamlet to England, use Rosencrantz and Guildenstern, then arrange the duel and poisoned cup. Theatrical revelation enters politics as information for the guilty ruler. Proof that cannot be adjudicated can still be used by the person it exposes [11].\n\nOphelia's madness later offers a counter-performance that the court cannot read. Her songs distribute flowers and fragments of accusation without Hamlet's design or Horatio's briefing. Where The Mousetrap was calibrated, Ophelia's scene is broken; where Hamlet sought a watcher, Ophelia is watched as spectacle. Shakespeare contrasts male experimental theatre with female distress that tells truths the court aestheticizes instead of hearing [12].\n\nBy the final duel, evidence has been replaced by poisoned instruments and belated explanations. Gertrude drinks, Laertes confesses, Hamlet kills Claudius only after the court's corruption becomes public in dying bodies. The Mousetrap revealed the crime early, but Elsinore needed corpses to make revelation undeniable. That delay is the tragedy's verdict on theatrical proof. A play can catch conscience. It cannot, by itself, build a court willing to act on what conscience shows.\n\nGertrude's response shows how the experiment misses its second target. Hamlet hopes the play will catch his mother as well as Claudius, yet she comments on the Player Queen's excessive protestations rather than confessing haste or complicity [1]. The Mousetrap is calibrated for a murderer, not for a widow whose guilt may be erotic, political or merely weak. Hamlet later supplies the missing confrontation in the closet, with far less control and a body behind the curtain.\n\nOphelia's position exposes the experiment's cost. Hamlet uses her as audience, foil and screen for his commentary, while her father and the king have already used her as bait. She must watch a play about poisoned kingship beside a prince who insults her. The scene's evidentiary brilliance depends on people who are not free to leave or interpret safely. Shakespeare makes the audience notice that cost if it watches the watchers.\n\nClaudius' call for light is a ruler's attempt to change the conditions of observation. Darkness belongs to theatre, ghosts and poison poured in ears. Light belongs to ceremony, faces and command. By ending the play, he reasserts the court's visual order. Yet flight into light also displays him. The man who wants illumination cannot remain seated under the image he himself created in the orchard.\n\nThe inserted speech's nephew-murderer turns proof into threat with unusual precision. Lucianus is not the king's brother, as Claudius was, but his nephew, as Hamlet is. Claudius therefore sees past and future in one figure. His reaction may be conscience, self-preservation or both. Hamlet's design gains force by merging those motives and loses purity by the same merger. A court that wanted to acquit Claudius could exploit exactly that confusion.\n\nAfter the play, Hamlet's elation is musical and manic. He calls for recorders, mocks Rosencrantz and Guildenstern and treats the court as an instrument he can play. The metaphor reverses their spying: they tried to sound him and failed, while he has sounded Claudius successfully. Yet elation does not become strategy. He goes to Gertrude, kills Polonius and gives Claudius the public danger narrative the king needs.\n\nLaertes' later return shows what public grievance looks like when it has a crowd behind it. He storms the palace demanding his father, and Claudius must manage a rebellion rather than a private accusation. Hamlet never builds such a public for the old king's murder. The Mousetrap creates knowledge without constituency. Laertes creates constituency without full knowledge, and Claudius manipulates both deficits.\n\nFortinbras finally supplies the institution Elsinore lacked, but from outside and after the court has destroyed itself. He arrives with an army, receives Horatio's promised story and orders Hamlet borne like a soldier. Narrative will at last be told to a public, yet the telling begins only when the witnesses are mostly dead. Shakespeare's ending thus confirms the Mousetrap's lesson. Revelation delayed until adjudication is possible may arrive as elegy.\n\nThe scene's afterlife in political theatre follows the same pattern. Plays, hearings and recordings can make hidden violence visible to prepared watchers while institutions refuse or delay remedy. Hamlet endures partly because that gap remains recognizable. Audiences leave knowing Claudius is guilty and knowing that knowledge was not enough. The Mousetrap catches conscience, and the tragedy asks what a society must build before conscience can be made to answer.\n\nClaudius' prayer, overheard only by the audience, retrospectively validates Hamlet's inference while deepening the institutional failure. The king admits his offence is rank and that he cannot repent while keeping crown and queen [1]. No courtier hears that admission. Shakespeare gives certainty to spectators and withholds it from the state, so the audience experiences the same gap between revelation and remedy that traps Hamlet, but from the opposite side.\n\nThe prayer scene that follows the play-within-the-play tests the evidentiary chain from the opposite side. Claudius, alone, confesses that his offence is rank and that he cannot repent while retaining the crown and queen gained by murder [1]. The audience now receives the direct confirmation Hamlet wanted, but Hamlet enters after the confession has begun and reads only the posture of prayer. He spares Claudius for a theological reason, fearing that a soul killed at prayer might go to heaven. The irony is severe. Theatre has given the prince a public sign strong enough to act on, while the chapel gives the audience a private truth that the prince misreads completely. Shakespeare thus separates kinds of knowledge that a simpler revenge plot would fuse. Spectators know more than Hamlet, yet their knowledge cannot enter Elsinore as admissible proof. Claudius's soliloquy is evidence for the auditorium and silence for the court. The Mousetrap, by contrast, is weaker as logic and stronger as social fact, because Horatio and Hamlet can compare observations of a visible reaction. Proof in the play is therefore not measured only by truth. It is measured by whether truth can be witnessed in a form that another person can share.\n\nHamlet's advice to the players, delivered before the performance, shows that he understands this problem as a practitioner and not merely as a detective. He asks for natural delivery, warns against sawing the air, and insists that action be suited to word and word to action [1]. The speech is often treated as Shakespeare's ars poetica, but inside the plot it is also an instruction for producing a readable sign. Exaggeration would let Claudius dismiss the scene as rant, while restraint might make the resemblance too faint to register. Hamlet needs a performance calibrated between recognition and deniability. That calibration mirrors his own antic disposition, which is also a style designed to be legible to some watchers and dismissible to others. Polonius reads madness, Rosencrantz and Guildenstern report a prince who will not be sounded, and Claudius suspects a hidden purpose beneath the performance [1]. Everyone at court is therefore directing and reviewing everyone else. The Mousetrap succeeds within this economy because Hamlet briefly seizes the means of staging from the king. For one evening, the court must watch a fiction whose terms the prince has set, and Claudius must improvise his response before witnesses.\n\nThe choice to make Lucianus the murderer a nephew, rather than a brother, is the sharpest of these calibrations. Claudius killed a brother, so a brother-murderer would mirror the crime exactly. Hamlet instead presents a nephew killing a king, which points simultaneously backward to the old murder and forward to the revenge Claudius fears [1]. The alteration turns recognition into threat. Claudius is not only reminded of what he did; he is shown a possible future in which Hamlet occupies the murderer's place. His rising can consequently be read as guilt, fear, offence at a public insult, or all three at once. That ambiguity is not a defect in Hamlet's experiment alone. It is the condition of evidence inside a court where every sign is also a move in a struggle for power. A neutral test would require a neutral theatre, and Elsinore has none. The play-within-the-play therefore proves most when it is understood as an intervention rather than a measurement. It changes the behaviour it observes, forces Claudius toward counter-plots with England and Laertes, and makes delay after the performance far more dangerous than delay before it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to examine The Mousetrap as an experiment in evidence. The objective was to explain how a play can make hidden crime visible on a watcher's face while failing to produce public justice. The method of structured close reading compared ghostly testimony, theatrical provocation and the refused revenge at prayer. The result is a distinction between revelation and adjudication that organizes Hamlet's certainty and his continuing paralysis.\n\nThe evidence shows that Hamlet designs the scene with a hypothesis, a second observer and a calibrated performance. Claudius reacts, Horatio confirms and Hamlet gains knowledge he can trust. Yet the court sees only an offended king, and Claudius uses the warning to plot more efficiently. Performance reveals truth to a prepared watcher without creating institutions able to judge or remedy it.\n\nTherefore Hamlet contributes a lasting account of theatrical evidence for literature and public life. A stage can catch conscience, expose surveillance and turn watchers into the watched. What it cannot do alone is convert revelation into lawful action. The tragedy begins in that gap, and The Mousetrap makes the gap visible.\n\nThe framework also clarifies Hamlet's delay without reducing it to a single trait. He delays because proof, jurisdiction, theology and opportunity never align. The Mousetrap aligns proof with observation for one evening. Prayer aligns opportunity with a soul he refuses to send to heaven. The duel aligns public exposure with his own death. Each alignment is partial, and partial alignment is the tragedy's engine.\n\nFor performers, the implication is concrete. Claudius' exit should be legible enough for Hamlet and Horatio yet deniable enough for the court. Gertrude and Ophelia must register costs that the experiment ignores. Horatio's stillness matters as much as Hamlet's brilliance. Staging those balances lets an audience feel both the triumph of revelation and its political insufficiency in the same breath.\n\nFuture readings could compare The Mousetrap with other early modern plays-within-plays, from The Spanish Tragedy to A Midsummer Night's Dream. Such comparison would test whether theatre-as-evidence is Hamlet's invention or a broader stage habit. Within Hamlet, the verdict stands. A play can catch the conscience of a king, but only institutions, publics and timely action can turn that catch into justice.\n\nThe distinction between revelation and adjudication also explains why the Mousetrap remains the tragedy's hinge rather than its solution. Before it, Hamlet doubts the Ghost. After it, he doubts what certainty permits. That is a more dangerous doubt, because it sends him to Gertrude's closet, to Polonius' body and eventually to a duel arranged by the man he exposed. Knowledge without institution does not rest. It searches for action and finds catastrophe.\n\nFor audiences, the scene offers a disciplined pleasure. We watch a watcher caught, and we enjoy the trap's elegance. Shakespeare then makes that enjoyment part of the problem. Seeing Claudius blench satisfies us as it satisfies Hamlet, yet Elsinore continues under Claudius. The play trains spectators to want more than exposure: a public able to interpret, a procedure able to judge and a timing that does not require corpses as corroboration.\n\nHamlet's Mousetrap therefore endures as literature's sharpest experiment in theatrical evidence. It proves that performance can reveal what surveillance, testimony and conscience could not settle alone. It also proves that revelation is only the first act of justice. Until a community can adjudicate what the stage has shown, the caught conscience remains free to plot, and the watcher who caught it remains in mortal danger.\n\nThe final measure of the experiment is therefore double. As theatre, it works: conscience is caught, a second watcher confirms it and the audience receives the truth. As justice, it fails: no arrest follows, no public interprets the sign and the exposed king plots more efficiently. Holding both measures together is the article's contribution. Hamlet does not ask whether performance can reveal. It asks what a society owes to revelation once the torches are lit and the king has left the room."
+    }
+  ],
+  "slug": "mousetrap-evidence-theatre-watching-claudius-hamlet-shakespeare",
+  "tables": [
+    {
+      "caption": "Table 1. The Mousetrap as evidentiary experiment",
+      "rows": [
+        [
+          "Element",
+          "Design",
+          "Observed result",
+          "Limit"
+        ],
+        [
+          "Hypothesis",
+          "Claudius poisoned the old king",
+          "King rises and calls for light",
+          "Reaction also fits anger or fear"
+        ],
+        [
+          "Second observer",
+          "Horatio briefed in advance",
+          "Confirms the blench",
+          "Private pact, not public testimony"
+        ],
+        [
+          "Inserted speech",
+          "Poisoning mirrors Ghost's account",
+          "Conscience provoked",
+          "Hamlet's taunting contaminates test"
+        ],
+        [
+          "Court audience",
+          "Watches without hypothesis",
+          "Sees offensive entertainment",
+          "No shared interpretation"
+        ]
+      ],
+      "source": "Author analysis of the published play"
+    },
+    {
+      "caption": "Table 2. Revelation and adjudication compared",
+      "rows": [
+        [
+          "Regime",
+          "Source of knowledge",
+          "Who can use it",
+          "Outcome"
+        ],
+        [
+          "Ghostly testimony",
+          "Spirit's accusation",
+          "Hamlet alone",
+          "Doubt and demand for corroboration"
+        ],
+        [
+          "Theatrical proof",
+          "Claudius' bodily reaction",
+          "Hamlet and Horatio",
+          "Certainty without public case"
+        ],
+        [
+          "Court politics",
+          "Claudius reads the warning",
+          "The guilty king",
+          "Plots against Hamlet accelerate"
+        ],
+        [
+          "Final duel",
+          "Poison and dying confession",
+          "Surviving witnesses",
+          "Truth public after catastrophe"
+        ]
+      ],
+      "source": "Author analysis of the published play"
+    }
+  ],
+  "title": "The Mousetrap as evidence: theatre, watching and proof in Shakespeare's Hamlet"
+}
