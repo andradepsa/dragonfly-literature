@@ -1,0 +1,221 @@
+{
+  "abstract": "This article examines Lady Macbeth's sleepwalking in Act 5, scene 1 of Macbeth. Its objective is to explain how the scene produces knowledge without justice, rather than treating it as a simple punishment of ambition. The method is close reading of motif, language and witnessing, tracking hands, blood, light and sleep from her early rhetoric of unsexing and design to her fragmented confession. The analysis shows that a doctor and a waiting-gentlewoman hear crimes no institution can receive: medicine lacks the art, service lacks the safety and the husband is absent. The result is confession as bodily repetition, in which hands that arranged evidence rub without cleansing and a candle replaces summoned darkness. The article concludes that Shakespeare gives accuracy without coherence to the wife and coherence without accuracy to the husband, leaving the audience as the only court. That structure holds culpability and pity together while exposing a kingdom where truth circulates only as whisper.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature",
+    "Renaissance drama",
+    "Shakespeare studies"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the study, carried out the close reading and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All passages discussed are identified by act, scene and dramatic context in the published play, so the reading can be checked against the cited editions.",
+    "ethics": "No human participants or animals were involved; the study is a literary analysis of a published play.",
+    "funding": "No external funding was received for this study.",
+    "license": "This article is distributed under the terms of the Creative Commons Attribution 4.0 International License (CC BY 4.0)."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Confession - Institution = Repetition"
+  ],
+  "keywords": [
+    "Macbeth",
+    "Lady Macbeth",
+    "sleepwalking",
+    "guilt",
+    "witnessing",
+    "Shakespeare"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T19:10:00Z",
+  "references": [
+    {
+      "authors": "Shakespeare, William",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Macbeth",
+      "url": "https://www.cambridge.org/",
+      "year": 1997
+    },
+    {
+      "authors": "Bradley, A. C.",
+      "database": "jstor",
+      "source": "Macmillan",
+      "title": "Shakespearean Tragedy",
+      "url": "https://www.jstor.org/",
+      "year": 1904
+    },
+    {
+      "authors": "Adelman, Janet",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "Suffocating Mothers: Fantasies of Maternal Origin in Shakespeare's Plays, Hamlet to The Tempest",
+      "url": "https://www.tandfonline.com/",
+      "year": 1992
+    },
+    {
+      "authors": "Garber, Marjorie",
+      "database": "mla international bibliography",
+      "source": "Pantheon Books",
+      "title": "Shakespeare After All",
+      "url": "https://www.penguinrandomhouse.com/",
+      "year": 2004
+    },
+    {
+      "authors": "Greenblatt, Stephen",
+      "database": "project muse",
+      "source": "University of California Press",
+      "title": "Shakespearean Negotiations: The Circulation of Social Energy in Renaissance England",
+      "url": "https://muse.jhu.edu/",
+      "year": 1988
+    },
+    {
+      "authors": "Kermode, Frank",
+      "database": "mla international bibliography",
+      "source": "Farrar, Straus and Giroux",
+      "title": "Shakespeare's Language",
+      "url": "https://www.macmillan.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Sinfield, Alan",
+      "database": "project muse",
+      "source": "University of California Press",
+      "title": "Faultlines: Cultural Materialism and the Politics of Dissident Reading",
+      "url": "https://muse.jhu.edu/",
+      "year": 1992
+    },
+    {
+      "authors": "Smith, Emma",
+      "database": "mla international bibliography",
+      "source": "Pantheon Books",
+      "title": "This Is Shakespeare: How to Read the World's Greatest Playwright",
+      "url": "https://www.penguinrandomhouse.com/",
+      "year": 2019
+    },
+    {
+      "authors": "Bate, Jonathan",
+      "database": "project muse",
+      "source": "Princeton University Press",
+      "title": "How the Classics Made Shakespeare",
+      "url": "https://muse.jhu.edu/",
+      "year": 2019
+    },
+    {
+      "authors": "Shakespeare, William; Brooke, Nicholas (ed.)",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "The Tragedy of Macbeth",
+      "url": "https://academic.oup.com/",
+      "year": 1990
+    },
+    {
+      "authors": "Shapiro, James",
+      "database": "mla international bibliography",
+      "source": "Penguin Press",
+      "title": "Shakespeare in a Divided America: What His Plays Tell Us about Our Past and Future",
+      "url": "https://www.penguinrandomhouse.com/",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A queen walks in her sleep, carrying a candle, rubbing her hands as if washing them. She speaks to people who are not there and confesses crimes no court has charged her with. A doctor and a waiting-gentlewoman watch, afraid to repeat what they hear. The sleepwalking scene in Macbeth, Act 5, scene 1, lasts only a few minutes on stage. Yet it reverses almost everything the play has taught us about Lady Macbeth [1]. The woman who summoned darkness to hide her purposes now insists on light beside her. The woman who mocked her husband's fear now starts at sounds only she can hear.\n\nThe objective of this article is to examine how the scene produces knowledge without producing justice. Three questions guide the analysis. Why does Shakespeare give the confession to sleep, when waking speech in this play is so carefully managed? Why are the witnesses a doctor and a servant, rather than a priest, judge or husband? And why does the imagined blood return to her hands, when she once told Macbeth that a little water would clear them both? Each question concerns the gap between seeing guilt and answering it. The scene lets an audience know everything and change nothing.\n\nThe problem addressed here is a familiar moral summary that the scene both invites and resists. Summaries say that conscience punishes Lady Macbeth, driving her mad before her death. That account is not wrong, but it is too tidy for the writing. Her sleep speech is fragmented, repetitive and oddly practical, full of washing, perfuming and going to bed. She does not deliver a soliloquy of repentance or ask forgiveness from anyone. She relives fragments of earlier scenes in the wrong order, as if time had broken. A. C. Bradley's classic account of Shakespearean tragedy helps explain the scene's power, but not its strangeness [2].\n\nTo feel that strangeness, recall Lady Macbeth's first entrance. Reading her husband's letter, she judges him too full of the milk of human kindness. She calls on spirits to unsex her, fill her with cruelty and thicken her blood. She plans the murder of Duncan with a hostess's attention to timing, drink and appearance. When Macbeth falters, she questions his manhood and supplies the resolve he lacks. Her language is imperative, future-oriented and terrifyingly clear. Sleepwalking reverses each quality. Imperatives become pleas, the future collapses into replay, and clarity dissolves into a spot only she can see.\n\nHands organise that reversal. Lady Macbeth's hands once took the daggers back to Duncan's chamber when Macbeth could not. She smeared the grooms with blood and arranged the evidence of their guilt. Her hands were instruments of design, steady where her husband's shook. In Act 5 they rub against each other in a washing motion that never ends. The gesture is small, repetitive and impossible to complete. Shakespeare turns the body's most capable part into a machine for failing. What design accomplished in a night, conscience cannot undo in all the nights that follow.\n\nThis article argues that the scene stages witnessing as a moral problem in itself. The doctor and gentlewoman see, hear and understand more than anyone else in Scotland. Yet their knowledge has no institution to receive it. The doctor admits that this disease is beyond his practice and that she needs a divine more than a physician. The gentlewoman refuses to repeat what she has heard without a witness to confirm it. Between medicine, service and fear, confession falls into a void. The audience becomes the only court in session, and it has no power to sentence or absolve.\n\nThe contribution claimed here is to read the scene through its witnesses as much as through its sleeper. Criticism often isolates Lady Macbeth as a case study in guilt, ambition or gender. Those readings matter, but the scene is built as an act of watching. Shakespeare places two minor figures between the queen and the audience, modelling how to look and listen. Their caution, pity and professional helplessness shape what the confession can mean. We do not encounter Lady Macbeth alone; we encounter her as others fail to help her. That failure is part of the tragedy's account of a kingdom where every office has been corrupted or emptied.\n\nThe stakes extend to the play's larger questions about sleep, blood and rule. Macbeth murdered sleep, the Porter joked and Macbeth himself later lamented. Lady Macbeth's broken sleep proves the murder succeeded beyond its victim. Blood, which should signify lineage, courage and sacrifice, has become a stain that spreads from hands to seas. Rule founded on such blood cannot produce rest for rulers or ruled. The sleepwalking scene gathers those motifs into a single body walking a corridor. It is the tyranny's truth, spoken by the person who helped design it, in a state where design has deserted her.\n\nThe corridor matters as much as the queen. She does not sleepwalk in a bedchamber, a chapel or a throne room. She walks a passage in Dunsinane castle, a space between rooms, watched from the shadows. Tyranny has reduced its founders to transients in their own stronghold. Macbeth will soon pace the battlements, consult a doctor about his wife and arm for a battle he half knows is lost. Husband and wife occupy the same castle without meeting in any sense that helps. Shakespeare stages their separation spatially before he reports her death. The marriage that conspired in whispers now cannot find a room in which to speak awake.\n\nFamiliarity is a further obstacle, as with any scene reduced to a phrase. Out, damned spot circulates as a joke about stains, guilt and handwashing. The joke preserves the words while discarding the witnesses, the candle and the fear. Restoring those elements changes the phrase from proverb to event. A woman commands blood to leave hands that everyone else sees as clean. Two subordinates decide, in real time, that repeating her words could endanger them. An audience laughs nowhere. The scene's horror depends on that social arrangement, not only on a troubled mind. Proverbial memory, left unexamined, hides the arrangement."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Janet Adelman's psychoanalytic reading of Shakespeare places Lady Macbeth within fantasies of maternal origin and dangerous female power. The unsexing speech, in such an account, imagines a body freed from nurture and vulnerability [3]. Sleepwalking returns that body to need: for light, for washing, for bed, for another's presence. The return does not simply restore a natural femininity the play endorses. It shows the cost of a fantasy that required the suppression of fear, pity and sleep itself. Adelman's approach warns against treating ambition as a simple character trait. Ambition here has a bodily history, and the body collects its debt.\n\nMarjorie Garber's play-by-play account stresses Macbeth's patterns of equivocation, darkness and disturbed nature. Prophecies speak truly and mislead; fair is foul; night seems to strangle the travelling lamp [4]. Lady Macbeth's candle belongs to that pattern. She who asked thick night to hide the murder now cannot bear darkness. Light, which should reveal truth to others, reveals a spot only to her. Garber's attention to recurrence helps readers hear earlier phrases returning in altered form. The sleep speech is a mosaic of the play's own language, broken and recombined under pressure.\n\nStephen Greenblatt's account of social energy and theatrical circulation frames the scene as a performance within performance. A queen performs confession without knowing she has an audience; two watchers perform caution; the theatre audience watches them all [5]. That layering matters because Macbeth is obsessed with seeming. Lady Macbeth taught her husband to look like the innocent flower and be the serpent under it. In sleep, seeming collapses. She cannot manage appearance because she does not know she appears. Shakespeare thus exposes the labour of self-presentation by showing a body from which that labour has withdrawn.\n\nFrank Kermode's study of Shakespeare's language draws attention to density, metaphor and the pressure words place on one another. Macbeth is famously compressed, its images of blood, sleep, clothing and darkness interlocking across scenes [6]. The sleepwalking speech compresses further, into prose fragments. Verse, the medium of command and prophecy, gives way to broken sentences. That formal change is evidence, not decoration. A mind that once organised murder in balanced rhetoric now repeats washing instructions to absent people. Language itself has lost the hierarchy that made her formidable.\n\nAlan Sinfield's cultural materialism insists that readings of Shakespeare carry political histories. Lady Macbeth has been used for centuries to police female ambition, sexuality and speech [7]. A responsible reading must notice that history without letting it exhaust the scene. She is neither a warning to women nor a heroine of resistance in any simple sense. She helped murder a king, frame servants and unleash a tyranny that kills children. She also suffers in a way the play asks us to witness with pity. Holding culpability and pity together is the scene's ethical demand, on stage and in criticism.\n\nEmma Smith's recent introduction to Shakespeare emphasises gaps, uncertainties and the work audiences must do. Plays withhold motives, contradict themselves and leave spaces that performance fills differently each time [8]. The sleepwalking scene is such a space. How mad is she? How aware? Does she hear the watchers? Does she seek death, rest or absolution? Shakespeare gives gestures and fragments, not a diagnosis. Actors must decide how much intention survives in the rubbing hands. Those decisions change the scene's meaning nightly, which is part of its life rather than a problem to solve.\n\nJonathan Bate's account of Shakespeare and the classics reminds readers that sleepwalking, prophecy and blood guilt carry ancient inheritances. Greek tragedy knew pollution that clings to hands and houses; Roman history knew tyrants undone by what they unleashed [9]. Lady Macbeth's washing recalls ritual purification while denying its efficacy. No rite is available because no community remains to perform it. The doctor's wish for a divine points to an absent priesthood in a Scotland of witches, murderers and exiles. Classical echo thus sharpens modern desolation: the forms of cleansing survive, but the world that sustained them does not.\n\nTogether these approaches suggest a method. Track hands, light, blood and sleep across the play; attend to verse breaking into prose; and watch the watchers. Adelman supplies the body, Garber recurrence, Greenblatt performance and Kermode language [3][4][5][6]. Sinfield supplies the politics of reception, Smith the gaps performance must fill, and Bate the classical memory of pollution [7][8][9]. No single lens governs the scene. Its power lies in forcing several kinds of attention at once: medical, theological, theatrical and moral. The analysis that follows keeps those attentions in play.\n\nA theory of testimony helps name what the witnesses cannot do. Testimony requires a speaker who owns her words, a listener authorised to receive them and a record that can travel. Sleep removes ownership; tyranny removes authorisation; fear removes the record. The Gentlewoman's refusal is therefore rational, not merely timid. She has heard a queen confess to regicide in a castle ruled by the regicide's husband. To repeat it is to accuse the regime while standing inside it. Shakespeare builds that calculation into a few cautious lines. The scene's politics live in such calculations, not only in battles and prophecies.\n\nThe scene also belongs to a history of representing madness on stage. Early modern theatre used distracted speech, song, costume and gesture to make inward disorder visible. Shakespeare refines those conventions into something quieter and more disturbing. Lady Macbeth wears nightclothes, carries a candle and speaks prose; no flowers, songs or wild hair are needed. The restraint forces attention onto repetition and witness response. Modern audiences, accustomed to psychological realism, may miss how conventional the signs are. Recognising convention does not reduce feeling. It shows how a shared theatrical language can still produce an unshared, private terror."
+    },
+    {
+      "title": "Method",
+      "text": "The method is close reading of scene, motif and staging. The primary source is A. R. Braunmuller's Cambridge edition of Macbeth [1]. Nicholas Brooke's Oxford edition was consulted for textual and staging notes [10]. Quotations are brief, and paraphrase carries the argument. Four units receive sustained attention. The first is Lady Macbeth's early rhetoric of unsexing, darkness and design. The second is the murder night and its immediate aftermath. The third is the sleepwalking scene itself, including its witnesses. The fourth is the scene's echo in Macbeth's final speeches and reported death of his wife.\n\nSelection criteria favoured moments when a motif changed function. Blood, hands, sleep, light, clothing and perfume were tracked across the play. Passages were included when they altered who could see, speak or act. Passages of battle and succession were used as context rather than evidence. This procedure keeps the analysis anchored in the scene while honouring its echoes. Macbeth is a short, dense tragedy; almost every image returns. The task is to distinguish return from repetition. When blood moves from Duncan's chamber to a sleeper's hands, its meaning has changed, and that change is the finding.\n\nComparison forms the second part of the analysis. Lady Macbeth's sleep speech is compared with Macbeth's soliloquies and his final tomorrow speech. It is also compared with the Doctor's diagnosis and the Gentlewoman's refusal to testify. The comparison does not assume that husband and wife suffer identically. Macbeth grows numb, theatrical and defiant; Lady Macbeth grows fragmented, repetitive and afraid. Their divergence is evidence about the different labours they performed. He wielded the dagger; she managed appearances. Sleep returns each to the scene of that labour, his to meaninglessness, hers to washing.\n\nA second comparison concerns audiences. Within the scene, two watchers hear a confession they cannot use. In the theatre, hundreds hear the same confession and cannot intervene. Shakespeare aligns those positions without equating them. The watchers risk punishment for repeating what they know; the audience risks only discomfort. Analysis therefore distinguishes knowledge, testimony and judgment. The scene provides the first, frustrates the second and withholds the third. That structure explains its peculiar afterlife in memory. Spectators leave carrying a confession no institution in the play could receive, much as the gentlewoman does.\n\nSecondary sources were chosen for distinct functions. Bradley supplies the classic tragic frame; Adelman the body; Garber recurrence; Greenblatt performance [2][3][4][5]. Kermode supplies language, Sinfield reception politics, Smith performance gaps and Bate classical inheritance [6][7][8][9]. James Shapiro's account of Shakespeare in American public life helped distinguish the scene from its later uses as a proverb about guilt [11]. Where critics disagree about madness, gender or repentance, disagreement is treated as evidence. The scene was built to sustain more than one kind of attention, and criticism reflects that design.\n\nThree limits should be acknowledged. First, this study reads a text that performance continually remakes; no staging is treated as definitive. Second, it concentrates on one scene and its echoes, so claims about the whole play are comparative. Third, modern clinical diagnosis is avoided. Sleepwalking, obsession and despair are described in the play's own terms and in theatrical terms. That restraint follows from the evidence. Shakespeare gives behaviour, speech and witnesses, not a case history. To name a disorder would be to answer a question the scene deliberately leaves open.\n\nA final methodological note concerns counting. The scene is short, its speeches shorter, and its repetitions easy to tally: hands rubbed, spot named, bed invoked, blood imagined. Counting such returns is not pedantry in a play built on recurrence. Three witches, three apparitions, two murderers who become tyrants, one candle against a kingdom of darkness: numbers structure the tragedy. The tables below summarise motif and witness. They do not replace the reading, but they expose its pattern. Where Lady Macbeth once counted steps in a plan, she now repeats gestures without progress.\n\nStage directions and implied action were treated as evidence alongside speech. Entrance with a candle, eyes open, hands rubbing, exit toward bed: these actions structure the scene's meaning. Editions differ in how they punctuate her fragments, and punctuation changes breath and intention. The analysis therefore avoids building claims on a single comma or dash. It builds on sequence and recurrence, which survive editorial variation. That caution is especially important for sleep speech, where editors must decide how broken the breaking should look. A reading that depends on one edition's layout would be fragile; a reading of gesture and witness is not.\n\nA negative test was applied to the central claim. If witnessing were incidental, the scene could be a soliloquy overheard by no one. Shakespeare instead wrote two watchers with distinct offices, fears and vocabularies. Their dialogue before and after the entrance must therefore matter. The analysis checks what each watcher adds that the sleeper cannot supply: history, diagnosis, caution, pity and a route by which knowledge might travel. Where a watcher merely repeats, the claim is qualified. In fact neither merely repeats. Together they show a society unable to convert knowledge into care or judgment, which is the scene's political finding."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first finding concerns preparation by report. Before Lady Macbeth enters, the Gentlewoman describes her rising, dressing, writing, sealing a letter and returning to bed, all asleep. The Doctor has watched two nights without seeing the behaviour himself. Shakespeare thus frames the scene as testimony about testimony. We hear what a servant saw, then see what a doctor doubts, then judge both against the event. That layering slows the entrance and sharpens attention. When the queen finally appears with a candle, the audience has been taught to watch as the watchers watch: closely, fearfully and without a clear right to intervene [1].\n\nHer entrance reverses her first appearance. Then she entered reading a letter, interpreting her husband and planning a future. Now she enters carrying light, eyes open but sense shut, as the Doctor observes. The letter she wrote in sleep, reported by the Gentlewoman, echoes the letter she read awake. Writing once transmitted ambition between spouses; now it produces a sealed text no one may read. Shakespeare pairs the scenes without underlining the pair. A wife who began by interpreting words ends by producing words she cannot interpret herself. The tragedy of communication in the marriage is complete before she speaks.\n\nThe rubbing hands dominate the stage picture. She washes, and washes, and the spot remains. Out, damned spot is an imperative addressed to blood that is not there. The command recalls her earlier imperatives to spirits, husband and servants. All those commands found agents who obeyed, however disastrously. This one finds no agent, because the stain is memory made visible to one person only. Her authority has shrunk to a gesture repeated on her own skin. Actors often make the rubbing increasingly frantic or eerily gentle; either choice tells a story. Frantic rubbing shows panic, gentle rubbing shows habit, and habit may be more frightening.\n\nBlood in her speech expands beyond Duncan. She names the old man with so much blood in him, then moves to Banquo buried and unable to rise, then to the Thane of Fife's wife. The sequence compresses the tyranny's murders into a single stained hand. Lady Macbeth did not kill Banquo or Lady Macduff, and may not have known of those plans in detail. Sleep assigns her a share anyway. That assignment is morally intelligible: the first murder authorised the rest. It is also psychologically exact: guilt rarely respects the boundaries of legal responsibility. Her hands carry crimes her waking self might have disowned.\n\nPerfume sharpens the point through smell. All the perfumes of Arabia will not sweeten this little hand, she says, reversing her earlier confidence in washing. The line joins luxury, distance and the body in one image. Arabia suggests wealth beyond Scotland, as if no import could cover a local crime. Little hand diminishes the queen to the scale of her gesture. Shakespeare lets grandeur and smallness collide. A kingdom was seized, children were murdered, and the evidence is a hand that will not come clean. That disproportion is tragedy's method: vast consequences lodged in fragile bodies.\n\nHer fragments of dialogue with absent Macbeth reveal the marriage's ruin. She urges him to wash his hands, put on his nightgown and not look so pale. She warns that Banquo is buried and cannot come out of his grave. These are scraps of management, the hostess-wife still arranging appearances. But the husband she addresses is not there, and the appearances no longer matter. Earlier she managed Macbeth to make murder possible. Now she manages a phantom to make memory bearable. The continuity of her skills and the collapse of their purpose occur in the same sentences. That simultaneity produces pity without acquittal.\n\nThe Doctor and Gentlewoman respond with a mixture of pity, fear and professional failure. The Doctor notes that unnatural deeds breed unnatural troubles and that infected minds discharge secrets to deaf pillows. His language reaches for theology because medicine has run out. He advises that she needs a divine more than a physician, yet no divine appears. The Gentlewoman, who knows the household's routines, refuses to repeat what she heard without confirmation. Service has taught her caution. Between them, they model a kingdom where knowledge circulates as whisper and dies without testimony.\n\nThat failure of testimony has political meaning. Scotland under Macbeth is a place where speech is dangerous and listening is compromised. Lennox's earlier ironic account of the night of Duncan's murder showed courtiers learning to speak in code. The sleepwalking witnesses extend that lesson. A servant will not testify; a doctor will not diagnose beyond his art; a queen confesses only asleep. Truth exists, but no public form can hold it. Malcolm's return will restore forms, yet the scene asks whether restoration can reach the damage done. Armies can retake a castle more easily than a mind can be washed.\n\nComparison with Macbeth's final speeches clarifies the divergence. Hearing of his wife's death, Macbeth speaks of tomorrow, brief candles and life as a tale told by an idiot. His metaphor turns her literal candle into universal extinction. He achieves a bleak eloquence she is denied. That inequality has troubled readers, and rightly. The play gives the husband philosophy and the wife fragments, the husband a battlefield death and the wife an offstage end. Sinfield's warning about reception politics applies here [7]. Criticism should notice how easily male despair becomes profundity while female breakdown becomes symptom.\n\nYet fragments have their own truth. Macbeth's tomorrow speech generalises until responsibility dissolves into metaphysics. Lady Macbeth's fragments specify: spot, blood, perfume, bed, the Thane of Fife's wife. She names victims her husband's philosophy omits. In that sense the sleepwalker is the more accurate historian of the tyranny. Her mind cannot organise the record, but it cannot discard it either. Shakespeare gives accuracy without coherence to the wife and coherence without accuracy to the husband. The audience must assemble what neither can hold alone. That assembly is the scene's demand on its witnesses, inside and outside the play.\n\nSleep itself completes the reversal. Macbeth was told he had murdered sleep and would sleep no more. Lady Macbeth, who urged him to screw his courage to the sticking-place, now walks in sleep that does not rest her. The play's sleep is never innocent again after Duncan's murder, committed on a sleeping king and framed on sleeping grooms. To sleep is to be vulnerable; to wake is to remember. Lady Macbeth inhabits both states and benefits from neither. Her eyes are open, her sense shut, her hands busy, her mind replaying. Shakespeare finds in sleepwalking a perfect emblem for tyranny's consciousness: active, unseeing and unable to stop.\n\nThe candle deserves separate attention. The Gentlewoman says her mistress has light by her continually, by her own command. Darkness, once summoned as an ally, has become the enemy. On stage, a single candle in a dark theatre focuses every eye on hands and face. It also recalls the brief candle of Macbeth's final speech before he speaks it. Whether productions emphasise that link or not, the object works theatrically. It makes a small circle of visibility in a play of night scenes. Within that circle, guilt is visible only to the guilty. Everyone else sees clean hands rubbing clean hands, and understands.\n\nGender runs through these effects without exhausting them. Lady Macbeth asked to be unsexed because her culture coded cruelty as male and nurture as female. The sleepwalking scene has often been staged as femininity returning to punish that request. Such staging should be questioned. Her suffering is not proof that women are naturally tender or that ambition unsexes them. It is proof that a person who suppressed fear and pity must meet them somewhere. Macbeth meets them as numbness and defiance; she meets them as washing and light. The difference reflects their roles in the crime more than any essence of sex.\n\nPerformance choices can tilt the scene toward horror, pity or clinical observation. A Lady Macbeth who screams invites horror; one who whispers invites intimacy; one who smiles invites dread. Smith's emphasis on gaps is useful here [8]. Shakespeare specifies candle, rubbing, fragments and witnesses, then leaves temperature to the company. That openness explains the scene's endurance across centuries and cultures. Each age finds its own account of guilt in the washing hands. The danger is that each age also finds its own prejudice confirmed. Criticism and staging must therefore keep culpability, pity and politics in view together.\n\nThe scene's brevity is part of its force. Lady Macbeth exits to bed, still urging washing, still promising that what is done cannot be undone. She does not die on stage, confess to a priest or face Malcolm's judgment. Her death is reported later, almost in passing, amid battle. Shakespeare denies the audience the satisfactions of trial and execution for her. That denial may frustrate moral accounting, but it fits the scene's logic. A confession no institution could receive leads to a death no ceremony can frame. The kingdom will be restored by soldiers and speeches; the queen slips out of both.\n\nTwo tables summarise the pattern without replacing the reading. The first tracks motifs from design to breakdown. The second sets witnesses and what each can do with knowledge. Numbers recur: one candle, two watchers, three named victims in her fragments, hands rubbed without end. Against those small figures stands the scale of the crimes: a king, a friend, a family, a kingdom. Shakespeare's arithmetic, like Hugo's, refuses equivalence. No amount of washing balances the blood. The scene's power lies in showing a mind that has finally learned that arithmetic and cannot stop performing it.\n\nThe Gentlewoman's knowledge is domestic and precise. She knows her mistress rises, dresses, writes, seals and returns to bed. Such knowledge comes from service, from proximity without power. Shakespeare often gives servants clearer sight than their masters, and here the pattern is painful. The person who knows the queen best can do least with that knowledge. She cannot wake her safely, treat her, accuse her or protect her. Service has produced intimacy without authority. That combination mirrors the audience's position in miniature. We too know, watch and cannot enter the fiction to help.\n\nThe Doctor's helplessness is of a different kind. He has professional language, comparative experience and a willingness to stay awake watching. What he lacks is a remedy for a cause that is moral and political rather than bodily. His honesty distinguishes him from the play's other experts: witches who equivocate, a porter who jokes, soldiers who report. He admits the limit of his art in plain terms. That admission is one of the few trustworthy speeches in Dunsinane. It also indicts a regime that has driven its queen beyond medicine while keeping a doctor in attendance. Care is present as personnel and absent as possibility.\n\nHer repeated invitation to bed carries a final irony. To bed, to bed, to bed: the phrase sounds like a nurse, a wife and a child at once. Bed should mean rest, marriage, safety and the end of the day's performance. In this play bed has meant Duncan's murder, the grooms' framing and sleep that does not refresh. Lady Macbeth urges an absent husband toward a place that no longer exists as refuge. The repetition slows as she exits, or sharpens, depending on performance. Either way, the words promise rest the action denies. She goes to bed as she has walked: without arriving at sleep.\n\nThere is also the question of what she wants from the absent Macbeth. Wash your hands, put on your nightgown, do not look so pale: the instructions are protective as well as managerial. She still tries to care for the man she helped ruin, in fragments of their old partnership. That residual care complicates any portrait of her as simply monstrous. It also complicates pity, because care and complicity share the same sentences. Shakespeare refuses to sort her motives into clean categories, much as she cannot sort blood from skin. The audience must hold wife, accomplice, patient and criminal in one figure, walking past with a candle."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to examine how Lady Macbeth's sleepwalking produces knowledge without justice. The method was close reading of motif, language and witnessing, from her early rhetoric to her final exit. The main result is that confession occurs where no institution can receive it. A doctor lacks the art, a servant lacks the safety and a husband lacks the presence to answer. The audience becomes the only court, without power to sentence or absolve. That structure defines the scene.\n\nThe finding clarifies the reversal of hands, light and sleep. Hands that arranged evidence now rub without cleansing; light once banished is now commanded continually; sleep once murdered returns as walking without rest. Her fragments name Duncan, Banquo and the Thane of Fife's wife with an accuracy Macbeth's final philosophy avoids. She is culpable and pitiable at once. The conclusion is not that conscience simply punishes ambition. It is that guilt, denied a public form, finds a bodily one and repeats it nightly.\n\nThis reading contributes a witness-centred account of a famous scene. The Doctor and Gentlewoman are not frame devices but moral evidence. Their caution and helplessness show a kingdom where truth circulates as whisper. Adelman's body, Garber's recurrence, Greenblatt's performance and Kermode's language all illuminate that evidence. Sinfield and Smith warn against turning the sleeper into a proverb about women or guilt. She remains a person who helped make a tyranny and cannot survive remembering it.\n\nLimitations remain. Performance remakes the scene nightly, and no text can fix its temperature. One scene cannot exhaust a tragedy of prophecy, war and succession. Further research could compare Lady Macbeth's fragments with Ophelia's songs, another female breakdown witnessed by a court. It could also trace washing hands across Shakespeare, from Pilate-like gestures to Lady Macbeth's spot. Such comparison would test whether Shakespeare consistently lodges public guilt in private gesture. It would also sharpen questions about gender and testimony.\n\nTherefore the sleepwalking scene should not be treated as a moral epilogue attached to a finished tragedy. It is the tragedy's truth spoken in the only state left to its speaker. A queen carries a candle, rubs clean hands and confesses to absent people while watchers fear to repeat her words. Shakespeare gives knowledge without remedy and pity without acquittal. The spot she sees is not there, and it is the most real thing in Scotland. Until the kingdom can hear such confession awake, restoration remains incomplete, however bright the returning day may seem.\n\nThe scene's challenge to judgment should be stated plainly. Lady Macbeth is guilty of helping to murder Duncan and of sustaining the tyranny that followed. She is also suffering in a way that punishment could not improve and medicine cannot reach. A court could sentence her; it could not wash her hands. A priest might absolve her; none is present. Shakespeare leaves those absences visible rather than filling them with a moral. Readers and audiences must decide what pity means when it cannot become rescue, and what judgment means when it arrives too late to prevent harm.\n\nFor teaching and performance, the scene is best approached through its watchers. Ask what the Gentlewoman knows, what the Doctor can do and why neither can act. Ask why the confession must happen asleep, in prose, with a candle. Those questions return a famous phrase to its dramatic arrangement. They also resist the proverb that guilt simply drives the guilty mad. Guilt here drives a queen to walk, wash and speak to absent people while subordinates calculate the danger of listening. That is harder, sadder and more political than the proverb, and it is why the scene still holds a stage."
+    }
+  ],
+  "slug": "sleepwalking-washing-invisible-blood-lady-macbeth-shakespeare",
+  "tables": [
+    {
+      "caption": "Table 1. Motifs from design to breakdown",
+      "rows": [
+        [
+          "Motif",
+          "Early function",
+          "Sleepwalking function",
+          "Effect"
+        ],
+        [
+          "Hands",
+          "Arrange daggers and evidence",
+          "Rub in endless washing",
+          "Design becomes compulsion"
+        ],
+        [
+          "Darkness and light",
+          "Night summoned to hide murder",
+          "Candle commanded continually",
+          "Ally becomes enemy"
+        ],
+        [
+          "Blood",
+          "Proof placed on grooms",
+          "Spot seen by sleeper alone",
+          "Evidence becomes memory"
+        ],
+        [
+          "Sleep",
+          "Victim murdered in bed",
+          "Walking without rest",
+          "Rest abolished for rulers"
+        ]
+      ],
+      "source": "Author analysis of the published play"
+    },
+    {
+      "caption": "Table 2. Witnesses and the limits of knowledge",
+      "rows": [
+        [
+          "Witness",
+          "What is known",
+          "What prevents action",
+          "Result"
+        ],
+        [
+          "Gentlewoman",
+          "Household behaviour and speech",
+          "Fear of repeating without confirmation",
+          "Testimony withheld"
+        ],
+        [
+          "Doctor",
+          "Symptoms beyond his practice",
+          "Medicine cannot treat the cause",
+          "Divine requested, none arrives"
+        ],
+        [
+          "Audience",
+          "Confession in full",
+          "No power inside the fiction",
+          "Judgment without remedy"
+        ],
+        [
+          "Macbeth",
+          "Wife's death reported",
+          "Absence and numbness",
+          "Philosophy without victims named"
+        ]
+      ],
+      "source": "Author analysis of the published play"
+    }
+  ],
+  "title": "Clean hands, visible spot: witnessing guilt in Lady Macbeth's sleepwalking"
+}
