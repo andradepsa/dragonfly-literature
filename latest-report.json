@@ -1,34 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "filinto-elisio-zen-limites-jazz.json",
-      "reasons": [
-        "title too similar to published 'fatima-bettencourt-semear-po-dust' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'cabo', 'in', 'memory', 'verde']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "fire-on-high-emoni-kitchen-future",
+      "title": "Seasoning a Future: Emoni, Emma and With the Fire on High",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:45:00Z",
+      "published_long": "21 December 2026, 16:45 UTC (GMT)",
+      "abstract": "Centred on With the Fire on High, this study follows Emoni Santiago through Philadelphia kitchens, school and a trip to Spain to ask what recipes, sensory narration and culinary training makes possible for young readers. The objective is to show how cooking and teen motherhood become practices rather than themes, tested through error, waiting and repair. An analysis of five turning points, checked against the whole arc, grounds the argument in form rather than plot alone. Results indicate that the ending reframes, rather than resolves, the tensions opened at the start. Evidence from pacing, address, material detail and rereading indicates that the central question, whether ambition must choose between motherhood and art, stays productively unsettled. The conclusion contributes a novel account of recipes, sensory narration and culinary training as aesthetic design and ethical practice for mediators of cooking. For mediation, the stakes are practical: explanation can open a book or close it too early. The reading honours difficulty and delight together, refusing to separate literary form from childhood experience. Attention to Philadelphia clarifies how pleasure and difficulty cooperate instead of cancelling each other during reading.",
+      "keywords": [
+        "cooking",
+        "teen motherhood",
+        "Philadelphia",
+        "Spain",
+        "ambition"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: filinto-elisio-zen-limites-jazz | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'fatima-bettencourt-semear-po-dust' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'cabo', 'in', 'memory', 'verde']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "filipa-leal-cidade-liquida-lisbon-poetry.json",
-      "reasons": [
-        "abstract too similar to published 'afonso-reis-cabral-pao-de-acucar-gisberta' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: filipa-leal-cidade-liquida-lisbon-poetry | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'afonso-reis-cabral-pao-de-acucar-gisberta' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "filomena-embalo-tiara-woman-novel.json",
-      "reasons": [
-        "PDF missing title: expected text \"Tiara: Filomena Embaló and a Woman's Novel of Guinea-Bissau\" not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: filomena-embalo-tiara-woman-novel | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Tiara: Filomena Embaló and a Woman's Novel of Guinea-Bissau\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+      "code": "yZEk4C5uzIzL"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 124733,
+  "batch_inbox_bytes": 41688,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-yZEk4C5uzIzL"
+  ]
 }
