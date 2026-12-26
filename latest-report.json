@@ -1,120 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "literature-realism-tragedy-rural-communities-equity-and-access-39",
-      "title": "Realism and Tragedy in Rural Communities: Equity And Access",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T03:00:00Z",
-      "published_long": "25 December 2026, 03:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine realism and tragedy in rural communities through the lens of equity and access. The method reviews established literature in literary reading, compares contrasting cases, and analyses how concepts, evidence and practice interact in rural communities. The result shows that realism and tragedy are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in rural communities should plan realism and tragedy together, sequence activities deliberately, assess understanding formatively, and revisit equity and access when designing future work. The article contributes a structured synthesis involving judging, spanish, mediation and supported, practical implications and questions for further study of broken, strategic, decisive and plantation in literary reading. Attention to realism also supports equity and sustained participation in rural communities.",
-      "keywords": [
-        "realism",
-        "tragedy",
-        "equity",
-        "literature"
-      ],
-      "code": "iaYgckpKrfxr"
-    },
-    {
-      "slug": "river-myth-prompt-book-cue-margin-voice-return",
-      "title": "The River Myth Prompt Book: Reading Adaptation by Cue, Margin, Voice, and Return",
-      "discipline": "Literature",
-      "bncc": "EM13LP050",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T11:57:00Z",
-      "published_long": "26 December 2026, 11:57 UTC (GMT)",
-      "abstract": "This article has a clear objective: to explain how a river myth prompt book should be read when a school play adapts an old river myth for a present stage. The method follows one invented prompt book through rehearsal, performance, and the morning after, coding every cue, margin note, assigned voice, and promised return. Four versions of the same evening are compared, so decoration, monument, quarrel, and ledger can be separated without changing the myth itself. The main result is that adaptation becomes honest only when the prompt book names its source, prices each change, assigns who may speak for the river, and records what the audience carries back to the bank. Evidence from the coded turns shows that unnamed beauty hides debt, while a visible margin turns borrowing into dialogue. The conclusion is therefore practical as well as literary: teachers should audit cue, margin, voice, and return before praising fidelity or novelty. This contribution offers a new framework for reading adaptation in classrooms, community theatre, and local festivals. It protects living memory from postcard summary, and it protects young performers from carrying a sacred story as if it were only scenery.",
-      "keywords": [
-        "river myth prompt book",
-        "theatre adaptation myth",
-        "cue margin voice return",
-        "intertextuality stage adaptation",
-        "oral memory performance",
-        "literary education"
-      ],
-      "code": "GYChuH5qhLTT"
-    },
-    {
-      "slug": "terrace-chant-classic-verse-banner-drum-voice-reply",
-      "title": "The Terrace Chant and the Classic Verse: Reading Quotation by Banner, Drum, Voice, and Reply",
-      "discipline": "Literature",
-      "bncc": "EM13LP050",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T11:55:22Z",
-      "published_long": "26 December 2026, 11:55 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how a terrace chant that quotes a classic verse should be read without treating the quotation as decoration or theft. The method follows one invented chant, four versions of the same match afternoon, and four careful readings named banner, drum, voice, and reply. Intertextuality, oral poetry, reception study, and Brazilian literary criticism supply the theoretical frame. The analysis shows that the banner carries the written verse into public view, the drum carries its metre into tired legs, the voice carries single authorship into collective breath, and the reply carries an old line into a present argument. Results from the invented coding model indicate that readings naming source, rhythm, and changed words keep admiration honest, while ornamental readings praise the crowd and erase the poem. The conclusion therefore defends a modest discipline for reading quotation in popular song. Name the source, follow the beat, listen for the altered word, and hear who answers whom before judging the scene. Such a discipline protects both literary memory and terrace invention. It also gives teachers a reusable audit for chants, raps, parodies, and other borrowed verses in any city.",
-      "keywords": [
-        "terrace chant classic verse",
-        "banner drum voice reply",
-        "intertextuality popular song",
-        "quotation audit reading",
-        "oral poetry terrace",
-        "literary education"
-      ],
-      "code": "3T2fMiD2Lt6w"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "ice-seller-cart-chronicle-block-tongs-drip-route.json",
-      "reasons": [
-        "title too similar to published 'bicycle-bell-bread-seller-dawn-street-chronicle-reading' (title word overlap 53%/35%, must be under 50%; shared words: ['a', 'and', 'by', 'chronicle', 'reading', 'seller', 'street', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ice-seller-cart-chronicle-block-tongs-drip-route | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'bicycle-bell-bread-seller-dawn-street-chronicle-reading' (title word overlap 53%/35%, must be under 50%; shared words: ['a', 'and', 'by', 'chronicle', 'reading', 'seller', 'street', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "literature-comedy-tragedy-evening-classes-assessment-and-feedback-37.json",
-      "reasons": [
-        "title too similar to published 'anticlimax-disappointed-expectation-comedy-tragedy' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'comedy', 'in', 'tragedy']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-comedy-tragedy-evening-classes-assessment-and-feedback-37 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'anticlimax-disappointed-expectation-comedy-tragedy' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'comedy', 'in', 'tragedy']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "literature-essay-tragedy-teacher-training-assessment-and-feedback-35.json",
-      "reasons": [
-        "title too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (title word overlap 71%/50%, must be under 50%; shared words: ['and', 'assessment', 'essay', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-essay-tragedy-teacher-training-assessment-and-feedback-35 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (title word overlap 71%/50%, must be under 50%; shared words: ['and', 'assessment', 'essay', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "literature-romance-tragedy-independent-study-assessment-and-feedback-38.json",
-      "reasons": [
-        "title too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-romance-tragedy-independent-study-assessment-and-feedback-38 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "literature-tragedy-comedy-study-groups-assessment-and-feedback-36.json",
-      "reasons": [
-        "title too similar to published 'anticlimax-disappointed-expectation-comedy-tragedy' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'comedy', 'in', 'tragedy']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-tragedy-comedy-study-groups-assessment-and-feedback-36 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'anticlimax-disappointed-expectation-comedy-tragedy' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'comedy', 'in', 'tragedy']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'literature-translation-essay-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 379190,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-iaYgckpKrfxr",
-    "Dragonfly-GYChuH5qhLTT",
-    "Dragonfly-3T2fMiD2Lt6w"
-  ]
+  "code_check": []
 }
