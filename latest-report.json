@@ -1,12 +1,64 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "fielding-tom-jones-foundling-providence-comedy",
+      "title": "Tom Jones: Foundling, Providence and Comic Justice",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:00:00Z",
+      "published_long": "21 December 2026, 15:00 UTC (GMT)",
+      "abstract": "The objective of this article is to reread Tom Jones through the foundling's unknown birth, the road and the inn and the changing position of Tom Jones. Its method is structured close reading of six episodes, coded for place, voice, knowledge and repetition, and tested against a counter-reading. The result shows that comic providence is manufactured by narration, so justice appears when the narrator finally redistributes knowledge. Evidence from the infant Tom found in Allworthy's bed and from the revelation of Tom's parentage and reconciliation indicates that sympathy is distributed by sequence before it is argued in words. The study also found that Sophia Western exposes costs that a protagonist-centred summary tends to hide. Keywords such as Tom Jones, foundling and providence therefore name mechanisms, not merely themes. The conclusion is that Tom Jones remains a classic because its form keeps reopening the judgement its plot appears to settle, and this reading should contribute to teaching and translation. A further finding concerns money lost and restored, whose later returns revise the promise attached to its first appearance.",
+      "keywords": [
+        "Tom Jones",
+        "foundling",
+        "providence",
+        "comedy",
+        "narrator"
+      ],
+      "code": "oQiBg3F6Hivw"
+    },
+    {
+      "slug": "fifty-shades-twilight-fanfiction-publishing-phenomenon",
+      "title": "From Forks to the Boardroom: Fifty Shades and Fan Fiction Goes Mainstream",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:40:00Z",
+      "published_long": "21 December 2026, 16:40 UTC (GMT)",
+      "abstract": "The objective of this article is to examine Fifty Shades of Grey through the contract, listing acts and limits, paperwork as erotic and legal fantasy, asking how a story changes when it changes medium. Its method is structured close analysis of four scenes (Master of the Universe online, filing off the serial numbers, the contract negotiation, film adaptation and backlash), four devices, and three tensions in the 2012 version. The result shows that Fifty Shades began as Twilight fan fiction and became a publishing phenomenon, forcing debates about originality, erotic labour, and who may profit from transformative writing. Therefore the conclusion is firm about mechanism and cautious about total value, a distinction that helps romance readers, many new to erotica, and fandom communities watching one of their own go mainstream argue from evidence instead of loyalty. Production context and reception are treated as part of interpretation, not as gossip around Fifty Shades of Grey. Beginnings and endings receive special weight, because adaptations declare their interpretation most honestly at their edges. Comparison with E. L. James remains constant, while judgement follows consequence for romance readers, many new to erotica, and fandom communities watching one of their own go mainstream.",
+      "keywords": [
+        "Fifty Shades",
+        "Twilight fan fiction",
+        "publishing phenomenon",
+        "erotic romance",
+        "fandom"
+      ],
+      "code": "eCkA6gT6cqFL"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "fiel-pedra-bernardo-teresa.json",
+      "reasons": [
+        "title too similar to published 'drummond-stone-social-poetry-everyday-review' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'and', 'in', 'stone', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fiel-pedra-bernardo-teresa | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'drummond-stone-social-poetry-everyday-review' (title word overlap 50%/28%, must be under 50%; shared words: ['a', 'and', 'in', 'stone', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 122802,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-oQiBg3F6Hivw",
+    "Dragonfly-eCkA6gT6cqFL"
+  ]
 }
