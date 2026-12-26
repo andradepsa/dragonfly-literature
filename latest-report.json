@@ -1,35 +1,107 @@
 {
   "approved": [
     {
-      "slug": "one-house-holds-three-generations-whose-rooms-keep-incompatible-memories",
-      "title": "One house holds three generations whose rooms keep incompatible memories",
+      "slug": "feeling-backward-love-queer-archive-shame",
+      "title": "Feeling Backward and the Queer Archive of Shame, Loss and Refusal",
       "discipline": "Literature",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:27:00Z",
-      "published_long": "26 December 2026, 02:27 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how one house holds three generations whose rooms keep incompatible memories of the same family past. The method reviews theories of domestic space, family saga and narrative memory, then applies a declared coding protocol to a composite novel organised by kitchen, corridor, bedroom and yard. The result shows that rooms function as rival archives, because each generation preserves objects that contradict the stories told at the table. Evidence from locked drawers, repaired furniture and repeated meals indicates that inheritance is negotiated through space before it is settled by law. The conclusion argues that the family novel extends memory studies by refusing a single household version of truth. This contribution helps readers map how affection, resentment and obligation are stored in floor plans, thresholds and habits of entering or avoiding particular rooms. Reading the floor plan closely also reveals who may enter without knocking, who must ask permission, and whose belongings are treated as clutter rather than heritage.",
+      "published_at": "2026-12-21T18:00:00Z",
+      "published_long": "21 December 2026, 18:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine feeling Backward and the Queer Archive of Shame, Loss and Refusal through the linked motifs of backward feelings and shame and stigma. The method combines close analysis of decisive scenes, including an unhappy ending reread without rescue, with classic theory, recent criticism and documented teaching practice. The central finding is that feeling backward stays with shame and loss that progress narratives of queer pride leave behind. Evidence from the backward-feeling reader and the proud progress narrator shows how progress refused redistributes sympathy, knowledge and blame across the queer archive. The article also answers the counter-reading that represents the redemptive reading that converts every queer past into progress, by tracking repetition, timing and cost rather than isolated symbols. Results therefore support an original contribution: a scene-by-scene account in which backward feelings explains the relation between private feeling and public order in Feeling Backward. The conclusion is that Heather Love makes backward feelings think, and that readers, teachers and translators should follow shame and stigma and the queer archive before settling the meaning of the backward-feeling reader or the ending.",
       "keywords": [
-        "family novel",
-        "three generations",
-        "house",
-        "memory",
-        "rooms"
+        "feeling backward",
+        "queer archive",
+        "shame",
+        "Love",
+        "history"
       ],
-      "code": "MI6RIPSKubg9"
+      "code": "ION98sHqDUgo"
+    },
+    {
+      "slug": "feiurinha-princesses-author-search",
+      "title": "The Princesses Have Grown Up: Feiurinha and the Author on Trial",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:57:00Z",
+      "published_long": "21 December 2026, 16:57 UTC (GMT)",
+      "abstract": "Reading O Fantástico Mistério de Feiurinha slowly, the article asks how metafiction in which characters demand their missing companion reorganises sympathy around Feiurinha and the fairy-tale princesses in a writer's desk invaded by grown princesses. Its aim is to treat metafiction as lived practice and princesses as a discipline learned beside others. The method combines close analysis of five pivotal moments with scholarship on children's and young adult literature, visual narrative and mediation. Results show an arc from exposure toward judgement, in which early vulnerability is neither erased nor converted into a simple triumph. Rereading sharpens the unresolved issue of whether authors own characters or owe them a future, instead of dissolving it into a lesson. The conclusion contributes a novel account of metafiction in which characters demand their missing companion as aesthetic design and ethical practice for mediators of metafiction. Teachers, librarians and caregivers gain questions for pausing, comparing scenes and protecting disagreement. The reading honours difficulty and delight together, refusing to separate literary form from childhood experience. Attention to Brazil clarifies how pleasure and difficulty cooperate instead of cancelling each other during reading.",
+      "keywords": [
+        "metafiction",
+        "princesses",
+        "Brazil",
+        "fairy tales",
+        "authorship"
+      ],
+      "code": "cewHM085aOcW"
+    },
+    {
+      "slug": "felicidade-clandestina-book-loan-girl",
+      "title": "The Postponed Book Loan in Felicidade Clandestina",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:00:00Z",
+      "published_long": "21 December 2026, 15:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine the Postponed Book Loan in Felicidade Clandestina through the linked motifs of the postponed loan as torture and reading desired before possessed. The method combines close analysis of decisive scenes, including the narrator begging for the promised book, with the social and formal criticism of Candido, Bosi and Schwarz and with recent scholarship. The central finding is that a red-haired girl torments the narrator by postponing the loan of a coveted storybook, making delayed reading into clandestine happiness. Evidence from the narrator who loves books and the red-haired girl who owns the book shows how the book as promised feast redistributes sympathy, knowledge and blame across a Recife childhood street. The article also answers the counter-reading that the cute-anecdote reading, which forgets the sadism of withholding and the hunger behind the joy, by tracking repetition, timing and cost rather than isolated symbols. Results therefore support an original contribution: a scene-by-scene account in which the postponed loan as torture explains the relation between private feeling and public order in Felicidade Clandestina. The conclusion is that Clarice Lispector makes the postponed loan as torture think, and that readers, teachers and translators should follow reading desired before possessed and childhood cruelty and class before settling the meaning of the narrator who loves books or the ending.",
+      "keywords": [
+        "book loan",
+        "reading",
+        "childhood",
+        "cruelty",
+        "happiness"
+      ],
+      "code": "W72XEbClCiko"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "fault-stars-hazel-gus-green-cancer-romance.json",
+      "reasons": [
+        "PDF missing title: expected text \"Okay? Okay: The Fault in Our Stars, Cancer and Hazel Grace Lancaster's Irony\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fault-stars-hazel-gus-green-cancer-romance | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Okay? Okay: The Fault in Our Stars, Cancer and Hazel Grace Lancaster's Irony\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "faust-luke-kaufmann-verse-forms.json",
+      "reasons": [
+        "PDF missing title: expected text \"Singing Gretchen: Verse Forms in English Translations of Goethe's Faust\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: faust-luke-kaufmann-verse-forms | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Singing Gretchen: Verse Forms in English Translations of Goethe's Faust\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "faye-small-country-burundi-childhood.json",
+      "reasons": [
+        "PDF must be 10-15 pages: 9",
+        "PDF missing title: expected text \"Small Country: Gabriel's Burundi Childhood Before the Killing\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: faye-small-country-burundi-childhood | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n2. PDF missing title: expected text \"Small Country: Gabriel's Burundi Childhood Before the Killing\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "feira-pregao-vendor-cry-market-poetry.json",
+      "reasons": [
+        "abstract too similar to published 'alice-wonderland-nonsense-logic-child-reader' (abstract similarity 0.66, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: feira-pregao-vendor-cry-market-poetry | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'alice-wonderland-nonsense-logic-child-reader' (abstract similarity 0.66, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45550,
+  "batch_inbox_bytes": 288434,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-MI6RIPSKubg9"
+    "Dragonfly-ION98sHqDUgo",
+    "Dragonfly-cewHM085aOcW",
+    "Dragonfly-W72XEbClCiko"
   ]
 }
