@@ -1,35 +1,58 @@
 {
   "approved": [
     {
-      "slug": "street-vendor-labels-fruit-with-metaphors-customers-argue-taste",
-      "title": "A street vendor labels fruit with metaphors while customers argue taste",
+      "slug": "sahara-nomad-pastoralists-gps-mobile-bank-wander-signal-save-narrate",
+      "title": "Nomads with GPS in the Sahara: Reading Pastoralists by Wander, Signal, Save, and Narrate",
       "discipline": "Literature",
-      "bncc": "",
-      "article_type": "review",
+      "bncc": "EM13CHS105",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:40:00Z",
-      "published_long": "25 December 2026, 23:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a street vendor who labels fruit with metaphors while customers argue about taste. The method reviews theories of genre, metaphor and market speech, then applies a declared coding protocol to a composite season of labels, tastings and disputes. The result shows that metaphors worked as a small literary genre: they promised flavour, invited argument and taught customers a vocabulary for ripeness they carried to other stalls. A mango called a sunset sold differently from a mango called sweet, and both sold differently after a customer disagreed aloud. The conclusion is that genre lives wherever form teaches expectation. Therefore literary study should attend to market labels as seriously as to poems, without forgetting that fruit must still taste good. The contribution is a practical genre rulebook, promise specifically, welcome refutation, revise in public and retire what flavour refutes, for vendors and teachers alike.",
+      "published_at": "2026-12-26T00:57:04Z",
+      "published_long": "26 December 2026, 00:57 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how students should read Sahara nomad pastoralists who use GPS and mobile banking without fixing a residence. The method follows one invented desert classroom, four printed textbook captions, and four careful rewrites of the same lesson script about wandering herders. Tuareg ethnography, postcolonial criticism, spatial theory, and literary criticism supply the tools for that reading. Results show that wander, signal, save, and narrate are four different jobs hidden inside one nomad story. A glowing phone rarely proves that a herder can answer in class, and a satellite signal rarely proves that water, pasture, or second chances have arrived. Grandmothers, children, camel herders, and registry clerks all appear as readers there. Therefore the conclusion rejects a simple choice between trusting the textbook caption and trusting the desert memory. A novel wander, signal, save, and narrate framework is the original contribution offered here. For literary education, it gives students a protocol for auditing routes, signals, savings, and appeals, separating the promised modernity from the lived lesson, and rewriting the caption until every speaking family can answer back honestly in public.",
       "keywords": [
-        "fruit labels",
-        "metaphor",
-        "genre",
-        "market speech",
-        "taste argument"
+        "sahara nomad pastoralists gps",
+        "mobile banking without residence",
+        "wander signal save narrate",
+        "tuareg textbook caption",
+        "postcolonial reading",
+        "literary education"
       ],
-      "code": "VFnhGqXdw4nL"
+      "code": "v4WZ7xS8KmaN"
+    },
+    {
+      "slug": "singapore-city-state-1965-separation-part-berth-enroll-narrate",
+      "title": "A City-State Parts in 1965: Reading Singapore by Part, Berth, Enroll, and Narrate",
+      "discipline": "Literature",
+      "bncc": "EM13CHS603",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T00:53:34Z",
+      "published_long": "26 December 2026, 00:53 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how students should read the 1965 separation of Singapore from Malaysia as a city-state story built on a port and on schooling. The method follows one invented harbour classroom, four printed separation notices, and four careful rewrites of the same school assembly script. Singapore history, postcolonial criticism, spatial theory, and literary criticism supply the tools for that reading. Results show that part, berth, enroll, and narrate are four different jobs hidden inside one founding story. A separated flag rarely proves that a dockworker can answer in class, and a busy berth rarely proves that teachers, books, or second chances have arrived. Grandmothers, children, stevedores, and registry clerks all appear as readers there. Therefore the conclusion rejects a simple choice between trusting the founding script and trusting the harbour memory. A novel part, berth, enroll, and narrate framework is the original contribution offered here. For literary education, it gives students a protocol for auditing separations, berths, enrollments, and appeals, separating the promised harbour from the lived lesson, and rewriting the script until every speaking family can answer back honestly in public.",
+      "keywords": [
+        "singapore malaysia separation 1965",
+        "city-state port education",
+        "part berth enroll narrate",
+        "founding story",
+        "postcolonial reading",
+        "literary education"
+      ],
+      "code": "OttJFumAzowU"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46075,
+  "batch_inbox_bytes": 106719,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-VFnhGqXdw4nL"
+    "Dragonfly-v4WZ7xS8KmaN",
+    "Dragonfly-OttJFumAzowU"
   ]
 }
