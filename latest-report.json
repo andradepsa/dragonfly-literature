@@ -1,12 +1,58 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "ancient-seeds-kept-centuries-germinate-water-keep-sleep-wake-tell",
+      "title": "Water After Centuries: Reading Ancient Seeds That Germinate by Keep, Sleep, Wake, and Tell",
+      "discipline": "Literature",
+      "bncc": "EM13CNT101",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:19:07Z",
+      "published_long": "26 December 2026, 01:19 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how students should read seeds kept for centuries that germinate when they finally receive water. The method follows one invented seed classroom, four printed seed packets, and four careful rewrites of the same lesson script about waking. Seed physiology, archive studies, plant humanities, and literary criticism supply the tools for that reading. Results show that keep, sleep, wake, and tell are four different jobs hidden inside one ancient seed story. A fresh green sprout rarely proves that the dating, the storage, or the provenance was honest, and a miracle headline rarely proves that dormancy was understood at all. Keepers, growers, teachers, and students all appear as readers there. Therefore the conclusion rejects a simple choice between trusting the miracle poster and trusting the dry seed packet. A novel keep, sleep, wake, and tell framework is the original contribution offered here. For literary education, it gives students a protocol for auditing keepings, sleepings, wakings, and tellings, separating the promised miracle from the lived lesson, and rewriting the packet until every speaking keeper can answer back honestly in public.",
+      "keywords": [
+        "ancient seeds centuries germinate water",
+        "seed dormancy literary reading",
+        "keep sleep wake tell",
+        "seed packet reading",
+        "archive memory provenance",
+        "literary education"
+      ],
+      "code": "94BvXu1rMLlk"
+    },
+    {
+      "slug": "paraguayan-market-traders-friendship-bridge-dawn-foz-cross-carry-price-return",
+      "title": "Before Dawn on the Friendship Bridge: Reading Paraguayan Market Traders in Foz do Iguaçu by Cross, Carry, Price, and Return",
+      "discipline": "Literature",
+      "bncc": "EM13CHS201",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:12:58Z",
+      "published_long": "26 December 2026, 01:12 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how students should read Paraguayan market traders who cross the Friendship Bridge before dawn to sell in Foz do Iguacu. The method follows one invented border classroom, four printed market posters, and four careful rewrites of the same lesson script about crossing. Border studies, spatial theory, infrastructure studies, and literary criticism supply the tools for that reading. Results show that cross, carry, price, and return are four different jobs hidden inside one dawn crossing story. A fresh bridge photograph rarely proves that a trader can answer in class, and a bargain slogan rarely proves that documents, wages, or second chances have arrived. Traders, porters, drivers, and stall keepers all appear as readers there. Therefore the conclusion rejects a simple choice between trusting the market poster and trusting the bridge memory. A novel cross, carry, price, and return framework is the original contribution offered here. For literary education, it gives students a protocol for auditing crossings, carryings, pricings, and appeals, separating the promised bargain from the lived lesson, and rewriting the poster until every speaking trader can answer back honestly in public.",
+      "keywords": [
+        "paraguayan market traders",
+        "friendship bridge dawn foz",
+        "cross carry price return",
+        "market poster reading",
+        "population flows",
+        "literary education"
+      ],
+      "code": "Efw2hgQDIB4a"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 106440,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-94BvXu1rMLlk",
+    "Dragonfly-Efw2hgQDIB4a"
+  ]
 }
