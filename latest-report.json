@@ -1,12 +1,69 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "baroque-sermon-antithesis-empty-pulpit-address-accuse-console-release",
+      "title": "The Empty Pulpit: Baroque Antithesis in a Contemporary Sermon-Poem of Address, Accusation, Consolation, and Release",
+      "discipline": "Literature",
+      "bncc": "EM13LP048",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T12:22:57Z",
+      "published_long": "26 December 2026, 12:22 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how Baroque sermon antithesis can work inside a contemporary sermon-poem without becoming period costume. The invented twelve-part poem addresses an empty pulpit in a neighbourhood hall. Its method is a close reading protocol built around four moves: address, accusation, consolation, and release. Each part was coded for named cost, second-voice answer, refrain change, and decision changed after release. The main finding is that antithesis earns its place only when both opposed terms carry a price. Evidence from the model shows nine strong parts, twenty-seven priced antitheses, and eight releases that alter a later choice. Weak parts keep the balanced syntax but remove cost, witness, or consequence. The conclusion is that permanence in Brazilian literature is a working engine, not a museum label. This contribution offers a new framework for reading assimilation, rupture, and continuity in present-day writing. Teachers can use the four moves to test whether an old form still thinks. An empty pulpit therefore becomes a measure of voice, debt, mercy, and freedom.",
+      "keywords": [
+        "baroque antithesis",
+        "empty pulpit",
+        "sermon-poem",
+        "address accusation consolation release",
+        "Brazilian literature",
+        "literary education"
+      ],
+      "code": "h0VCsNhwLIRE"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "literature-character-tragedy-blended-courses-equity-and-access-46.json",
+      "reasons": [
+        "title too similar to published 'literature-realism-tragedy-rural-communities-equity-and-access-39' (title word overlap 62%/45%, must be under 50%; shared words: ['access', 'and', 'equity', 'in', 'tragedy']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'literature-realism-tragedy-rural-communities-equity-and-access-39' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-character-tragedy-blended-courses-equity-and-access-46 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'literature-realism-tragedy-rural-communities-equity-and-access-39' (title word overlap 62%/45%, must be under 50%; shared words: ['access', 'and', 'equity', 'in', 'tragedy']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'literature-realism-tragedy-rural-communities-equity-and-access-39' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "literature-metaphor-tragedy-youth-programmes-equity-and-access-44.json",
+      "reasons": [
+        "title too similar to published 'literature-realism-tragedy-rural-communities-equity-and-access-39' (title word overlap 62%/45%, must be under 50%; shared words: ['access', 'and', 'equity', 'in', 'tragedy']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'literature-realism-tragedy-rural-communities-equity-and-access-39' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-metaphor-tragedy-youth-programmes-equity-and-access-44 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'literature-realism-tragedy-rural-communities-equity-and-access-39' (title word overlap 62%/45%, must be under 50%; shared words: ['access', 'and', 'equity', 'in', 'tragedy']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'literature-realism-tragedy-rural-communities-equity-and-access-39' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "literature-plot-tragedy-online-courses-equity-and-access-47.json",
+      "reasons": [
+        "title too similar to published 'literature-realism-tragedy-rural-communities-equity-and-access-39' (title word overlap 62%/45%, must be under 50%; shared words: ['access', 'and', 'equity', 'in', 'tragedy']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'literature-realism-tragedy-rural-communities-equity-and-access-39' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-plot-tragedy-online-courses-equity-and-access-47 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'literature-realism-tragedy-rural-communities-equity-and-access-39' (title word overlap 62%/45%, must be under 50%; shared words: ['access', 'and', 'equity', 'in', 'tragedy']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'literature-realism-tragedy-rural-communities-equity-and-access-39' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "northeastern-drought-novel-signal-stone-climb-bar-message-return.json",
+      "reasons": [
+        "title too similar to published 'northeastern-novel-drought-cellphone-cistern-literature-review' (title word overlap 50%/30%, must be under 50%; shared words: ['a', 'and', 'drought', 'northeastern', 'novel', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'drought-novel-rain-gauge-notebook-millimetre-mark-message-ration' (title word overlap 54%/35%, must be under 50%; shared words: ['and', 'by', 'drought', 'message', 'novel', 'reading', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: northeastern-drought-novel-signal-stone-climb-bar-message-return | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'northeastern-novel-drought-cellphone-cistern-literature-review' (title word overlap 50%/30%, must be under 50%; shared words: ['a', 'and', 'drought', 'northeastern', 'novel', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'drought-novel-rain-gauge-notebook-millimetre-mark-message-ration' (title word overlap 54%/35%, must be under 50%; shared words: ['and', 'by', 'drought', 'message', 'novel', 'reading', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 234424,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-h0VCsNhwLIRE"
+  ]
 }
