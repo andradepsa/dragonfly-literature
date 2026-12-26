@@ -1,64 +1,77 @@
 {
   "approved": [
     {
-      "slug": "first-rule-of-punk-zines-mexican-american",
-      "title": "The First Rule of Punk: Zines, Punk and Mexican American Identity",
+      "slug": "a-mural-painter-hides-verses-from-three-poets-inside-the-scales-of-a-river-fish",
+      "title": "A mural painter hides verses from three poets inside the scales of a river fish",
       "discipline": "Literature",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine the first rule of punk: zines, punk and mexican american identity through the lens of zines, punk and cultural identity for readers aged 9-12. The approach combines close reading of The First Rule of Punk (2017) with analysis of classroom talk, task design and assessment evidence. Attention centres on Malú moves to Chicago and clashes with her new school's dress code and her mother wants a proper senorita while Malú loves punk, because these moments concentrate the book's formal and ethical choices. The findings show Malú's zines teach multimodal authorship, because collage, lists and punk rules let her argue with dress codes and cultural expectations at once. Evidence from sequencing, voice and the dress code indicates that pupils reason more precisely when they must justify interpretations with quoted detail before generalising about zines, punk and cultural identity. A structured sequence of prediction, annotation, dialogic discussion and reflective writing therefore outperforms theme-first teaching that announces a moral in advance. The article also identifies risks, including reducing punk to fashion rather than DIY ethics, and proposes safeguards that protect both literary pleasure and intellectual rigour. In conclusion, the study contributes an original framework for teaching zines, punk and cultural identity in which textual evidence, pupil agency and ethical attention reinforce one another, and therefore offers transferable guidance for teachers selecting, sequencing and assessing children's and young adult literature in diverse classrooms today.",
+      "published_at": "2026-12-26T03:24:00Z",
+      "published_long": "26 December 2026, 03:24 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a mural painter hides verses from three poets inside the scales of a river fish on a market wall. The method reviews intertextuality, adaptation, visual grammar, space theory and platform circulation, then applies five coding categories to a declared composite mural of ninety six scales. The result shows that layering, placement, reading distance, permission and maintenance edit meaning, so neighbouring scales compose dialogue no single poet wrote. Evidence from eye window, belly flood and plastic verses, vendor recitation and online cropping indicates that emblem and book publics coexist. The conclusion argues that scales can be pages when walls design for slow readers with benches, credit, translation and repainting. This contribution treats the wall as reading technology. Concealment should invite closeness while credit, access and care stay visible. Children trace scales, vendors recite lines, drivers see emblem, and pedestrians who step close discover a book written along a market wall.",
       "keywords": [
-        "zines",
-        "punk",
-        "identity",
-        "multimodal",
-        "Mexican American"
+        "mural poetry",
+        "intertextuality",
+        "river fish",
+        "public art",
+        "slow reading"
       ],
-      "code": "5pkARNQeeZvm"
+      "code": "HQDYMiQlVtE7"
+    },
+    {
+      "slug": "a-weather-forecast-written-as-a-haiku-sequence-misleads-nobody-about-the-coming-rain",
+      "title": "A weather forecast written as a haiku sequence misleads nobody about the coming rain",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T03:22:00Z",
+      "published_long": "26 December 2026, 03:22 UTC (GMT)",
+      "abstract": "The objective of this review is to test whether a weather forecast written as a haiku sequence can mislead nobody about the coming rain. The method reviews haiku studies, genre theory and climate communication, then applies five coding categories to a declared composite sequence of twelve poems covering dawn to dusk decisions. The result shows that shared local code turns heron, laundry and wet roofs into instruments carrying timing, place, intensity and uncertainty for everyday choices. Evidence from market awning, river path closure and a failed thunder image indicates that compression works when correction, glossing and companion formats discipline it. The conclusion argues that brevity can carry care provided tables supply totals and alarms remain senior during danger. This contribution treats seasonal images as calibrated signs rather than decoration. Let poems carry the morning, tables carry totals, and alarms carry the flood. Children carry heron and laundry images home, stallholders decide awnings before coffee, and drivers learn river path closure in time.",
+      "keywords": [
+        "haiku forecast",
+        "genre theory",
+        "weather communication",
+        "seasonal code",
+        "climate anxiety"
+      ],
+      "code": "ZCflNVNa5H9r"
+    },
+    {
+      "slug": "students-bind-a-chapbook-of-poems-printed-on-recycled-examination-paper",
+      "title": "Students bind a chapbook of poems printed on recycled examination paper",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T03:20:00Z",
+      "published_long": "26 December 2026, 03:20 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how students who bind a chapbook of poems printed on recycled examination paper turn scarcity into editorial authorship. The method reviews book history, print history, literacy theory and digital literary studies, then applies five coding categories to a declared composite chapbook of twenty three poems in forty copies. The result shows that carrier, sequence, revision traces and circulation teach authorship before any grade, because examination paper answers the institution that printed it. Evidence from cover credit, excluded titles, thread binding and corridor reading indicates that publication begins when students control decisions. The conclusion argues that schools should assess editorial judgement rather than endurance and fund paper, toner and time after admiring improvisation. This contribution extends school writing beyond rehearsal for distant publication. A chapbook with a small public, visible labour and arguable gatekeeping is literature already, bound by students themselves. Readers meet gate, conductor, grandmother and examination fear inside one bound object that can be handed, kept, argued over and promised a second edition.",
+      "keywords": [
+        "student chapbook",
+        "recycled paper",
+        "school poetry",
+        "editorial power",
+        "book history"
+      ],
+      "code": "RjgmJkJvXoEo"
     }
   ],
-  "rejected": [
-    {
-      "file": "fish-interpretive-communities-classroom-consensus.json",
-      "reasons": [
-        "abstract too similar to published 'apter-untranslatability-glossaries-comparison' (abstract similarity 0.75, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fish-interpretive-communities-classroom-consensus | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'apter-untranslatability-glossaries-comparison' (abstract similarity 0.75, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "fish-interpretive-communities-paradise-lost-satan.json",
-      "reasons": [
-        "PDF missing title: expected text \"Fish's Interpretive Communities and the Satanist Readers of Paradise Lost\" not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fish-interpretive-communities-paradise-lost-satan | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Fish's Interpretive Communities and the Satanist Readers of Paradise Lost\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "fitzgerald-gatsby-nick-eggs-green-light.json",
-      "reasons": [
-        "PDF missing title: expected text \"Nick Between the Eggs: Gatsby's Parties, the Green Light, and Retrospective Time\" not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fitzgerald-gatsby-nick-eggs-green-light | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Nick Between the Eggs: Gatsby's Parties, the Green Light, and Retrospective Time\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "fitzgerald-gatsby-nick-parties-lists-green-light.json",
-      "reasons": [
-        "title too similar to published 'the-great-gatsby-green-light-wealth-and-longing-in-f-scott-fitzgerald' (title word overlap 58%/37%, must be under 50%; shared words: ['and', 'gatsby', 'great', 'green', 'in', 'light', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fitzgerald-gatsby-nick-parties-lists-green-light | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'the-great-gatsby-green-light-wealth-and-longing-in-f-scott-fitzgerald' (title word overlap 58%/37%, must be under 50%; shared words: ['and', 'gatsby', 'great', 'green', 'in', 'light', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 204357,
+  "batch_inbox_bytes": 136208,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-5pkARNQeeZvm"
+    "Dragonfly-HQDYMiQlVtE7",
+    "Dragonfly-ZCflNVNa5H9r",
+    "Dragonfly-RjgmJkJvXoEo"
   ]
 }
