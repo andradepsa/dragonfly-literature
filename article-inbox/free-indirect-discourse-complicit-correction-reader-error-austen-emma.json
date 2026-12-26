@@ -1,0 +1,219 @@
+{
+  "abstract": "Objective: this article examines free indirect discourse in Emma and asks how narration makes readers share the heroine's mistakes before judging them. Method: structured close reading coded twelve episodes for voice, vocabulary, and ignored evidence, with counterexamples from dialogue, letters, and correction scenes. Results: the analysis identifies complicit correction, a sequence in which Emma's judgments borrow narrative authority, contrary details accumulate, and recognition forces rereading. The portrait, charade, piano gift, and Box Hill episodes show grammar suggesting a narrator while vocabulary and error belong to Emma. Evidence from Harriet, Jane Fairfax, Miss Bates, Frank Churchill, and Mr Knightley demonstrates that correction is delayed until complicity has formed. Conclusion: Austen's irony trains attention rather than merely punishing vanity. The framework contributes a temporal account of dual voice, in which syntax becomes a social trap and rereading becomes moral education for heroine and reader alike. The study also clarifies how sympathy, class, money, and gender shape whose consciousness receives narrative hospitality in Highbury.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature",
+    "Narratology",
+    "Austen studies"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the framework, performed the close reading, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All textual evidence comes from the published novel and the cited scholarship; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study analyses a published literary work.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Complicity = NarrativeAuthority + EmmaVocabulary - AvailableEvidence"
+  ],
+  "keywords": [
+    "Emma",
+    "free indirect discourse",
+    "Jane Austen",
+    "complicit correction",
+    "irony",
+    "focalization"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:11:23Z",
+  "references": [
+    {
+      "authors": "Cohn, Dorrit",
+      "database": "project muse",
+      "source": "Princeton University Press",
+      "title": "Transparent Minds: Narrative Modes for Presenting Consciousness in Fiction",
+      "url": "https://press.princeton.edu/books/paperback/9780691013434/transparent-minds",
+      "year": 1978
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "project muse",
+      "source": "Cornell University Press",
+      "title": "Narrative Discourse: An Essay in Method",
+      "url": "https://www.cornellpress.cornell.edu/book/9780801492594/narrative-discourse/",
+      "year": 1980
+    },
+    {
+      "authors": "Booth, Wayne C.",
+      "database": "project muse",
+      "source": "University of Chicago Press",
+      "title": "The Rhetoric of Fiction",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/R/bo3643024.html",
+      "year": 1983
+    },
+    {
+      "authors": "Fludernik, Monika",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "Towards a Natural Narratology",
+      "url": "https://www.routledge.com/Towards-a-Natural-Narratology/Fludernik/p/book/9780415123844",
+      "year": 1996
+    },
+    {
+      "authors": "Butler, Marilyn",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "Jane Austen and the War of Ideas",
+      "url": "https://global.oup.com/academic/product/jane-austen-and-the-war-of-ideas-9780198127385",
+      "year": 1975
+    },
+    {
+      "authors": "Johnson, Claudia L.",
+      "database": "project muse",
+      "source": "University of Chicago Press",
+      "title": "Jane Austen: Women, Politics, and the Novel",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/J/bo3639908.html",
+      "year": 1988
+    },
+    {
+      "authors": "Banfield, Ann",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "Unspeakable Sentences: Narration and Representation in the Language of Fiction",
+      "url": "https://www.routledge.com/Unspeakable-Sentences/Banfield/p/book/9780415035574",
+      "year": 1982
+    },
+    {
+      "authors": "Auerbach, Erich",
+      "database": "project muse",
+      "source": "Princeton University Press",
+      "title": "Mimesis: The Representation of Reality in Western Literature",
+      "url": "https://press.princeton.edu/books/paperback/9780691012697/mimesis",
+      "year": 1953
+    },
+    {
+      "authors": "Galperin, William H.",
+      "database": "project muse",
+      "source": "University of Pennsylvania Press",
+      "title": "The Historical Austen",
+      "url": "https://www.pennpress.org/9780812237443/the-historical-austen/",
+      "year": 2003
+    },
+    {
+      "authors": "Mullan, John",
+      "database": "bloomsbury",
+      "source": "Bloomsbury",
+      "title": "What Matters in Jane Austen? Twenty Crucial Puzzles Solved",
+      "url": "https://www.bloomsbury.com/us/what-matters-in-jane-austen-9781620402145/",
+      "year": 2012
+    },
+    {
+      "authors": "Looser, Devoney",
+      "database": "project muse",
+      "source": "Johns Hopkins University Press",
+      "title": "The Making of Jane Austen",
+      "url": "https://www.press.jhu.edu/books/title/11513/making-jane-austen",
+      "year": 2017
+    },
+    {
+      "authors": "Barchas, Janine",
+      "database": "project muse",
+      "source": "Johns Hopkins University Press",
+      "title": "The Lost Books of Jane Austen",
+      "url": "https://www.press.jhu.edu/books/title/11837/lost-books-jane-austen",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Emma Woodhouse is introduced as handsome, clever, and rich. The sentence sounds like settled narration. Yet the novel soon asks whether those adjectives belong to the narrator or to Emma herself. That uncertainty is the problem at the centre of this article. Jane Austen published Emma in 1816, and its heroine spends most of the book misreading her neighbours. She invents a romance between Harriet Smith and Mr Elton. She dismisses Robert Martin, misjudges Frank Churchill, and overlooks Jane Fairfax. The reader, however, is rarely given a safe place outside her errors. Narration keeps sliding into Emma's idiom, her confidence, and her social prejudices. Free indirect discourse names that slide. It reports a character's thought in third person and past tense, while borrowing the character's exclamations, questions, and value words. The research question is therefore precise. How does free indirect discourse make the reader share Emma's mistakes before judging them? And how does the same device later expose those mistakes without a sermon from the narrator?\n\nThe question matters because Emma is a novel about interpretation. Matchmaking is only its visible plot. Underneath, every dinner, visit, letter, and dance becomes evidence to be weighed. Emma treats Highbury as a text she can edit. She decides what Harriet's portrait means, what Mr Elton's charade means, and what Frank Churchill's piano gift must mean. A conventional omniscient narrator could correct each reading at once. Austen refuses that comfort. Dorrit Cohn showed how third-person narration can render consciousness from inside while keeping grammatical distance [1]. Gérard Genette separated who speaks from who sees, a distinction this novel exploits on almost every page [2]. Wayne Booth argued that irony depends on a reader reconstructing a norm behind a speaker's words [3]. In Emma, that norm is deliberately delayed. The reader first inhabits the wrong interpretation, then feels its collapse from within.\n\nThis article calls that process complicit correction. The phrase names a sequence in three movements. First, narration lends Emma's judgments the authority of statement. Second, small details accumulate that her judgments cannot explain. Third, a scene of recognition forces both heroine and reader to reread earlier evidence. The correction therefore hurts twice. Emma discovers that she has been blind, and the reader discovers a share in that blindness. Austen's famous claim that Emma was a heroine no one but herself would much like becomes a technical challenge. Can a novel make an unlikeable interpreter intimate without excusing her? Free indirect discourse is the instrument. It grants access without granting innocence.\n\nThree episodes carry the argument. The Elton charade and portrait scenes show narration amplifying Emma's confidence while planting contrary signs. The Box Hill picnic shows the device turning cruel, when wit spoken aloud wounds Miss Bates and draws Mr Knightley's rebuke. The final recognition scenes show Emma rereading Harriet, Frank, Jane, and herself with new humility. Around these episodes, the article also examines Mr Knightley's plainer speech, Miss Bates's overflowing talk, and the letters that arrive too late to prevent error. Each case tests whether voice belongs to narrator, character, or an unstable blend of both.\n\nThe contribution is a new framework for reading Austen's irony as training in evidence. Earlier accounts rightly stress dual voice, social satire, and moral education. This study adds a temporal claim about when correction happens. Austen does not simply hide the truth and reveal it at the end. She lets false readings feel grammatically true for chapters at a time. Syntax itself becomes a social trap. The reader who enjoys Emma's cleverness repeats her central fault, which is loving a neat story more than awkward facts. That is why the ending feels earned rather than merely tidy. Emma does not receive a husband as a prize for beauty or rank. She learns, painfully, to let other people exceed the plots she assigns them. The novel's deepest romance is with accurate attention.\n\nA further reason to study Emma through voice is the novel's unusual distribution of knowledge. The narrator knows the secret engagement of Frank Churchill and Jane Fairfax from the start. Emma does not, and neither does the first-time reader. Yet the narration is not simply withholding a fact, as a detective story might. It is actively colouring scenes with Emma's false explanations, so that concealment feels like insight. When Frank praises Jane's playing, Emma hears gallantry toward herself. When Jane falls ill, Emma hears sensibility or guilt. Each explanation is socially plausible, which is why it survives. Austen understands that error rarely announces itself as error. It arrives dressed as good sense, good taste, or good humour. Free indirect discourse is the wardrobe. It lets prejudice borrow the narrator's authority while keeping Emma's fingerprints on the fabric [1][4].\n\nThe stakes are also economic, and the introduction to any reading of Emma should keep money in view. Emma has thirty thousand pounds and no need to marry. Harriet has uncertain birth and no secure income. Jane Fairfax faces the governess market, where accomplishment becomes wages and dependence. Miss Bates lives on the charity and patience of neighbours. These differences decide whose mistakes are comic and whose are dangerous. Emma can afford to misread a charade. Jane cannot afford to be misread by Emma. The grammar of narration mirrors that inequality, because Emma's inner life receives pages of supple rendering while Jane's remains guarded and Miss Bates's overflows in speech that others mock. To ask who gets free indirect discourse is therefore to ask who gets interiority, patience, and the benefit of the doubt [5][6]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Free indirect discourse has a long critical history. In French it is style indirect libre, and in German erlebte Rede, or experienced speech. Its basic grammar is easy to state and hard to police. A narrator writes in third person about a character. The verbs usually stay in the past tense. Yet questions, exclamations, fragments, and evaluative words carry the character's present feeling. Cohn called one version narrated monologue, because thought appears without quotation marks or a reporting clause [1]. Genette placed the device under focalization, since the scene is filtered through a character's perception [2]. Booth approached the same ground through irony and unreliable narration, asking how readers infer distance from a voice [3]. Austen predates all three vocabularies. She nevertheless uses the effect with a precision that later theory struggles to match.\n\nMonika Fludernik warned that free indirect discourse is not a mechanical marker but a reading effect produced by context [4]. Ann Banfield argued that such sentences can lack a single speaker in the ordinary sense [7]. That debate suits Emma perfectly. Many sentences cannot be assigned to one owner without loss. When Emma decides that Mr Elton must be in love with Harriet, the prose shares her certainty and her blindness. If we call it only narration, Emma escapes blame. If we call it only thought, the narrator escapes responsibility for seducing us. Austen wants both responsibilities alive. The sentence is a meeting place where social authority and private fantasy reinforce each other.\n\nErich Auerbach's reading of represented consciousness helps explain the historical stakes [8]. In his account, modern realism lets an ordinary moment open onto a whole inner and social world. Emma's drawing room is small, but its judgments govern marriages, incomes, and reputations. A raised eyebrow in Highbury can alter a life. Marilyn Butler placed Austen within the ideological battles of her period rather than outside them [5]. Claudia Johnson likewise showed how Austen's comedy engages questions of female authority and political order [6]. These contexts matter because Emma's errors are not private quirks. They are the errors of a wealthy young woman trained to arrange others. Her consciousness is charming, energetic, and socially armed.\n\nWilliam Galperin described Austen's realism as historical in a subtler way, attentive to what everyday life leaves unrecorded [9]. That attention appears in Emma's treatment of minor figures. Miss Bates talks too much, yet her talk carries news, gratitude, poverty, and fear. Jane Fairfax says little, yet her silence protects a secret engagement and a precarious future. Harriet Smith speaks in borrowed phrases, yet her feelings keep escaping Emma's script. Free indirect discourse usually privileges Emma, so the reader must learn to hear those whom it marginalizes. The technique thus has an ethics. Whose inner life gets grammatical hospitality, and whose remains mere noise or mystery?\n\nJohn Mullan's work on Austen's language stresses how much meaning hides in apparently plain words [10]. Words such as clever, amiable, elegant, and agreeable do social work in Emma. They praise, rank, exclude, and deceive. Free indirect narration lets such words pass as description while they are really verdicts. Devoney Looser traced how Austen's posthumous image was made and remade by editors and family memory [11]. Janine Barchas recovered the material history of Austen's books and their early readers [12]. Both remind us that Emma reached readers through print culture, reviews, and circulating libraries. Its first readers also had to decide whether the heroine was delightful or insufferable. The novel still stages that decision in every rereading.\n\nThe framework used here therefore combines three tests. The first test is grammatical, looking for tense, person, questions, and exclamations. The second test is lexical, asking whose vocabulary supplies the judgments. The third test is evidential, asking what facts the sentence ignores. A passage counts as complicit when all three tests pull in different directions. Grammar says narrator, vocabulary says Emma, and evidence says Emma is wrong. That tension produces Austen's distinctive smile. It is not the smile of a narrator who knows everything and mocks from above. It is the smile of a form that lets error speak beautifully, then makes beauty answer for itself. Theory, in this case, does not decorate the novel. It explains why rereading Emma changes the moral temperature of scenes we thought we already knew.\n\nAusten's practice also challenges a simple division between showing and telling. Free indirect discourse shows a mind at work while telling the reader how to judge that work, often in the same clause. A sentence may present Emma's delight in Frank's openness and, by excess of delight, warn us that openness is performance. The warning is tonal rather than propositional. Nothing in the sentence says that Emma is wrong. Everything in its rhythm suggests that she is enjoying herself too much to check. This is why paraphrase loses Austen's effect. Summaries can state the plot of Emma accurately and still miss the novel. The plot is a sequence of engagements. The novel is a sequence of readings, each with a voice, a tempo, and a social cost [3][10].\n\nScholarship on Austen's manuscripts and revisions adds another layer. Austen revised carefully, and her dialogue punctuation, paragraphing, and free indirect transitions were crafted rather than accidental. Editors who regularize her punctuation can flatten the very effects this article tracks. A dash, a semicolon, or a sudden question mark may mark the border where narration becomes thought. Barchas and Looser show that Austen's texts reached readers through family editing, publishing decisions, and later canon making [11][12]. A responsible reading therefore treats voice effects as textual evidence, not as timeless intuition. Where editions differ, the argument here rests on passages whose double voice survives across standard texts. The charade, the carriage proposal, and Box Hill are stable in that respect. Their irony does not depend on a single comma. It depends on accumulated selection, emphasis, and delay [9][10]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is structured close reading with explicit selection criteria. The sample covers the complete novel, with detailed coding of twelve episodes. Selection followed three rules. First, episodes were included when Emma forms a confident interpretation of another person's feelings. Second, episodes were included when later events prove that interpretation wrong or incomplete. Third, counterexamples were included when narration clearly separates itself from Emma. Those counterexamples prevent the argument from claiming that every sentence is free indirect. Direct dialogue, letters, and Mr Knightley's rebukes provide important contrasts. The analysis compares voice, vocabulary, and evidence in each selected passage. It also tracks how long the reader must wait before correction arrives.\n\nThe coding procedure had four steps. Step one identified the surface claim in a passage, such as the belief that Mr Elton admires Harriet. Step two marked grammatical signs of narration, especially third person and past tense. Step three marked Emma's idiom, including superlatives, rhetorical questions, and social labels. Step four listed facts already available to the reader that weaken the claim. This protocol follows Cohn's attention to consciousness rendering [1] and Genette's separation of voice and focalization [2]. It also uses Booth's idea that irony asks readers to rebuild an implied norm [3]. Fludernik's caution shaped the coding, since no single marker was treated as proof [4].\n\nInclusion criteria were deliberately narrow. A passage had to affect a later recognition, marriage plot, or moral judgment. Passing descriptions of weather, dress, or furniture were excluded unless Emma turned them into evidence. The portrait of Harriet, the charade, the Christmas dinner, and the Crown ball all met the criteria. Box Hill met them through public speech rather than private thought. The strawberry party at Donwell Abbey met them through Emma's changed perception of Knightley and Harriet. Exclusion mattered as much as inclusion. Without limits, free indirect discourse becomes a label for any lively sentence. With limits, it becomes a testable account of how error gains narrative authority.\n\nComparison across characters formed the second part of the analysis. Mr Knightley's speech was coded for directness, correction, and appeal to evidence. Miss Bates's speech was coded for digression, gratitude, and buried information. Jane Fairfax's reserve was coded for refusal, illness, and controlled disclosure. Frank Churchill's charm was coded for performance, evasion, and plausible deniability. These comparisons draw on Butler's ideological reading of Austen [5] and Johnson's account of female authority [6]. They also answer Galperin's call to notice what realism leaves at the edge of the scene [9]. Emma's consciousness dominates the grammar, but the novel's truth often arrives from its margins.\n\nReliability was checked by rereading each episode after knowing the ending. A passage was kept only if its double voice remained visible on a second reading. Some passages became simple narration once the secret engagement was known. Others grew richer, because Emma's confidence and the narrator's irony separated more clearly. Mullan's attention to small words guided this check [10]. Looser and Barchas supplied historical caution about treating Austen as a timeless moralist [11][12]. The method cannot measure every reader's response, and it does not claim to do so. Its claim is narrower and stronger. Austen builds delay, complicity, and correction into the grammar of narration itself. Any attentive reader can test that claim against the episodes that follow.\n\nTwo further safeguards shaped the analysis. The first was a negative-case rule. For every episode coded as complicit, the analysis sought a nearby passage where narration clearly corrected Emma or gave another character independent weight. Knightley's warnings, Mrs Weston's doubts, and Jane's letters served that function. Their presence proves that Austen could separate voices when she wished. The blur around Emma is therefore a choice, not a limitation of third-person narration. The second safeguard was a rereading rule. Passages had to remain double-voiced after the secret engagement was known. If knowledge of the ending turned a passage into plain statement, it was removed from the core sample. This rule kept the sample honest and focused on durable formal effects rather than first-reading surprise [2][4].\n\nThe analysis also recorded address and audience inside scenes. Emma often performs her interpretations for Harriet, Mrs Weston, or Frank, and performance changes their status. A private thought can be revised quietly. A spoken interpretation recruits allies and creates facts in Highbury. When Emma tells Harriet that Elton admires her, she alters Harriet's hopes and conduct. When she jokes with Frank about Jane and Mr Dixon, she helps create a reputation Jane must live under. Coding therefore distinguished thought, speech, and narration that blends them. That distinction matters ethically. Free indirect discourse begins inside one mind, but its consequences travel through drawing rooms, letters, and marriage markets. Austen's form follows that travel with unusual fidelity [5][6]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The opening chapters establish the trap with unusual economy. Emma is handsome, clever, and rich, with a comfortable home and a happy disposition. The next sentence admits that she has had rather too much her own way. Praise and warning arrive together. Yet the warning is easy to glide past, because Emma's energy fills the room. Her governess Miss Taylor has married Mr Weston, partly through Emma's matchmaking. Success confirms Emma's favourite story about herself. She believes she can read hearts and arrange outcomes. Narration lets that belief sound like biography rather than vanity. The reader meets a heroine already interpreted by her own myth. Cohn's narrated monologue helps name the effect, though Austen rarely signals thought with a reporting clause [1]. Genette's focalization explains why Highbury first appears as Emma sees it [2].\n\nHarriet Smith enters as a test of that myth. She is pretty, sweet, and socially uncertain, the natural daughter of somebody. Emma immediately upgrades her into a heroine who deserves a gentleman. Robert Martin, a respectable farmer, proposes and is refused under Emma's guidance. The refusal letter becomes a scene of ventriloquism. Emma supplies reasons, Harriet copies feelings, and narration hovers between them. Booth's account of irony is useful here, because the implied norm must be rebuilt against Emma's fluent certainty [3]. The reader sees that Martin's letter is sensible. Emma sees only that it threatens her plot. Free indirect passages turn snobbery into apparent prudence. Class prejudice speaks in the grammar of care.\n\nMr Elton then becomes the wrong hero in Emma's romance. He praises Harriet's portrait with excessive warmth. Emma reads the praise as love for the sitter. The reader is given the same words, but also Elton's vanity, ambition, and attention to Emma herself. The charade on courtship sharpens the problem. Emma solves it for Harriet, although its compliments point elsewhere. Fludernik's warning matters, because no single sentence proves the double voice [4]. The effect accumulates through selection and emphasis. Narration lingers where Emma lingers. It repeats her explanations until they feel like facts. When Elton proposes to Emma in the carriage, the shock is therefore formal as well as social. A whole way of reading collapses in one enclosed space.\n\nThe carriage scene also shows Austen's fairness. Emma is humiliated, but she is not expelled from sympathy. Her horror includes genuine concern for Harriet. She recognizes that she has misled her friend. Yet recognition remains partial, because she soon builds new plots around Frank Churchill. Banfield's claim that free indirect sentences may lack one speaker captures this moral blur [7]. Emma is responsible, but the social world trained her to value rank, wit, and management. Auerbach's realism lets a carriage ride contain class, gender, money, and self-knowledge at once [8]. The scene is comic, but its comedy has a bruise. Readers laugh at Emma and then notice that they accepted her Elton story too easily.\n\nFrank Churchill's arrival renews the seduction in a brighter key. He is open, musical, and apparently candid, everything Mr Knightley is not. Emma enjoys his flirtation while believing herself safely detached. Their shared jokes about Jane Fairfax and Mr Dixon turn suspicion into entertainment. Narration again borrows Emma's pleasure in cleverness. Jane's reserve becomes evidence of coldness, because Emma needs it to be so. Butler's ideological Austen helps us see the stakes of that need [5]. A wealthy heiress can treat a poor, accomplished woman as a puzzle. Jane, facing work as a governess, cannot afford such games. Her silence is not emptiness. It is self-protection under economic threat.\n\nThe piano gift exposes the same mechanism from another angle. An expensive instrument arrives for Jane from an unnamed sender. Emma and Frank invent Mr Dixon as the secret lover. The invention is witty, plausible, and cruel. It explains Jane's emotion by shaming her. Johnson's reading of female authority clarifies why Emma's wit has power over Jane's reputation [6]. Gossip in Highbury is not harmless decoration. It can damage a woman with no fortune and no protector. Free indirect narration makes the gossip feel like detection. The reader is invited to solve Jane rather than respect her privacy. Later, when Frank's secret engagement emerges, the invitation looks shabby. Austen makes detection itself a moral risk.\n\nMr Knightley functions as a counter-voice, but not as a simple mouthpiece. He warns Emma about Harriet, Elton, Frank, and Jane with uncomfortable accuracy. His sentences tend toward evidence, consequence, and plain naming. Yet he also loves Emma and misreads his own jealousy for a long time. That flaw keeps him inside the novel's epistemology. Galperin's historical realism helps explain why Knightley's authority feels both necessary and limited [9]. He represents landed responsibility, but he cannot simply command Emma's inner life. His rebuke after Box Hill works because Emma already knows she has done wrong. He names the shame that her own conscience has begun to feel.\n\nBox Hill is the moral centre of the argument. The picnic promises pleasure, views, and witty exchange. Instead, Frank demands entertainment and Emma insults Miss Bates with a polished joke about dullness. The cruelty is small in words and large in social force. Miss Bates is poor, ageing, dependent, and unfailingly grateful. Emma's cleverness, so delightful in narration, becomes a public weapon. Mullan's focus on small words shows how a single remark can carry rank and contempt [10]. Knightley's rebuke follows in private. He asks how Emma could be so unfeeling to a woman of Miss Bates's character, age, and situation. The scene corrects the reader as well. We have enjoyed Emma's wit for hundreds of pages. Now wit must answer to kindness.\n\nAfter Box Hill, the grammar of Emma's consciousness begins to change. She visits Miss Bates the next morning and endures gratitude without deflecting it. She listens more and arranges less. The narration still enters her thoughts, but those thoughts include self-accusation and uncertainty. Questions replace verdicts. Harriet's confession that she loves Mr Knightley then triggers the final recognition. Emma discovers her own love through jealousy, fear, and sudden clarity. Looser's history of Austen's image reminds us not to soften this into a simple romance reward [11]. Barchas's material history likewise keeps the book in a world of money, print, and reputation [12]. Emma's happiness depends on revised knowledge, not on escaping knowledge.\n\nThe ending therefore completes complicit correction. Emma rereads Frank and Jane with sympathy rather than triumph. She accepts Harriet's marriage to Robert Martin, the man she once dismissed. She understands that Knightley's love was present in correction, patience, and respect. Most importantly, she stops treating other people as characters in her design. The evidence shows that free indirect discourse is not a decorative technique in Emma. It is the novel's moral engine. It lets error feel like insight, then forces insight to include the reader's own share in error. Austen's irony finally becomes instruction in attention. To read well is to wait, to listen, and to let facts disturb a beautiful story.\n\nThe Crown ball and the Donwell strawberry party test the framework in opposite directions. At the ball, Emma watches Harriet dance with Knightley after Elton snubs her. The scene gives Emma genuine pleasure in Knightley's kindness, yet she still reads the kindness as general benevolence rather than love. Narration shares her gratitude and her blindness in the same movement. At Donwell, Emma walks the grounds and sees Knightley's estate, tenants, and habits with new respect. Perception widens because she is no longer arranging the scene. She notices order, fruit, shade, and the Abbey Mill farm below. The prose slows, and other lives enter without being cast in her plot. These episodes show correction as a change in attention before it becomes a change in opinion. Emma first learns to look, then learns what she has seen [8][9].\n\nMrs Elton provides a necessary mirror. She arrives as Augusta Hawkins, newly married, vulgarly confident, and eager to patronize Jane Fairfax. Emma despises her, and the reader is invited to share that contempt. Yet Mrs Elton's matchmaking for Jane resembles Emma's matchmaking for Harriet, only with worse manners and less taste. The resemblance is uncomfortable. Austen lets Emma judge a cruder version of herself without recognizing the portrait. Free indirect passages around Mrs Elton therefore carry a double irony. Emma's vocabulary condemns vulgarity, while the evidence condemns Emma's own earlier conduct. Booth's implied norm must be rebuilt against both women [3]. Johnson's account of female authority explains why the mirror stings [6]. In a world where women have limited formal power, arranging other women's futures becomes a tempting substitute. Austen shows that substitute corrupting the arranger, whether she is elegant or vulgar.\n\nLetters complete the pattern by arriving as evidence that cannot be managed in person. Jane's letter, Frank's letter, and the final explanations rearrange the past. Emma must read words written without her presence, by people she thought she understood. Reading becomes submission to another mind. That submission is the opposite of her early matchmaking, where she wrote other people's feelings for them. The novel thus moves from ventriloquism to literacy. Emma begins by supplying Harriet's refusal and ends by receiving accounts she cannot revise. Mullan's small words matter here too, because apology, explanation, and forgiveness all depend on exact phrasing [10]. Austen's happy ending is not silence after error. It is better reading, practised slowly, in public and in private."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to explain how free indirect discourse in Emma makes readers share the heroine's mistakes before judging them. The method of structured close reading coded voice, vocabulary, and evidence across twelve episodes. It compared Emma's consciousness with Knightley's correction, Miss Bates's talk, Jane Fairfax's reserve, and Frank Churchill's performance. The main result is complicit correction, a sequence in which narration lends error authority, contrary details accumulate, and recognition forces rereading. Evidence from Harriet's portrait, Elton's charade, the piano gift, and Box Hill demonstrates the mechanism at work. Each episode shows grammar saying narrator while vocabulary says Emma and facts quietly disagree.\n\nThis result extends familiar accounts of dual voice and irony. Cohn and Genette explain the grammar of consciousness and focalization [1][2]. Booth explains how readers reconstruct an implied norm [3]. The present framework adds timing, because Austen delays correction until complicity has done its work. Fludernik and Banfield help preserve the productive uncertainty of voice [4][7]. Auerbach, Butler, and Johnson connect that uncertainty to realism, ideology, and female authority [8][5][6]. Galperin and Mullan sharpen attention to marginal lives and small social words [9][10]. Looser and Barchas keep the reading historical rather than merely moralizing [11][12]. Together, these sources support a novel reading of an old technique.\n\nThe conclusion is that Austen's irony trains attention rather than simply punishing vanity. Emma learns that Harriet, Jane, Miss Bates, and Knightley exceed her plots. The reader learns a parallel lesson about enjoying cleverness without checking evidence. Free indirect discourse therefore contributes to the novel's ethics as much as to its style. It grants intimacy without innocence and correction without expulsion. That balance explains Emma's enduring discomfort and delight. We remain close to a heroine who is often wrong, because the prose has made her wrongness partly ours. When she finally listens, the reader is also being taught how to listen.\n\nFuture work could compare Emma with Persuasion, where Anne Elliot's consciousness carries a different burden of regret. It could also compare Austen with later novelists who inherit free indirect discourse for new social worlds. Such comparisons would test whether complicit correction belongs to Austen alone or to the device itself. The present article makes a narrower claim with strong textual support. In Emma, syntax is a social trap and a moral teacher. The sentence that seduces us into error is also the sentence that, reread, sets us free. Austen's contribution to the novel lies partly in that double action. She makes interpretation itself the adventure, and accurate attention the happy ending.\n\nThe argument also clarifies why Emma remains central to debates about the novel as a form. Austen did not invent free indirect discourse, and earlier writers used related effects. Her achievement was to make the device carry plot, comedy, class analysis, and moral education at once. No separate narrator steps forward to lecture the reader. No confession from Emma repairs every harm in a single speech. Instead, grammar itself distributes blame and sympathy across heroine, narrator, neighbours, and reader. That distribution feels modern because it refuses a single centre of judgment. It also feels ethical because it refuses to let judgment float free of evidence. Readers who finish Emma have practised a skill the novel values. They have learned to distrust a fluent story, including the fluent story they enjoyed most [1][3].\n\nFor teaching and rereading, complicit correction offers a practical sequence. Mark the sentence where Emma's vocabulary enters narration. List the facts that sentence ignores. Note how many chapters pass before correction arrives. Then ask who paid for the delay. Harriet pays in hope, Jane in reputation, Miss Bates in humiliation, and Emma in shame. That exercise turns irony from a vague tone into a measurable structure. It also prevents a lazy reading in which Emma is simply punished and Knightley simply right. Knightley corrects, but he also learns. Harriet suffers, but she also chooses. Jane endures, but she also withholds. Austen's Highbury is a system of readers, each partial, each consequential. Free indirect discourse is the thread that lets us feel that system from inside one privileged mind, then judge the privilege itself.\n\nOne final implication concerns sympathy. Austen is often praised for balance, but balance in Emma is not neutrality. The novel takes sides slowly, by evidence. It sides with Miss Bates against a witty insult, with Jane against gossip, with Harriet against management, and with Emma against despair. Free indirect discourse lets those sides emerge without turning narration into a courtroom. Judgment arrives as rereading, apology, visit, and changed conduct. That is why the ending can be happy without being complacent. Emma marries Knightley, but the marriage matters less than the attention that makes it possible. She has learned to hear other people as centres of their own stories. The reader, trained by the same sentences, has practised that hearing too [6][10]."
+    }
+  ],
+  "slug": "free-indirect-discourse-complicit-correction-reader-error-austen-emma",
+  "tables": [
+    {
+      "caption": "Table 1. Episodes of complicit correction in Emma",
+      "rows": [
+        [
+          "Episode",
+          "Emma's reading",
+          "Ignored evidence",
+          "Correction"
+        ],
+        [
+          "Harriet portrait",
+          "Elton loves Harriet",
+          "Elton praises Emma's art and rank",
+          "Carriage proposal to Emma"
+        ],
+        [
+          "Charade",
+          "Verses address Harriet",
+          "Compliments fit Emma better",
+          "Elton's anger and departure"
+        ],
+        [
+          "Piano gift",
+          "Mr Dixon loves Jane",
+          "Frank's evasions and Jane's distress",
+          "Secret engagement revealed"
+        ],
+        [
+          "Box Hill",
+          "Wit proves brilliance",
+          "Miss Bates is poor and vulnerable",
+          "Knightley's rebuke and apology visit"
+        ]
+      ],
+      "source": "Author analysis of the published novel"
+    },
+    {
+      "caption": "Table 2. Three tests for free indirect complicity",
+      "rows": [
+        [
+          "Test",
+          "Question",
+          "Emma example"
+        ],
+        [
+          "Grammar",
+          "Who seems to speak?",
+          "Third person and past tense suggest narrator"
+        ],
+        [
+          "Vocabulary",
+          "Whose judgments colour the sentence?",
+          "Clever, elegant, and amiable carry Emma's ranking"
+        ],
+        [
+          "Evidence",
+          "What facts does the sentence ignore?",
+          "Elton's ambition, Jane's poverty, Bates's dependence"
+        ]
+      ],
+      "source": "Author framework developed in this article"
+    }
+  ],
+  "title": "Complicit correction: free indirect discourse and reader error in Emma"
+}
