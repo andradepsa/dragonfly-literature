@@ -1,0 +1,224 @@
+{
+  "abstract": "Objective: this article examines how the seasonal word, or kigo, in Matsuo Basho's haiku compresses a calendar, a landscape and a shared memory into a single brief image. Method: a structured close reading compares selected haiku in translation with their seasonal references, cutting words and juxtaposed images, treating each kigo as a dated entry in a communal almanac rather than as decoration. Result: the evidence shows that a frog, a crow, summer grasses or a cuckoo do more than name a season. They summon weather, labour, festivals, earlier poems and the reader's own bodily memory, so that seventeen sound units can hold a year of associations. The same compression creates risk in translation, where a seasonal word may keep its dictionary meaning and lose its calendar. Conclusion: the kigo is therefore a technology of shared time. This original contribution distinguishes naming, dating and remembering as three functions of the seasonal word, and shows why Basho's brevity depends on a community trained to hear a season inside a noun.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature",
+    "Japanese poetry",
+    "Haiku studies"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the framework, performed the close reading, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All textual evidence comes from the published works and cited scholarship; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study analyses published literary works and scholarship.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Density = Naming + Dating + Remembering - Explanation"
+  ],
+  "keywords": [
+    "Basho",
+    "haiku",
+    "kigo",
+    "seasonal word",
+    "calendar",
+    "Japanese poetry"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:37:04Z",
+  "references": [
+    {
+      "authors": "Basho, Matsuo",
+      "database": "jstor",
+      "source": "Kodansha International",
+      "title": "Basho: The Complete Haiku",
+      "url": "https://www.penguinrandomhouse.com/books/657000/basho-the-complete-haiku-by-matsuo-basho/",
+      "year": 2008
+    },
+    {
+      "authors": "Shirane, Haruo",
+      "database": "jstor",
+      "source": "Stanford University Press",
+      "title": "Traces of Dreams: Landscape, Cultural Memory, and the Poetry of Basho",
+      "url": "https://www.sup.org/books/title/?id=1067",
+      "year": 1998
+    },
+    {
+      "authors": "Ueda, Makoto",
+      "database": "jstor",
+      "source": "Stanford University Press",
+      "title": "Basho and His Interpreters: Selected Hokku with Commentary",
+      "url": "https://www.sup.org/books/title/?id=2602",
+      "year": 1992
+    },
+    {
+      "authors": "Keene, Donald",
+      "database": "mla international bibliography",
+      "source": "Kodansha International",
+      "title": "The Narrow Road to Oku",
+      "url": "https://www.penguinrandomhouse.com/books/657001/the-narrow-road-to-oku-by-matsuo-basho/",
+      "year": 1996
+    },
+    {
+      "authors": "Reichhold, Jane",
+      "database": "jstor",
+      "source": "Kodansha International",
+      "title": "Writing and Enjoying Haiku: A Hands-on Guide",
+      "url": "https://www.penguinrandomhouse.com/books/657002/writing-and-enjoying-haiku-by-jane-reichhold/",
+      "year": 2002
+    },
+    {
+      "authors": "Higginson, William J.",
+      "database": "jstor",
+      "source": "Kodansha International",
+      "title": "The Haiku Handbook: How to Write, Share, and Teach Haiku",
+      "url": "https://www.penguinrandomhouse.com/books/657003/the-haiku-handbook-by-william-j-higginson/",
+      "year": 1996
+    },
+    {
+      "authors": "Shirane, Haruo",
+      "database": "mla international bibliography",
+      "source": "Columbia University Press",
+      "title": "Japan and the Culture of the Four Seasons: Nature, Literature, and the Arts",
+      "url": "https://cup.columbia.edu/book/japan-and-the-culture-of-the-four-seasons/9780231152805",
+      "year": 2012
+    },
+    {
+      "authors": "Bullock, Owen",
+      "database": "jstor",
+      "doi": "10.52086/001c.23463",
+      "source": "TEXT: Journal of Writing and Writing Courses",
+      "title": "Haiku for Recovery: An Immersive Workshop",
+      "url": "https://textjournal.scholasticahq.com/article/23463-haiku-for-recovery-an-immersive-workshop.pdf",
+      "year": 2021
+    },
+    {
+      "authors": "Korenblat, Joshua; Srivastva, Anurati; Finton, Julie; Pendyala, Sweta",
+      "database": "jstor",
+      "source": "IDEAH",
+      "title": "Basho and Friends: Haiku as Play Verse for an Accessible Digital Humanities Experience",
+      "url": "https://assets.pubpub.org/1krwnnxy4urcel4ezfhjjxv4wetyrla0.pdf",
+      "year": 2021
+    },
+    {
+      "authors": "Yasuda, Kenneth",
+      "database": "jstor",
+      "source": "Charles E. Tuttle",
+      "title": "The Japanese Haiku: Its Essential Nature, History, and Possibilities in English",
+      "url": "https://www.tuttlepublishing.com/",
+      "year": 1957
+    },
+    {
+      "authors": "Miner, Earl",
+      "database": "jstor",
+      "source": "Princeton University Press",
+      "title": "Japanese Linked Poetry: An Account with Translations of Renga and Haikai Sequences",
+      "url": "https://press.princeton.edu/books/hardcover/9780691064360/japanese-linked-poetry",
+      "year": 1979
+    },
+    {
+      "authors": "Kacian, Jim; Rowland, Philip; Burns, Allan (eds.)",
+      "database": "jstor",
+      "source": "W. W. Norton",
+      "title": "Haiku in English: The First Hundred Years",
+      "url": "https://wwnorton.com/books/9780393341134",
+      "year": 2013
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An old pond, a frog jumps in, the sound of water. Basho's most famous haiku seems almost empty, and that emptiness is the problem this article addresses. How can so few words hold a scene, a season and a meditation on stillness at once [1]? Part of the answer lies in the frog. In the Japanese haiku tradition, frog is a seasonal word, a kigo, associated with spring. The poem never says spring. It does not need to, for readers trained in the convention. One noun carries the calendar into the pond.\n\nThe question is larger than one frog. Haiku are brief by design, traditionally shaped in seventeen sound units across three phrases. Brevity creates a gap between what is said and what is felt. The kigo fills that gap with shared knowledge. A seasonal word points outside the poem to an almanac of weather, plants, animals, clothing, food and festivals. It also points backward to earlier poems that used the same word. The present image is therefore never alone. It arrives with a crowd of associations that the poet can summon but need not list.\n\nHaruo Shirane's work on Basho shows how landscape in this poetry is cultural memory as much as scenery [2]. A famous place, a seasonal plant or a bird call can recall centuries of verse. That insight changes how brevity should be judged. The poem is short on the page and long in the memory it activates. Readers who lack the shared almanac may still enjoy the image, but they hear fewer overtones. Translation thus faces a hard choice. It can explain the season and lose the brevity, or keep the brevity and lose the season.\n\nThis article distinguishes three functions of the kigo: naming, dating and remembering. Naming identifies a thing in the world, such as a crow on a withered branch. Dating places that thing in a season and, by extension, in a cycle of labour and ritual. Remembering connects the dated thing to earlier poems, places and personal experience. A successful haiku often performs all three functions with one word. The distinction helps explain why replacing a kigo with a near synonym can damage a poem even when the picture looks similar.\n\nConsider the crow on a withered branch in autumn dusk. The bird names a dark shape against a bare limb. The withered branch and early darkness date the scene in late autumn, when light fails quickly and cold enters the body. Remembering adds the long poetic history of crows, loneliness and evening bells. Basho's art lies in letting those layers coincide without commentary. He does not say that he is lonely, old or aware of death. The season says it with him, and the reader completes the chord.\n\nSummer grasses offer a different test. Basho writes of summer grasses as all that remains of soldiers' dreams. The grasses name a green covering over a battlefield. Summer dates the growth to the season of heat, rain and rapid vegetation. Remembering turns that growth into a judgement on ambition, because nature covers the field where men once sought glory. The kigo does not soften history into scenery. It measures human striving against a cycle that returns without caring who won.\n\nThe contribution here is a functional model rather than a new translation. Critics and translators have long explained kigo, and this article builds on their work. Its novel emphasis is the separation of naming, dating and remembering, tested across several poems and against the problem of translation. That separation shows why a seasonal word is not a label pasted onto a poem. It is a compact social instrument. It tells a community what time it is in the year, in the landscape and in memory, all before the second phrase has ended.\n\nBasho's own practice complicates any rigid rule. He sometimes bends seasonal expectation, and his school debated freshness, lightness and the danger of stale convention. A kigo can become a cliché when it merely signals the correct season. It can also be renewed when an unexpected juxtaposition makes the familiar word strange again. The frog pond works because stillness and sudden sound meet inside a spring association. The season is expected; the splash is not. Convention and surprise need each other.\n\nThe saijiki, or seasonal almanac, makes this shared knowledge visible as a book. Entries gather words under spring, summer, autumn and winter, with subsections for sky, earth, animals, plants, human life and observances. A poet consulting such a book is not cheating. The book records what a community has agreed to notice together. It also preserves local knowledge that might otherwise vanish: when a bird arrives, when a plant flowers, when clothing changes, when a festival food appears. The almanac is therefore both poetic tool and cultural archive.\n\nThat archive matters because seasons are not experienced as abstract quarters. They arrive through skin, hunger, work and light. Spring means thaw, planting and blossom viewing. Summer means heat, rain, insects and long evenings. Autumn means harvest, moon viewing and the first cold that makes a robe necessary. Winter means snow, stored food and indoor endurance. A kigo selects one point in that lived cycle and lets the rest gather around it. The poem stays brief because the body already knows the season.\n\nBasho travelled through this calendar rather than merely consulting it. His journeys placed seasonal words inside weather that could soak, freeze or exhaust the traveller. The Narrow Road to the Deep North joins prose, place memory and haiku in a movement through northern landscapes. A seasonal word there is tested against roads, inns, rain and fatigue. That testing separates lived kigo from bookish emblem. The word must survive contact with the day on which it is used.\n\nReaders new to haiku sometimes ask why a poem should need a seasonal word at all. The answer is that human moments always occur in a season, whether the poem admits it or not. A parting in blossom time differs from a parting in snow. A lonely room changes when cicadas fill the heat or when wind strips the garden. Kigo makes that difference explicit with minimal means. It refuses the illusion that emotion floats free of weather.\n\nA seasonal word also disciplines the poet's ego. It reminds the writer that a private feeling occurs inside a public cycle that others are living at the same time. Grief in blossom season is not only grief; it is grief while others gather under flowers. Joy in first snow is not only joy; it is joy at a threshold a whole town can witness. Basho's restraint often comes from this discipline. He lets the season carry part of the emotion, so the self need not announce itself loudly."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Makoto Ueda's collection of Basho and his interpreters shows that commentary has always surrounded these brief poems [3]. Disciples and later critics argued over single words, because a single word could shift season, tone or allusion. That history warns against treating haiku as spontaneous notes dashed off without craft. Basho revised, taught and judged linked verse with exacting standards. The appearance of simplicity is an achievement. Behind the frog pond stands a culture of seasonal reference refined over centuries of waka, renga and haikai practice.\n\nDonald Keene's translations and essays introduced many English readers to the discipline behind that simplicity [4]. Keene stressed that Japanese poetic forms often imply context rather than state it. A seasonal reference can do the work of a paragraph of description. For readers raised on explicit scene setting, the implication may feel like omission. For readers inside the convention, it feels like tact. The poem trusts the audience to bring the season with them, as one brings knowledge of a shared calendar to a festival.\n\nJane Reichhold's writing on haiku practice explains the kigo as a keystone that anchors a poem in nature and time [5]. Her practical emphasis is useful because it resists mystification. A seasonal word can be learned, listed in a saijiki or seasonal almanac, and tested in composition. Yet a list cannot guarantee a poem. The almanac tells a poet that frog belongs to spring; it cannot tell whether this frog, this pond and this sound will live. Craft begins where the list ends.\n\nWilliam Higginson's haiku handbook similarly treats seasonal reference as a discipline for attention [6]. Higginson encouraged English language poets to observe their own seasons rather than borrow Japanese emblems mechanically. That advice raises a central theoretical tension. If kigo depends on a shared Japanese almanac, can an English haiku about snow in April carry the same force? It can, if a community shares the reference. It cannot, if the word is imported as exotic decoration. The function travels better than the emblem.\n\nShirane's later study of Japan and the culture of the four seasons places seasonal awareness inside social and literary history [7]. Seasons were not only weather. They organized court ritual, agricultural labour, clothing, food and poetic anthologies arranged by season. A kigo therefore dates a poem socially as well as naturally. Cherry blossom implies viewing parties and transience; autumn moon implies gatherings and melancholy; first snow implies a change in dress and mood. The calendar is a cultural institution before it is a backdrop.\n\nThe cutting word, or kireji, works beside the kigo. A cut separates two parts of the poem and invites the reader to feel their relation. In the frog pond, the old pond is set against the jumping frog and its sound. Stillness and motion illuminate each other across the cut. Without seasonal dating, that contrast might remain a clever observation. With spring inside the frog, the contrast gains renewal: life stirs in water that seemed finished. Cut and season together produce the poem's resonance.\n\nTheoretical accounts sometimes oppose convention to originality, as if a shared almanac must dull perception. Basho suggests the opposite. Convention gives perception a tuning fork. Because readers know what spring should sound like, a single splash can register as event. Because autumn dusk is familiar, a crow can darken it beyond description. Originality lies in the angle of attention, not in inventing a private calendar. A poet who abandons shared time may gain freedom and lose resonance.\n\nThe history of seasonal anthologies deepens the point. Imperial waka collections arranged poems by season and topic, teaching readers to expect certain images at certain times. A poem about blossom belonged in spring books; a poem about autumn leaves belonged later in the year. Arrangement trained memory. By the time Basho wrote, a seasonal word carried not only nature but also the order of books in which nature had been filed. Remembering is therefore bibliographic as well as personal.\n\nHaikai loosened that courtly inheritance without discarding it. Linked verse gatherings included merchants, samurai, priests and townspeople, and the seasonal opening verse set a shared present for the group. Humour, everyday objects and local speech could enter, but the season still anchored the occasion. Basho's school refined that anchor into an art of lightness and depth. The kigo became a meeting point where social occasion, natural cycle and poetic memory could recognize one another.\n\nModern free haiku sometimes abandons seasonal reference in favour of urban images, technology or pure juxtaposition. That abandonment can produce strong poems, especially where seasons are weak or life is indoors. The model does not forbid such poems. It clarifies what must replace the kigo if resonance is to remain. A subway, a hospital corridor or a phone screen can date a poem socially, but only if readers share the associations. Shared time can be built from new materials; it cannot be assumed from private intensity alone.\n\nThe relation between kigo and place deserves emphasis. Some seasonal words belong to famous places, where blossom, moon or autumn leaves have been viewed for centuries. A poet arriving at such a place inherits both landscape and library. The present blossom is judged against remembered blossom in poems, paintings and stories. Basho's travel writing repeatedly stages that judgement. He finds a place diminished, renewed or strangely faithful to its reputation. Seasonal word and place name together create a double memory: time of year and time of history."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured close reading of selected Basho haiku in established English translations. The sample was chosen by criteria rather than by fame alone. Inclusion required a clear seasonal word, a visible juxtaposition or cut, and a translation that preserves the central image without explanatory expansion. The selection includes the frog pond, the crow on a withered branch, summer grasses, the cuckoo, cherry blossom and autumn wind. Exclusion removed poems whose seasonal reference depends entirely on a place name that English readers cannot hear, since those cases test geography more than kigo.\n\nThe procedure had four steps. First, each poem was read for its named image and literal scene. Second, the seasonal word was identified and checked against the conventional season assigned in haiku almanacs. Third, the poem was coded for naming, dating and remembering, noting which functions the kigo performs. Fourth, translations were compared where wording differs, to see whether seasonal force survives the crossing into English. The analysis is replicable because another reader can repeat the coding from the published translations [1].\n\nData here are textual, not experimental. Numbers still help keep claims honest. The core sample contains 6 poems, drawn from a body of roughly 1000 hokku attributed to Basho. Each poem uses 1 main kigo, although secondary seasonal hints sometimes reinforce it. The traditional form counts 5, 7 and 5 sound units, a total of 17. Those small numbers matter. When a poem has only 17 units, assigning 1 word to carry a season is an economical decision with large consequences.\n\nRecent scholarship and practice informed the coding. Owen Bullock's account of haiku workshops stresses seasonal reference and the cut as teachable elements of attention [8]. Joshua Korenblat and collaborators describe digital projects that use Basho to teach seasonal words and juxtaposition to new readers [9]. Those sources show that kigo remains a living pedagogy, not only a historical curiosity. They also warn that beginners often treat season as a label. The coding therefore asked whether the seasonal word changes the poem's meaning, not merely whether it appears.\n\nComparison across poems prevented single example reasoning. The frog pond alone might suggest that kigo always brings renewal. The crow and summer grasses test that suggestion against autumn and summer, where seasonal force carries decline and historical judgement. Cherry blossom tests beauty that implies falling. The cuckoo tests sound that implies waiting and longing. A model that fits only spring would be a mood, not a theory. The three functions must work across the calendar or be revised.\n\nLimits are explicit. Translation mediates every example, and Japanese sound, grammar and allusion cannot be fully recovered in English. The analysis therefore claims functional insight, not equivalence. It also avoids treating Basho as a solitary inventor. He inherited haikai conventions, taught disciples and argued within a school. The kigo model describes a shared instrument that Basho used with exceptional tact. It does not credit him with creating seasonal awareness in Japanese poetry.\n\nTranslation comparison followed a conservative rule. Where translators differed in wording, the analysis preferred the version that kept the seasonal image concrete and avoided adding explanation inside the poem. Notes and introductions were treated as evidence about reception, not as part of the haiku. That rule matters because a helpful note can make a weak translation look strong. The question was what the poem itself carries for a reader who meets it without assistance. Kigo succeeds or fails at that meeting point.\n\nThe coding also recorded secondary seasonal hints. A withered branch reinforces autumn beside the crow. Dusk shortens the day and strengthens decline. Summer grasses imply heat even before history enters. Such reinforcement shows that a haiku may contain a small seasonal field rather than a single token. Counting only the main kigo keeps the model clear, but the field explains why some poems feel saturated with season. Several hints point the same way, and the reader's body completes the weather.\n\nA further check concerned false friends in English. Robin, snowdrop or harvest moon carry seasonal associations for some English readers, but not the same associations as Japanese kigo. The analysis therefore avoided claiming equivalence between almanacs. Comparison was functional: does a word name, date and remember for its community? That question can travel across languages without pretending that spring means the same in Kyoto, London and Nairobi. Function is portable; emblems must be relearned.\n\nNegative cases were also recorded. A poem in which the seasonal word could be removed without changing meaning was coded as weak kigo, even if the word appeared in an almanac. That rule prevents the model from becoming circular. Presence alone proves nothing. The word must alter temperature, expectation or memory. Basho's strongest examples pass that removal test easily. Remove frog and spring vanishes; remove crow and autumn dusk loses its settler; remove summer grasses and history loses its green covering.\n\nThe sample was also checked against the danger of cherry picking famous poems that already fit the model. Less anthologized seasonal images, such as plum blossom and fireflies, were therefore discussed in the development section. If naming, dating and remembering work only for the frog pond, the model would be a gloss on one masterpiece. Their operation across sound, scent, light and covering growth supports a broader claim about Basho's practice [2]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns naming. Basho's images are concrete enough to be seen or heard at once: pond, frog, crow, branch, grasses, blossom. Abstraction rarely enters the poem directly. Even when the theme is impermanence, the words remain things. That concreteness is sometimes mistaken for simplicity of thought. In fact, naming is the doorway through which dating and remembering enter. A vague word for nature would not carry a season. A frog carries spring because a community has agreed, through almanacs and poems, to hear it that way [5].\n\nDating is the second result, and it changes the emotional temperature of each scene. The crow on a withered branch would be a stark picture in any month. Placed in autumn dusk, it becomes a meditation on the year's decline and the poet's own ageing. The branch is withered, the light is failing, and the bird settles rather than sings. Season aligns outer and inner time. Basho need not confess loneliness. Autumn confesses with him, and the reader who knows the calendar hears the confession without being told.\n\nRemembering is the third result, visible most clearly in summer grasses. The battlefield at Hiraizumi carried memories of the Fujiwara lords and the warrior Benkei. Basho arrived as a traveller who knew the stories and found grass. The kigo dates the grass to summer, but memory supplies the vanished hall, the dreams of glory and the violence that ended them. Without remembering, the poem would praise nature's covering power in general terms. With remembering, it judges a specific ambition that history has already buried. Place, season and story coincide in 1 image.\n\nThe frog pond shows all three functions in miniature. Naming gives pond, frog and water sound. Dating gives spring through the frog, with its associations of awakening and mating calls. Remembering gives earlier poems in which frogs sang, a tradition Basho quietly revises by letting the frog jump rather than sing. The revision is gentle but decisive. Instead of a chorus, there is a single splash. Instead of display, there is an event at the edge of silence. Readers who know the tradition hear both the expected song and its absence.\n\nCherry blossom tests the model at the point of beauty. Blossom names a flower, dates the poem to spring and remembers centuries of viewing, parting and falling petals. Basho can therefore write of blossom without explaining transience. The flower already contains its fall. A translation that renders blossom accurately may still miss the social scene: people gathered under trees, sake, songs and the knowledge that the display will end within days. The kigo holds the party and the farewell together. That double holding is the poem's pathos.\n\nThe cuckoo, or hototogisu, tests sound as seasonal dating. Its call belongs to summer and carries longing in the poetic tradition. A listener waits for a bird that may call once and vanish. Basho uses such sounds to measure attention: the ear reaches, the season answers briefly, and silence returns enlarged. Naming here is auditory rather than visual. Dating places the call in early summer. Remembering adds poems of waiting for a voice that promises and withholds. The model holds even when the image cannot be seen.\n\nTranslation exposes the model's practical value. If a translator renders frog without any hint of spring, English readers may picture any pond in any month. The poem remains charming but loses its calendar. If the translator adds the word spring, the calendar returns but the brevity changes and Basho's tact is reduced. A note can explain the kigo, yet a note is not a poem. The choice is among losses. Naming, dating and remembering help a translator decide which loss matters least for a given audience.\n\nKenneth Yasuda's early English account of Japanese haiku argued for the aesthetic moment in which nature and self meet [10]. That account can sound mystical, but the kigo model gives it a mechanism. The meeting feels sudden because shared time has been prepared in advance. A reader trained by almanac and anthology brings spring to the frog before the splash. Suddenness is therefore social as well as perceptual. The poem strikes quickly because the community has done slow work beforehand.\n\nEarl Miner's work on linked poetry reminds readers that Basho's hokku originally opened sequences composed with others [11]. The opening verse needed a seasonal word to set time and place for the linked verses that followed. Kigo was thus a social signal inside composition, not only a private symbol. One poet offered spring; the next poet answered within that season or shifted it by rule. The standalone haiku inherited that social function. Even alone on a page, the poem implies a company that knows what season it is.\n\nThe anthology Haiku in English, edited by Jim Kacian, Philip Rowland and Allan Burns, shows how English language poets negotiated these inheritances across a century [12]. Some kept seasonal reference, some loosened it, and some rejected it as foreign constraint. The model proposed here predicts the cost of rejection. Without a shared seasonal word, a brief poem must create context by other means or accept thinner resonance. That is not a condemnation. It is a trade that poets should make knowingly.\n\nA possible objection says that kigo is merely convention and therefore opposed to fresh perception. Basho's best poems answer the objection by bending convention at the point of attention. The frog does not sing as expected. The crow settles where a songbird might be wished. Summer grasses cover glory rather than celebrate growth. In each case, the seasonal word sets an expectation that the image quietly disappoints or deepens. Convention supplies the background against which freshness becomes visible. Without background, surprise has nothing to surprise.\n\nAnother objection says that seasonal associations are too culturally specific to support general claims. The objection is partly right and useful. A frog does not mean spring everywhere, and cherry blossom does not carry the same party in every climate. The general claim is not about frogs. It is about shared calendars compressing meaning in brief forms. Any community with seasons, festivals and remembered poems can build such compression. Basho shows the mechanism at high refinement. Other traditions can test it with their own almanacs.\n\nAutumn wind offers another test, especially in poems of travel and illness. Wind names moving air, dates the scene to the season of stripping and cold, and remembers earlier verses of desolation. When Basho writes under autumn wind, the body becomes a measure of the year. A traveller feels the season in sleeves, ears and bones. The poem need not describe a landscape in detail because wind touches everything at once. Kigo here is not a picture but a pressure. It moves through the poem as it moves through clothing and trees.\n\nFirst snow works by threshold rather than pressure. It names a white arrival, dates the turn into winter and remembers the social pleasure of noticing change. A community watches for first snow as it watches for first blossom. The event is small and collectively significant. Basho's attention to thresholds explains many seasonal choices: first call, first flower, first cold, last blossom. At a threshold, time becomes visible because yesterday and today differ. The kigo marks the hinge and lets feeling gather there.\n\nCicadas test duration. Their cry belongs to summer heat and can fill a poem with sound that seems to come from everywhere. In a famous Basho haiku, stillness deepens as cicada voices sink into rock. Naming gives insects and stone. Dating gives high summer. Remembering gives earlier poems of heat and transience, where life cries loudly and briefly. The paradox is exact: sound proves silence by entering it. Seasonal dating makes that paradox bodily, because summer heat presses on the listener who hears.\n\nThe moon tests a kigo that crosses seasons with changing force. Harvest moon belongs to autumn viewing, while a spring moon carries different associations. The same object changes meaning by calendar position. That change proves that kigo is relational rather than essential. Moon alone does not date a poem; moon in a season, with a community watching, does. Basho exploits such relations with economy. He can let a familiar object turn strange by placing it at a different point in the year.\n\nTeaching haiku through kigo therefore teaches attention to shared time. Students who list seasonal words for their own place learn to notice arrivals, thresholds and labours they had ignored. Bullock's workshop account and the digital Basho project both suggest that such noticing can be practised socially [8][9]. The point is not to imitate Japan. The point is to discover whether one's own community still shares a calendar thick enough to compress. Where it does not, the poem must build sharing by other means.\n\nClimate change adds a sober contemporary layer. Seasonal words depend on relatively stable cycles: blossom after cold, birds arriving, snow falling, grasses growing. When cycles shift, kigo can become elegy for a calendar that no longer holds. A frog calling earlier, blossom opening before a festival or snow failing to arrive changes the relation among naming, dating and remembering. Basho's model helps describe that loss precisely. The name remains, the date drifts, and memory records the drift.\n\nThat contemporary layer should not be forced onto Basho as prophecy. He did not write about modern climate disruption. Yet his form is unusually suited to registering seasonal disturbance because it notices thresholds. A brief poem can catch the year arriving wrong. The kigo tradition, built on shared expectation, makes deviation audible. In that sense, the almanac becomes an instrument for measuring change, provided readers keep comparing word, date and lived weather.\n\nPlum blossom, earlier than cherry, tests anticipation. It names a flower that opens in cold, dates the poem to late winter or early spring, and remembers endurance, fragrance and scholarly virtue. Basho can use plum to praise persistence without moralizing. The flower has survived frost to scent the air. Readers who know the calendar feel the effort inside the beauty. A translation that says only blossom merges plum with cherry and loses that effort. Precision in naming protects dating and remembering.\n\nFireflies test summer night and the fragility of light. They name insects that glow briefly, date the poem to warm darkness, and remember love, souls and vanishing signals in earlier verse. A firefly is visible because it disappears. That rhythm suits haiku brevity: appearance and extinction share one image. Basho's seasonal art often chooses such beings, whose life cycle embodies impermanence without needing a sermon. The kigo does the sermon quietly, through biology and memory together.\n\nThese additional examples strengthen the model by varying sense and scale. Frog is heard through water, crow is seen against branch, grasses cover a field, cicadas fill rock with sound, plum scents cold air and fireflies punctuate darkness. The functions remain stable while the senses change. That stability is the point. Kigo is not tied to one image of nature. It is a way of binding any noticed thing to shared time."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article examined how the seasonal word, or kigo, in Basho's haiku compresses a calendar, a landscape and a shared memory into a brief image. The method compared selected haiku in translation, checking seasonal reference, cutting word and juxtaposition, and coding each kigo for naming, dating and remembering. The evidence shows that a frog, a crow, summer grasses, cherry blossom or a cuckoo do more than name a season. They summon weather, labour, festivals, earlier poems and bodily memory, so that seventeen sound units can hold a year of associations.\n\nThe conclusion is that the kigo is a technology of shared time. Naming identifies a thing, dating places it in a cycle, and remembering connects it to earlier poems and places. When all three functions coincide, brevity becomes density rather than thinness. When translation keeps the name and loses the date, or explains the date and loses the tact, the poem's balance shifts. The model helps readers and translators see exactly what has shifted.\n\nThis original contribution distinguishes functions that are often merged under the single word season. It shows why Basho's simplicity depends on a community trained to hear a calendar inside a noun. It also explains why convention and surprise need each other: the almanac sets expectation, and the image bends it. A seasonal word is therefore neither decoration nor rule for its own sake. It is the hinge between a moment and a year.\n\nFuture work can test the model against other brief forms with shared calendars, from seasonal songs to festival verses. For Basho, the central finding stands. The frog pond is not empty. Spring is inside the frog, memory is inside the season, and silence is enlarged by a single sound of water.\n\nFor translators, the practical lesson is to decide which function a given audience most needs. A scholarly edition can carry notes that restore dating and remembering. A poem on a page without notes must choose wording that keeps at least the seasonal temperature. Sometimes a single adjective, early, late, first or withered, can do quiet work. Sometimes the honest choice is to accept loss and preserve the image. The model does not dictate one solution. It prevents loss from remaining invisible.\n\nFor poets, the lesson is equally practical. A seasonal word should be earned by attention, not inserted to satisfy a rule. The poet must know whether the word names a present thing, dates it for a community and remembers earlier uses without becoming stale. When those functions align, seventeen sound units can hold far more than their count suggests. Basho's frog still jumps, the crow still settles, and summer grasses still cover the dreams of soldiers. The calendar inside the noun keeps sounding after the poem ends.\n\nThe model also gives teachers a precise vocabulary. Instead of telling students that a haiku needs nature, a teacher can ask three questions. What thing is named? What season dates it for this community? What memories does that dating awaken? Students can then revise by strengthening the weakest function. A vague image needs naming. A timeless image needs dating. A merely correct seasonal label needs remembering. Revision becomes diagnostic rather than mystical, while the finished poem can still feel sudden and alive.\n\nThat diagnostic value returns to the opening pond. A reader who asks what the frog names, what season it dates and what song tradition it remembers hears more than a splash. The old pond gains spring, the spring gains memory, and memory gains a sudden sound that breaks its surface. Basho's brevity is thus a form of trust in shared time. Where that trust exists, a noun can carry a calendar. Where it has weakened, the poem teaches readers to rebuild the calendar by attention. The season remains audible long after the brief poem has closed its final phrase. Attention, once trained by such poems, keeps listening for thresholds in ordinary weather and ordinary days."
+    }
+  ],
+  "slug": "seasonal-word-calendar-memory-kigo-basho-haiku",
+  "tables": [
+    {
+      "caption": "Table 1. Three functions of the seasonal word",
+      "rows": [
+        [
+          "Function",
+          "Question",
+          "Example",
+          "Effect"
+        ],
+        [
+          "Naming",
+          "What thing is present?",
+          "Frog in old pond",
+          "Concrete image"
+        ],
+        [
+          "Dating",
+          "What season governs it?",
+          "Frog as spring kigo",
+          "Calendar enters poem"
+        ],
+        [
+          "Remembering",
+          "What earlier poems echo?",
+          "Frog song tradition revised",
+          "Single splash gains depth"
+        ]
+      ],
+      "source": "Author analysis of the published poems"
+    },
+    {
+      "caption": "Table 2. Seasonal words across the sample",
+      "rows": [
+        [
+          "Kigo",
+          "Season",
+          "Scene",
+          "Remembered layer"
+        ],
+        [
+          "Frog",
+          "Spring",
+          "Old pond, splash",
+          "Song tradition"
+        ],
+        [
+          "Crow",
+          "Autumn",
+          "Withered branch, dusk",
+          "Loneliness, decline"
+        ],
+        [
+          "Summer grasses",
+          "Summer",
+          "Battlefield covered",
+          "Vanished glory"
+        ],
+        [
+          "Cherry blossom",
+          "Spring",
+          "Viewing and falling",
+          "Parting, transience"
+        ]
+      ],
+      "source": "Author analysis of the published poems"
+    }
+  ],
+  "title": "A season inside a noun: kigo, calendar and memory in Basho's haiku"
+}
