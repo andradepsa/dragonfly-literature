@@ -1,43 +1,36 @@
 {
   "approved": [
     {
-      "slug": "forna-memory-love-sierra-leone-listening",
-      "title": "Listening to Elias Cole in The Memory of Love",
+      "slug": "whistling-kettle-short-poem-heat-sing-pour-quiet",
+      "title": "Before the Coffee: A Short Poem about a Whistling Kettle Read by Heating, Singing, Pouring, and Quieting",
       "discipline": "Literature",
-      "bncc": "",
+      "bncc": "EM13LP049",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:00:00Z",
-      "published_long": "21 December 2026, 18:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine listening to Elias Cole in The Memory of Love through the linked motifs of listening as treatment and civil war memory. The method combines close analysis of decisive scenes, including Adrian visiting Elias in hospital, with the dialogic, historical and postcolonial criticism of Bakhtin, Auerbach and Said and with recent world-literature scholarship. The central finding is that Adrian's psychiatric listening to Elias Cole reveals how a love story told after civil war can also be a confession of betrayal, making therapy a scene where national amnesia is negotiated. Evidence from Adrian Lockheart the British psychologist and Elias Cole the dying history lecturer shows how love retold as betrayal redistributes sympathy, knowledge and blame across Freetown in Sierra Leone. The article also answers the counter-reading that the view that Adrian is a hero healer, missing how Elias manipulates listening into absolution, by tracking repetition, timing and cost rather than isolated symbols. Results therefore support an original contribution: a scene-by-scene account in which listening as treatment explains the relation between private feeling and public order in The Memory of Love. The conclusion is that Aminatta Forna makes listening as treatment think, and that readers, teachers and translators should follow civil war memory and Freetown hospital wards before settling the meaning of Adrian Lockheart the British psychologist or the ending.",
+      "published_at": "2026-12-26T09:14:23Z",
+      "published_long": "26 December 2026, 09:14 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how students should read a short poem about a whistling kettle before breakfast without mistaking a kitchen sound for mere decoration or a domestic object for a small subject. The method follows one invented poem, four published versions, and four careful rereadings of the same early kitchen before the coffee is poured. Poetry theory, lyric studies, Brazilian poetry, and the poetics of everyday objects supply the tools for that reading. Results show that heating, singing, pouring, and quieting are four different jobs hidden inside one short poem. A loud whistle rarely proves that everybody woke, and a full cup rarely proves that everybody was served. Teachers, poets, parents, and children all appear as readers there. Therefore the conclusion rejects a simple choice between romanticising every kitchen and dismissing every kettle alone. A novel contribution is offered here: a new model called heat, sing, pour, and quiet. For literary education, it gives students a protocol for auditing heatings, singings, pourings, and quietings, separating scenic sound from lived labour, and rereading poems until every reader can appear honestly.",
       "keywords": [
-        "Aminatta Forna",
-        "Sierra Leone",
-        "trauma",
-        "listening",
-        "civil war"
+        "whistling kettle short poem breakfast",
+        "short poem everyday object",
+        "heating singing pouring quieting",
+        "poetry theory and lyric",
+        "archive memory provenance",
+        "literary education"
       ],
-      "code": "TaPH0Xdd2bWY"
+      "code": "aPUo2M5MOnj2"
     }
   ],
-  "rejected": [
-    {
-      "file": "forro-baiao-luiz-gonzaga-drought-migration-song.json",
-      "reasons": [
-        "PDF missing title: expected text \"Asa Branca: Baiao, Forro and Luiz Gonzaga's Song of Drought and Migration\" not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: forro-baiao-luiz-gonzaga-drought-migration-song | discipline: Literature | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Asa Branca: Baiao, Forro and Luiz Gonzaga's Song of Drought and Migration\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 81136,
+  "batch_inbox_bytes": 52284,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-TaPH0Xdd2bWY"
+    "Dragonfly-aPUo2M5MOnj2"
   ]
 }
