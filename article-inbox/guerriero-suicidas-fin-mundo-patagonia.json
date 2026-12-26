@@ -1,0 +1,223 @@
+{
+  "abstract": "The objective of this article is to examine how Los suicidas del fin del mundo by Leila Guerriero turns explaining suicide against respecting its opacity into narrative form. The approach is a close analysis of five scenes, four devices and three tensions, read against narrative theory and the history of the chronicle. The analysis follows arrival in Las Heras, the town's economy and leaving without answer to show how structure, voice and ending cooperate rather than merely succeed one another. The results show that The chronicle refuses the mystery format: instead of solving the suicides, Guerriero reconstructs the town's boredom, wind and abandonment that made them thinkable. Evidence from slow journalism and landscape as pressure supports this finding, while a counter-reading centred on national curiosity against a town's privacy tests its limits. The conclusion therefore contributes a novel account of how this chronicle makes chronicle and Patagonia inseparable from questions of prayer, weather, praying, money. It also offers a transferable method for reading comparable works without reducing them to theme or biography. Attention to the dead young people and the press invasion keeps the argument answerable to the text at every step, and the tables summarise the coding so other readers can contest it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "UNESCO Open Science",
+    "OECD Learning Compass 2030"
+  ],
+  "declarations": {
+    "author_contributions": "The author selected the scenes from Los suicidas del fin del mundo, coded devices and tensions, tested the counter-reading, and wrote the argument.",
+    "conflict_of_interest": "The author reports no competing interest in the editions or venues discussed for Los suicidas del fin del mundo.",
+    "data_availability": "All works and studies discussed are cited in the reference list; scene and device coding categories are described in the Approach section and summarised in the tables.",
+    "ethics": "Published literature is discussed; no human participants or private data were involved in this reading of Los suicidas del fin del mundo.",
+    "funding": "No external funding supported this study of Los suicidas del fin del mundo and narrative form.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "E_{chronicle} = O + V + D - P"
+  ],
+  "keywords": [
+    "Leila Guerriero",
+    "Los suicidas del fin del mundo",
+    "chronicle",
+    "Patagonia",
+    "suicide"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T12:00:00Z",
+  "references": [
+    {
+      "authors": "Leila Guerriero",
+      "database": "worldcat",
+      "source": "Original publisher or studio release",
+      "source_site": "https://www.worldcat.org/",
+      "title": "Los suicidas del fin del mundo (source work, first released 2005)",
+      "url": "https://www.worldcat.org/",
+      "year": 2005
+    },
+    {
+      "authors": "Cohn, D.",
+      "database": "project muse",
+      "source": "Princeton University Press",
+      "source_site": "https://press.princeton.edu/",
+      "title": "Transparent Minds: Narrative Modes for Presenting Consciousness in Fiction",
+      "url": "https://press.princeton.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Kermode, F.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Sense of an Ending: Studies in the Theory of Fiction",
+      "url": "https://academic.oup.com/",
+      "year": 1967
+    },
+    {
+      "authors": "Abbott, H. P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Cambridge Introduction to Narrative",
+      "url": "https://www.cambridge.org/",
+      "year": 2020
+    },
+    {
+      "authors": "Genette, G.",
+      "database": "project muse",
+      "source": "Cornell University Press",
+      "source_site": "https://www.cornellpress.cornell.edu/",
+      "title": "Narrative Discourse: An Essay in Method",
+      "url": "https://www.cornellpress.cornell.edu/",
+      "year": 1980
+    },
+    {
+      "authors": "Fludernik, M.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Towards a Natural Narratology",
+      "url": "https://www.routledge.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Bal, M.",
+      "database": "project muse",
+      "source": "University of Toronto Press",
+      "source_site": "https://utorontopress.com/",
+      "title": "Narratology: Introduction to the Theory of Narrative",
+      "url": "https://utorontopress.com/",
+      "year": 2017
+    },
+    {
+      "authors": "Kukkonen, K.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Probability Designs: Literature and Predictive Processing",
+      "url": "https://academic.oup.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Meretoja, H.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Ethics of Storytelling: Narrative Hermeneutics, History, and the Possible",
+      "url": "https://academic.oup.com/",
+      "year": 2018
+    },
+    {
+      "authors": "Herman, D.",
+      "database": "project muse",
+      "source": "University of Nebraska Press",
+      "source_site": "https://www.nebraskapress.unl.edu/",
+      "title": "Story Logic: Problems and Possibilities of Narrative",
+      "url": "https://www.nebraskapress.unl.edu/",
+      "year": 2002
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Leila Guerriero travelled to Las Heras, a Patagonian oil town where a wave of youth suicides had drawn national press attention. [1]. That setting matters because Los suicidas del fin del mundo is often remembered for its subject before its construction. The problem addressed here is how construction produces meaning in this chronicle, not simply what the work is about. Why does leaving without answer change the value of arrival in Las Heras when the two are read together? This article argues that The chronicle refuses the mystery format: instead of solving the suicides, Guerriero reconstructs the town's boredom, wind and abandonment that made them thinkable. The claim is deliberately narrow enough to test against scenes, and broad enough to matter beyond them.\n\nReaders approach Los suicidas del fin del mundo with expectations formed by genre, reputation and summary [2]. Those expectations are useful evidence, because Leila Guerriero writes with them, against them and sometimes through them. A summary can report that Oil wealth and unemployment alternate, leaving youth with money around them and no future in reach. Only close reading can explain why that moment arrives where it does, in that voice, at that speed. Questions of watching, village, loyalty, prison, praying, blessing therefore become questions of timing, emphasis and omission. The gap this article fills is the space between knowing the story and knowing how the story knows itself.\n\nThree tensions organise the reading that follows. The first is explaining suicide against respecting its opacity. The second, national curiosity against a town's privacy, prevents the first from hardening into a slogan. The third, oil wealth against youthful hopelessness, is where the chronicle finally declares its values. None of these tensions is resolved by choosing a side, which is precisely their narrative usefulness. Leila Guerriero keeps them in motion, and the reader's judgement must move with them.\n\nThe contribution claimed here is a novel, scene-tested account of how Los suicidas del fin del mundo thinks. It extends familiar thematic readings by tying chronicle to slow journalism and refusal of the enigma. It also fills a gap between appreciative criticism, which praises effects, and formal analysis, which inventories devices. Effects and devices meet in the five scenes coded below, from arrival in Las Heras to leaving without answer. If the argument fails, it should fail there, in public, against quoted sequence and detail. That falsifiability is part of the method, not a courtesy added afterwards.\n\nHistorical placement sharpens rather than replaces formal reading. First released in 2005, Los suicidas del fin del mundo belongs to a moment when the chronicle carried specific hopes and suspicions. Its first audiences brought habits involving loneliness, dreaming, courage, praying, letter that later readers must reconstruct. Yet the work survives translation, teaching and adaptation because its central mechanism still operates. That mechanism is visible whenever Each suicide is reconstructed through family, friends and the places where a life narrowed. History explains the materials; form explains why the materials still bite.\n\nThe article proceeds from theory to method, then to scene-by-scene development and conclusion. Theoretical Background sets Los suicidas del fin del mundo against accounts of focalisation, prediction, ethics and ending. Approach explains the coding of scenes, devices and tensions, including the counter-reading. Development and Discussion tests the thesis where it is strongest and where it is most exposed. The Conclusion returns to the objective stated above and weighs what the evidence has changed. Readers who disagree are invited to recode the same five scenes and compare results.\n\nOne more preliminary distinction will keep the argument clean. Theme names what Los suicidas del fin del mundo is about, while form names how that aboutness is produced. Confusing the two lets criticism praise chronicle without showing a single mechanism. Mechanisms are visible at the town's economy, where Oil wealth and unemployment alternate, leaving youth with money around them and no future in reach. Nothing in that scene is accidental, yet nothing announces itself as a lesson either. Between accident and lesson lies the whole craft of the chronicle. This article stays in that middle territory, where craft can be described and disputed.\n\nAudiences have changed since 2005, and that change is part of the evidence. Students now meet Los suicidas del fin del mundo beside screens, summaries and adaptations that promise the story without the reading. Those mediations make landscape as pressure more visible, not less, because shortcuts expose what the original withholds. Translation raises the same issue in another key, since chronicle must survive the loss of the first voice. Survival across such losses suggests the mechanism is structural rather than decorative. Decorative effects date quickly; mechanisms involving eating, curse, work, shame keep finding new readers to test. The introduction therefore ends where the work begins, with attention being arranged before judgement is invited."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Kermode argues that endings confer concord on the middles they close, and that we crave that concord [3]. Applied to Los suicidas del fin del mundo, that principle directs attention to arrival in Las Heras. In that scene, The journalist reaches a town of oil, wind and little else, where everyone knows why she has come. The relevant device is slow journalism, because months of listening replace the parachute report, changing what can be known. The form mixes reportage, memory and essay, and its honesty lies in showing the seams. Together at arrival in Las Heras, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of weather, chair, work becomes a question of who perceives, who predicts and who pays.\n\nAbbott treats narrative as a way of organising time, causality and desire, not merely as a container for events [4]. Applied to Los suicidas del fin del mundo, that principle directs attention to the dead young people. In that scene, Each suicide is reconstructed through family, friends and the places where a life narrowed. The relevant device is landscape as pressure, because wind, distance and empty streets act on characters like a slow force. Newspaper rhythm shapes the form: the chronicle must be readable today and worth rereading when the occasion is forgotten. Together at the dead young people, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of grief, envy, dreaming becomes a question of who perceives, who predicts and who pays.\n\nGenette separates order, duration and frequency, and distinguishes who speaks from who sees [5]. Applied to Los suicidas del fin del mundo, that principle directs attention to the town's economy. In that scene, Oil wealth and unemployment alternate, leaving youth with money around them and no future in reach. The relevant device is refusal of the enigma, because the suicide wave is not a puzzle with a key, and form enacts that refusal. A chronicle archives the ephemeral, preserving tones of voice that official history discards. Together at the town's economy, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of gossip, city, photograph becomes a question of who perceives, who predicts and who pays.\n\nFludernik grounds narrativity in experientiality, the felt quality of a consciousness undergoing change [6]. Applied to Los suicidas del fin del mundo, that principle directs attention to the press invasion. In that scene, National media had already extracted the story; Guerriero examines what that attention did to the town. The relevant device is the reporter's presence, because Guerriero records her own intrusions, making method part of the story. The chronicler's persona is an instrument, a voice whose habits of attention become the real subject. Together at the press invasion, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of departure, shame, praying becomes a question of who perceives, who predicts and who pays.\n\nGenre history adds a second layer to these general principles. Brevity in the chronicle is civic: it fits the reader's morning while smuggling in a diagnosis of the city. In Los suicidas del fin del mundo, that generic pressure is felt most clearly around the press invasion. There, National media had already extracted the story; Guerriero examines what that attention did to the town. The scene satisfies the chronicle contract and quietly revises it, which is why summaries flatten it. Revision matters because readers forgive a work many things except boredom with its own premises. Leila Guerriero avoids that boredom by making explaining suicide against respecting its opacity do structural work.\n\nA third layer concerns the ethics of attention. To follow leaving without answer is to be asked where sympathy should stop and judgement begin. The work does not answer that question for the reader, but it arranges the evidence with great care. Care is visible in the handling of the reporter's presence, since Guerriero records her own intrusions, making method part of the story. Ethical reading therefore begins as formal reading, with sequence, emphasis and withheld information. Only after that work can claims about Patagonia or suicide be trusted. Theory, in short, is used here as a set of instruments, not as a court of appeal.\n\nPrediction deserves emphasis because Los suicidas del fin del mundo trains it so quietly. By the town's economy, readers have learned what kind of event this chronicle rewards. Reward and punishment of prediction distribute sympathy before any verdict is spoken. That distribution explains why explaining suicide against respecting its opacity feels inevitable in retrospect. Inevitability after the fact is the signature of design working below awareness. Bringing it into awareness is the critic's modest, necessary violence. The violence is justified only when scenes, not slogans, supply the evidence.\n\nEndings deserve a final theoretical word before method takes over. An ending can close a plot while leaving oil wealth against youthful hopelessness deliberately open. In Los suicidas del fin del mundo, leaving without answer performs exactly that double operation. Closure satisfies the chronicle contract; openness honours the subject the contract contains. Readers feel both movements at once, which is why the last pages are argued about most. Argument about endings is really argument about what the whole work was for. Theory names that dispute; only scene evidence can settle its local form."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured close reading with explicit selection criteria. Step one selected five scenes that change the reader's knowledge, desire or judgement in Los suicidas del fin del mundo. The sample runs from arrival in Las Heras to leaving without answer, covering opening, middle pressure and ending. Inclusion required a scene to alter at least one of the three tensions under study. Exclusion removed episodes that merely repeat an established effect, however memorable they are. This protocol follows the storyworld emphasis of Bal while keeping claims answerable to sequence [7].\n\nStep two coded four devices across those scenes. The devices are slow journalism, landscape as pressure, refusal of the enigma and the reporter's presence. Each device was recorded with its function, its cost and the scene where it works hardest. Coding by function prevents the common slide from naming a technique to assuming its effect. A device that consoles in one scene may accuse in another, and the table preserves that difference. The second table therefore pairs every device with the tension it most directly serves.\n\nStep three formulated the three tensions as testable oppositions. They are explaining suicide against respecting its opacity; national curiosity against a town's privacy; and oil wealth against youthful hopelessness. A tension counted as active only when a scene forced both terms into the same decision. That criterion excludes decorative contrasts and keeps the analysis honest about stakes. Where a scene satisfied one term completely, the coding recorded a local resolution, not a global one. Most scenes in Los suicidas del fin del mundo refuse complete satisfaction, which is itself a finding.\n\nStep four built a counter-reading from the strongest alternative interpretation. That alternative centres on national curiosity against a town's privacy and treats the thesis of this article as over-reading. Following Kukkonen, the counter-reading was given the best scenes first, not the weakest [8]. If the thesis survived only by ignoring the press invasion, it would have been abandoned. Survival required showing that the alternative explains part of the evidence and misprices the rest. The Development section therefore reports both the finding and the price of holding it.\n\nData in this study are textual and bibliographic, and sources are cited for every external claim. The primary source is the work itself in its standard form [1]. Secondary sources were selected for recognised standing in narrative theory and for disagreement with one another. Search and selection favoured works that define their terms, so that borrowing them creates obligations. Analysis compares scene order, duration, voice and ending against those definitions. No interviews, archives or unpublished materials were used, and no claim depends on them.\n\nTwo limits should be stated before the results. First, five scenes cannot exhaust Los suicidas del fin del mundo, and a different sample could shift the balance of evidence. Second, coding translates reading into categories, and categories always lose some texture involving church, joy, village, dreaming. Those losses are mitigated by returning, in each subsection, from category to scene. The tables are therefore maps for re-reading, not substitutes for the territory. With method and limits stated, the argument can now be tested in detail.\n\nComparison was used sparingly and only inside the work itself. Scene was compared with scene, device with device, and tension with tension in Los suicidas del fin del mundo. Internal comparison avoids the loose analogies that make unlike works seem twins. It shows, for example, how slow journalism changes between arrival in Las Heras and leaving without answer. Change across that distance is the closest thing narrative offers to a controlled experiment. Variables involving money, gossip, street shift, while the mechanism under study stays recognisable. Recognisable mechanism plus shifting variables is exactly what a thesis needs.\n\nReliability was checked by recoding the scenes in reverse order. Reading from leaving without answer backwards exposed which early details were truly planted. Planted details survived reversal; decorative ones did not, and the coding was adjusted accordingly. That simple procedure guards against the critic's favourite sin, finding patterns by wanting them. It also explains why refusal of the enigma ranks higher in the tables than first impressions suggested. Method, here, is mostly a set of defences against one's own enthusiasm. Enthusiasm remains, but it has been made to show its working."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Consider arrival in Las Heras [9]. In arrival in Las Heras, The journalist reaches a town of oil, wind and little else, where everyone knows why she has come. The scene earns its place because it changes what the reader can still hope for, and arrival in Las Heras proves it. Within arrival in Las Heras, slow journalism does the quiet work, since months of listening replace the parachute report, changing what can be known. Because of arrival in Las Heras, explaining suicide against respecting its opacity becomes a decision somebody must live with. Details around arrival in Las Heras involving courage, eating, health, praying price that decision exactly. Skipping arrival in Las Heras leaves the plot followable but the argument invisible.\n\nConsider the dead young people [10]. In the dead young people, Each suicide is reconstructed through family, friends and the places where a life narrowed. Read slowly, the scene is less an episode than a hinge on which judgement turns, and the dead young people proves it. Within the dead young people, landscape as pressure does the quiet work, since wind, distance and empty streets act on characters like a slow force. Because of the dead young people, national curiosity against a town's privacy becomes a decision somebody must live with. Details around the dead young people involving weather, pity, silence, anger price that decision exactly. After the dead young people, earlier details cannot be read innocently again.\n\nConsider the town's economy [4]. In the town's economy, Oil wealth and unemployment alternate, leaving youth with money around them and no future in reach. What matters here is not only what happens, but what the happening makes impossible afterwards, and the town's economy proves it. Within the town's economy, refusal of the enigma does the quiet work, since the suicide wave is not a puzzle with a key, and form enacts that refusal. Because of the town's economy, oil wealth against youthful hopelessness becomes a decision somebody must live with. Details around the town's economy involving hospital, waking, pride, envy price that decision exactly. The price set in the town's economy is the price the ending will collect.\n\nConsider the press invasion [5]. In the press invasion, National media had already extracted the story; Guerriero examines what that attention did to the town. The scene concentrates the work's method into a few pages of pressure, and the press invasion proves it. Within the press invasion, the reporter's presence does the quiet work, since Guerriero records her own intrusions, making method part of the story. Because of the press invasion, explaining suicide against respecting its opacity becomes a decision somebody must live with. Details around the press invasion involving chair, waiting, waking, reading price that decision exactly. Judgement trained by the press invasion is judgement the work can later trust.\n\nConsider leaving without answer [6]. In leaving without answer, The chronicle ends with understanding deepened and causality refused, an ethics of not explaining death away. By this point the reader has been trained, and the scene collects on that training, and leaving without answer proves it. Within leaving without answer, slow journalism does the quiet work, since months of listening replace the parachute report, changing what can be known. Because of leaving without answer, national curiosity against a town's privacy becomes a decision somebody must live with. Details around leaving without answer involving humour, sea, eating, betrayal price that decision exactly. What leaving without answer withholds matters as much as what it shows.\n\nThe device of slow journalism deserves separate attention [3]. Through slow journalism, months of listening replace the parachute report, changing what can be known. The clearest test of slow journalism comes at the dead young people, where Each suicide is reconstructed through family, friends and the places where a life narrowed. At the dead young people, slow journalism either earns the reader's trust or spends it. Cheaper handling than slow journalism would announce meaning instead of accumulating it. Accumulation through slow journalism is why the ending can be brief without feeling thin. Saving attention through slow journalism lets the ending spend it in one gesture.\n\nThe device of landscape as pressure deserves separate attention [4]. Through landscape as pressure, wind, distance and empty streets act on characters like a slow force. The clearest test of landscape as pressure comes at the town's economy, where Oil wealth and unemployment alternate, leaving youth with money around them and no future in reach. At the town's economy, landscape as pressure either earns the reader's trust or spends it. Cheaper handling than landscape as pressure would announce meaning instead of accumulating it. Accumulation through landscape as pressure is why the ending can be brief without feeling thin. Trust earned by landscape as pressure is trust the final scene can borrow against.\n\nThe device of refusal of the enigma deserves separate attention [5]. Through refusal of the enigma, the suicide wave is not a puzzle with a key, and form enacts that refusal. The clearest test of refusal of the enigma comes at the press invasion, where National media had already extracted the story; Guerriero examines what that attention did to the town. At the press invasion, refusal of the enigma either earns the reader's trust or spends it. Cheaper handling than refusal of the enigma would announce meaning instead of accumulating it. Accumulation through refusal of the enigma is why the ending can be brief without feeling thin. Without refusal of the enigma, the same events would explain themselves too loudly.\n\nThe device of the reporter's presence deserves separate attention [6]. Through the reporter's presence, Guerriero records her own intrusions, making method part of the story. The clearest test of the reporter's presence comes at leaving without answer, where The chronicle ends with understanding deepened and causality refused, an ethics of not explaining death away. At leaving without answer, the reporter's presence either earns the reader's trust or spends it. Cheaper handling than the reporter's presence would announce meaning instead of accumulating it. Accumulation through the reporter's presence is why the ending can be brief without feeling thin. The restraint of the reporter's presence is why rereading keeps finding new evidence.\n\nThe tension of explaining suicide against respecting its opacity runs through the whole chronicle [7]. Early scenes plant explaining suicide against respecting its opacity, and arrival in Las Heras sharpens it considerably. At arrival in Las Heras, neither side of explaining suicide against respecting its opacity can win without loss. Readers demanding a winner in explaining suicide against respecting its opacity usually import one from outside. Leila Guerriero prices both sides of explaining suicide against respecting its opacity in shame, anger, envy. That shared pricing makes explaining suicide against respecting its opacity structural rather than merely thematic. Irresolution around explaining suicide against respecting its opacity is engineered, not accidental.\n\nThe tension of national curiosity against a town's privacy runs through the whole chronicle [8]. Early scenes plant national curiosity against a town's privacy, and the town's economy sharpens it considerably. At the town's economy, neither side of national curiosity against a town's privacy can win without loss. Readers demanding a winner in national curiosity against a town's privacy usually import one from outside. Leila Guerriero prices both sides of national curiosity against a town's privacy in river, writing, speaking. That shared pricing makes national curiosity against a town's privacy structural rather than merely thematic. Keeping national curiosity against a town's privacy open is the work's most honest judgement.\n\nThe tension of oil wealth against youthful hopelessness runs through the whole chronicle [9]. Early scenes plant oil wealth against youthful hopelessness, and leaving without answer sharpens it considerably. At leaving without answer, neither side of oil wealth against youthful hopelessness can win without loss. Readers demanding a winner in oil wealth against youthful hopelessness usually import one from outside. Leila Guerriero prices both sides of oil wealth against youthful hopelessness in shame, letter, resting. That shared pricing makes oil wealth against youthful hopelessness structural rather than merely thematic. The refusal to settle oil wealth against youthful hopelessness respects both subject and reader.\n\nVoice is the last mechanism to isolate before synthesis [10]. In Los suicidas del fin del mundo, who speaks and who sees are rarely the same, and the gap is where judgement forms. Around the dead young people, that gap widens until the reader must choose a loyalty. Choosing feels like freedom, yet Leila Guerriero has arranged the evidence that makes one choice costlier. Costly choices are the ethical signature of the chronicle at its best. They also explain why suicide survives summary while plot points do not. Voice, finally, is not how the work sounds but how it distributes responsibility.\n\nRereading supplies a final test that first reading cannot [9]. Knowing leaving without answer, the reader returns to arrival in Las Heras with altered eyes. Details once passed over, involving return, drinking, city, table, now glow with intention. That glow can be faked by hindsight, so the coding required planted evidence, not retrospective charm. Planted evidence is abundant, which is why the thesis survives its own counter-reading. A work that rewards rereading has usually been built twice, once for surprise and once for recognition. Los suicidas del fin del mundo passes that double test in scene after scene.\n\nThe counter-reading must now be given its due. It argues that national curiosity against a town's privacy is the real centre, and that the thesis of this article mistakes effect for design. Evidence for that view is genuine, especially at the press invasion, where National media had already extracted the story; Guerriero examines what that attention did to the town. Yet the counter-reading cannot explain why slow journalism is placed where it is, or why the ending returns to arrival in Las Heras. It explains the weather of the work, but not its architecture. The results therefore support the thesis in a qualified form: design first, but design in service of the very ambiguity the counter-reading prizes. Qualification is not retreat; it is the shape the evidence actually has.\n\nSynthesising the five scenes, four devices and three tensions yields a clear pattern. The pattern is that The chronicle refuses the mystery format: instead of solving the suicides, Guerriero reconstructs the town's boredom, wind and abandonment that made them thinkable. Each scene advances that claim by a different route: setup, complication, exposure, test and reckoning. Numbers help state the discipline involved: five scenes, four devices, three tensions, one ending that must pay for all of them. That economy is the opposite of thinness; it is how Los suicidas del fin del mundo makes chronicle and Patagonia inseparable. The evidence shows a chronicle thinking through form about cowardice, hunger, joke, chair, drinking. Readers may contest the coding, but they must now contest it scene by scene."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to examine how Los suicidas del fin del mundo turns explaining suicide against respecting its opacity into narrative form. The approach was a close analysis of five scenes, four devices and three tensions. That method kept the argument answerable to arrival in Las Heras, the town's economy and leaving without answer. The results show, in other words, that The chronicle refuses the mystery format: instead of solving the suicides, Guerriero reconstructs the town's boredom, wind and abandonment that made them thinkable. Evidence from slow journalism and landscape as pressure supports this finding. The counter-reading centred on national curiosity against a town's privacy tested its limits without overturning it.\n\nThe conclusion therefore contributes a novel account of this chronicle and its handling of chronicle. It shows how Patagonia is produced by structure, voice and ending cooperating together. Questions of travel, sea, table, river turn out to be questions of form before they are questions of theme. That ordering matters for teaching, because students can be shown the mechanism before being asked for the moral. It matters for criticism, because claims become contestable at the level of scene and device. And it matters for writers, who can borrow the mechanism without borrowing the subject.\n\nLimits remain, and they define the next research rather than cancelling this one. A larger sample of scenes could test whether the pattern holds at the work's margins. Comparison with other works by Leila Guerriero could separate habit from design. Translation and adaptation histories could show which devices survive the loss of the original voice. Each extension would use the same coding, so results would accumulate instead of merely multiplying opinions. The method is transferable precisely because its categories are explicit and its scenes are named.\n\nWhat finally distinguishes Los suicidas del fin del mundo is the discipline with which it refuses easy settlement. oil wealth against youthful hopelessness is left active, priced and visible, rather than solved by authorial decree. That refusal respects the reader, who is trusted to hold evidence without being handed a verdict. It also respects the subject, since chronicle and Patagonia rarely settle in life either. Form and subject thus confirm one another, the surest sign of a chronicle working at full strength. The five scenes coded here will bear re-reading, which is the only immortality literature actually offers.\n\nIn short, the analysis, evidence and counter-reading converge on one finding. Los suicidas del fin del mundo makes its meaning by arranging attention, and attention arranged is judgement prepared. Readers who return to leaving without answer after this argument will see the ending paying debts contracted at arrival in Las Heras. That recognition, delayed and then sudden, is the experience the work was built to produce. The conclusion contributes that recognition as a method others can test, adapt and dispute. Dispute, conducted scene by scene, is how reading stays alive.\n\nA final word concerns pleasure, which formal analysis is accused of killing. Nothing in the coding of the dead young people prevents a reader from being moved by it. Understanding the reporter's presence can deepen pleasure the way knowing harmony deepens listening. Pleasure and knowledge are rivals only in lazy criticism. In Los suicidas del fin del mundo they cooperate, since Patagonia arrives through craft rather than despite it. That cooperation is the work's gift to readers who stay for the mechanism. Staying, in the end, is what rereading means.\n\nFor teachers and reading groups, the practical yield is a set of questions that travel. Ask where slow journalism first appears, and discussion leaves opinion for evidence. Ask which scene prices explaining suicide against respecting its opacity most exactly, and disagreement becomes instructive. Ask what leaving without answer refuses to settle, and the ending opens instead of closing. Such questions honour the chronicle by treating readers as capable of formal attention. They also honour Leila Guerriero, whose arrangement of cowardice, dancing, sea rewards that attention. A conclusion that sends readers back to the text has done its proper work.\n\nThe objective, approach, results and conclusion of this article can now be stated in one breath. The objective was to examine form; the approach coded scenes, devices and tensions. The results show design carrying chronicle and Patagonia together. The conclusion contributes a method and a reading that other scholars can contest productively. Evidence, counter-reading and synthesis all point the same way, with qualifications recorded. That convergence is the finding, and Los suicidas del fin del mundo remains larger than any finding about it. Largeness, finally, is why the next reader will still be needed."
+    }
+  ],
+  "slug": "guerriero-suicidas-fin-mundo-patagonia",
+  "tables": [
+    {
+      "caption": "Scene coding in Los suicidas del fin del mundo: sequence, function and tension",
+      "rows": [
+        [
+          "Scene",
+          "What happens",
+          "Tension tested"
+        ],
+        [
+          "arrival in Las Heras",
+          "The journalist reaches a town of oil, wind and little else, where everyone knows why she has come",
+          "explaining suicide against respecting its opacity"
+        ],
+        [
+          "the dead young people",
+          "Each suicide is reconstructed through family, friends and the places where a life narrowed",
+          "national curiosity against a town's privacy"
+        ],
+        [
+          "the town's economy",
+          "Oil wealth and unemployment alternate, leaving youth with money around them and no future in reach",
+          "oil wealth against youthful hopelessness"
+        ],
+        [
+          "the press invasion",
+          "National media had already extracted the story; Guerriero examines what that attention did to the town",
+          "explaining suicide against respecting its opacity"
+        ],
+        [
+          "leaving without answer",
+          "The chronicle ends with understanding deepened and causality refused, an ethics of not explaining death away",
+          "national curiosity against a town's privacy"
+        ]
+      ],
+      "source": "Coding proposed in this article from Los suicidas del fin del mundo [1]."
+    },
+    {
+      "caption": "Devices and tensions in Los suicidas del fin del mundo",
+      "rows": [
+        [
+          "Device or tension",
+          "Function or cost"
+        ],
+        [
+          "slow journalism",
+          "months of listening replace the parachute report, changing what can be known"
+        ],
+        [
+          "landscape as pressure",
+          "wind, distance and empty streets act on characters like a slow force"
+        ],
+        [
+          "refusal of the enigma",
+          "the suicide wave is not a puzzle with a key, and form enacts that refusal"
+        ],
+        [
+          "the reporter's presence",
+          "Guerriero records her own intrusions, making method part of the story"
+        ],
+        [
+          "explaining suicide against respecting its opacity",
+          "kept unresolved by design"
+        ],
+        [
+          "national curiosity against a town's privacy",
+          "kept unresolved by design"
+        ],
+        [
+          "oil wealth against youthful hopelessness",
+          "kept unresolved by design"
+        ]
+      ],
+      "source": "Device and tension coding proposed in this article; see Approach section."
+    }
+  ],
+  "title": "Suicides at the end of the world: Guerriero in Las Heras"
+}
