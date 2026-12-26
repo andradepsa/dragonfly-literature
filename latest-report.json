@@ -1,64 +1,27 @@
 {
-  "approved": [
-    {
-      "slug": "ferreira-gullar-luta-corporal-body-language-crisis",
-      "title": "A Luta Corporal: Gullar, the Body and Language in Crisis",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T14:15:12Z",
-      "published_long": "21 December 2026, 14:15 UTC (GMT)",
-      "abstract": "The objective of this article is to examine a luta corporal through the evidence of A Luta Corporal (1954). The method combines close reading with contextual review of the third phase (1945-1960), attending to words fractured, repeated and shouted and the body as last ground of meaning. The analysis shows that the poems fight language with the body, breaking words apart until expression itself becomes a corporal struggle on the page. Findings indicate that a young poet from Maranhão confronting the canon and typographic experiment before concrete poetry organise the work's address to its first readers in the poet's body and the page under pressure. Evidence also reveals a persistent tension, since destruction of language risks silence. The conclusion is that A Luta Corporal is the bridge between third-phase lyric and the concrete avant-garde, and therefore the work remains a necessary lens on Brazilian modernism. Keywords and concepts such as ferreira gullar, a luta corporal and body frame a contribution that extends survey histories of the period. Attention to disgust with decorative lyric diction clarifies how form carries social argument rather than merely illustrating it.",
-      "keywords": [
-        "Ferreira Gullar",
-        "A Luta Corporal",
-        "body",
-        "language crisis",
-        "experiment"
-      ],
-      "code": "dAuzQX2sssAT"
-    },
-    {
-      "slug": "ferrez-capao-pecado-periphery-novel-voice",
-      "title": "Ferrez and Capao Pecado: The Periphery Novel as Insider Testimony",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:53:41Z",
-      "published_long": "21 December 2026, 11:53 UTC (GMT)",
-      "abstract": "Capao Pecado by Ferrez is read here as a turning point in Brazilian writing from Capao Redondo, a working-class district in southern the state capital. The aim is to explain how form, rather than theme alone, carries the book's challenge to the canon. Methodologically, scenes are read against scholarship and against the audiences who answered first. Central here are the bus commute as a border between two cities, brand-name clothes as fragile passports of dignity and the voice that binds them. Results show a redistribution of authority from institution to narrator, scene by scene. Evidence from text and reception shows audiences recognising a world that criticism had described from outside. In conclusion, the article contributes a way to read marginal writing as theory in its own right. For teachers and editors, the implication is practical: criteria must change, not only shelves. Throughout, marginal literature meets periphery under the sign of the state capital. A final section weighs reading and study as a slow, uncertain exit against the book's reception in Capao Redondo.",
-      "keywords": [
-        "Ferrez",
-        "Capao Pecado",
-        "marginal literature",
-        "periphery",
-        "the state capital"
-      ],
-      "code": "ZSSckT3l4Knl"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "fest-noz-brittany-dance-song-unesco.json",
+      "file": "fialho-cidade-vicio-lisbon-decadence.json",
       "reasons": [
-        "abstract too similar to published 'aitys-kazakh-verse-duel-dombra' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xed in position 18496: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fest-noz-brittany-dance-song-unesco | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'aitys-kazakh-verse-duel-dombra' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fialho-cidade-vicio-lisbon-decadence | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xed in position 18496: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "fiama-brandao-morfismos-poetry-body.json",
+      "reasons": [
+        "PDF must be 10-15 pages: 9"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fiama-brandao-morfismos-poetry-body | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 123761,
+  "batch_inbox_bytes": 78787,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-dAuzQX2sssAT",
-    "Dragonfly-ZSSckT3l4Knl"
-  ]
+  "code_check": []
 }
