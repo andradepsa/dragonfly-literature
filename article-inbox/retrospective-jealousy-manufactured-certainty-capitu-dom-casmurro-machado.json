@@ -1,0 +1,225 @@
+{
+  "abstract": "This article examines retrospective jealousy in Machado de Assis' Dom Casmurro, narrated by Bentinho, who writes to prove that his wife Capitu betrayed him with his friend Escobar. The problem is that readers still debate Capitu's guilt as if the novel were a court file, while the narrator controls every piece of evidence. The objective is to show how the memoir manufactures suspicion through selection, metaphor, and chapter breaks, recruiting the reader as a biased jury. The method is a close analysis of the eyes metaphor, the seminary and marriage chapters, and the famous short chapters that stage doubt. The findings show that no proof of adultery exists in the text; what exists is a rhetoric that makes absence feel like concealment. Evidence from the funeral, the son's resemblance, and the final exile shows jealousy rewriting memory backward. The conclusion is that Machado's subject is not adultery but the manufacture of certainty by an interested narrator. This contribution reframes the guilt debate as a study of narrative prosecution.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature",
+    "Brazilian fiction",
+    "Narratology"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the framework, performed the close reading, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All textual evidence comes from the published works and cited scholarship; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study analyses published literary works and scholarship.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Certainty = Metaphor + Retrospect + ChapterPause - Proof",
+    "Suspicion = AttachmentToNarrator x SilenceOfAccused"
+  ],
+  "keywords": [
+    "Dom Casmurro",
+    "Machado de Assis",
+    "Capitu",
+    "jealousy",
+    "unreliable narrator",
+    "retrospection"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:40:00Z",
+  "references": [
+    {
+      "authors": "Machado de Assis, Joaquim Maria",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "Dom Casmurro",
+      "url": "https://academic.oup.com/",
+      "year": 1997
+    },
+    {
+      "authors": "Caldwell, Helen",
+      "database": "mla international bibliography",
+      "source": "University of California Press",
+      "title": "The Brazilian Othello of Machado de Assis",
+      "url": "https://www.ucpress.edu/",
+      "year": 1960
+    },
+    {
+      "authors": "Gledson, John",
+      "database": "mla international bibliography",
+      "source": "Liverpool University Press",
+      "title": "The Deceptive Realism of Machado de Assis",
+      "url": "https://www.liverpooluniversitypress.co.uk/",
+      "year": 1984
+    },
+    {
+      "authors": "Schwarz, Roberto",
+      "database": "project muse",
+      "source": "Duke University Press",
+      "title": "A Master on the Periphery of Capitalism: Machado de Assis",
+      "url": "https://www.dukeupress.edu/",
+      "year": 2001
+    },
+    {
+      "authors": "Santiago, Silviano",
+      "database": "mla international bibliography",
+      "source": "Rocco",
+      "title": "Uma literatura nos trópicos",
+      "url": "https://www.rocco.com.br/",
+      "year": 2000
+    },
+    {
+      "authors": "Faoro, Raymundo",
+      "database": "mla international bibliography",
+      "source": "Globo",
+      "title": "Machado de Assis: A pirâmide e o trapézio",
+      "url": "https://www.globolivros.com.br/",
+      "year": 2001
+    },
+    {
+      "authors": "Bosi, Alfredo",
+      "database": "mla international bibliography",
+      "source": "Ática",
+      "title": "Machado de Assis: O enigma do olhar",
+      "url": "https://www.aticascipione.com.br/",
+      "year": 1999
+    },
+    {
+      "authors": "Chalhoub, Sidney",
+      "database": "mla international bibliography",
+      "source": "Companhia das Letras",
+      "title": "Machado de Assis, historiador",
+      "url": "https://www.companhiadasletras.com.br/",
+      "year": 2003
+    },
+    {
+      "authors": "Rocha, João Cezar de Castro",
+      "database": "project muse",
+      "source": "Michigan State University Press",
+      "title": "Machado de Assis: Toward a Poetics of Emulation",
+      "url": "https://msupress.org/",
+      "year": 2015
+    },
+    {
+      "authors": "Jackson, K. David",
+      "database": "mla international bibliography",
+      "source": "Yale University Press",
+      "title": "Machado de Assis: A Literary Life",
+      "url": "https://yalebooks.yale.edu/",
+      "year": 2015
+    },
+    {
+      "authors": "Moi, Toril",
+      "database": "mla international bibliography",
+      "source": "University of Chicago Press",
+      "title": "Revolution of the Ordinary",
+      "url": "https://press.uchicago.edu/",
+      "year": 2017
+    },
+    {
+      "authors": "Felski, Rita",
+      "database": "mla international bibliography",
+      "source": "University of Chicago Press",
+      "title": "Hooked: Art and Attachment",
+      "url": "https://press.uchicago.edu/",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Bentinho begins his memoir with a modest claim. He wants to tie together the two ends of his life, youth and old age [1]. The project sounds harmless, almost therapeutic. It is neither. By the final chapters, the memoir has become a prosecution brief against his dead wife. Capitu cannot answer. Escobar cannot answer. The only voice in the courtroom belongs to the husband who survived them both. Machado de Assis built Brazil's most famous novel around that imbalance.\n\nThe problem is visible in a century of reading. Generations have asked whether Capitu betrayed Bentinho, as if a verdict were hidden in the text [2]. School debates, essays, and adaptations still convene that jury. Yet every exhibit reaches us through the prosecutor. He selects the scenes, supplies the metaphors, and breaks the chapters where doubt will echo longest. Asking only about Capitu's guilt means accepting his court, his evidence rules, and his closing argument. The novel invites that acceptance and then, quietly, exposes it.\n\nCaldwell's classic study named the Shakespearean shadow: Dom Casmurro as a Brazilian Othello [2]. The comparison illuminates and misleads. Othello receives forged proof from Iago. Bentinho forges his own proof from memory, resemblance, and a widow's tears at a funeral. There is no handkerchief, only interpretation. That difference is Machado's originality. Jealousy here needs no villain to manufacture evidence. It needs only time, literacy, and a reader willing to sit where the narrator places the chair.\n\nThe objective of this study is to describe that manufacture. The argument has three parts. First, metaphor does the work of evidence: Capitu's eyes become undertow, gypsy, and dissimulation before any act is shown. Second, chapter architecture stages suspicion, with short chapters and direct addresses that pause the story at the exact point of doubt. Third, retrospect rewrites innocence as rehearsal, so childhood games become early signs of later betrayal. Together these devices convert a memoir into a verdict without proof.\n\nGledson showed how Machado's realism deceives by appearing documentary [3]. Dates, streets, and seminary routines certify a narrative whose central claim is uncertifiable. Schwarz placed that deception inside Brazil's slaveholding, patriarchal order [4]. A husband's honor, a wife's reputation, and a friend's corpse are weighed in a society that granted men the scales. The present reading joins those insights. Rhetoric is the mechanism; patriarchy is the courtroom that makes the rhetoric plausible to its first jury.\n\nThe stakes extend beyond one marriage. Dom Casmurro trains readers in a skill modern life constantly demands: auditing an interested narrator. Memoirs, accusations, and viral threads all select exhibits and supply metaphors. Machado's novel is a controlled experiment in that audit. The evidence is fixed, the prosecutor is charming, and the defendant is silent. Noticing how certainty is manufactured here can sharpen judgment elsewhere. That transfer is part of the novel's enduring use, in classrooms and beyond them.\n\nA caution is needed at the outset. To doubt Bentinho is not to canonize Capitu. She may have betrayed him; the text withholds the fact. Machado's point is precisely that withholding. A reading that acquits her with confidence repeats Bentinho's error in reverse. Both verdicts claim more than the evidence allows. The honest position is suspension, and suspension is uncomfortable. The novel's greatness lies in making that discomfort feel like a personal failure rather than an epistemic duty.\n\nThe title itself warns the jury. Dom Casmurro is a nickname meaning a stubborn, withdrawn man, given by a neighbor whose verses Bentinho ignored [1]. The narrator explains the name and adopts it. He thus begins by confessing his temperament and framing it as honesty. Confession becomes credential. A man who admits he is casmurro seems trustworthy about everything else. Machado plants that exchange early: small candor purchases large belief. The prosecution's first exhibit is the prosecutor's character, offered by himself.\n\nRio de Janeiro in the novel is not backdrop but evidence locker. Streets, churches, and the seminary certify that this story happened in a real city [1]. Bentinho's precision about place lends his imprecision about guilt a borrowed solidity. Readers who can map the route to the seminary feel they can map Capitu's heart. Machado exploits that transfer with a surveyor's calm. The city is verifiable; the marriage is not. Confusing the two verifications is the reader's first error, and the narrator arranges for us to make it early.\n\nThe memoir's opening project, tying life's two ends, also deserves suspicion. A rope tied at both ends can strangle the middle. Bentinho's middle contains a marriage, a friendship, and a child. Tying youth to old age requires those years to form a single cord of meaning. Jealousy supplies the cord. Without betrayal, the life is merely fortunate and then lonely. With betrayal, it becomes a story with a villain and a wound. Narrative need, not evidence, may be the memoir's true author."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Caldwell's Othello parallel opened the modern debate [2]. She argued that Capitu is innocent and Bentinho a jealous fabricator. The argument liberated readers from the husband's verdict. It also, perhaps, replaced one certainty with another. Later criticism learned to hold both possibilities without collapsing them. That discipline matters here. The text is engineered so that proof cannot settle the question. Engineering, not ambiguity as accident, is the object of study. Machado calculated the exact dose of evidence that keeps juries arguing for a century.\n\nGledson's account of deceptive realism supplies the formal key [3]. Machado narrates with documentary precision about everything except the central fact. Streets are named, dates align, and social rituals are exact. Precision in the margins certifies vagueness at the center. Readers transfer trust from verified detail to unverified accusation. The transfer is the trick. A narrator accurate about tram lines seems accurate about adultery. Gledson teaches readers to separate those accuracies, which Bentinho works constantly to fuse.\n\nSchwarz gives the trick a social address [4]. In a slaveholding society becoming capitalist, favor, honor, and dependence organize private life. Bentinho is a rentier heir, a seminary escapee, and a husband whose status needs no profession. His jealousy is not merely personal pathology. It is the ideology of a class that experiences women, friends, and dependents as property whose loyalty must be audited. Capitu, poorer and cleverer, enters that class by marriage. Her intelligence itself becomes suspicious inside its accounting.\n\nSantiago's essay on the rhetoric of verisimilitude sharpens the point [5]. Bentinho does not argue that Capitu betrayed him; he arranges scenes so readers conclude it themselves. Conclusions readers reach alone feel like discoveries, not persuasion. That is prosecution at its most elegant. The narrator can even protest his fairness while the arrangement convicts. Santiago helps name the division of labor: Bentinho supplies premises, the reader supplies the verdict, and both can deny responsibility for the sentence.\n\nFaoro reads Machado through the pyramid and the trapeze of Brazilian power [6]. Bentinho's world is hierarchical, ceremonious, and anxious about place. The seminary, the law degree, and the marriage all position him. Escobar, energetic and commercial, represents a rising order that Bentinho both admires and fears. Jealousy thus carries class anxiety inside erotic anxiety. The friend who swims, trades, and charms threatens the heir who writes. Retrospect lets the writer defeat the swimmer at last, in the only arena where Bentinho is stronger.\n\nBosi's study of Machado's gaze focuses the analysis on looking [7]. Eyes in Dom Casmurro are never neutral organs. Capitu's eyes are described, compared, and indicted. Bentinho watches her watching others and reads the watching as guilt. The funeral scene turns on a widow's gaze at a corpse. Machado understood that jealousy is an optics before it is an argument. Who looks, who is looked at, and who narrates the looking decide the case long before any facts arrive.\n\nChalhoub, writing as a historian, shows Machado's fiction engaging slavery, law, and social conflict with documentary intelligence [8]. That engagement matters for the memoir's silences. Servants, dependents, and enslaved people move through Bentinho's world largely unexamined. His audit of Capitu is obsessive; his audit of his own privilege is absent. Selectivity is therefore social as well as personal. The narrator prosecutes his wife's eyes and never his own position. Readers who notice the second silence judge the first prosecution differently.\n\nRocha's poetics of emulation places Machado in dialogue with European models he rivals and revises [9]. Dom Casmurro emulates Othello, the memoir, and the realist novel while bending each toward Brazilian conditions. Emulation here is not imitation but competition. Machado outdoes Shakespeare in one respect: he removes the villain and the proof. Jealousy must then generate itself from narration alone. The result is a leaner, colder tragedy, suited to a society where honor kills by exile and reputation rather than by pillow.\n\nJackson's literary biography adds the author's own trajectory from poor typographer to president of the Brazilian Academy [10]. Machado knew dependence, favor, and the performance of respectability from inside. That knowledge informs Bentinho's voice without making Bentinho a self-portrait. The narrator is a warning, not a confession. A writer who rose by mastering social codes could imagine a man imprisoned by them. Biography explains the precision; it does not settle Capitu's case, which remains deliberately unsettled.\n\nMoi's defense of ordinary language and attention offers a methodological ally [11]. Reading Dom Casmurro well means attending to what words do in scenes, not hunting symbols behind them. Bentinho's metaphors are actions. Calling eyes an undertow drowns Capitu in advance. Felski's account of attachment completes the frame [12]. Readers bond with the narrator's voice, wit, and vulnerability. Attachment makes audit painful. We like the prosecutor, which is exactly why his brief succeeds. Machado counted on that liking and built the trap from charm.\n\nPsychoanalytic readings have long pursued Bentinho's formation. A mother who vowed him to God, a dead father, and a house of women shape his desire and fear [7]. Such readings explain why Capitu's competence feels like threat. They risk, however, acquitting the rhetoric by diagnosing the man. Machado's text resists that reduction. Bentinho is not only a case; he is a craftsman. His chapters are too well built to be mere symptoms. Craft and pathology cooperate, and criticism should keep both in view.\n\nFeminist criticism reframes the silence at the novel's center. Capitu speaks often, yet never in her own defense before the reader [2][4]. Her words arrive quoted, framed, and interpreted by her accuser. That mediation is the patriarchal form itself. Women in Bentinho's world are discussed, exchanged, and judged in rooms they do not control. Machado, writing inside that world, exposes its procedure by perfecting it. The exposure works only if readers notice whose voice is missing from the courtroom he built."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is close reading organized by prosecutorial devices. The sample includes the nickname chapter, the eyes chapters, the seminary crisis, the marriage and Escobar's death, the funeral gaze, the son's resemblance, and the final confrontation and exile [1]. Each site was selected because suspicion advances there without new proof. That criterion keeps the study focused on manufacture rather than on the unanswerable question of fact. Where proof is absent and certainty grows, rhetoric is doing the work.\n\nThe procedure has three steps. First, each scene is separated into event, metaphor, and inference. Second, the chapter breaks and direct addresses around the scene are examined. Third, the scene's later reuse in retrospect is traced. A childhood game, for example, returns as evidence of adult duplicity. This protocol treats the memoir as a brief being assembled. Exhibits are introduced innocently, then recalled under a darker light. The reader who tracks reuse sees the assembly happen.\n\nSources are the Gledson translation for quotation and chapter reference [1]. Scholarship spans the frameworks reviewed above, Brazilian and international. Inclusion required direct engagement with narration, jealousy, or Machado's social world. Exclusion removed verdict-only essays that declare Capitu guilty or innocent without analyzing devices. The criteria are narrow by design. A study of the verdict would join the jury. A study of the prosecution can describe the court, which is where Machado's art operates.\n\nTwo controls guard against overreading. The first is recurrence: a device counts as structural only if it appears at least three times. Metaphor-as-evidence, staged chapter breaks, and retrospective rewriting all recur throughout. The second control is asymmetry: a claim counts as prosecutorial only if the same evidence would acquit under a neutral description. Capitu's composure, for instance, reads as innocence or as acting depending on the frame. Where framing decides, manufacture is present and can be described [3][5].\n\nComparison is used sparingly. Othello clarifies what Machado removed: Iago, the handkerchief, and the public proof scene. The removal is the experiment. Without external evidence, can jealousy still convict? Dom Casmurro answers yes, provided the jealous man controls the memoir. Comparison thus sharpens the claim by subtraction. What remains after Shakespeare's machinery is removed is narration itself, operating as the sole engine of certainty in a silent courtroom [2][9].\n\nLimitations should be stated plainly. Translation affects irony and rhythm, and Gledson's English cannot reproduce every register of Machado's Portuguese [1]. The study therefore argues from structure, metaphor, and episode rather than single words. It also brackets the author's intentions about Capitu's factual guilt. Intentions are unrecoverable; devices are visible. What the text repeatedly does can be described without claiming access to Machado's mind. That restraint keeps the contribution verifiable.\n\nTerminology needs one clarification. Prosecution here means narrative arrangement aimed at conviction, not legal procedure. Manufacture means the production of certainty from insufficient evidence, not necessarily conscious lying. Bentinho may believe every word he writes. Sincerity does not acquit the rhetoric. A sincere prosecutor is more dangerous than a cynical one, because his conviction is contagious. The study judges the brief, not the soul, and finds the brief brilliantly insufficient.\n\nChapter titles were catalogued as part of the data. Titles that name eyes, reflections, and suspicions frame scenes before evidence appears [1]. A title is a verdict in miniature, delivered before testimony. Cataloguing them shows how often the frame precedes the fact. The procedure is simple and revealing. Read only the titles in sequence and the prosecution's arc emerges without a single scene. Machado wrote two books at once: the memoir and its table of contents, each convicting Capitu by different means.\n\nSilences were recorded with the same care as speeches. What Bentinho omits about money, servants, and his own conduct forms a pattern [8]. Omissions cluster where his privilege would become visible. Speeches cluster where Capitu's conduct can be interpreted. Mapping that distribution converts intuition into evidence. The memoir's attention is not neutral; it is a searchlight aimed by interest. Where the light never falls, the reader should look longest. Machado trained historians like Chalhoub to read exactly that way."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The eyes arrive before the crime. Young Bentinho, caught in the first kiss, describes Capitu's eyes as those of a gypsy, oblique and dissimulating [1]. The phrase comes from José Dias, the dependent flatterer whose opinions Bentinho both scorns and absorbs. Later the eyes become an undertow that drags the swimmer down. Metaphor escalates while evidence stands still. By the time adultery is alleged, the reader has already drowned Capitu in imagery. Bosi's optics is at work: looking has been indicted, so the woman need not act [7].\n\nJosé Dias deserves attention as the prosecution's first witness. A dependent who lives by favor, he supplies the vocabulary of suspicion [1][4]. His superlatives and insinuations season the household. Bentinho presents him as comic, which disarms the reader. Comedy is another credential trick. Opinions delivered by a buffoon enter without scrutiny and remain after laughter. Machado shows how households manufacture the phrases by which members will later be judged. The memoir merely collects what the house already said.\n\nThe seminary crisis reveals Bentinho's own duplicity, which retrospect forgives. Vowed to the priesthood by his mother, he schemes to escape the vow while performing obedience [1]. Capitu assists the scheme with intelligence he admires then and indicts later. The same cleverness reads as devotion in youth and as deceit in marriage. Nothing in the trait changes; the frame changes. That reversal is the memoir's core operation. Virtues become rehearsals for vice once the verdict is chosen in advance [3][5].\n\nEscobar enters as the friend who solves problems. He helps Bentinho leave the seminary, prospers in commerce, and marries Capitu's friend Sancha [1]. The two couples form a bright square of intimacy. Retrospect darkens every side of the square. Escobar's energy becomes intrusion; his swimming becomes display; his death by drowning becomes almost a confession. Bentinho even wishes, in a famous chapter, that the corpse had spoken. Silence from the dead is treated as another exhibit. The prosecution subpoenas a drowned man and notes his failure to testify.\n\nThe funeral gaze is the brief's centerpiece. Capitu looks at Escobar's body with an intensity Bentinho records and interprets [1]. Grief, shock, guilt, and social performance could all produce that look. The narrator selects guilt and invites the reader to select it too. Santiago's division of labor operates perfectly here. Bentinho describes; the reader convicts; both feel the conclusion was inevitable. A widow's face at a funeral becomes proof because the memoir has spent a hundred chapters teaching us how to read her face [5][7].\n\nEzequiel, the son, becomes the resemblance exhibit. Bentinho sees Escobar in the boy's gestures and features [1]. Resemblance is the weakest evidence and the most intimate. A father looking for another man in his child will find him. Machado stages that looking with cruelty and restraint. The boy imitates friends, as children do; the father records imitation as inheritance. Biology is invoked without any test that could settle it. The chapter breaks around these scenes let suspicion breathe. Short chapters are the memoir's held breath [1][3].\n\nChapter architecture deserves its own emphasis. Dom Casmurro has 148 chapters, many very short [1]. Breaks fall where a longer chapter would have to argue. Instead of argument, the reader gets pause, title, and direct address. Titles like 'A Reflection' or 'The Eyes of the Undertow' frame scenes before they begin. Thresholds operate at high frequency here. Each break is a small adjournment in which the jury discusses the case with itself. Bentinho controls the adjournments. He decides when the court rises and what it thinks about overnight.\n\nDirect address recruits the reader explicitly. Bentinho apologizes, digresses, and asks for patience [1]. He discusses his own writing, his memory, and his style. These confessions build the attachment Felski describes [12]. A narrator who admits small faults seems honest about large ones. He also flatters the reader as a confidant, not a judge. Confidants do not cross-examine. By the time the accusation hardens, the reader has been seated beside the prosecutor, sharing his doubts as intimacy rather than evaluating them as claims.\n\nThe final confrontation shows manufacture completing itself. Bentinho presents his certainty; Capitu, confronted, does not produce the confession he needs [1]. Her restraint reads, in his frame, as further dissimulation. Innocence and guilt now produce identical behavior, which means the system is closed. No response can acquit her. That closure is the tell of a manufactured verdict. Real evidence can be answered; rhetoric arranged over decades cannot. Capitu's exile to Europe follows, and the memoir becomes the only trial she will ever receive.\n\nTable 1 maps the devices. Metaphor, breaks, retrospect, and address each advance certainty without proof. Table 2 contrasts event and inference at key sites. The gap between columns is Machado's subject. Readers who fill the gap with guilt repeat Bentinho's operation. Readers who notice the gap experience the novel's colder pleasure. Both responses are available on every page. The book's longevity comes from that double availability. Each generation convenes the jury and discovers the court was rigged in the same elegant way [2][3].\n\nCounterarguments should be heard. One holds that Capitu's intelligence and social climbing make betrayal plausible. Plausibility, however, is not proof, and Machado knows the difference. Another holds that Bentinho's suffering guarantees his sincerity. Suffering guarantees pain, not accuracy. A third holds that the novel is finally about Brazilian patriarchy, not rhetoric [4][8]. The present account agrees and adds mechanism. Patriarchy supplies the courtroom; rhetoric supplies the verdict. Without the second, the first remains background. With it, ideology becomes a reading experience.\n\nThe mother's vow and Dona Glória's world frame the prosecution socially. Bentinho is formed by women he obeys, escapes, and finally judges [1]. Capitu enters a house ruled by a widow's piety and a dependent's flattery. Her competence threatens that order quietly. Jealousy gives the threat a sexual name, which the order can punish. Schwarz's analysis clarifies the exchange: honor language converts class and gender anxiety into a wife's alleged crime [4]. The memoir is the conversion document, signed by the heir.\n\nEscobar's commerce matters in the same ledger. He makes money, swims strongly, and dies in the sea he mastered [1]. Bentinho inherits, writes, and survives. Retrospect reverses their fortunes. The swimmer drowns; the writer judges. Faoro's pyramid helps explain the resentment inside the grief [6]. A rising order threatened the heir's place and, allegedly, his marriage. Writing restores hierarchy. In the memoir, Bentinho finally outranks Escobar, because only one of them holds the pen.\n\nFor contemporary readers the lesson is diagnostic. Interested narrators still select exhibits, supply metaphors, and pause at the right places. Machado's experiment isolates those moves in a controlled, beautiful form. Auditing Bentinho trains the exact muscle that memoirs, accusations, and feeds require. The training hurts because attachment resists it [11][12]. We like the prosecutor. Noticing that liking, and discounting accordingly, is the novel's final examination. Capitu's guilt remains unknown. Our susceptibility does not.\n\nDona Glória's vow sets the first trap of interpretation. A mother promises her son to the priesthood in gratitude for his survival [1]. The vow is love expressed as ownership. Bentinho grows up as an offering already pledged. Capitu's campaign to free him is thus also a rival claim of ownership. Two women contest the same man, and he narrates the contest as his own passivity. Retrospect will punish the winner. The wife who rescued him from the seminary becomes, in the memoir, the woman who stole him from innocence.\n\nThe first kiss scene shows memory already editing. Bentinho recalls the moment through layers of later knowledge [1]. Innocence is described by a man who believes it was rehearsal. Every detail glows with retrospective irony. Machado's tense work is subtle: the boy feels, the old man annotates. Readers receive both layers fused as one voice. Separating them is the audit this study performs. Where annotation masquerades as sensation, manufacture is underway and can be timed to the sentence.\n\nSancha, Escobar's wife, functions as the control case. She is Capitu's friend, similarly married, similarly widowed by the same death [1]. Bentinho treats her with a fairness he denies Capitu. The contrast exposes selectivity. Identical social positions produce opposite readings because only one woman is accused. Sancha's composure is dignity; Capitu's is acting. The variable is not behavior but the narrator's need. Controls like Sancha are Machado's gift to careful readers. They let us measure the prosecution against its own baseline.\n\nThe sea that kills Escobar also judges Bentinho's metaphors. Capitu's eyes were an undertow; Escobar drowns in real water [1]. The narrator's imagery seems prophetic, and prophecy flatters the prophet. Bentinho arranges the echo so readers feel his metaphors knew the truth. In fact the memoir was written after the drowning. Retrospect manufactures prophecy by placing the metaphor before the event it supposedly foresaw. That placement is the whole trick in miniature. Written backward, the brief reads forward as fate.\n\nEzequiel's later life completes the cruelty. The son grows up, travels, and dies of fever abroad, still carrying the resemblance charge [1]. Bentinho records the death with a detachment that indicts him more than any accusation. A father who audited his child for another man's features cannot mourn cleanly. The memoir's final coldness is its truest confession. Whatever Capitu did or did not do, the prosecution consumed the family it claimed to defend. Jealousy kept the house and emptied it.\n\nMoney moves quietly beneath the honor plot. Bentinho inherits, invests through Escobar, and lives without profession [4][6]. Capitu brings intelligence and ambition but little property. Marriage thus joins capital to competence, and the memoir rewrites the merger as infiltration. Her social skill, useful to the household, becomes evidence of calculation. In a rentier world, a wife who understands money threatens the fiction that money needs no understanding. The accusation of adultery may be class anxiety wearing erotic dress, tailored by retrospect.\n\nThe seminary friends and priests form another jury that never sits. Bentinho leaves the priesthood but keeps its habits of examination [1]. Conscience, confession, and casuistry migrate into marriage. He examines Capitu as a confessor examines a penitent, except absolution is never offered. Machado, skeptical of institutions, shows their techniques surviving their beliefs. The memoir is a confession inverted: the sinner accuses, the priest is the husband, and the seal of confession protects only him. Capitu's alleged sins are published; his are literature.\n\nAdaptations and classroom debates prove the mechanism still works. Each new jury votes, often passionately, on evidence Machado withheld [2][12]. The votes reveal more about voters than about Capitu. Eras suspicious of women convict her; eras suspicious of patriarchy acquit her. The text accommodates both because it was built as a mirror with a brief attached. Recognizing the mirror does not end debate. It relocates debate to its proper subject: the manufacture of certainty by whoever holds the pen and the reader's trust.\n\nA final scene-level point concerns doors and thresholds in the house. Bentinho listens, watches, and arrives at moments he later interprets [1]. Domestic architecture becomes surveillance equipment. Corridors and windows frame Capitu for a husband already framing her in prose. Machado understood that jealousy needs sightlines. The memoir extends those sightlines to the reader, who is placed at every keyhole Bentinho occupied. We see what he saw, from where he stood, with his commentary in our ear. No wonder the verdict feels like our own discovery.\n\nThe memoir's treatment of time completes the manufacture. Years of marriage compress into chapters, while a single gaze expands across pages [1]. Duration follows suspicion, not importance. Happy years are summarized; doubtful minutes are transcribed. That disproportion is itself an argument, made without sentences. Readers feel that the gaze must matter because it occupies so much space. Machado exposes the feeling as an artifact of allocation. Where a narrator spends pages, certainty grows, whether or not evidence does [3][5]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article examined retrospective jealousy in Dom Casmurro and its manufacture of certainty. The objective was to move beyond the guilt debate that has convened readers for a century. The method separated event, metaphor, and inference across key sites. The findings show metaphor as evidence, chapter breaks as adjournments, and retrospect as rewriting. Evidence from the eyes, the funeral, and the son's resemblance supports that result. No proof of adultery exists; a rhetoric of proof does.\n\nThe conclusion is that Machado's subject is prosecution by memoir. Bentinho controls exhibits, metaphors, and pauses while Capitu and Escobar remain silent. Therefore certainty in the novel is an artifact of arrangement, not a discovery of fact. Readers recruited as confidants become a biased jury. Recognizing the recruitment does not acquit or convict Capitu. It restores the honest position: suspension, maintained against a charming prosecutor who has had a hundred years to prepare his brief.\n\nThis contribution reframes a national classic as a study of narrative evidence. It joins formal analysis of metaphor and chapters to social analysis of patriarchy and class. Rhetoric is the mechanism; the slaveholding, honor-bound order is the courtroom. That joining explains both the novel's beauty and its cruelty. Machado makes manufacture pleasurable to watch. The pleasure implicates the watcher. Few novels so elegantly convict their readers of the very haste they came to judge.\n\nFuture work could compare Bentinho with other interested narrators. Memoirists, defendants, and digital accusers all arrange exhibits for silent opponents. Comparison should track metaphor, pause, and retrospect as transferable devices. Where those devices operate, certainty should be discounted in proportion to charm. That rule sounds cynical and is merely Machadoan. He taught it in 1899, in short chapters, with a widow's gaze and a boy's gestures. The lesson has not expired.\n\nIn short, Dom Casmurro endures because its trial never ends. Each reader is sworn in, charmed, and handed a brief with the evidence missing. Noticing the missing evidence is the beginning of judgment. Capitu keeps her secret, if she has one. Bentinho keeps his memoir, which is his confession despite himself. Between secret and confession stands the reader, finally aware of the chair's placement. That awareness is Machado's verdict, delivered against us all.\n\nThe pedagogical implication is immediate. Teaching Dom Casmurro as a vote on Capitu reproduces Bentinho's court. Teaching it as an audit of the brief produces better readers. Students can separate event, metaphor, and inference chapter by chapter. They can catalogue titles, silences, and adjournments. The exercise transfers to every interested narrative they will meet. Machado thus remains contemporary not by resembling the present but by training judgment for it. Few classics offer so practical a gift wrapped in so much beauty.\n\nOne limitation should be acknowledged. This study centers narration and treats social history as courtroom rather than subject. Other readings rightly center slavery, gender, and class as subjects in themselves [4][8]. The present claim is narrower. It explains how those forces reach the reader through a prosecutor's arrangement. Within that scope the evidence is strong. Beyond it, the devices described here should travel as hypotheses. Metaphor, pause, and retrospect can be tested wherever an interested narrator faces a silent accused.\n\nThere is, finally, a reason to end with Capitu's silence. Criticism has filled that silence with verdicts for over a century. Machado left it empty on purpose. The emptiness is her only property in the novel, and readers keep trying to seize it. Respecting the silence is the ethical completion of the audit. We can describe the prosecution in full detail and still leave the defendant her secret. That restraint, learned from a jealous memoirist's failure to practice it, may be the novel's hardest and most useful lesson.\n\nBentinho tied the two ends of his life and produced a noose for his wife's reputation. Readers who untie the knot do not free Capitu, who is fictional and dead. They free themselves from a posture: confidant to prosecutors, juror on manufactured evidence, consumer of other people's certainty. That freedom is transferable and therefore valuable. It begins whenever a charming narrator pauses, metaphorizes, and asks for trust. Machado taught us to hear the pause. Hearing it, we can finally judge the judge.\n\nA closing word on charm is necessary. Bentinho is funny, self-deprecating, and often tender in recollection. Those qualities are not decoration on the prosecution; they are its delivery system. A cold brief would invite scrutiny. A warm memoir invites identification. Machado understood that readers forgive narrators they enjoy, and that forgiveness quietly extends to the narrator's conclusions. Auditing charm is therefore not puritanism about pleasure. It is accounting. Pleasure received from a prosecutor should be entered as a cost when weighing his evidence, exactly as a court weighs a witness's interest.\n\nThe same accounting applies to this article's own procedure. It has selected scenes, supplied metaphors of courtrooms and briefs, and paused where doubt echoes. The difference is that its evidence can be checked. Every scene named exists; every device can be located; every inference is labeled as inference. That checkability is the standard Bentinho fails and criticism must meet. Machado's novel, read this way, becomes a manual for its own criticism. It teaches the audit by performing the fraud, and it trusts readers to learn the difference before the final chapter closes."
+    }
+  ],
+  "slug": "retrospective-jealousy-manufactured-certainty-capitu-dom-casmurro-machado",
+  "tables": [
+    {
+      "caption": "Table 1. Prosecutorial devices in Dom Casmurro",
+      "rows": [
+        [
+          "Device",
+          "Example",
+          "Effect"
+        ],
+        [
+          "Metaphor as evidence",
+          "Eyes as undertow",
+          "Guilt felt before acts"
+        ],
+        [
+          "Chapter breaks",
+          "148 short chapters",
+          "Jury adjourns with doubt"
+        ],
+        [
+          "Retrospect",
+          "Childhood cleverness reread",
+          "Virtue becomes rehearsal"
+        ],
+        [
+          "Direct address",
+          "Confidant reader",
+          "Cross-examination disarmed"
+        ],
+        [
+          "Silence of accused",
+          "Capitu and Escobar dead",
+          "Brief unanswered"
+        ]
+      ],
+      "source": "Author analysis of Dom Casmurro"
+    },
+    {
+      "caption": "Table 2. Event versus inference",
+      "rows": [
+        [
+          "Site",
+          "Event",
+          "Bentinho's inference"
+        ],
+        [
+          "Funeral",
+          "Widow gazes at corpse",
+          "Guilt confessed by eyes"
+        ],
+        [
+          "Son",
+          "Boy imitates gestures",
+          "Paternity betrayed"
+        ],
+        [
+          "Seminary escape",
+          "Capitu helps scheme",
+          "Dissimulation rehearsed"
+        ],
+        [
+          "Confrontation",
+          "Capitu stays composed",
+          "Composure proves acting"
+        ]
+      ],
+      "source": "Author analysis"
+    }
+  ],
+  "title": "The prosecution memoir: retrospective jealousy and manufactured certainty in Machado's Dom Casmurro"
+}
