@@ -1,29 +1,8 @@
 {
   "approved": [
     {
-      "slug": "bolivia-plurinational-thirty-six-languages-name-list-translate-answer",
-      "title": "Thirty-Six Official Languages: Reading Plurinational Bolivia by Name, List, Translate, and Answer",
-      "discipline": "Literature",
-      "bncc": "EM13CHS603",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:50:15Z",
-      "published_long": "26 December 2026, 00:50 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how students should read the plurinational Bolivian constitution recognising thirty-six official languages since 2009. The method follows one invented classroom, four printed language lists, and four careful rewrites of the same school notice. Indigenous studies, language policy, postcolonial criticism, and literary criticism supply the tools for that reading. Results show that name, list, translate, and answer are four different jobs hidden inside one official list. A named language rarely proves that a child can answer in class, and a translated notice rarely proves that teachers, books, or interpreters have arrived. Grandmothers, children, teachers, and registry clerks all appear as readers there. Therefore the conclusion rejects a simple choice between trusting the constitutional list and trusting the classroom memory. A novel name, list, translate, and answer framework is the original contribution offered here. For literary education, it gives students a protocol for auditing names, lists, translations, and appeals, separating the promised language from the lived lesson, and rewriting the notice until every speaking family can answer back honestly in public.",
-      "keywords": [
-        "bolivia plurinational constitution",
-        "thirty-six official languages",
-        "name list translate answer",
-        "indigenous languages",
-        "decolonial reading",
-        "literary education"
-      ],
-      "code": "1J2BLLIaVdT4"
-    },
-    {
-      "slug": "tailor-sews-quotations-inside-school-uniforms-students-choose-lines",
-      "title": "A tailor sews quotations inside school uniforms while students choose lines",
+      "slug": "street-vendor-labels-fruit-with-metaphors-customers-argue-taste",
+      "title": "A street vendor labels fruit with metaphors while customers argue taste",
       "discipline": "Literature",
       "bncc": "",
       "article_type": "review",
@@ -31,27 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T23:40:00Z",
       "published_long": "25 December 2026, 23:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a tailor who sews quotations inside school uniforms while students choose the lines. The method reviews theories of shared reading, attachment and textual materiality, then applies a declared coding protocol to a composite school year of fittings, chosen verses and disputed hems. The result shows that hidden lines worked differently from displayed slogans: students carried sentences against their skin, argued about them in changing rooms and revised their choices as they grew. A line chosen at twelve could embarrass, console or accuse its wearer at fifteen. The conclusion is that sharing literary meaning can be intimate, revisable and worn. Therefore schools should protect chosen texts, permit re-sewing and treat uniforms as reading surfaces rather than only discipline. The contribution is a practical ethic of permission, revision and non-display for schools, tailors and teachers who meet students' chosen texts. Students, tailor, parents and teachers all negotiated that ethic across the year, and unpicked thread became an archive of former selves.",
+      "abstract": "The objective of this review is to examine a street vendor who labels fruit with metaphors while customers argue about taste. The method reviews theories of genre, metaphor and market speech, then applies a declared coding protocol to a composite season of labels, tastings and disputes. The result shows that metaphors worked as a small literary genre: they promised flavour, invited argument and taught customers a vocabulary for ripeness they carried to other stalls. A mango called a sunset sold differently from a mango called sweet, and both sold differently after a customer disagreed aloud. The conclusion is that genre lives wherever form teaches expectation. Therefore literary study should attend to market labels as seriously as to poems, without forgetting that fruit must still taste good. The contribution is a practical genre rulebook, promise specifically, welcome refutation, revise in public and retire what flavour refutes, for vendors and teachers alike.",
       "keywords": [
-        "school uniforms",
-        "sewn quotations",
-        "shared reading",
-        "worn text",
-        "student choice"
+        "fruit labels",
+        "metaphor",
+        "genre",
+        "market speech",
+        "taste argument"
       ],
-      "code": "MITlOT8C3DED"
+      "code": "VFnhGqXdw4nL"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 100575,
+  "batch_inbox_bytes": 46075,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-1J2BLLIaVdT4",
-    "Dragonfly-MITlOT8C3DED"
+    "Dragonfly-VFnhGqXdw4nL"
   ]
 }
