@@ -1,57 +1,50 @@
 {
   "approved": [
     {
-      "slug": "felpo-filva-furnari-letters-rabbit-poet",
-      "title": "Felpo Filva Writes Back: Letters, Poems and a Rabbit Who Fears Readers",
+      "slug": "feminist-killjoy-ahmed-happiness-literature-class",
+      "title": "The Feminist Killjoy and Happiness Scripts in the Literature Class",
       "discipline": "Literature",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:00:00Z",
-      "published_long": "21 December 2026, 15:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine how a rabbit poet who has stopped publishing is argued back into writing by a fan named Charlô. It takes as its corpus Eva Furnari's Felpo Filva (2006), a Brazilian children's book of letters, poems and drawings. The approach combines close reading of six facets, namely letters as plot, poems inside prose and fear of being read, with comparison across episodes and counter-readings. A further three facets, Charlô's persistence, rabbit ears and body and Brazilian wordplay, test the first reading against form, audience and use. The main finding is that felpo Filva, a famous rabbit poet in crisis, receives letters from Charlô, a reader who refuses to accept his silence. Evidence from Charlô's persistence shows the same negotiation working at a different scale, where pleasure and power change places. The article therefore concludes that the question of whether fan letters empower young readers or burden authors with demand cannot be answered by plot summary alone. Its contribution is a usable vocabulary for mediators who must decide how to present, question and revisit such a text with young readers. The title's terms, felpo, filva and writes, are treated as questions rather than conclusions.",
+      "published_at": "2026-12-21T18:00:00Z",
+      "published_long": "21 December 2026, 18:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine the Feminist Killjoy and Happiness Scripts in the Literature Class through the linked motifs of happiness scripts and killjoy refusal. The method combines close analysis of decisive scenes, including a dinner scene where nobody laughs, with classic theory, recent criticism and documented teaching practice. The central finding is that the feminist killjoy exposes happiness as a script that asks some readers to smile through harm. Evidence from the killjoy student and the happy family in the novel shows how affective labour redistributes sympathy, knowledge and blame across the happiness classroom. The article also answers the counter-reading that represents the harmony view that treats objection as spoiling literature, by tracking repetition, timing and cost rather than isolated symbols. Results therefore support an original contribution: a scene-by-scene account in which happiness scripts explains the relation between private feeling and public order in The Promise of Happiness. The conclusion is that Sara Ahmed makes happiness scripts think, and that readers, teachers and translators should follow killjoy refusal and the table turned tense before settling the meaning of the killjoy student or the ending.",
       "keywords": [
-        "felpo filva",
-        "eva furnari",
-        "epistolary",
-        "poetry",
-        "brazilian children literature"
+        "feminist killjoy",
+        "Ahmed",
+        "happiness",
+        "affect",
+        "classroom"
       ],
-      "code": "IdKAnUly8DgU"
+      "code": "yQVqnpQ9eMwI"
     }
   ],
   "rejected": [
     {
-      "file": "felski-attachment-proust-madeleine-reading.json",
+      "file": "feminist-criticism-gynocritics-madwoman-attic.json",
       "reasons": [
-        "PDF missing title: expected text \"Felski on Attachment and the Madeleine in Swann's Way\" not found in extracted PDF text"
+        "title too similar to published 'dear-esther-island-voiceover-walking-game' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'and', 'as', 'the', 'woman']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: felski-attachment-proust-madeleine-reading | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Felski on Attachment and the Madeleine in Swann's Way\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: feminist-criticism-gynocritics-madwoman-attic | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'dear-esther-island-voiceover-walking-game' (title word overlap 50%/26%, must be under 50%; shared words: ['a', 'and', 'as', 'the', 'woman']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "felski-postcritique-attachment-suspicion-reading.json",
+      "file": "feminist-narratology-plot-marriage.json",
       "reasons": [
-        "abstract too similar to published 'apter-untranslatability-glossaries-comparison' (abstract similarity 0.75, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "PDF must be 10-15 pages: 9"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: felski-postcritique-attachment-suspicion-reading | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'apter-untranslatability-glossaries-comparison' (abstract similarity 0.75, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "feminine-rhyme-unstressed-ending-comic-verse.json",
-      "reasons": [
-        "title too similar to published 'comic-strip-panels-gutter-timing-punchline-reading' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'comic', 'the', 'timing']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: feminine-rhyme-unstressed-ending-comic-verse | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'comic-strip-panels-gutter-timing-punchline-reading' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'comic', 'the', 'timing']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: feminist-narratology-plot-marriage | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 160137,
+  "batch_inbox_bytes": 118738,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-IdKAnUly8DgU"
+    "Dragonfly-yQVqnpQ9eMwI"
   ]
 }
