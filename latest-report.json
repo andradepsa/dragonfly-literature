@@ -1,35 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "a-telenovela-villain-quotes-a-romantic-novel-hero-before-burning-the-wedding-invitation",
-      "title": "A telenovela villain quotes a romantic novel hero before burning the wedding invitation",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:26:00Z",
-      "published_long": "26 December 2026, 03:26 UTC (GMT)",
-      "abstract": "The objective of this review is to trace how a telenovela villain quotes a romantic novel hero before burning the wedding invitation. The method reviews romantic fiction, Brazilian criticism, mediation, soap opera form and digital circulation, then applies five coding categories to a declared composite ninety second wedding scene. The result shows quotation turning jealousy into debt prosecution, family mediation carrying the argument across generations, and clip circulation thinning context into slogan. Evidence from unity candle ash, bride question, groom silence and honour language indicates that melodrama can perform literary criticism. The conclusion argues that school canon and popular serial should be compared without taste hierarchy. This contribution treats the villain as critic with a candle. Assimilation, rupture and permanence argue inside one wedding hall. Ash on white cloth, guests filming, and family talk after broadcast carry the sentence farther than the wedding hall alone. Teachers can compare novel contract, serial scene and online clip to teach honour, debt, exclusion and love still negotiating in public.",
-      "keywords": [
-        "telenovela villain",
-        "romantic novel",
-        "wedding invitation",
-        "melodrama",
-        "intertextuality"
-      ],
-      "code": "ClfVYDva9F9V"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46929,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-ClfVYDva9F9V"
-  ]
+  "code_check": []
 }
