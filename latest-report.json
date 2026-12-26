@@ -1,96 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "a-radio-chronicle-narrates-a-ferry-queue-during-a-neighbourhood-blackout",
-      "title": "A radio chronicle narrates a ferry queue during a neighbourhood blackout",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:10:00Z",
-      "published_long": "25 December 2026, 21:10 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a radio chronicle that narrates a ferry queue during a neighbourhood blackout. The method reviews genre, chronicle, sound studies and everyday practice theories, then applies a declared protocol to a composite broadcast archive of scripts, listener messages and ferry announcements. The result shows that darkness turns a queue into a chorus, because voices, jokes and rumours carry information that screens cannot. Evidence from broadcast timing, repeated phrases and listener corrections indicates that chronicle form converts waiting into shared narrative. The conclusion is that local radio remains literature when it listens before it explains. Therefore blackout chronicles should preserve listener voices, correct rumours openly and credit the queue as co author. This contribution extends genre theory by showing a ferry queue, a battery radio and a dark street composing a temporary public through sound. Presenters, ferry crews and listeners therefore share responsibility for correcting rumours, preserving voices and remembering who composed the night together in darkness.",
-      "keywords": [
-        "radio chronicle",
-        "ferry queue",
-        "blackout",
-        "neighbourhood",
-        "genre"
-      ],
-      "code": "owpONKeeaMHX"
-    },
-    {
-      "slug": "comic-parody-sea-voyage-epic-helm-sail-reef-harbour",
-      "title": "The Hero Rows Backwards: Reading a Comic That Parodies a Sea-Voyage Epic by Helm, Sail, Reef, and Harbour",
-      "discipline": "Literature",
-      "bncc": "EM13LP050",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:24:15Z",
-      "published_long": "26 December 2026, 02:24 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how students should read a comic that parodies a sea-voyage epic without mistaking laughter for contempt or the hero for a mere joke. The method follows one invented comic album, four published versions, and four careful redrawings of the same stormy crossing before the harbour bell. Parody theory, comics studies, epic scholarship, and intertextual reading supply the tools for that reading. Results show that helm, sail, reef, and harbour are four different jobs hidden inside one funny panel. A falling hero rarely proves that the old epic died, and a speech balloon rarely proves that sailors understood the storm. Teachers, cartoonists, sailors, and students all appear as readers there. Therefore the conclusion rejects a simple choice between revering the epic and mocking it with panels alone. A novel contribution is offered here: a new model called helm, sail, reef, and harbour. For literary education, it gives students a protocol for auditing helms, sails, reefs, and harbours, separating borrowed glory from earned laughter, and redrawing panels until every sailor can appear honestly.",
-      "keywords": [
-        "comic parody sea voyage epic",
-        "epic parody panels reading",
-        "helm sail reef harbour",
-        "intertextuality in comics",
-        "archive memory provenance",
-        "literary education"
-      ],
-      "code": "X7q5WOpQoYbp"
-    },
-    {
-      "slug": "english-heat-wave-news-tourist-quotes-thermometer-shade-queue-ledger",
-      "title": "Who Gets Quoted When the City Melts? Reading an English Heat-Wave News Story of Tourist Voices by Thermometer, Shade, Queue, and Ledger",
-      "discipline": "Literature",
-      "bncc": "EM13LGG102",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:20:22Z",
-      "published_long": "26 December 2026, 02:20 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how students should read an English heat-wave news story that quotes only tourists without mistaking a smiling visitor for a whole city that works, waits, sweats, and recovers alone. The method follows one invented news report, four published versions, and four careful rewrites of the same hot afternoon before the evening news. Media studies, climate communication, sociology of heat, and literary genre theory supply the tools for that reading. Results show that thermometer, shade, queue, and ledger are four different jobs hidden inside one bright holiday photograph. A beautiful beach picture rarely proves that nobody carried ice, and a fluent tourist quote rarely proves that the bus driver understood the warning. Teachers, reporters, vendors, and students all appear as readers there. Therefore the conclusion rejects a simple choice between trusting news and replacing it with suspicion alone. A novel contribution is offered here: a new model called thermometer, shade, queue, and ledger. For literary education, it gives students a protocol for auditing thermometers, shades, queues, and ledgers, separating quoted visitors from lived heat, and rewriting reports until every resident can appear honestly.",
-      "keywords": [
-        "english heat wave news tourist quotes",
-        "heat headline literary reading",
-        "thermometer shade queue ledger",
-        "tourism in news",
-        "archive memory provenance",
-        "literary education"
-      ],
-      "code": "khlRGVdtRhlz"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "love-sonnet-cellphone-messages-screen-tick-silence-turn.json",
+      "file": "night-school-sarau-students-own-poems-voice-listening-response-return.json",
       "reasons": [
-        "title too similar to published 'love-sonnet-cellphone-messages-classical-form-review' (title word overlap 100%/52%, must be under 50%; shared words: ['a', 'and', 'cellphone', 'fourteen', 'lines', 'love', 'messages', 'of', 'phone', 'silent', 'sonnet']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'mugo-silence-and-mau-mau-memory-in-a-grain-of-wheat' (title word overlap 50%/19%, must be under 50%; shared words: ['a', 'and', 'in', 'of', 'silence']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'swann-in-love-and-jealousy-as-a-reading-method-in-proust' (title word overlap 50%/19%, must be under 50%; shared words: ['a', 'and', 'in', 'love', 'reading']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'night-school-sarau-students-read-poems-review' (title word overlap 77%/40%, must be under 50%; shared words: ['a', 'listening', 'night', 'own', 'poems', 'sarau', 'school', 'students', 'the', 'their']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: love-sonnet-cellphone-messages-screen-tick-silence-turn | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'love-sonnet-cellphone-messages-classical-form-review' (title word overlap 100%/52%, must be under 50%; shared words: ['a', 'and', 'cellphone', 'fourteen', 'lines', 'love', 'messages', 'of', 'phone', 'silent', 'sonnet']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'mugo-silence-and-mau-mau-memory-in-a-grain-of-wheat' (title word overlap 50%/19%, must be under 50%; shared words: ['a', 'and', 'in', 'of', 'silence']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'swann-in-love-and-jealousy-as-a-reading-method-in-proust' (title word overlap 50%/19%, must be under 50%; shared words: ['a', 'and', 'in', 'love', 'reading']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "old-forest-praise-poem-burning-poem-canopy-smoke-ash-seed.json",
-      "reasons": [
-        "title too similar to published 'old-forest-praise-poem-contemporary-burning-poem-review' (title word overlap 69%/43%, must be under 50%; shared words: ['a', 'an', 'beside', 'burning', 'forest', 'old', 'poem', 'reading', 'smoke']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: old-forest-praise-poem-burning-poem-canopy-smoke-ash-seed | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'old-forest-praise-poem-contemporary-burning-poem-review' (title word overlap 69%/43%, must be under 50%; shared words: ['a', 'an', 'beside', 'burning', 'forest', 'old', 'poem', 'reading', 'smoke']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: night-school-sarau-students-own-poems-voice-listening-response-return | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'night-school-sarau-students-read-poems-review' (title word overlap 77%/40%, must be under 50%; shared words: ['a', 'listening', 'night', 'own', 'poems', 'sarau', 'school', 'students', 'the', 'their']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 260165,
+  "batch_inbox_bytes": 52641,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-owpONKeeaMHX",
-    "Dragonfly-X7q5WOpQoYbp",
-    "Dragonfly-khlRGVdtRhlz"
-  ]
+  "code_check": []
 }
