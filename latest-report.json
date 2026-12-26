@@ -1,65 +1,57 @@
 {
   "approved": [
     {
-      "slug": "a-school-play-adapts-a-river-myth-while-elders-correct-its-flood-scenes",
-      "title": "A school play adapts a river myth while elders correct its flood scenes",
+      "slug": "a-derived-fable-races-a-tortoise-courier-through-avenue-traffic-at-rush-hour",
+      "title": "A derived fable races a tortoise courier through avenue traffic at rush hour",
       "discipline": "Literature",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a school play that adapts a river myth while elders correct its flood scenes. The method reviews adaptation, intertextuality, oral performance and participatory culture theories, then applies a declared protocol to a composite rehearsal season of scripts, elder corrections and audience responses. The result shows that correction becomes co authorship, because elders change water levels, rescue order and moral emphasis while students defend staging choices. Evidence from rehearsal notes, revised lines and applause patterns indicates that fidelity means accountability to living memory, not copying a fixed text. The conclusion is that adaptation succeeds when a myth remains answerable to the river community that carries it. Therefore schools should credit elder editors, record variants and let flood scenes teach local knowledge. This contribution extends adaptation theory by showing rehearsal as negotiation between generations, genres and waters. Teachers, students and elders therefore share responsibility for keeping variants audible, credited and answerable to the river that taught them.",
+      "published_at": "2026-12-25T20:50:00Z",
+      "published_long": "25 December 2026, 20:50 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a derived fable that races a tortoise courier through avenue traffic at rush hour. The method reviews genre, adaptation, intertextuality and everyday practice theories, then applies a declared protocol to a composite classroom anthology of fable variants, illustrations and student commentaries. The result shows that the moral changes when slowness becomes care, because the tortoise delivers medicine intact while the hare courier crashes through shortcuts. Evidence from variant endings, margin debates and traffic details indicates that derivation is criticism of platform speed. The conclusion is that a known fable can judge new labour when students rewrite its road. Therefore derived tales should announce their source, alter the moral openly and credit young authors. This contribution extends genre theory by showing traffic as a narrative form that distributes time, risk and blame. Students, teachers and readers therefore share responsibility for honouring sources while rewriting morals that new roads, ratings and deadlines demand.",
       "keywords": [
-        "river myth",
-        "school play",
-        "adaptation",
-        "elders",
-        "flood scenes"
+        "derived fable",
+        "tortoise courier",
+        "avenue traffic",
+        "rush hour",
+        "moral"
       ],
-      "code": "5hBxZZl76OOb"
+      "code": "fapaKGO4ADc2"
     },
     {
-      "slug": "tourism-campaign-empty-beach-workers-postcard-broom-frame-shore",
-      "title": "Empty Sand, Hidden Hands: Reading a Tourism Campaign Beach Without Its Workers by Postcard, Broom, Frame, and Shore",
+      "slug": "sneaker-advertisement-young-athletes-success-lace-leap-mirror-pavement",
+      "title": "Only Young Legs Win? Reading an International Sneaker Advertisement of Youthful Success by Lace, Leap, Mirror, and Pavement",
       "discipline": "Literature",
       "bncc": "EM13LGG102",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:14:31Z",
-      "published_long": "26 December 2026, 02:14 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how students should read a tourism campaign that shows an empty beach without mistaking clean sand for a shore that cleans, guards, feeds, and repairs itself alone. The method follows one invented campaign, four posted poster versions, and four careful rewrites of the same dawn shoreline before visitors arrive. Tourism studies, visual culture, labour geography, and literary genre theory supply the tools for that reading. Results show that postcard, broom, frame, and shore are four different jobs hidden inside one bright empty beach image. A beautiful photograph rarely proves that nobody raked the sand, and a fluent slogan rarely proves that the lifeguard understood the contract. Teachers, photographers, cleaners, and students all appear as readers there. Therefore the conclusion rejects a simple choice between trusting tourism and replacing it with suspicion alone. A novel contribution is offered here: a new model called postcard, broom, frame, and shore. For literary education, it gives students a protocol for auditing postcards, brooms, frames, and shores, separating promised emptiness from lived work, and rewriting campaigns until every worker can appear honestly.",
+      "published_at": "2026-12-26T02:17:45Z",
+      "published_long": "26 December 2026, 02:17 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how students should read an international sneaker advertisement that links success only to young athletes without mistaking a flying shoe for a life that runs, works, ages, and repairs itself alone. The method follows one invented campaign, four posted poster versions, and four careful rewrites of the same dawn street before the city wakes. Advertising studies, visual culture, sociology of ageing, and literary genre theory supply the tools for that reading. Results show that lace, leap, mirror, and pavement are four different jobs hidden inside one bright airborne shoe image. A beautiful photograph rarely proves that nobody sewed the shoe, and a fluent slogan rarely proves that the older runner understood the contract. Teachers, photographers, sellers, and students all appear as readers there. Therefore the conclusion rejects a simple choice between trusting advertising and replacing it with suspicion alone. A novel contribution is offered here: a new model called lace, leap, mirror, and pavement. For literary education, it gives students a protocol for auditing laces, leaps, mirrors, and pavements, separating promised youth from lived bodies, and rewriting campaigns until every runner can appear honestly.",
       "keywords": [
-        "tourism campaign empty beach workers",
-        "beach poster literary reading",
-        "postcard broom frame shore",
-        "tourist gaze reading",
+        "sneaker advertisement young athletes success",
+        "advertising poster literary reading",
+        "lace leap mirror pavement",
+        "ageism in advertising",
         "archive memory provenance",
         "literary education"
       ],
-      "code": "L8O7BmlnjLdF"
+      "code": "quke32oKBQne"
     }
   ],
-  "rejected": [
-    {
-      "file": "a-neighbourhood-library-reading-circle-refuses-to-settle-an-open-story-ending.json",
-      "reasons": [
-        "title too similar to published 'neighbourhood-library-reading-circle-open-ending-story-review' (title word overlap 60%/38%, must be under 50%; shared words: ['a', 'circle', 'ending', 'library', 'neighbourhood', 'reading']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: a-neighbourhood-library-reading-circle-refuses-to-settle-an-open-story-ending | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'neighbourhood-library-reading-circle-open-ending-story-review' (title word overlap 60%/38%, must be under 50%; shared words: ['a', 'circle', 'ending', 'library', 'neighbourhood', 'reading']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 152885,
+  "batch_inbox_bytes": 100620,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-5hBxZZl76OOb",
-    "Dragonfly-L8O7BmlnjLdF"
+    "Dragonfly-fapaKGO4ADc2",
+    "Dragonfly-quke32oKBQne"
   ]
 }
