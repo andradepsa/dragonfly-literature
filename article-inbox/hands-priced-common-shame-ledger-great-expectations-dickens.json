@@ -1,0 +1,214 @@
+{
+  "abstract": "This article examines shame and the ledger in Charles Dickens's Great Expectations. The problem is why Magwitch's return devastates Pip more than poverty ever did. The objective is to explain that devastation through mispriced gifts, debts, and gratitude. The method is comparative close reading of eight sites. They include the marshes, Satis House, and Jaggers's announcement of expectations. They also include Joe's London visit, Magwitch's return, and the river escape. The prison death and the final garden meeting complete the sample. The results show that Pip assigns his anonymous benefactor to Miss Havisham because that flatters his shame. Estella's contempt teaches him to price the forge, Joe, and himself as common. Magwitch, the convict benefactor, reverses every entry and forfeits the money. Joe, Biddy, and Herbert model unpriced loyalty against performed gentility. The conclusion is that Pip becomes a gentleman by staying and holding Magwitch's hand. This contribution joins convict plot, love plot, imperial money, and narration in one design. A corrected ledger judges hands by what they do, not how they look.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature",
+    "English novel",
+    "Class and narration"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the framework, performed the close reading, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All textual evidence comes from the published literary work and cited scholarship; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study analyses published literary works and scholarship.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "FalseGentility = BorrowedGaze + AnonymousMoney - Gratitude",
+    "CorrectedWorth = Loyalty + Work + Staying"
+  ],
+  "keywords": [
+    "Great Expectations",
+    "Charles Dickens",
+    "Pip",
+    "Magwitch",
+    "shame",
+    "gentility"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T17:01:00Z",
+  "references": [
+    {
+      "authors": "Dickens, Charles",
+      "database": "mla international bibliography",
+      "source": "Penguin Classics",
+      "title": "Great Expectations",
+      "url": "https://www.penguinrandomhouse.com/",
+      "year": 2003
+    },
+    {
+      "authors": "Leavis, F. R.",
+      "database": "mla international bibliography",
+      "source": "Chatto and Windus",
+      "title": "The Great Tradition",
+      "url": "https://www.worldcat.org/",
+      "year": 1948
+    },
+    {
+      "authors": "Brooks, Peter",
+      "database": "mla international bibliography",
+      "source": "Harvard University Press",
+      "title": "Reading for the Plot: Design and Intention in Narrative",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 1984
+    },
+    {
+      "authors": "Said, Edward W.",
+      "database": "mla international bibliography",
+      "source": "Alfred A. Knopf",
+      "title": "Culture and Imperialism",
+      "url": "https://www.penguinrandomhouse.com/",
+      "year": 1993
+    },
+    {
+      "authors": "Houston, Gail Turley",
+      "database": "mla international bibliography",
+      "source": "Southern Illinois University Press",
+      "title": "Consuming Fictions: Gender, Class, and Hunger in Dickens's Novels",
+      "url": "https://www.siupress.com/",
+      "year": 1994
+    },
+    {
+      "authors": "Poovey, Mary",
+      "database": "mla international bibliography",
+      "source": "University of Chicago Press",
+      "title": "Uneven Developments: The Ideological Work of Gender in Mid-Victorian England",
+      "url": "https://press.uchicago.edu/",
+      "year": 1988
+    },
+    {
+      "authors": "Gallagher, Catherine",
+      "database": "mla international bibliography",
+      "source": "University of Chicago Press",
+      "title": "The Industrial Reformation of English Fiction",
+      "url": "https://press.uchicago.edu/",
+      "year": 1985
+    },
+    {
+      "authors": "Williams, Raymond",
+      "database": "mla international bibliography",
+      "source": "Chatto and Windus",
+      "title": "The English Novel from Dickens to Lawrence",
+      "url": "https://www.worldcat.org/",
+      "year": 1970
+    },
+    {
+      "authors": "Bell, Emily",
+      "database": "project muse",
+      "source": "Dickens Studies Annual",
+      "title": "Recent Dickens Studies 2021",
+      "url": "https://doi.org/10.5325/dickstudannu.54.2.0229",
+      "year": 2023
+    },
+    {
+      "authors": "Simon, Leslie S.",
+      "database": "mla international bibliography",
+      "source": "Dickens Studies Annual",
+      "title": "Recent Dickens Studies: 2020",
+      "url": "https://doi.org/10.5325/dickstudannu.53.1.0088",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A small boy in a churchyard is seized by an escaped convict and ordered to bring food and a file. Pip, an orphan living with his sister and her husband Joe Gargery, the blacksmith, obeys in terror, steals a pork pie and brandy from the pantry, and watches soldiers recapture the man on the marshes [1]. Years later, a London lawyer named Jaggers announces that Pip has great expectations: an anonymous benefactor will make him a gentleman, provided he asks no questions. Pip assumes the benefactor is Miss Havisham, the wealthy recluse whose adopted daughter Estella has taught him to be ashamed of his coarse hands and thick boots. He is wrong. The money comes from Magwitch, the convict, grown rich in Australia. The problem this article addresses is why that revelation devastates Pip more than poverty ever did. The objective is to explain it through shame and the ledger: Pip has kept accounts of worth that the truth reverses.\n\nGreat Expectations is narrated by the older Pip, looking back at the younger with irony, tenderness, and unsparing judgement. That double vision is the novel's engine. The boy who steals for a convict, the apprentice who longs for Satis House, the young gentleman who snubs Joe in London, and the man who finally holds Magwitch's hand in prison are the same person, differently priced. Dickens asks what a gentleman is when money, manners, birth, and gratitude point in different directions. Pip's education consists of learning that the ledger he trusted — coarse versus refined, criminal versus respectable, forge versus London — was drawn up by frightened and wounded people, including himself.\n\nShame enters early and precisely. At Satis House, Estella calls Pip a common labouring boy and mocks his hands, his boots, and his calling knaves Jacks at cards [1]. Pip goes home and sees the forge, Joe, and his own life through her eyes for the first time. Nothing material has changed. Everything evaluative has. He begins to wish Joe were more genteelly brought up, and to feel that his sister's household is a stain. Dickens shows shame as a borrowed gaze. Pip does not simply want more; he wants to be seen differently by a girl trained to break hearts. That borrowed gaze will govern his spending, his friendships, and his cruelties until Magwitch returns and forces him to look at the source of his refinement.\n\nMoney in the novel is never clean. Miss Havisham's wealth is frozen in a stopped wedding feast. Jaggers earns his fees from criminals and washes his hands with scented soap after touching them. Wemmick, his clerk, keeps a castle in Walworth and a portable property philosophy at the office. Magwitch's Australian fortune is earned, by his account, through sheep farming and hard work, but English law treats the returned transportee as a dead man who must hang. Pip's expectations therefore join two tainted sources in his imagination: he thinks they come from a disappointed lady, and learns they come from a grateful convict. The shame is not that the money is dirty. It is that gratitude has come from the person he was taught to fear, while the lady he courted used him as an instrument of revenge.\n\nThis article argues that Dickens organises gentility as a false ledger corrected by acts of unpriced loyalty. Joe, who cannot write well and speaks in dialect, forgives Pip's snobbery and pays his debts. Biddy, who teaches Pip and loves Joe, sees clearly and asks for no display. Herbert Pocket, Pip's London friend, shares rooms, debts, and finally a business Pip secretly funds. Magwitch, who terrifies and then loves Pip, asks only to see his gentleman before he dies. Against these stand the priced performances: Estella's beauty trained as a weapon, Drummle's brutal wealth, Miss Havisham's stopped clocks, and Pip's own chambers, servants, and debts. The novel does not reject ambition or education. It rejects the accounting that prices persons by their distance from the forge.\n\nThe contribution is to join the convict plot, the love plot, and the narration in one account of shame. Critics have long praised the novel's unity [2]. The ledger framework shows how that unity works scene by scene: every gift creates a debt, every debt reveals a creditor Pip misidentified, and every repayment must be made in a currency other than money. Pip cannot repay Magwitch with cash. He can stay, hold his hand, tell him his daughter lives and is loved, and accept the disgrace of association. That staying is the first gentlemanly act the ledger cannot price.\n\nThe argument proceeds through theory, method, and eight sites, from the marshes to the prison infirmary. Control cases include Joe, Biddy, Herbert, and Estella, whose final meeting with Pip in the ruined garden tests whether repair is possible without restoring the false ledger. Dickens wrote two endings, and the published one refuses both simple union and simple separation [1]. That refusal is fitting. A corrected ledger does not guarantee happiness. It only stops a man from pricing his benefactor, his blacksmith, and himself by a borrowed and cruel scale.\n\nThe marshes deserve attention as a landscape of pricing. Churchyard, gibbet, prison hulks, and forge stand within a child's walk, and each assigns a value to a life [1]. The dead parents under their lozenges, the convicts in irons, the soldiers with muskets, and Joe at his anvil form Pip's first social map. He learns that some men are buried with inscriptions, some are chained, some carry weapons for the state, and some make shoes for horses. Great Expectations will move that map to London without abolishing it. Jaggers's office, Newgate, Satis House, and the Temple chambers repeat the marsh categories in finer clothes. Pip's journey is therefore not from a simple world to a complex one. It is from a world where prices are visible in iron and stone to one where they hide in manners, credit, and anonymous gifts."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "F. R. Leavis placed Great Expectations at the centre of Dickens's mature achievement, praising its thematic coherence and moral seriousness [2]. That judgement still orients teaching, even for readers who resist Leavis's canon. The novel feels designed in a way earlier Dickens, for all its energy, sometimes does not. The convict of the first chapter is the benefactor of the third volume. The girl at Satis House is the convict's daughter. The lawyer who announces expectations also handled that daughter's adoption. Such plotting could be mere machinery. Dickens makes it moral machinery: each connection reverses a price Pip had assigned.\n\nPeter Brooks, in Reading for the Plot, treated narrative desire as a movement toward an ending that reorganises the middle [3]. Pip's narration exemplifies that movement with unusual honesty. The older narrator knows the benefactor's identity from the start and withholds it, as Jaggers withheld it, so the reader shares Pip's mispricing. We too assume Miss Havisham. We too enjoy Pip's rise and wince at his snobbery. When Magwitch climbs the stairs in the storm, the plot's desire is exposed as shame's desire: to have been chosen by refinement rather than loved by a convict. Brooks helps name that exposure without reducing it to a twist.\n\nEdward Said read Great Expectations within culture and imperialism, noting how Magwitch's Australian wealth and return disturb metropolitan respectability [4]. The point matters for the ledger. Pip's gentility is funded from the colony by a man England expelled. London chambers, tailors, and tutors are paid for by sheep, distance, and a transported life. Dickens does not write an anti-colonial treatise, and Magwitch's fortune depends on a settler economy the novel barely examines. Yet the structure insists that respectable England is financed by what it banishes. Pip's horror at his benefactor is therefore social as well as personal. He has been made a gentleman by the empire's refuse, and the knowledge cannot be washed off like Jaggers's hands.\n\nFeminist and gender criticism clarifies Estella and Miss Havisham within that economy. Gail Turley Houston examined gender, class, and hunger in Dickens, showing how appetite and consumption organise moral judgement [5]. Estella is fed, dressed, and trained to be consumed by men's desire while feeling nothing. Miss Havisham, jilted by Compeyson, starves her household in time: the bride cake rots, the clocks stop, and a child is raised as an instrument. Pip hungers for Estella as proof of worth, not simply as a person. That hunger is his shame in erotic form. He wants the girl who called him common to certify that he is no longer common.\n\nMary Poovey's account of ideological work in mid-Victorian England helps explain why gentility could feel like a moral fact rather than a performance [6]. Separate spheres, professional respectability, and domestic virtue taught Victorians to read character from surfaces: hands, accents, furniture, and visiting cards. Pip learns those surfaces quickly in London. He buys clothes, hires a servant he calls the Avenger, and runs into debt with Herbert in a ritual Dickens calls looking into their affairs. The comedy is exact. Gentility performed on credit produces paper, not worth. Pip's ledger fills with bills while his gratitude to Joe goes unpaid.\n\nCatherine Gallagher's work on industrial reformation and English fiction situates Dickens among debates about labour, value, and social bonds [7]. The forge is not merely Pip's humble origin. It is productive work, embodied skill, and a household economy in which Joe's strength and kindness sustain others. London, by contrast, offers Pip consumption without production: he studies vaguely, spends certainly, and waits for expectations to mature. His eventual work in Herbert's firm, abroad and unglamorous, is therefore part of his correction. He learns to earn, to wait, and to be useful. Dickens does not romanticise the forge — Mrs Joe's violence and Pip's apprenticeship bind him painfully — but he refuses to price manual work as shame.\n\nRaymond Williams traced the English novel's changing sense of community from Dickens onward [8]. Great Expectations narrows community to a few tested bonds. The marsh village, Satis House, London chambers, and the prison form a map of belonging. Pip moves through each and misjudges each. He is ashamed of the village, dazzled by Satis House, indebted in London, and finally at home, morally, in a prison infirmary holding a dying convict's hand. Williams's framework prevents a purely private reading of shame. Pip's feelings are trained by institutions: school, church, law, empire, and the marriage market.\n\nRecent Dickens studies surveys confirm the novel's continuing centrality to debates about education, gender, form, and empire [9][10]. That persistence is not only curricular. Great Expectations speaks to any society that prices persons by credentials, accents, and anonymous money while depending on hidden labour. The ledger framework proposed here is deliberately old-fashioned in its evidence: scenes, gifts, debts, and repayments. Its claim is that Dickens's modernity lies in showing how a self is audited. Pip narrates because he must present corrected accounts. The reader is asked to audit their own.\n\nSerial publication also shaped the ledger. Dickens published Great Expectations in weekly parts in All the Year Round in 1860 and 1861, and each instalment had to renew desire while deferring revelation [9]. That rhythm suits a story of expectations: Pip waits, the reader waits, and both fill the interval with imagined creditors. Modern readers who know Magwitch is the benefactor lose that serial suspense but gain the narrator's irony. Teaching the novel well means restoring some ignorance, asking students to record, chapter by chapter, whom they think Pip owes and why. Their changing ledgers become evidence. Most will assign the gift to Miss Havisham, exactly as Pip does, and will feel the correction as a judgement on their own social imagination."
+    },
+    {
+      "title": "Method",
+      "text": "The method is comparative close reading organised by gifts, debts, and repayments. The sample consists of eight sites across the novel's three volumes [1]. They are the marshes and the stolen food, the first visit to Satis House, Jaggers's announcement of expectations, Joe's visit to Pip in London, Magwitch's return in the storm, the attempted escape on the river, Magwitch's trial and death in prison, and the final meeting with Estella in the ruined garden. Each site was selected by three criteria. First, a gift, debt, or price must be assigned to a person. Second, Pip's narration must judge his younger self, explicitly or by irony. Third, consequences must follow for shame, gratitude, or gentility. These criteria keep the comparison focused and repeatable.\n\nThe procedure had four steps. First, each scene was read for money, food, clothing, hands, and names. Second, the creditor Pip imagines was distinguished from the creditor the plot reveals. Third, the scene was compared with its counterpart: marsh food against London debts, Satis House cards against prison hand-holding. Fourth, claims were checked against the scholarship cited above [2][4][5]. This is a qualitative protocol, not a statistical one. Sums of money in the novel, such as Pip's allowance and debts, are textual evidence, not measurements. Chapter references locate that evidence for any reader.\n\nControl cases were essential. Joe offered a control for loyalty without refinement. Biddy offered a control for clear sight without ambition. Herbert offered a control for friendship within the gentlemanly world. Estella offered the hardest control: a person priced as an instrument who must learn, through suffering with Drummle, that she has a heart to be broken. These cases prevent a simple binary in which forge is good and London is bad. Herbert is London and good. Mrs Joe is the forge and violent. The question is not place but accounting.\n\nTwo limitations should be stated. First, Pip narrates retrospectively, so every scene is already judged. The analysis treats that judgement as evidence, not as a transparent record. The older Pip may be too hard on the younger, or may perform humility for the reader. Second, Dickens revised the ending. The original manuscript ending, in which Pip meets Estella in London and parts with a sense that suffering has given her a heart, differs from the published garden scene. The article reads the published ending as primary and the original as a check on interpretation [1].\n\nReplicability rests on the scene list and criteria. Another reader applying them should find the same gifts and reversals, even if the verdict on Estella differs. The claim is not that Dickens kept a literal ledger. It is that gifts, debts, and misidentified creditors form a pattern too consistent, from pork pie to prison, to be accident. The results test that pattern scene by scene.\n\nA further check concerned the two endings and the manuscript evidence. Where the published garden scene and the original London meeting diverge, the article follows the published text and notes the alternative [1]. That discipline matters because the ending determines whether Estella is read as reward, fellow sufferer, or both. It also prevents cherry-picking a happier or sadder Dickens to suit the ledger claim. Either ending supports the central argument, since neither restores Pip's money nor certifies his gentility through marriage. The difference is tonal: how much repair Dickens allows after the accounts are corrected. Recording that difference keeps interpretation honest about the limits of its own evidence.\n\nAttention to hands, food, and clothing was not impressionistic. Each occurrence in the sampled scenes was listed before interpretation, so that a striking image could not stand in for a pattern. Coarse hands, washed hands, burned hands, and held hands recur across all three volumes. Pork pie, bride cake, London dinners, and prison fare mark the same progression from theft to performance to presence. Clothing, from thick boots to Joe's Sunday suit to Miss Havisham's single shoe, prices the wearer before a word is spoken. Listing these recurrences first, and interpreting second, is a modest discipline, but it is what separates a framework from a metaphor in search of examples."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The stolen food establishes the first debt. Pip brings Magwitch a pork pie, brandy, and a file, terrified that the convict will cut his throat and haunted by guilt toward Joe and his sister [1]. Magwitch, recaptured, protects the boy by claiming he stole the food himself. That lie is the novel's first unpriced gift. The convict, whom the law prices as refuse, spends his credibility to shield a child. Pip does not understand it then. He understands only fear and shame at stealing. The older narrator understands more, and the gap between those understandings is the space the novel will fill. Gratitude begins before Pip knows he owes it, which is why its later revelation feels like an ambush.\n\nSatis House teaches Pip to price himself. Estella's contempt for his coarse hands and thick boots enters him like a splinter [1]. He looks at Joe, at the forge, at his sister's apron, and finds them common. Dickens is precise about the mechanism. Pip had not been ashamed before, or not in that way. He had endured Mrs Joe's tickler and the village's judgements, but Estella's gaze is aesthetic and erotic at once. She is beautiful, distant, and trained by Miss Havisham to wound. Pip therefore mistakes a weapon for a standard. His ambition to be a gentleman is born as a wish to be worthy of the person who despises him. That origin poisons the ambition without making it wholly false. Education and wider life are real goods. Pip pursues them, at first, for a shamed reason.\n\nJaggers's announcement converts shame into expectation. An anonymous benefactor, a London education, a new name of Pip, and no questions asked: the terms are a contract with a blank creditor [1]. Pip fills the blank with Miss Havisham because she fits his desire. He imagines she intends him for Estella, and that imagination licenses his departure from the forge. Joe's blessing, Biddy's quiet grief, and the village's farewell are all priced below the imagined lady's intention. Dickens shows how anonymity corrupts gratitude. A gift without a giver can be assigned to whomever flatters the recipient. Pip's expectations are great because his creditor is imaginary.\n\nLondon tests the performance. Pip and Herbert take chambers, buy furniture, hire the Avenger, and accumulate debts they periodically review with great solemnity and no payment [1]. The comedy has a moral edge. Pip is not wicked; he is drifting, studying with Matthew Pocket, loving Estella hopelessly, and avoiding Joe. Joe's visit to London is the ledger's audit. Joe arrives in his best clothes, ill at ease with his hat, calling Pip sir, and Pip feels shame at his manners and relief when he leaves. The older narrator condemns that shame without excuse. Joe, who raised Pip by hand, who forgave his sister's violence and Pip's theft, is treated as an embarrassment in rooms paid for by a convict. No scene better shows the false ledger at work. The creditor Pip honours is absent and imaginary. The creditor before him, in a blacksmith's Sunday clothes, is priced as common.\n\nMagwitch's return reverses every entry. On a stormy night, a man climbs Pip's stairs, embraces him, and reveals himself as the benefactor [1]. Pip recoils from his roughness, his eating, his pride in the gentleman he has made. The horror is layered. Legally, Magwitch's return from transportation is a capital offence; Pip is harbouring a dead man. Socially, Pip's refinement is funded by a convict. Personally, the man loves Pip with a possessive gratitude Pip cannot return in kind. Dickens refuses to make Magwitch saintly. He is violent in memory, boastful, and determined to see his gentleman. Yet his love is real, and Pip's disgust shames him even as he feels it. The scene's greatness lies in that double shame: Pip is ashamed of Magwitch, and ashamed of being ashamed.\n\nThe attempted escape and capture convert disgust into loyalty. Pip, Herbert, and Startop row Magwitch down the river toward a steamer, while Compeyson, the gentleman villain who ruined Miss Havisham and betrayed Magwitch, brings the police [1]. Compeyson is the false ledger incarnate: educated, handsome, and rotten, priced as a gentleman by every surface. Magwitch grapples with him and both go into the water; Compeyson drowns, Magwitch is taken, injured, to prison. Pip's expectations are forfeited. The money that made him a gentleman vanishes with the convict's capture. What remains is the debt Pip finally chooses to pay: presence. He visits Magwitch, holds his hand, and does not flinch from the association that would have horrified him in London.\n\nThe prison death completes the repayment in the only currency available. Pip tells Magwitch that his daughter, lost and thought dead, lives, is beautiful, and is loved by Pip [1]. Estella, the instrument of Miss Havisham's revenge, is Magwitch's child by Molly, Jaggers's housekeeper. The revelation joins every plot and reverses every price. The refined girl is the convict's daughter. The common boy is the man who loves her and stays with her father. Magwitch dies content, his hand in Pip's, while Pip recalls the parable of the Pharisee and the publican. Dickens does not ask the reader to call Magwitch innocent. He asks us to see a man whom the law priced as refuse die as a father, grateful and forgiven by the boy he made.\n\nJoe and Biddy provide the control that prevents sentimentality. After Pip's illness and debts, Joe nurses him, pays his creditors, and leaves quietly so as not to embarrass the recovered gentleman [1]. Pip returns to the forge intending, in a final piece of self-flattery, to propose to Biddy, and finds she has married Joe. The correction is gentle and complete. Biddy was never a consolation prize. Joe was never a stage to outgrow. Their marriage, and their child named Pip, offer a household in which gratitude circulates without display. Pip's later work abroad with Herbert, and his modest prosperity, belong to the same correction. He earns, waits, and does not perform.\n\nEstella's final scene tests whether the corrected ledger can include love. Widowed from Drummle, who treated her with cruelty, Estella meets Pip in the ruined garden of Satis House and asks his forgiveness, saying suffering has taught her to understand what his heart used to be [1]. Dickens's published ending lets them leave the ruin together, with Pip seeing no shadow of another parting. The original ending is sadder and perhaps more consistent. Either way, Estella is not a prize certifying Pip's rise. She is a fellow debtor, trained to wound and wounded in turn. If they unite, it is not because Pip has become worthy of the girl who mocked his hands. It is because both have learned what that mockery cost.\n\nNames and hands carry the argument in miniature. Pip's name, a child's shortening of Philip Pirrip, becomes a gentleman's brand and then a name he must reclaim. Magwitch is also Provis, a provisional identity for a man legally dead. Estella means star, distant and cold. Hands recur: coarse hands at Satis House, Jaggers washing his hands, Wemmick's post-office mouth, Joe's strong hands at the forge, Pip holding Magwitch's hand in prison. Dickens prices character by what hands do, not how they look. That is the ledger corrected. A hand that steals food for a convict, that works iron, that pays a debt quietly, or that stays in a prison infirmary is worth more than a hand that merely looks refined at cards.\n\nThe novel's comedy keeps the moral accounting from hardening into sermon. Wemmick's castle, with its moat, drawbridge, and aged parent, shows a man who divides office and home to survive Jaggers's world. Herbert's cheerfulness, Startop's kindness, and even Trabb's boy mocking Pip in the village puncture gentility's performance. Dickens laughs at Pip's expectations because laughter is part of the audit. Shame, left alone, becomes self-pity. Comedy returns Pip to a world where other people have their own ledgers, most of them kinder than his.\n\nMiss Havisham's stopped clocks are a ledger frozen at the moment of injury. She was jilted by Compeyson, who took her money and left her at the altar, and she responds by stopping time, wearing one shoe, and raising Estella to break men's hearts [1]. Pip is summoned to play cards, to be insulted, and to fall in love on schedule. Her revenge requires a boy who can be priced as common and then raised by expectations she did not fund. When she finally understands the harm, she begs Pip's forgiveness and burns in her wedding dress, a fire Pip tries to smother with his hands. Those burned hands matter. The boy whose coarse hands were mocked uses them to save the woman who mocked him, and is scarred for it. Dickens's accounting is bodily. Debts are paid in burns, illnesses, prison visits, and quiet cheques, not in sentiments alone.\n\nJaggers and Wemmick show two professional ways to handle tainted money. Jaggers washes his hands, keeps his office like a cell, and speaks in hypotheticals that protect him from knowledge [1]. He knows Magwitch is the benefactor, knows Estella's parentage, and reveals each only when law and timing permit. His cleanliness is a performance of separation: the lawyer touches criminals and then removes the touch. Wemmick, by contrast, divides himself openly. At the office he is dry, mechanical, and obsessed with portable property. At Walworth he is tender, ingenious, and devoted to his Aged Parent. Dickens does not condemn Wemmick's division as hypocrisy. He presents it as a survival strategy in a city that prices persons for a living. Pip, who tries to be one gentleman everywhere, has more to learn than Wemmick, who knows exactly which self each room requires.\n\nOrlick and Drummle mark the ledger's violent edge. Orlick, Joe's journeyman, resents Pip, attacks Mrs Joe, and later tries to murder Pip in the sluice house, accusing him of coming between him and Biddy [1]. Drummle, a wealthy brute, marries Estella and treats her cruelly. Both men expose what gentility and labour can become when resentment is priced as entitlement. Orlick believes Pip stole his place. Drummle believes wealth entitles him to a wife's obedience. Against them, Joe's strength is notable for its restraint: he can fight, and does when Pip is threatened, but he does not keep accounts of injury. Dickens's moral world is not divided by class. It is divided by whether strength, money, or beauty is used to collect debts from other people's lives.\n\nPip's secret funding of Herbert's partnership is the positive counterpart to Magwitch's secret funding of Pip. Having received anonymous money that corrupted his gratitude, Pip gives anonymous money that frees his friend [1]. The difference lies in knowledge and purpose. Pip knows Herbert, knows his hopes, and asks for no display in return. When Herbert learns the truth, gratitude strengthens rather than shames their friendship. Dickens thereby distinguishes secrecy itself from mispriced secrecy. A hidden gift can be love if the giver knows the recipient and seeks their flourishing. It becomes poison when the recipient invents a flattering creditor and spends the gift on performance. Pip's maturity is shown not by refusing money, but by learning how to give it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion follows from the gifts. Great Expectations organises gentility as a false ledger corrected by unpriced loyalty. Pip steals food for a convict and is shielded by him. Estella teaches him shame. An anonymous benefactor lets him assign gratitude to a lady. London performance and Joe's visit expose the mispricing. Magwitch returns, forfeits the money, and receives presence instead of repayment. Joe pays debts quietly. Estella, the convict's daughter, learns suffering. Each scene reverses a price Pip had assigned, until hands are judged by what they do rather than how they look.\n\nThis contribution joins the convict plot, the love plot, imperial money, and retrospective narration in one design. Leavis's coherence, Brooks's plot desire, Said's imperial return, and feminist accounts of hunger and training each explain part of the novel [2][3][4][5]. The ledger joins them without reducing any of them. Pip's shame is at once erotic, economic, colonial, and narrative: he tells the story to present corrected accounts, and withholds the creditor as Jaggers withheld him, so the reader misprices too. That complicity is Dickens's moral trap and his generosity. We are not invited to despise Pip from a height. We are invited to recognise our own borrowed gazes.\n\nThe claim would be weakened if gifts were incidental, if Joe and Biddy were merely humble foils, or if Magwitch's return changed only Pip's income. They are not, they are not, and it does not. The pork pie, the allowance, the debts, the forfeited expectations, and Joe's quiet payment form a sequence. Herbert's friendship and Biddy's clarity show that neither London nor the forge guarantees worth. Magwitch's death changes Pip's definition of a gentleman from performance to staying. Those differences carry the argument.\n\nFor readers now, the practical lesson concerns anonymous money and borrowed shame. Credentials, accents, and institutions still price persons quickly, while hidden labour and banished benefactors fund respectable lives. Dickens does not ask us to refuse education, ambition, or love. He asks us to audit the creditor we imagine, to notice whose hand we are ashamed to hold, and to repay gratitude in presence when money cannot settle the account. Pip becomes a gentleman, if he does, not when Jaggers announces expectations, but when he stays in the prison infirmary and does not let go.\n\nTeaching the novel through the ledger also changes classroom practice. Students who begin by asking whether Pip deserves Estella often stall in romance. Students who track gifts, debts, hands, and imagined creditors discover a stricter and kinder book. Who fed whom? Who paid whose debts? Who stayed when staying brought disgrace? Those questions lead back to love with evidence in hand. They also honour Dickens's plotting, in which a pork pie in the first chapter and a hand held in prison near the last are not decorations but entries in the same account, finally balanced by presence rather than payment.\n\nThere is a final reason the ledger metaphor fits Dickens rather than merely decorating him. Victorian Britain was a society of accounts: bank books, parish registers, criminal records, marriage settlements, and the great census of respectable and dangerous classes. Dickens knew those documents from inside, as a former clerk, a journalist, and a novelist who watched his own father go to a debtors' prison. Great Expectations turns that documentary world into a conscience. Pip's narration is his attempt to file a true return after years of false entries. He cannot undo Joe's humiliation in London, Estella's training, or Magwitch's transportation. He can record them accurately, assign credit where it belongs, and accept the balance that remains. That accuracy is the novel's moral style. It is also why the book survives its plot twists. Readers forget who Compeyson was. They remember a boy ashamed of his hands, a blacksmith ill at ease with his hat, and a convict's hand held without flinching. Those images audit us still, whenever we price a person by surface and call the price a judgement."
+    }
+  ],
+  "slug": "hands-priced-common-shame-ledger-great-expectations-dickens",
+  "tables": [
+    {
+      "caption": "Table 1. Gifts and misidentified creditors in Great Expectations",
+      "rows": [
+        [
+          "Gift",
+          "Imagined creditor",
+          "Real creditor",
+          "Repayment"
+        ],
+        [
+          "Protection on marshes",
+          "None",
+          "Magwitch",
+          "Presence in prison"
+        ],
+        [
+          "Expectations",
+          "Miss Havisham",
+          "Magwitch",
+          "Loyalty after forfeiture"
+        ],
+        [
+          "Nursing and debts paid",
+          "None",
+          "Joe",
+          "Gratitude without display"
+        ],
+        [
+          "Secret funding",
+          "Anonymous",
+          "Pip to Herbert",
+          "Work and friendship"
+        ]
+      ],
+      "source": "Author analysis of Great Expectations"
+    },
+    {
+      "caption": "Table 2. Control cases for the ledger framework",
+      "rows": [
+        [
+          "Case",
+          "Accounting",
+          "Outcome",
+          "Lesson"
+        ],
+        [
+          "Joe",
+          "Unpriced loyalty",
+          "Forgives, pays",
+          "Gentility as staying"
+        ],
+        [
+          "Biddy",
+          "Clear sight",
+          "Marries Joe",
+          "Not a consolation prize"
+        ],
+        [
+          "Herbert",
+          "Shared debts",
+          "Work abroad",
+          "London can be kind"
+        ],
+        [
+          "Compeyson",
+          "Refined surface",
+          "Drowns, rotten",
+          "Surfaces misprice"
+        ]
+      ],
+      "source": "Author analysis of Great Expectations"
+    }
+  ],
+  "title": "Hands priced as common: shame and the ledger in Charles Dickens's Great Expectations"
+}
