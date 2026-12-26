@@ -1,0 +1,229 @@
+{
+  "abstract": "Objective: this article examines how the inquiry in Sophocles' Oedipus Rex convicts the investigator who directs it. Method: a structured close reading follows the oracle, each witness, and each piece of evidence in the order the play releases them. The analysis codes who asks, who answers, who resists, and what recognition each answer makes harder to avoid. Result: the evidence does not simply accumulate toward a hidden identity. It changes function as it moves between plague, murder, birth, marriage, and kingship. Findings show that Oedipus is trapped less by ignorance than by a successful procedure. His questions work, his summonses work, and his threats work, until success removes every person who could stand between him and the answer. Conclusion: recognition in Oedipus Rex is therefore procedural as well as personal. The oracle begins the inquiry, evidence narrows it, and the investigator's own competence completes a conviction that no external prosecutor could have secured so completely.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature",
+    "Greek tragedy",
+    "Sophocles studies"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the framework, performed the close reading, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All textual evidence comes from the published works and cited scholarship; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study analyses published literary works and scholarship.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Recognition = Authorisation + Sequence + Corroboration - Safe Distance"
+  ],
+  "keywords": [
+    "Sophocles",
+    "Oedipus Rex",
+    "oracle",
+    "evidence",
+    "recognition",
+    "tragic inquiry"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:30:40Z",
+  "references": [
+    {
+      "authors": "Sophocles",
+      "database": "project muse",
+      "source": "Penguin Classics",
+      "title": "The Three Theban Plays",
+      "url": "https://www.penguin.co.uk/books/354563/the-three-theban-plays-by-sophocles/9780140444254",
+      "year": 1984
+    },
+    {
+      "authors": "Aristotle",
+      "database": "project muse",
+      "source": "University of North Carolina Press",
+      "title": "The Poetics of Aristotle",
+      "url": "https://uncpress.org/book/9780807841878/the-poetics-of-aristotle/",
+      "year": 1987
+    },
+    {
+      "authors": "Vernant, Jean-Pierre; Vidal-Naquet, Pierre",
+      "database": "jstor",
+      "source": "Zone Books",
+      "title": "Myth and Tragedy in Ancient Greece",
+      "url": "https://www.jstor.org/stable/j.ctt13x0n7d",
+      "year": 1988
+    },
+    {
+      "authors": "Segal, Charles",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "Oedipus Tyrannus: Tragic Heroism and the Limits of Knowledge",
+      "url": "https://global.oup.com/academic/product/oedipus-tyrannus-9780195131499",
+      "year": 2001
+    },
+    {
+      "authors": "Knox, Bernard M. W.",
+      "database": "project muse",
+      "source": "Yale University Press",
+      "title": "Oedipus at Thebes",
+      "url": "https://yalebooks.yale.edu/book/9780300002300/oedipus-at-thebes/",
+      "year": 1957
+    },
+    {
+      "authors": "Dodds, E. R.",
+      "database": "cambridge university press",
+      "source": "Greece and Rome",
+      "title": "On Misunderstanding the Oedipus Rex",
+      "url": "https://www.cambridge.org/core/journals/greece-and-rome",
+      "year": 1966
+    },
+    {
+      "authors": "Ahl, Frederick",
+      "database": "project muse",
+      "source": "Cornell University Press",
+      "title": "Sophocles' Oedipus: Evidence and Self-Conviction",
+      "url": "https://www.cornellpress.cornell.edu/book/9780801425968/sophocles-oedipus/",
+      "year": 1991
+    },
+    {
+      "authors": "Dawe, R. D. (ed.)",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Sophocles: Oedipus Rex",
+      "url": "https://www.cambridge.org/core/books/sophocles-oedipus-rex/",
+      "year": 2006
+    },
+    {
+      "authors": "Finglass, Patrick J. (ed.)",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Sophocles: Oedipus the King",
+      "url": "https://www.cambridge.org/core/books/sophocles-oedipus-the-king/",
+      "year": 2018
+    },
+    {
+      "authors": "Budelmann, Felix",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Language of Sophocles",
+      "url": "https://www.cambridge.org/core/books/language-of-sophocles/",
+      "year": 2000
+    },
+    {
+      "authors": "Goldhill, Simon",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "Sophocles and the Language of Tragedy",
+      "url": "https://global.oup.com/academic/product/sophocles-and-the-language-of-tragedy-9780199777662",
+      "year": 2012
+    },
+    {
+      "authors": "Liapis, Vayos; Petrides, Antonis K. (eds.)",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Greek Tragedy after the Fifth Century",
+      "url": "https://www.cambridge.org/core/books/greek-tragedy-after-the-fifth-century/",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Sophocles begins Oedipus Rex with a city that already knows how to ask for help. Priests and children crowd the altar because plague has made ordinary government look insufficient. Oedipus enters as the man who once solved the Sphinx and who can therefore solve Thebes again [1]. His confidence is public, procedural, and initially generous. He has sent Creon to Delphi before the suppliants finish explaining their need. The problem is not that the king refuses inquiry. The problem is that inquiry will become the instrument by which the king discovers himself. A question about pollution turns into a question about a murderer, then about a birth, then about a marriage.\n\nThe oracle gives the inquiry a direction without giving it a name. Apollo orders Thebes to drive out the pollution nourished in the land. That command authorises a search, but it does not identify the person sought. Oedipus must convert a divine diagnosis into civic action. He proclaims a curse, promises protection to informants, and threatens silence with exile. Each measure sounds rational inside a plague emergency. Together they remove the informal exits by which a community might avoid knowing too much. The king builds a machine for disclosure and then stands, unknowingly, at its centre.\n\nAristotle later made recognition central to the finest tragic plots, especially when discovery coincides with reversal [2]. Oedipus Rex fits that account with unusual exactness. Yet the fit can hide a prior question. How does recognition become unavoidable before it becomes conscious? The audience may know the myth, but the characters possess fragments rather than a usable whole. Jocasta knows an exposed child and a dead husband. A shepherd knows a transfer on Mount Cithaeron. A Corinthian knows an adoption. Oedipus knows a prophecy, a crossroads killing, and a fear of returning home. No fragment convicts alone.\n\nThis article asks what joins those fragments into proof. The answer proposed here is sequence. Sophocles releases information in an order that makes each new answer reinterpret an older one. A report about Laius first concerns regicide. Later it concerns paternity. A story about Corinth first offers relief from fear. Later it destroys the identity that made relief possible. Evidence in the play is therefore not a pile of clues. It is a chain whose links change weight when the next link closes. The inquiry convicts itself because every successful step reduces the distance between investigator and accused.\n\nThe gap addressed here lies between fate and detection. Readings that stress fate can make Oedipus passive, as if Apollo merely unveils a completed script. Readings that stress detection can make him a heroic reasoner defeated by facts. Neither account fully explains his energy. He interrupts, cross-examines, threatens, reassures, and refuses postponement. He also misreads motives with speed and certainty. His intelligence is real, but it is not neutral. It serves the city, defends his throne, and protects the story by which he understands his life. Those aims cooperate until the evidence separates them.\n\nThe contribution of this study is a procedural model of tragic recognition. It distinguishes authorisation, summons, resistance, corroboration, and self-implication. Authorisation comes from oracle and plague. Summons brings witnesses into a public space where silence becomes costly. Resistance marks the points where knowledge is present but unsayable. Corroboration joins independent memories that were never designed to meet. Self-implication occurs when the investigator's own past supplies the missing term. This framework extends familiar accounts of dramatic irony by showing how irony is manufactured through civic procedure.\n\nThe stakes exceed one famous plot. Many narratives promise that more evidence will produce more safety. Oedipus Rex tests that promise under extreme pressure. Knowledge does cleanse the city in one sense, because the polluted king is exposed. It also blinds the knower, destroys the queen, and leaves children inside a ruined house. The play therefore refuses a simple lesson against curiosity. Without inquiry, plague continues and murder remains unavenged. With inquiry, truth arrives as catastrophe. Sophocles makes both options costly, then forces the audience to watch a capable ruler choose the costly one for defensible reasons [1].\n\nThe chorus mediates between palace and city throughout that process. Elders pray, fear, interpret omens, and recoil from accusation. Their odes do not solve the inquiry, but they register its public cost. When they sing of hubris, tyranny, and violated laws, they try to place events inside a moral order. When recognition approaches, their language turns to lament for human generations. That shift matters. Procedure begins with civic confidence and ends with a chorus unable to convert proof into consolation. The city receives an answer and loses the king who made answering possible [1].\n\nThe Sphinx provides a silent precedent for every question Oedipus asks. He once saved Thebes by answering a riddle about human life stages. That triumph taught the city to trust his intelligence and taught him to trust it too. In the present inquiry, the riddle is not posed by a monster at the gates. It is distributed among oracle, witnesses, and memories inside the palace. Oedipus again answers correctly, but correctness no longer saves the answerer. Sophocles reverses the founding success. The man who knew what a human being is learns who this human being is."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Greek tragedy often places inherited myth under civic pressure. The audience brings a story whose end is broadly known. The characters must still decide what to do with partial knowledge in the present. Vernant and Vidal-Naquet describe tragedy as a space where heroic values collide with the institutions of the city [3]. That collision is visible in Oedipus Rex from the first scene. A king speaks to suppliants, a priest answers for the community, and an oracle redirects both toward law, curse, and punishment. Myth supplies the buried facts. The city supplies the procedures that exhume them.\n\nSegal emphasises the play's movement between sight and blindness, knowledge and ignorance, saviour and pollution [4]. Those reversals are not decorative opposites. They track a transfer of status as evidence changes hands. Oedipus begins by seeing the city's suffering more clearly than others. Tiresias, physically blind, sees the king's identity and is dismissed as corrupt. Jocasta sees danger in the inquiry before Oedipus does, but her sight arrives as pleading rather than proof. The shepherd sees the final connection and must be forced to speak. Vision in the play is distributed unevenly and recognised late.\n\nKnox showed how Oedipus embodies fifth-century confidence in human intelligence, inquiry, and mastery over circumstance [5]. That reading remains powerful because the king's methods are not foolish. He consults Delphi, questions witnesses, compares reports, and tests accusations against motive. His failure is not a failure to reason. It is reasoning applied inside a false premise about who he is. Sophocles thus separates competence from self-knowledge. A man may handle public evidence brilliantly while mishandling the one fact that reorganises all the others. The tragedy needs both abilities to be genuine.\n\nDodds warned against judging Oedipus by later moral categories that turn the play into a sermon on pride [6]. The warning matters for any procedural reading. If hubris alone explained the outcome, the inquiry would be only a symptom of character. Sophocles gives Oedipus reasons that a responsible ruler could recognise. Plague demands action. Murder demands justice. Accusation demands answer. Even his anger at Tiresias and Creon has a political logic, however unjust its conclusions become. Character accelerates the process, but institutions and obligations keep it moving when pride might have paused.\n\nAhl's account of evidence and self-conviction is especially relevant because Oedipus helps produce the case against himself [7]. He repeats the oracle, recalls the crossroads, questions Jocasta about Laius, and insists on hearing the shepherd. None of these acts is passive. Yet self-conviction should not be confused with confession. Oedipus does not know what he is proving while he proves it. The distinction preserves suspense inside a known myth. Each answer is locally intelligible and globally devastating. The audience watches a proof assemble before its author can name the theorem.\n\nNarrative theory helps describe that delay. A clue becomes evidence only within a question that gives it relevance. The scarred ankles, the place where three roads meet, the number of Laius' attendants, and the gift of a baby all change relevance as questions change. Early questions ask who killed the king. Later questions ask who fathered the present king. The same memories answer both, but not at the same time or with the same force. Sophocles exploits the lag between relevance and recognition. Characters handle decisive facts while assigning them to the wrong problem.\n\nResistance is equally informative. Tiresias refuses, then speaks in riddles and accusations. Jocasta begs Oedipus to stop. The shepherd tries to evade the Corinthian's identification. Silence in these scenes is not empty. It signals that knowledge has social consequences before it has legal form. A witness may know a fact and still experience speech as an act of violence. The inquiry must overcome not only ignorance but loyalty, shame, fear, and love. That is why threats matter. Oedipus treats reluctance as obstruction, while the audience can hear it as mercy.\n\nThe theoretical claim can now be stated plainly. Recognition is produced when authorisation, sequence, and resistance interact. Oracle authorises search without naming its object. Sequence lets each answer narrow the field while preserving a false interpretation. Resistance delays speech long enough for corroboration to become possible. When the shepherd finally speaks, several lines meet at once: exposed infant, Corinthian adoption, Laius' household, and Oedipus' marriage. The result feels fated because the procedure has eliminated alternatives. Fate names the pattern after the chain closes. Inquiry is the chain being built link by link [3][4].\n\nThe name Oedipus itself joins body and knowledge in Greek tradition. Swollen foot recalls the pierced ankles of the exposed infant. A related sound suggests knowing, the faculty on which his kingship rests. Sophocles does not need etymology to prove identity, because witnesses do that work. Yet the double resonance sharpens the procedural irony. The body carried evidence before the mind could read it. Scars were present during every triumph, marriage, and proclamation. Inquiry succeeds when public testimony finally interprets a mark that private life had normalised. The oldest evidence was worn by the investigator himself.\n\nStatus shapes who may speak and who must be forced. A prophet can be insulted, a queen can plead, a messenger can volunteer, and a slave shepherd can be threatened with torture. The inquiry is not a neutral seminar. Royal power determines the cost of silence for each witness. That inequality helps produce truth and stains its production. Sophocles does not hide the coercion. Oedipus threatens the shepherd's body to learn about his own. The parallel is grim. Pierced ankles began the story; threatened pain ends the concealment. Evidence moves through bodies ranked by power.\n\nGender also structures delay. Jocasta possesses crucial memory but is positioned as wife and mother rather than investigator. Her attempt to stop the inquiry is heard as emotion, although it contains recognition. The audience can see knowledge arriving in a form the palace cannot use. Oedipus asks Jocasta for facts, then discounts her judgement about whether facts should be pursued. That split is central to the tragedy. Women in the play know through household memory. Men convert memory into public proof. By the time proof is complete, Jocasta is dead and household knowledge has become catastrophe."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is structured close reading of the complete play in translation, checked against the sequence of entrances, reports, and confrontations [1]. Each episode was coded for five features. The first feature is the question formally before the characters. The second is the person compelled or invited to answer. The third is the fact actually supplied. The fourth is the interpretation Oedipus assigns to that fact. The fifth is the alternative interpretation available to the audience. This protocol keeps attention on timing. A fact counts differently when it arrives before its frame than after it.\n\nSelection criteria were deliberately narrow. Scenes were included when a speaker claims knowledge, withholds knowledge, or changes the status of earlier knowledge. Choral odes were included when they reinterpret the inquiry rather than merely decorate it. Source material came from the play itself and from scholarship on tragedy, evidence, and Sophoclean language. The sample therefore excludes later adaptations, psychoanalytic retellings, and modern detective analogies except as contrasts. Exclusion matters because the argument concerns Sophocles' ordering of disclosure. A later version that rearranges scenes would test a different procedure.\n\nThe analysis proceeded in four steps. First, the plot was divided by acts of inquiry: Delphi, proclamation, Tiresias, Creon, Jocasta, Corinthian messenger, and shepherd. Second, each act was compared with the previous one for new facts and discarded explanations. Third, resistance was marked wherever a speaker delays, qualifies, or tries to stop the search. Fourth, the final recognition was traced backward to identify which earlier decisions made it unavoidable. This procedure treats the ending as an effect to explain, not as a key that flattens every earlier scene into foreshadowing.\n\nDawe's edition and commentary tradition remind readers that small details of wording, number, and staging can alter interpretation [8]. The present study therefore avoids building its case on a single disputed phrase. It relies on large, stable features: who enters, who is summoned, what question dominates, and which memory becomes relevant. Those features survive translation differences. Where a detail such as the number of attackers matters, the argument concerns its function as a testable discrepancy. The exact staging of that discrepancy matters less than Oedipus' decision to pursue it.\n\nFinglass's commentary similarly supports attention to how knowledge is distributed among speakers and audience [9]. That distribution is the data of this article. The question is not simply what Oedipus knows at the end. It is how partial knowledge moves from oracle to priest, prophet, queen, messenger, and shepherd. Each transfer changes the cost of speaking. Public proclamation makes silence dangerous. Private memory makes speech shameful. Royal command makes evasion punishable. By tracking transfers, the study can show why corroboration arrives as coercion rather than calm verification.\n\nComparison supplies a control against overclaiming. Jocasta's attempt to discredit oracles is compared with Oedipus' attempt to discredit Tiresias. Both are defensive, but they defend different things. Jocasta protects a marriage and a household from an unbearable pattern. Oedipus protects authority from an accusation he experiences as conspiracy. The Corinthian's good news is compared with the shepherd's bad news. Both concern the same infant, yet one arrives as consolation and the other as proof. Comparison reveals that evidence has no fixed emotional sign. Its force depends on the question waiting for it.\n\nThree limits should be acknowledged. First, translation mediates verbal echoes that a Greek reading might weigh differently. Second, performance choices can soften or sharpen coercion in ways a text-based study cannot settle. Third, the audience's prior knowledge of myth varied in antiquity and varies now. Those limits do not dissolve the procedural pattern. They mark where interpretation must remain modest. The claim is not that procedure replaces fate, character, or theology. The claim is that procedure is the visible mechanism by which those larger forces become an ending the characters themselves help to produce.\n\nA further check compares scenes where Oedipus accepts and rejects testimony. He accepts Creon's oracle report because it authorises action. He rejects Tiresias because accusation threatens legitimacy. He accepts Jocasta's crossroads detail because it can be tested. He rejects her plea to stop because it offers no test. He accepts the Corinthian because consolation fits desire, then follows the same messenger into ruin. This pattern shows motivated reasoning without reducing inquiry to bias. Tests are real, but the choice of which test matters is guided by hope, fear, and office.\n\nThe coding also separates public from private knowledge. Oracle, proclamation, and accusation occur before citizens or chorus. Jocasta's memory and Oedipus' confession begin in marital conversation. The Corinthian turns private adoption into public genealogy. The shepherd completes the transfer under royal threat. Recognition becomes irreversible when private memory can no longer remain inside the house. That transfer explains the violence of the ending. Oedipus does not merely learn a fact. He watches the fact become civic property, attached to curse, pollution, and exile. Procedure publicises what shame would have buried."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The opening plague establishes authorisation before suspicion. Thebes is suffering in crops, herds, and childbirth, so inaction would itself be a decision. Oedipus has already acted by sending to Delphi. Creon's report converts suffering into a task: expel the pollution, avenge Laius. Notice how quickly a religious diagnosis becomes a criminal investigation. The god does not name a murderer, but the city needs a person who can be expelled. Oedipus supplies the missing administrative form. He asks where Laius died, whether witnesses survive, and why the crime was not pursued. The inquiry begins as governance [1].\n\nHis proclamation then widens the net beyond any single suspect. Anyone with knowledge must speak. Anyone harbouring the killer must surrender him. The murderer, even if he acts alone, is cursed from altar, prayer, and sacrifice. Oedipus includes himself in the curse if the killer shares his house with his knowledge. The conditional phrasing protects him in grammar while condemning him in plot. More importantly, the proclamation abolishes neutral silence. After it, withholding information is no longer private caution. It is civic disobedience. The king has made disclosure a duty before knowing what disclosure will cost.\n\nTiresias enters as the first witness who knows too much and says too little. He begs to be sent home, insisting that speech will hurt them both. Oedipus reads reluctance as betrayal of the city. That misreading is politically intelligible and epistemically disastrous. A prophet who refuses a king during plague looks like an obstacle. Yet the refusal is also evidence, if Oedipus could hear it that way. Tiresias finally names Oedipus as the pollution and as husband, son, and brother within one house. The accusation is true but unusable, because it arrives without the chain that would make it believable.\n\nThe quarrel with Creon shows inquiry generating a false solution. Oedipus decides that Tiresias must be conspiring for the throne. Conspiracy explains the accusation while preserving the king's innocence. It also converts an epistemic problem into a political one, where Oedipus feels competent. Creon's defence is calm and self-interested in a plausible way. He already enjoys royal influence without royal exposure. Jocasta intervenes to stop the quarrel, not to solve the murder. The episode result is important. A wrong explanation can still advance the inquiry by forcing Jocasta to mention Laius, the oracle, and the exposed child.\n\nJocasta's story is meant as reassurance. Laius was told his son would kill him, so the infant was exposed with pierced ankles. Laius later died at a place where three roads meet, killed, she says, by foreign robbers. Oedipus hears the crossroads and asks for details she did not intend to supply. Where exactly? When? How many men? What did Laius look like? Her consolation becomes a deposition. This is the clearest example of evidence changing function. A memory offered to discredit prophecy becomes the first strong link between Oedipus' past violence and Laius' death.\n\nOedipus then narrates his own history, and the inquiry turns inward. A drunk at Corinth called him a bastard. Apollo answered his question about parentage with a prophecy of parricide and incest. Fleeing Corinth, he killed men at a crossroads after being forced from the road. He tells Jocasta this story to test whether he might be Laius' killer. The test is honest and terrifying. He does not yet ask whether he might be Laius' son. That distinction keeps the inquiry survivable for a few more scenes. He can imagine guilt for homicide more easily than a rewritten birth.\n\nThe surviving witness becomes the hinge on which hope depends. If the shepherd confirms that robbers, plural, killed Laius, Oedipus may be innocent of that death. If one man did it, the crossroads memory condemns him. Sophocles makes a grammatical number carry a life. This is not pedantry. It shows how procedure creates narrow tests whose outcomes feel decisive. Oedipus clings to plurality because it offers a measurable difference between his act and the reported crime. The audience can see the deeper danger. Even acquittal on murder would leave parentage unresolved, and parentage is where the prophecy waits.\n\nBefore the shepherd arrives, the Corinthian messenger brings apparent release. Polybus is dead, so Oedipus cannot kill his father. Jocasta urges him to abandon fear of prophecy. Then the messenger, trying to remove the remaining fear of incest, explains that Polybus and Merope were not his parents. He received the baby from a Theban shepherd on Cithaeron. Consolation again becomes evidence. The man who came to free Oedipus from Corinthian parentage attaches him to Thebes, to Laius' household, and to the very shepherd already summoned for another purpose. Two inquiries collide in one witness.\n\nJocasta understands before Oedipus does. Her plea to stop is often read as denial, but it is also recognition arriving without a public form. She asks him, for the gods, not to pursue the matter if he cares for his life. When he refuses, she leaves to die. Her exit marks the point where private knowledge can no longer be converted into protection. Oedipus interprets her fear as shame about low birth. That interpretation is revealing. He can imagine a social wound more readily than a theological and familial one. His categories lag behind the evidence he has summoned.\n\nThe shepherd scene completes corroboration under threat. The old man recognises the Corinthian, tries to silence him, and answers only when torture is threatened. He admits receiving Laius' child from Jocasta and giving it away instead of exposing it. Pity, years earlier, preserved the infant. Coercion, now, preserves the truth. Sophocles sets those acts against each other. A merciful disobedience made the king's life possible. A cruel obedience to inquiry makes that life uninhabitable. The evidence is complete because independent memories finally occupy the same public space and cannot be separated again.\n\nLanguage tracks the collapse. Budelmann's work on Sophoclean speech helps explain how characters talk past one another while using shared words [10]. Terms for finding, knowing, seeing, and being born shift reference as the inquiry proceeds. Oedipus asks to find the killer and finds himself. He asks who fathered him and receives an answer that also names his victim. He demands sight from witnesses and then destroys his own eyes. These are not puns added after the fact. They are the verbal record of categories failing under procedural pressure. Each term keeps its sound while losing its safe referent.\n\nGoldhill's reading of tragic language similarly stresses how public speech can expose the speaker who controls it [11]. Oedipus controls the forum, the curse, the summons, and the threat. Control does not protect him because the forum has rules he himself announced. He cannot exempt the shepherd without breaking the inquiry. He cannot silence Jocasta's memory after asking for details. He cannot retract the curse when its object becomes clear. The king is bound by the legitimacy he created. That is why self-conviction is stronger than accusation. No enemy needs to persuade Thebes once Oedipus has persuaded himself.\n\nRecent work on Greek tragedy after the fifth century reminds us that Oedipus Rex has been repeatedly reframed by later performance and criticism [12]. Those reframings often isolate a single theme: fate, pride, psychoanalysis, detection, or political authority. The procedural model keeps those themes in relation. Fate is the pattern recognised after alternatives close. Pride is one accelerator among civic duty, fear, and love. Detection is real but directed at the wrong self. Authority supplies the tools that make denial impossible. The play's durability may lie in that overdetermination. No single cause is allowed to carry the whole catastrophe.\n\nNumbers in the play are small but decisive. One oracle starts the search. Three roads mark the killing place. A plural band of robbers offers hope against one remembered act of violence. Two parents in Corinth are replaced by two parents in Thebes. Four children inherit a house whose genealogy has folded into itself. Sophocles does not need statistics to make quantity matter. He needs countable differences that characters can test. The inquiry advances by such tests, each apparently narrow, each carrying more than its tester knows. Evidence becomes fate when every small test points the same way.\n\nThe final self-blinding should therefore not be read as a rejection of evidence. Oedipus blinds himself after seeing, because sight has become unbearable, not because it failed. He asks for exile, accepts pollution, and worries over his daughters. The inquiry has produced knowledge that can guide action even while it destroys the actor. That paradox is the play's hardest result. Truth is not useless, and truth is not saving. It cleanses by expulsion and wounds by recognition. Sophocles leaves Thebes with a procedure that worked and a king whom its success has ruined [1][7].\n\nCreon's final authority offers a quiet contrast. He refuses to grant exile until the god is consulted again. After Oedipus' frantic completeness, Creon returns decision to oracle and process. The contrast is not simple praise of caution. Creon can afford patience because the pollution has been named and the king broken. Still, his restraint exposes what Oedipus lacked at the start: a distinction between urgent action and total disclosure. Thebes needed the murderer found. It did not need every secret forced into daylight at maximum speed. Procedure without proportion becomes another form of violence.\n\nThe messenger speech describing Jocasta's death and Oedipus' blinding shifts evidence from hearing to sight. Inside the palace, the queen hangs herself and the king tears brooches from her dress. He strikes his eyes repeatedly, asking why they should see when nothing seen can bring joy. The act answers Tiresias' blindness with chosen darkness. It also literalises the inquiry's result. Eyes that demanded witnesses now refuse the world witnesses revealed. Sophocles does not present blinding as proof of remorse alone. It is an attempt to control a sense that knowledge has made unbearable.\n\nOedipus' children bring the future into the final scene. Antigone and Ismene are led to a father who is also their brother. He worries about their marriage prospects and social shame. The inquiry that began to save Thebes now asks who will shelter two girls marked by genealogy. That question prevents recognition from closing as abstract truth. Evidence has descendants. Pollution, pity, and care all pass into the next generation. Sophocles makes the audience look at small figures beside the blinded king. Proof has a household afterlife that no verdict can settle.\n\nThe request for exile returns to the proclamation with altered knowledge. Oedipus had cursed the killer to be driven from altars and homes. Now he asks Creon to cast him out and let him live on Cithaeron, where his parents intended him to die. Geography completes the chain. Mountain, crossroads, Corinth, Thebes, and palace form a map of avoided death. Each place preserved him for a later recognition. Exile would return the body to the site of first exposure. The inquiry thus ends by seeking a location equal to its truth.\n\nProphecy in the play is neither a script nor a trick. Apollo's words become true through actions meant to avoid them. Laius exposes the child, creating adoption and ignorance. Oedipus flees Corinth, creating the crossroads meeting. Jocasta dismisses oracles, prompting the story that revives fear. The shepherd spares the infant, preserving the future king. Each act is intelligible and contributes to fulfilment. Procedure is the civic form of that same pattern. Attempts to secure Thebes secure recognition. Sophocles joins theology and action so tightly that separating fate from choice explains less than tracing their interaction [3][6].\n\nComparison with detective fiction clarifies the difference. A detective usually stands outside the crime and restores order by naming another person. Oedipus stands inside the crime, the family, and the city he governs. Naming restores a kind of order by destroying the namer. Suspense therefore does not depend only on withheld identity. It depends on watching institutions function correctly toward an intolerable result. The play remains disturbing because competence is not mocked. Questions are good, witnesses are relevant, corroboration is strong. Disaster follows from success under a false premise about the self.\n\nThe chorus' final reflection on happiness warns against calling any mortal blessed before the end. That warning can sound like a general moral pasted onto a specific catastrophe. In procedural terms, it is more exact. A life cannot be judged while evidence is still arriving. Oedipus was saviour, king, husband, and father under one description. Under completed evidence, those titles rearrange into pollution, parricide, and incest. The end does not erase earlier goods. It changes the story in which they can be told. Recognition is retrospective power: the last fact reclassifies every previous honour."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The inquiry in Oedipus Rex convicts itself because success and catastrophe share a mechanism. Oracle authorises the search. Evidence narrows the search. Recognition completes the search by naming the investigator. This conclusion returns to the objective stated at the outset. Sophocles does not ask whether Oedipus should have remained ignorant in any simple sense. Plague, murder, and kingship made ignorance a public danger. The tragedy lies in a procedure that is defensible at each step and devastating in sequence. Competence does not cancel fate. Competence gives fate its local path.\n\nMethod matters to that conclusion. By following oracle, witness, evidence, resistance, and recognition in order, the analysis shows how facts change function. Jocasta's reassurance becomes testimony. The Corinthian's consolation becomes exposure. The shepherd's pity becomes proof. None of these transformations requires new facts to appear from nowhere. They require new questions to meet old memories. That is the article's central finding. Evidence convicts when sequence joins fragments that separate lives had kept apart. The investigator supplies the joining force and discovers that he was the joint.\n\nThe contribution is a framework for reading tragic recognition as procedural production. Authorisation, summons, resistance, corroboration, and self-implication can be tested in other plays where inquiry drives reversal. The framework also clarifies dramatic irony. Irony is not only a gap between audience and character. It is a gap maintained by institutions, loyalties, and questions that assign facts to the wrong problem. When those assignments fail, recognition arrives with the force of a verdict. Oedipus is not merely found out. He is found by the process he founded.\n\nLimits remain. A text-based reading cannot settle every performance choice, and translation cannot reproduce every verbal echo. Nor should procedure swallow theology. Apollo's oracle is not a bureaucratic memo, and pollution is not a metaphor the characters can discard. The model proposed here works inside those beliefs. It explains how divine command becomes human action and how human action becomes self-knowledge. Fate and inquiry are therefore not rival explanations. Inquiry is how fate becomes visible to people who must act before they understand.\n\nFor readers of Sophocles, the practical lesson is to watch questions as closely as answers. Who may ask? Who must answer? What does silence cost? Which memory is being used for the wrong problem? Those questions reveal the machinery beneath recognition. They also prevent a lazy moral against curiosity. Oedipus Rex honours the need to know while refusing to promise that knowledge will heal the knower. The city may be cleansed. The king is blinded. Both outcomes belong to the same evidence.\n\nOedipus ends by asking to be cast out, completing the curse he pronounced at the beginning. The circle is exact and terrible. Oracle, evidence, and recognition have moved through plague, murder, birth, and marriage until investigator and accused occupy one body. Sophocles' achievement is to make that identity feel discovered rather than merely announced. The inquiry convicts itself because every witness summoned to save Thebes brings the king closer to the name he cannot survive hearing. Truth arrives, and its arrival is the punishment.\n\nFuture work could compare this procedural model with inquiries in Antigone, where Creon also converts command into catastrophe, or in Euripides, where recognition often arrives through tokens and delayed speech. Such comparison would test whether authorisation, resistance, and corroboration operate differently when the investigator is not the accused. It would also clarify Sophocles' special cruelty here. Oedipus is prosecutor, judge, witness, and criminal in one person. No separation of roles protects him. The framework's value lies in showing how those roles collapse step by step.\n\nThe final image is a blind man asking to touch his daughters. After oracle, evidence, and recognition have done their public work, touch remains as a diminished form of knowledge. He cannot see Thebes, Jocasta, or the children whose future he fears. He can hold hands and speak blessing mixed with shame. Sophocles does not soften the verdict, but he allows care to persist inside it. Inquiry convicts the investigator. It does not abolish fatherhood, pity, or the need for shelter. That remainder makes the ending human rather than merely logical.\n\nThe play therefore leaves recognition with a remainder that proof cannot govern. Creon must consult the god, children must be sheltered, and Thebes must decide how a cleansed city treats the man whose exposure cleansed it. Oracle began the process, evidence completed it, and recognition named its centre. What follows belongs to care, exile, and memory. Sophocles ends before those tasks can become consolation, preserving the wound that successful inquiry opened."
+    }
+  ],
+  "slug": "inquiry-that-convicts-itself-oracle-evidence-oedipus-rex-sophocles",
+  "tables": [
+    {
+      "caption": "Table 1. Stages of the inquiry in Oedipus Rex",
+      "rows": [
+        [
+          "Stage",
+          "Question",
+          "Witness",
+          "Effect"
+        ],
+        [
+          "Authorisation",
+          "Why plague?",
+          "Creon and oracle",
+          "Search begins"
+        ],
+        [
+          "Accusation",
+          "Who pollutes Thebes?",
+          "Tiresias",
+          "Truth without proof"
+        ],
+        [
+          "Test",
+          "Who killed Laius?",
+          "Jocasta and memory",
+          "Crossroads link"
+        ],
+        [
+          "Corroboration",
+          "Whose child was exposed?",
+          "Messenger and shepherd",
+          "Identity closes"
+        ]
+      ],
+      "source": "Author analysis of the published work"
+    },
+    {
+      "caption": "Table 2. Evidence changing function",
+      "rows": [
+        [
+          "Memory",
+          "First use",
+          "Later use",
+          "Cost"
+        ],
+        [
+          "Crossroads",
+          "Robber story",
+          "Parricide test",
+          "Hope narrows"
+        ],
+        [
+          "Corinth",
+          "Safe parentage",
+          "Adoption exposed",
+          "Identity breaks"
+        ],
+        [
+          "Exposed infant",
+          "Oracle disproved",
+          "Birth proved",
+          "Marriage condemned"
+        ],
+        [
+          "Silence",
+          "Obstruction",
+          "Mercy and fear",
+          "Coercion rises"
+        ]
+      ],
+      "source": "Author analysis of the published work"
+    }
+  ],
+  "title": "The inquiry that convicts itself: oracle, evidence and recognition in Oedipus Rex"
+}
