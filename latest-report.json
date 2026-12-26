@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "a-humorous-tale-imitates-the-archaic-language-of-an-invented-testament",
-      "title": "A humorous tale imitates the archaic language of an invented testament",
+      "slug": "one-house-holds-three-generations-whose-rooms-keep-incompatible-memories",
+      "title": "One house holds three generations whose rooms keep incompatible memories",
       "discipline": "Literature",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:25:00Z",
-      "published_long": "26 December 2026, 02:25 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how a humorous tale imitates the archaic language of an invented testament without turning the past into a museum label. The method reviews parody, historical stylistics and theories of intertextuality, then applies a declared coding protocol to a composite tale in which relatives inherit objects of doubtful value. The result shows that comedy arises when solemn legal formulas collide with broken furniture, unpaid debts and family suspicion. Evidence from archaic pronouns, formulaic blessings and inflated inventories indicates that imitation exposes how authority is performed through wording. The conclusion argues that the tale extends historical reading by making readers hear both reverence and ridicule in the same sentence. This contribution clarifies why stylistic archaism can criticise inherited power, instead of merely decorating a modern plot with old words and ceremonial gestures. The joke therefore tests whether readers respect a document because it is just, or because its sentences sound old enough to command obedience from everyone present.",
+      "published_at": "2026-12-26T02:27:00Z",
+      "published_long": "26 December 2026, 02:27 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how one house holds three generations whose rooms keep incompatible memories of the same family past. The method reviews theories of domestic space, family saga and narrative memory, then applies a declared coding protocol to a composite novel organised by kitchen, corridor, bedroom and yard. The result shows that rooms function as rival archives, because each generation preserves objects that contradict the stories told at the table. Evidence from locked drawers, repaired furniture and repeated meals indicates that inheritance is negotiated through space before it is settled by law. The conclusion argues that the family novel extends memory studies by refusing a single household version of truth. This contribution helps readers map how affection, resentment and obligation are stored in floor plans, thresholds and habits of entering or avoiding particular rooms. Reading the floor plan closely also reveals who may enter without knocking, who must ask permission, and whose belongings are treated as clutter rather than heritage.",
       "keywords": [
-        "archaic language",
-        "invented testament",
-        "parody",
-        "inheritance",
-        "historical style"
+        "family novel",
+        "three generations",
+        "house",
+        "memory",
+        "rooms"
       ],
-      "code": "pYbEMxu5PKQp"
-    },
-    {
-      "slug": "a-morning-train-poem-is-compressed-into-a-vertical-video-microscript",
-      "title": "A morning train poem is compressed into a vertical video microscript",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:26:00Z",
-      "published_long": "26 December 2026, 02:26 UTC (GMT)",
-      "abstract": "The objective of this review is to examine what happens when a morning train poem is compressed into a vertical video microscript for a phone screen. The method reviews adaptation theory, remediation and multimodal poetics, then applies a declared coding protocol to a composite sixty second script with shots, captions and sound cues. The result shows that compression is interpretation, because the vertical frame privileges faces and hands while the poem originally privileged windows, rhythm and passing suburbs. Evidence from shot lists, caption timing and omitted lines indicates that every cut redistributes attention between commuter, city and machine. The conclusion argues that the microscript extends the poem when it admits loss openly, rather than pretending that brevity is fidelity. This contribution clarifies adaptation as a sequence of accountable choices about duration, framing, voice and silence, made visible for student creators. Student creators gain a practical vocabulary for defending each cut, instead of treating platform habits as natural laws that no author may question or revise.",
-      "keywords": [
-        "morning train poem",
-        "vertical video",
-        "microscript",
-        "adaptation",
-        "captions"
-      ],
-      "code": "9w3h1WfBNYYp"
+      "code": "MI6RIPSKubg9"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 91829,
+  "batch_inbox_bytes": 45550,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-pYbEMxu5PKQp",
-    "Dragonfly-9w3h1WfBNYYp"
+    "Dragonfly-MI6RIPSKubg9"
   ]
 }
