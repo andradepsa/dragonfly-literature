@@ -1,8 +1,28 @@
 {
   "approved": [
     {
-      "slug": "listening-through-cottage-wall-creature-language-frankenstein-shelley",
-      "title": "Listening Through the Cottage Wall: How the Creature Learns Language in Frankenstein",
+      "slug": "grimdark-abercombie-moral-fantasy-violence",
+      "title": "Grimdark Fantasy: Abercrombie, Moral Injury and the Refusal of Heroic Consolation",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:30:00Z",
+      "published_long": "21 December 2026, 16:30 UTC (GMT)",
+      "abstract": "Joe Abercrombie's First Law trilogy and the term's Warhammer origin frame this examination of grimdark fantasy and its refusal of heroic consolation, with the anti-hero's wound as a resistant third case. The purpose is narrower than a survey: to see if grimdark tests heroic fantasy by making violence costly, institutions corrupt, and victory indistinguishable from defeat survives resistant passages. The study design pairs clear instances with counterexamples, then traces labour, memory, and historicity through each case. The finding is conditional rather than universal, since the anti-hero's wound rewards one kind of attention and frustrates another. Counterexamples sharpen the point, for relentless bleakness can become its own predictable consolation. The contribution is a portable distinction linking grimdark, Abercrombie, and power for criticism and education. Questions of grimdark, fantasy, abercrombie, moral recur across the ten cases and their teaching uses. Classroom and critical uses are treated as evidence, not as afterthoughts to theory. Attention to power keeps claims answerable to passages, performances, and readers. It therefore concludes that grimdark fantasy and its refusal of heroic consolation should be taught and criticised as decisions about evidence, address, and value.",
+      "keywords": [
+        "grimdark",
+        "Abercrombie",
+        "fantasy",
+        "violence",
+        "morality"
+      ],
+      "code": "AVybX6OTGOc8"
+    },
+    {
+      "slug": "labels-against-forgetting-insomnia-plague-macondo-garcia-marquez",
+      "title": "Labels Against Forgetting: The Insomnia Plague and Memory in Macondo",
       "discipline": "Literature",
       "bncc": "",
       "article_type": "research",
@@ -10,35 +30,57 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T18:17:00Z",
       "published_long": "26 December 2026, 18:17 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how listening through the cottage wall lets the creature learn language in Mary Shelley's Frankenstein. The method is a close analysis of the De Lacey episodes, the lessons given to Safie, and the books the creature later reads alone. The results show a sequence in which overheard speech first supplies names, then grammar, then history, and finally a vocabulary for judging his own exclusion. Evidence from the cottage scenes indicates that language arrives without welcome, so eloquence grows together with resentment rather than replacing it. The finding also shows that reading extends listening, because Werther, Plutarch, and Paradise Lost give the creature models of feeling, citizenship, and rebellion. This novel contribution separates acquiring words from being granted a listener, a distinction the novel keeps painfully visible. Therefore the conclusion is that the cottage wall is both school and barrier. It teaches the creature to speak, while its thin partition proves that speech alone cannot secure recognition, sympathy, or a place among human beings.",
+      "abstract": "The objective of this study is to explain how labels against forgetting answer the insomnia plague and defend memory in Macondo in Gabriel García Márquez's One Hundred Years of Solitude. The method is a close analysis of the plague episode, from the first sleepless nights to the signs, the dictionary of memory, and the cure brought by Melquíades. The results show a community moving from naming objects to prescribing their uses, and finally to doubting whether words can hold a world together. Evidence from the labelled cow, the sign at the town entrance, and the planned memory machine indicates that writing delays loss without defeating it. The finding also shows that forgetting in the novel is social before it is private, because names survive only where neighbours agree to keep them. This novel contribution treats the labels as a theory of memory in miniature. Therefore the conclusion is that the insomnia plague rehearses the whole history of Macondo. A town that must label its cows will one day be unable to read its own past, and the labels mark the first defence against that end.",
       "keywords": [
-        "Mary Shelley",
-        "Frankenstein",
-        "creature",
-        "language acquisition",
-        "De Lacey cottage",
-        "listening"
+        "Gabriel García Márquez",
+        "One Hundred Years of Solitude",
+        "insomnia plague",
+        "Macondo",
+        "memory",
+        "labels"
       ],
-      "code": "mBYqV9oSZGM2"
+      "code": "Kpnmup17Jc0H"
     }
   ],
   "rejected": [
     {
-      "file": "literature-metaphor-romance-workplace-training-theory-and-application-100.json",
+      "file": "doubloon-nailed-mast-many-readings-moby-dick-melville.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+        "PDF must be 10-15 pages: 9"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-metaphor-romance-workplace-training-theory-and-application-100 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: doubloon-nailed-mast-many-readings-moby-dick-melville | discipline: Literature | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "gregorio-matos-religious-sonnets-repentance.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gregorio-matos-religious-sonnets-repentance | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "griboyedov-woe-from-wit-chatsky-moscow.json",
+      "reasons": [
+        "PDF missing title: expected text \"Woe from Wit by Alexander Griboyedov: Chatsky Against Moscow's Famusov Society\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: griboyedov-woe-from-wit-chatsky-moscow | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Woe from Wit by Alexander Griboyedov: Chatsky Against Moscow's Famusov Society\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "literature-narrator-romance-reading-circles-theory-and-application-101.json",
+      "reasons": [
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[5]', '[7]', '[8]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-narrator-romance-reading-circles-theory-and-application-101 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[5]', '[7]', '[8]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 85989,
+  "batch_inbox_bytes": 243183,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-mBYqV9oSZGM2"
+    "Dragonfly-AVybX6OTGOc8",
+    "Dragonfly-Kpnmup17Jc0H"
   ]
 }
