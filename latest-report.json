@@ -1,71 +1,34 @@
 {
-  "approved": [
-    {
-      "slug": "figueiredo-raposa-uvas-aesop-slavery-freedom",
-      "title": "A Raposa e as Uvas by Guilherme Figueiredo: Aesop the Slave and the Price of Freedom",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:00:00Z",
-      "published_long": "21 December 2026, 15:00 UTC (GMT)",
-      "abstract": "How does A Raposa e as Uvas (The Fox and the Grapes) make slavery and freedom visible? That question, and its objective, organise everything that follows. A small, deep sample of scenes is compared across periods, using reviews and prompt materials as evidence. What the evidence shows is a mechanism, not a message: the grapes of the title fable, sour only to those who cannot reach them — that is what keeps score while people argue. Reception across decades indicates that audiences keep disputing the central pair rather than the plot. The turning point is concrete: Aesop interprets an omen and saves the city, earning a promise of freedom, and the staging record keeps returning to it. At the centre stand Aesop, the ugly, brilliant slave whose fables buy him a path to freedom and, against that figure, Xanthus, the master philosopher who owns the body and envies the mind. The discussion follows Brazil reading antiquity from the first staging to recent revivals in other languages. The conclusion contributes a new framework for reading the work in performance and therefore extends debate about the body judged.",
-      "keywords": [
-        "guilherme figueiredo",
-        "aesop",
-        "brazilian drama",
-        "fable",
-        "freedom"
-      ],
-      "code": "LhXrqm7q7AV7"
-    },
-    {
-      "slug": "filinto-elisio-exile-odes-paris",
-      "title": "Exile as a Second Language: Filinto Elisio and the Paris Odes",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:29:00Z",
-      "published_long": "21 December 2026, 16:29 UTC (GMT)",
-      "abstract": "The objective of this article is to examine exile as a second language through Enlightenment and homesickness in the exile odes by Filinto Elisio. The method combines close reading, scene coding, comparison with Enlightenment exile writing in Europe, and a review of criticism on Portuguese Enlightenment exile in Paris after Inquisition pressure. The analysis follows the poet writes home from a foreign capital, classical ode form carries modern complaint, and later passages where Paris changes speaker, setting and stakes. Results show that exile converts distance into a critical vantage on homeland and language, with Enlightenment linking form, voice, memory and belonging across the work. Evidence from repetition, imagery, address and genre signals indicates a deliberate pattern rather than decorative local colour. A counter-reading is tested, and the pattern survives where criticism liberates one figure while binding another. The conclusion argues that Filinto Elisio should be read as a thinker in form, whose language reform still questions power, time and community. This study contributes a replicable vocabulary for odes, useful for teaching, translation and comparative work on Enlightenment exile writing in Europe.",
-      "keywords": [
-        "exile",
-        "Paris",
-        "odes",
-        "Lusophone writing",
-        "Elisio studies"
-      ],
-      "code": "3PlJ5NmddIs5"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "figiel-where-we-once-belonged-samoa.json",
+      "file": "filinto-elisio-zen-limites-jazz.json",
       "reasons": [
-        "PDF must be 10-15 pages: 9"
+        "title too similar to published 'fatima-bettencourt-semear-po-dust' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'cabo', 'in', 'memory', 'verde']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: figiel-where-we-once-belonged-samoa | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: filinto-elisio-zen-limites-jazz | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'fatima-bettencourt-semear-po-dust' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'cabo', 'in', 'memory', 'verde']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "filinto-barros-kikia-matcho-veteran.json",
+      "file": "filipa-leal-cidade-liquida-lisbon-poetry.json",
       "reasons": [
-        "title too similar to published 'carmen-pereira-meus-tres-amores' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'bissau', 'de', 'guinea', 'in', 'memory']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "abstract too similar to published 'afonso-reis-cabral-pao-de-acucar-gisberta' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: filinto-barros-kikia-matcho-veteran | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'carmen-pereira-meus-tres-amores' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'bissau', 'de', 'guinea', 'in', 'memory']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: filipa-leal-cidade-liquida-lisbon-poetry | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'afonso-reis-cabral-pao-de-acucar-gisberta' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "filomena-embalo-tiara-woman-novel.json",
+      "reasons": [
+        "PDF missing title: expected text \"Tiara: Filomena Embaló and a Woman's Novel of Guinea-Bissau\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: filomena-embalo-tiara-woman-novel | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Tiara: Filomena Embaló and a Woman's Novel of Guinea-Bissau\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 170248,
+  "batch_inbox_bytes": 124733,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-LhXrqm7q7AV7",
-    "Dragonfly-3PlJ5NmddIs5"
-  ]
+  "code_check": []
 }
