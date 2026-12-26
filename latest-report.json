@@ -1,36 +1,56 @@
 {
   "approved": [
     {
-      "slug": "whistling-kettle-short-poem-heat-sing-pour-quiet",
-      "title": "Before the Coffee: A Short Poem about a Whistling Kettle Read by Heating, Singing, Pouring, and Quieting",
+      "slug": "a-street-drummer-sets-verses-about-a-flooded-market-over-a-slowed-funeral-march-rhythm",
+      "title": "A street drummer sets verses about a flooded market over a slowed funeral march rhythm",
       "discipline": "Literature",
-      "bncc": "EM13LP049",
-      "article_type": "theoretical",
+      "bncc": "",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T09:14:23Z",
-      "published_long": "26 December 2026, 09:14 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how students should read a short poem about a whistling kettle before breakfast without mistaking a kitchen sound for mere decoration or a domestic object for a small subject. The method follows one invented poem, four published versions, and four careful rereadings of the same early kitchen before the coffee is poured. Poetry theory, lyric studies, Brazilian poetry, and the poetics of everyday objects supply the tools for that reading. Results show that heating, singing, pouring, and quieting are four different jobs hidden inside one short poem. A loud whistle rarely proves that everybody woke, and a full cup rarely proves that everybody was served. Teachers, poets, parents, and children all appear as readers there. Therefore the conclusion rejects a simple choice between romanticising every kitchen and dismissing every kettle alone. A novel contribution is offered here: a new model called heat, sing, pour, and quiet. For literary education, it gives students a protocol for auditing heatings, singings, pourings, and quietings, separating scenic sound from lived labour, and rereading poems until every reader can appear honestly.",
+      "published_at": "2026-12-26T07:00:00Z",
+      "published_long": "26 December 2026, 07:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a street drummer sets verses about a flooded market over a slowed funeral march rhythm and turns mourning metre into public memory. The method reviews dialogism, intertextuality, parody theory and music sociology, then applies five coding categories to a declared composite performance beside shuttered stalls. The result shows that the borrowed march slows disaster news into procession time, letting vendors name lost stock without turning grief into spectacle. Evidence from tempo changes, call and response, coin offerings and a vendor correcting one verse indicates that rhythm itself quotes earlier funerals. The conclusion argues that interdiscursive reading should listen for metre as citation. This contribution extends intertextuality from page echoes to drum skin. When the market floods, the march remembers what the water took. Vendors who lose crates, scales and savings hear their inventory carried at walking pace, and the slow pulse gives each name time to be answered by neighbours standing in mud.",
       "keywords": [
-        "whistling kettle short poem breakfast",
-        "short poem everyday object",
-        "heating singing pouring quieting",
-        "poetry theory and lyric",
-        "archive memory provenance",
-        "literary education"
+        "street drummer",
+        "funeral march",
+        "flooded market",
+        "intertextuality",
+        "musicking"
       ],
-      "code": "aPUo2M5MOnj2"
+      "code": "j8ABDghVCkCN"
+    },
+    {
+      "slug": "a-translated-web-novel-chapter-sparks-debate-about-honorifics-among-teenage-readers",
+      "title": "A translated web novel chapter sparks debate about honorifics among teenage readers",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T07:00:00Z",
+      "published_long": "26 December 2026, 07:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a translated web novel chapter sparks debate about honorifics among teenage readers who meet a foreign hierarchy in every line of dialogue. The method reviews translation studies, world literature criticism and digital reading research, then applies five coding categories to a declared composite chapter and its comment thread. The result shows that honorifics carry plot information about age, rank, intimacy and insult that fluent domestication can silently erase. Evidence from retained suffixes, footnotes, fan glossaries and arguments over a single pronoun indicates that teenage readers learn comparative pragmatics while following romance. The conclusion argues that translators should treat visible foreignness as a reading resource rather than a defect. This contribution extends world literature from the canon shelf to the phone screen. Keep the suffix, gloss it once, and let readers feel the social distance. Readers who argue about a suffix at midnight are doing philology without the name, comparing kinship, school rank and workplace speech across languages while the next chapter loads on a cracked phone screen.",
+      "keywords": [
+        "web novel",
+        "honorifics",
+        "literary translation",
+        "teenage readers",
+        "world literature"
+      ],
+      "code": "vK13iL05XEpF"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 52284,
+  "batch_inbox_bytes": 91784,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-aPUo2M5MOnj2"
+    "Dragonfly-j8ABDghVCkCN",
+    "Dragonfly-vK13iL05XEpF"
   ]
 }
