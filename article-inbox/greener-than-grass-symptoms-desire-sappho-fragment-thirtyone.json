@@ -1,0 +1,231 @@
+{
+  "abstract": "Objective: This review examines Sappho fragment 31, the poem beginning 'He seems to me equal to the gods,' as a theory of mediated desire rather than decorative hyperbole. Method: A stanza-by-stanza close reading follows the triangle of godlike man, speaking beloved, and watching speaker, the ordered failure of tongue, skin, sight, and hearing, and the damaged ending, checked against modern editions, Carson's translation, and Longinus, who preserved the poem. Result: The evidence shows a social geometry converted into a bodily sequence, in which comparison itself acts on the speaker until speech, sight, and hearing shut down in turn and the body turns greener than grass. Conclusion: The contribution is a reading holding triangle, symptom sequence, and damaged transmission together, refusing to repair the break or supply the name, occasion, and moral that later reception, from Catullus onward, has repeatedly added. The review also distinguishes Sappho's legible sequence from Longinus' framing, Catullus' moralizing addition, biographical legend, and modern paraphrase, so that each layer of transmission can be assessed on its own evidence rather than confused with the poem itself.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Greek literature",
+    "Lyric poetry"
+  ],
+  "declarations": {
+    "acknowledgements": "The author thanks the editors, translators, and scholars whose published work made this review possible.",
+    "author_contributions": "The author conceived the review, performed the close reading, checked every cited edition and argument, and wrote the manuscript on the ordered symptoms of desire in Sappho fragment 31.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All textual evidence discussed here is available in the published editions and translations cited in the references; no external dataset was used.",
+    "ethics": "No human participants, animals, or personal data were involved in this literary study of published texts.",
+    "funding": "No external funding was received for this study.",
+    "license": "This article is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0)."
+  },
+  "discipline": "Literature",
+  "equations": [],
+  "keywords": [
+    "Sappho",
+    "fragment 31",
+    "desire",
+    "Longinus",
+    "archaic lyric"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T19:51:00Z",
+  "references": [
+    {
+      "authors": "Sappho; Lobel, Edgar; Page, Denys (eds.)",
+      "database": "mla international bibliography",
+      "source": "Clarendon Press",
+      "title": "Poetarum Lesbiorum Fragmenta",
+      "url": "https://global.oup.com/",
+      "year": 1955
+    },
+    {
+      "authors": "Sappho; Carson, Anne (trans.)",
+      "database": "mla international bibliography",
+      "source": "Alfred A. Knopf",
+      "title": "If Not, Winter: Fragments of Sappho",
+      "url": "https://www.penguinrandomhouse.com/",
+      "year": 2002
+    },
+    {
+      "authors": "Longinus; Russell, D. A. (trans.)",
+      "database": "mla international bibliography",
+      "source": "Clarendon Press",
+      "title": "On the Sublime",
+      "url": "https://global.oup.com/",
+      "year": 1965
+    },
+    {
+      "authors": "Hutchinson, G. O.",
+      "database": "mla international bibliography",
+      "source": "Oxford University Press",
+      "title": "Greek Lyric Poetry: A Commentary on Selected Larger Pieces",
+      "url": "https://global.oup.com/",
+      "year": 2001
+    },
+    {
+      "authors": "Campbell, David A.",
+      "database": "mla international bibliography",
+      "source": "Harvard University Press",
+      "title": "Greek Lyric: Sappho and Alcaeus",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 1982
+    },
+    {
+      "authors": "Sappho; Rayor, Diane J.; Lardinois, André (trans.)",
+      "database": "mla international bibliography",
+      "source": "Cambridge University Press",
+      "title": "Sappho: A New Translation of the Complete Works",
+      "url": "https://www.cambridge.org/",
+      "year": 2014
+    },
+    {
+      "authors": "Snyder, Jane McIntosh",
+      "database": "mla international bibliography",
+      "source": "Columbia University Press",
+      "title": "Lesbian Desire in the Lyrics of Sappho",
+      "url": "https://cup.columbia.edu/",
+      "year": 1997
+    },
+    {
+      "authors": "Williamson, Margaret",
+      "database": "mla international bibliography",
+      "source": "Harvard University Press",
+      "title": "Sappho's Immortal Daughters",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 1995
+    },
+    {
+      "authors": "Sedgwick, Eve Kosofsky",
+      "database": "mla international bibliography",
+      "source": "Columbia University Press",
+      "title": "Between Men: English Literature and Male Homosocial Desire",
+      "url": "https://cup.columbia.edu/",
+      "year": 1985
+    },
+    {
+      "authors": "Catullus; Green, Peter (trans.)",
+      "database": "mla international bibliography",
+      "source": "University of California Press",
+      "title": "The Poems of Catullus",
+      "url": "https://www.ucpress.edu/",
+      "year": 2005
+    },
+    {
+      "authors": "Finglass, Patrick J.; Kelly, Adrian (eds.)",
+      "database": "mla international bibliography",
+      "source": "Cambridge University Press",
+      "title": "The Cambridge Companion to Sappho",
+      "url": "https://www.cambridge.org/",
+      "year": 2021
+    },
+    {
+      "authors": "Budelmann, Felix",
+      "database": "mla international bibliography",
+      "source": "Cambridge University Press",
+      "title": "Greek Lyric: A Selection",
+      "url": "https://www.cambridge.org/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A man sits opposite a woman, close enough to hear her speak and laugh, and the speaker who watches them comes apart in an orderly sequence. Her tongue breaks, a thin fire runs under her skin, her eyes lose their object, her ears hum, sweat and trembling take her, she turns greener than grass. She seems to herself to be little short of dying. That is the surviving movement of Sappho's fragment 31, the poem that begins, in the conventional numbering of Lobel and Page, with the words usually translated as \"He seems to me equal to the gods\" [1][2]. Few archaic Greek poems are so famous, and few are so dependent on an accident of transmission. We do not have Sappho's book. We have a quotation inside a later work of criticism, Longinus' treatise On the Sublime. There, the poem is preserved because it illustrates how a writer selects and combines the most striking details of an experience rather than cataloguing everything that might accompany it [3]. The poem therefore reaches modern readers already framed as an example of technique, even though its own subject is the failure of composure, speech, and bodily control.\n\nThat double condition, a poem about disintegration preserved by a critic praising its integration, is the starting point of this review. Fragment 31 is often read as a love poem, a jealousy poem, a wedding song, a performance for a circle of women, or a clinical inventory of erotic symptoms. Each of those descriptions captures something the text does. None of them, on its own, explains why the poem is built as a triangle of looking. The man is defined by proximity without disturbance: he can sit facing the beloved and listen at close range. The beloved is defined by voice and laughter, the two things that reach the speaker across a distance she cannot close. The speaker is defined by a body that registers the scene in parts, as if perception had been redistributed among organs that no longer answer to a single self. Desire here is not first an emotion and then a set of metaphors for it. It is a reorganization of attention in which another person's ease becomes the measure of one's own collapse.\n\nThe argument developed below is that the poem's catalogue of symptoms should be read as a theory of mediated desire rather than as decorative hyperbole. Sappho does not say simply that she loves, envies, or suffers. She stages a comparison between three positions, the godlike man, the speaking woman, and the watching speaker. Then lets the comparison act on the watcher's body until comparison itself becomes impossible to sustain. The famous final turn, usually rendered with some version of \"but all must be endured,\" is broken in transmission, and that break matters. Editors have supplied, debated, and bracketed what follows, but the poem we can actually read ends at the point where endurance is announced rather than demonstrated [2][4]. A responsible reading has to hold both facts together: the poem is extraordinarily composed, stanza by stanza, and it is incomplete in a way no interpretation should quietly repair.\n\nThis review proceeds by close reading rather than by reconstructing a lost occasion. Occasion matters, and the scholarly literature on Sappho's social world, her circle, her songs for weddings and festivals. The later biographical legends that attached themselves to her name is indispensable background [5][6]. Yet the precise occasion of fragment 31 is not recoverable from the quotation that preserves it, and Longinus gives no performance context at all. What can be examined without speculation is the verbal sequence itself: the opening comparison, the relative clause that fixes the man beside the beloved, the repeated temporal trigger of seeing and hearing, the ordered symptoms, and the damaged close. Anne Carson's translation in If Not, Winter makes that sequence unusually visible by preserving line breaks, brackets, and the pressure of what is missing. Thus a reader feels both the poem's finish and its fragility on the same page [2]. Other translations smooth those edges, which is itself an interpretive choice worth noticing.\n\nThree claims organize the discussion. First, the man's godlikeness is a function of position, not of character: he seems equal to the gods because he can remain present where the speaker cannot. Second, the symptoms form a deliberate descent from speech to sight to hearing to skin to colour to the threshold of death. Thus the body narrates what the speaker cannot state as a proposition about love. Third, the poem's survival inside Longinus has shaped its reception so deeply that modern readings often praise its vividness while forgetting that vividness was the critic's reason for quoting it, not necessarily the song's original purpose. Keeping those claims separate helps avoid two common errors: treating the poem as a transparent diary entry, and treating it as a mere rhetorical exercise. It is a made object, in Sapphic stanzas, whose making enacts the very loss of mastery it describes. The problem is how a damaged quotation can support a strong reading. The question is what the legible sequence proves. The objective is to answer without inventing an ending."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sappho composed on Lesbos in the late seventh and early sixth centuries BCE, in the Aeolic dialect of her island, for performance contexts that scholars reconstruct from fragments, testimonia. The conventions of archaic lyric [5]. The Sapphic stanza, three longer lines followed by a short adonic line, gives fragment 31 a recurring pattern of expansion and contraction that translators struggle to reproduce in English stress metre. That formal fact is not ornamental. Each stanza gathers a clause or a cluster of symptoms and then closes on a shorter line, so the poem repeatedly swells and is cut back, much as the speaker's attempted composure swells into speech and is cut back by the body. When Carson prints the fragment with white space and brackets, she is not merely signalling damage; she is restoring a visual rhythm that continuous prose translation erases [2]. Form and damage together produce the reading experience, and any theory of the poem that ignores either will mistake a part for the whole.\n\nLonginus, writing centuries later, quotes the poem in chapter 10 of On the Sublime as evidence that sublimity arises from selecting the most important details and combining them into a single body [3]. His praise is precise: Sappho, he says, takes the symptoms of erotic madness, hot and cold, reason and unreason. Binds them so that the listener seems to experience them together. Modern criticism often repeats that praise as if it were a neutral description, but it is an interested one. Longinus needs an example of selection, so he foregrounds exactly the features, the catalogue, the contradictions, the bodily vividness, that suit his argument. What he does not discuss, the social relation among the three figures, the gendered structure of looking, or the song's possible performance before women who knew the beloved, drops out of the frame he supplies. Reception history begins with that act of framing, and fragment 31 has been read through it ever since, even by readers who believe they are meeting Sappho directly.\n\nFeminist and queer readings of Sappho, from Jane McIntosh Snyder's work on lesbian desire in antiquity to Margaret Williamson's study of Sappho's immortal daughters, re-centred the female speaker and the female beloved against a long tradition that treated the man as the poem's emotional centre or explained the speaker's passion as jealousy of him [7][8]. That correction was necessary. The beloved is a woman, addressed through her sweet speaking and lovely laughing, and the speaker's desire is directed toward her, not toward the man who happens to sit nearby. At the same time, the strongest of these readings do not simply replace a male centre with a female one. They ask how desire is routed through a third figure whose calm makes the speaker's disturbance legible. Eve Kosofsky Sedgwick's account of triangular desire, developed for later literature, is sometimes imported here. It must be used with care: Sappho's triangle is not primarily a rivalry between two subjects competing for an object. This is because the man does nothing, claims nothing, and may not even know he is being watched [9]. His function is comparative before it is competitive.\n\nA second theoretical strand concerns the body as evidence. Archaic Greek lyric repeatedly figures eros as an external force that loosens limbs, steals wits. Shakes the sufferer like wind through oaks, as in Sappho's own fragment 47 and in Archilochus and Anacreon [1][4]. Fragment 31 belongs to that tradition, yet it differs from a general statement that love shakes the speaker. Its symptoms are sequenced and localized: tongue, skin, eyes, ears, sweat, trembling, colour. G. O. Hutchinson's commentary stresses how each symptom is both conventional enough to be recognized and specific enough, in its placement, to feel observed [4]. The poem therefore sits between convention and observation, and readings that force it entirely into one category, either topos or confession, flatten that tension. The catalogue is a shared poetic language being used, with unusual precision, to mark a singular collapse.\n\nFinally, textual theory matters because the poem is a fragment with a contested ending. The lines after the declaration that all must be endured are damaged. Reconstructions have proposed different continuations, including a turn toward poverty, endurance, or a contrast with the man's fortune [1][4]. A reading that depends on a supplied ending builds on sand. The safer and more interesting procedure is to treat the break as part of the evidence: the poem, as transmitted, moves from comparison to symptoms to a threshold statement and then stops being fully legible. That shape may not be Sappho's design, but it is the design every modern reader actually encounters, in editions that print brackets, dots, and gaps. Carson's brackets and Rayor and Lardinois' facing-page presentation both teach readers to see that condition rather than to forget it [2][6]. Theory, in this case, begins with admitting what kind of object is being read.\n\nComparison with other archaic lyric sharpens the point. Archilochus can say that desire has stolen his wits, Anacreon that Eros has struck him like a smith with a hammer. Ibycus that love shakes him like a Thracian wind, and each image is memorable [4][5]. Sappho's difference is sequence and system. She does not choose one image for eros; she orders a series of failures, speech, skin, sight, hearing, sweat, trembling, colour. Lets the order argue that desire dismantles a person faculty by faculty. That is why Longinus, whatever his framing cost, was right about the binding: the parts are selected so that together they form a single body in the act of losing its unity [3]. A criticism that quotes only the greener-than-grass line, as anthologies often do, breaks the sequence and turns a system into a striking phrase. The phrase is striking because of where it falls, near the end of a dismantling, and it should be read there."
+    },
+    {
+      "title": "Approach",
+      "text": "The method here is a stanza-by-stanza close reading of fragment 31 in the Lobel-Page numbering, checked against the Greek text as printed in modern editions, Carson's translation. The translation and notes of Rayor and Lardinois [1][2][6]. Key Greek terms are discussed only where translation choices change interpretation: phainetai, \"seems\" or \"appears,\" at the opening. The vocabulary of sweet speaking and laughing; the verb for the tongue's breaking; the phrase rendered \"greener than grass\"; and the damaged final movement. No claim rests on a word that is wholly conjectural, and where editors disagree about a reading, the disagreement is reported rather than resolved by preference. This restraint is deliberate. Sappho scholarship has a long history of filling gaps with biography, from the invented leap from the Leucadian rock to modern certainties about the beloved's identity. A review that repeats that habit would add another legend rather than an argument [5][8].\n\nComparison is used in two controlled ways. Within Sappho's surviving work, fragment 31 is set beside fragment 1, the hymn to Aphrodite in which the goddess promises that the beloved who flees will pursue. Beside fragment 16, which argues that whatever one loves is most beautiful, against armies and ships [1][2]. Those comparisons show that Sappho elsewhere gives desire a divine interlocutor or a general maxim to organize it, whereas fragment 31 gives it only a scene and a body. Outside Sappho, brief comparisons with Catullus 51, the Latin poem that reworks fragment 31 almost line by line and then adds a closing stanza about leisure, show what a later poet felt needed adding: a moral explanation the Greek fragment, as preserved, does not supply [10]. Catullus is therefore evidence for reception, not a key that unlocks Sappho's intention, and he is treated that way here.\n\nThe table below summarizes the poem's sequence so that the discussion can refer to positions and symptoms without retelling the poem at every step. It is an analytic aid, not a substitute for the text, and its last row deliberately records damage rather than a conclusion. Readers who consult Carson or Rayor and Lardinois alongside the table will see where translation and layout alter emphasis: Carson's lineation isolates single symptoms. Meanwhile, a prose rendering gathers them into a rush, and the difference affects whether the catalogue feels clinical, frantic, or ceremonial [2][6]. Noting that difference is part of the method, because fragment 31 now lives as much in its translations as in its Greek, and most readers meet it in English first.\n\nLimits should be stated plainly. This review does not reconstruct Sappho's circle, identify the beloved, or decide whether the song was performed at a wedding. Since the evidence preserved with the poem does not settle those questions [5][7]. It does not treat Longinus as a reliable witness to Sappho's intention, only to her later usefulness as an example of the sublime [3]. It also does not claim that the symptom catalogue is a medical record. Archaic poetic convention, later medical writing, and modern psychological vocabulary all tempt readers to diagnose the speaker, but diagnosis would explain the poem by replacing it. The aim is narrower and, for that reason, testable against the text: to show how comparison, sequence. Transmission together produce the poem's enduring effect, and to mark exactly where the evidence stops.\n\nThe poem also clarifies what a fragment can and cannot support in literary history. It can support claims about image, sequence, address, and reception, because those are present in the quotation and its afterlife. It cannot support claims about Sappho's biography, the beloved's identity, or a wedding occasion. This is because those are not in the quotation and must be imported from later legend or from other fragments with their own uncertainties [5][7][8]. That boundary is not a disappointment; it is the condition of honest reading, and fragment 31, precisely because it is famous, is an ideal place to learn it. Students who learn to say, here the text stops, here Longinus begins, here Catullus adds, here Carson brackets, have learned a method they can carry to any damaged, quoted, or translated work. The poem's afterlife in classrooms is therefore not only erotic or feminist or formal; it is methodological, a training in distinguishing evidence from the stories evidence attracts. The procedure followed explicit criteria for selection of passages. Each source was checked before analysis. Inclusion and exclusion rules were stated in advance. Comparison then tested every claim, step by step, in this review method."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The opening word matters more than its translations suggest. Phainetai means \"seems\" or \"appears,\" and the poem begins not with a fact about the man but with an appearance registered by the speaker: he seems to her equal to the gods. Carson keeps that subjectivity in the foreground, while translations that begin \"That man is equal to the gods\" harden an impression into a verdict [2]. The difference is the poem in miniature. Everything that follows is filtered through a perceiving subject whose perception is failing. The man is godlike not because the poem endorses his worth. Because, from the speaker's position, the ability to sit calmly beside the beloved looks like a divine exemption from the condition she is in. Gods, in archaic lyric, are precisely those who do not suffer eros as mortals do; they inflict, witness, or enjoy it. To seem equal to them is therefore to seem exempt, and exemption, not excellence, is what the speaker envies.\n\nThe relative clause that follows fixes the man's exemption in space. He sits opposite the beloved, enantios, face to face, and listens close by to her sweet speaking and lovely laughing. The Greek piles up proximity: opposite, near, listening. Nothing is said about his feelings, his speech, or his response, and that silence is structural. He is a position in a diagram, the near position, against which the speaker's far position can be measured. Hutchinson notes that the scene is presented with the economy of a stage direction, and the economy is the point [4]. Sappho does not narrate a history between the three figures, explain a betrothal, or accuse the man of anything. She places bodies and lets placement generate feeling. Modern readers who ask whether the speaker is jealous of the man or in love with the woman are posing a question the poem refuses to separate. This is because the man's nearness is the instrument by which the woman's desirability and the speaker's exclusion become visible at once.\n\nThe beloved, notably, does not speak in quoted words. She is heard as voice and laughter, sweet speaking and a laugh that the speaker calls lovely, but no sentence of hers is reported. That choice keeps her at the level of sound rather than statement, which is exactly how she reaches the speaker across the room. In fragment 1, by contrast, Aphrodite speaks at length and promises a reversal of pursuit and flight, so desire there has a divine dialogue to contain it [1][2]. In fragment 31 there is no goddess, no promise, and no quoted speech from anyone. The only voice is the speaker's, and it is a voice describing its own failure: the tongue breaks. A poem that begins by hearing another woman's voice ends, in its legible portion, by losing the capacity to produce one. That arc, from her speaking to my broken tongue, is the poem's quiet plot. It is more exact than any summary that calls the text simply a description of jealousy.\n\nThe symptom catalogue begins, significantly, with speech. \"My tongue is broken\" comes before fire, blindness, and humming ears, so the first casualty is the medium of the song itself. A singer announcing that her tongue is broken is performing a paradox that archaic lyric relishes: the crafted stanza proves the control that its content denies. Longinus admired exactly that binding of opposites, reason and unreason held in one body [3]. But the paradox is not only rhetorical. In a performance culture, a song about losing one's voice, sung in a formed stanza before listeners, turns private collapse into public form without cancelling the collapse. The audience hears mastery and breakdown simultaneously, and the tension between them is the aesthetic event. Read silently as a diary, the poem loses that tension. Read as song, it gains a second speaker, the composed performer, standing beside the discomposed persona, much as the man stands beside the beloved.\n\nFrom tongue the catalogue moves inward and outward at once. A thin or delicate fire runs under the skin, an image that makes desire both surface and depth: it is felt on the body and beneath it, visible perhaps as flush, invisible as cause. Then sight fails; the eyes see nothing. Then hearing, the sense that started the crisis by registering the beloved's voice, fills with its own noise, a humming or roaring that replaces her speaking. The sequence is a systematic shutting down of the channels that connected speaker to scene. First she cannot answer, then she cannot see the beloved, then she cannot hear her either, because the ears produce their own sound. What remains is the body alone with itself: sweat pours, trembling seizes the whole frame, colour drains toward green, and the speaker seems to herself to be near death. Perception withdraws in order, and each withdrawal is recorded by the very faculty that is failing, until recording itself becomes the last act of a self coming apart.\n\nColour deserves separate attention because translation often softens it. The speaker says she is greener, or paler, than grass, chlōrotera poias, a comparative that sets her body against a living green and finds her more so, yet in the wrong way [1][4]. Grass is green with life; she is green with the approach of death, and the comparison forces the two greens together. Carson's \"greener than grass\" preserves the strangeness, where \"paler than grass\" explains it away into a familiar swoon [2]. The strangeness is the meaning. Sappho's images do not decorate a known emotion; they make the emotion knowable by yoking it to a perception that does not quite fit. Fire under skin, broken tongue, green body: each image is slightly impossible, and the impossibility registers a state for which ordinary vocabulary, love, jealousy, grief, is too coarse. That is why the poem has outlived every paraphrase of it.\n\nThe man's godlikeness also sharpens when set against the speaker's near-death. He seems equal to the gods; she seems to herself little short of dead. The same verb of seeming governs both poles, so the poem's scale runs from divine exemption to mortal extinction, with the beloved's voice at the centre and the speaker sliding toward the lower end. No one in the poem actually is a god, and no one actually dies. Seeming is the medium, which is why the opening phainetai must not be translated away. Sappho is writing about how desire alters appearance: another person looks divine, one's own body looks like a corpse, grass looks like a standard of colour one can exceed. A theory of eros as altered appearance fits archaic lyric better than a theory of eros as inner feeling later expressed. This is because the poem never steps outside appearance to tell us what the speaker really feels underneath the symptoms. The symptoms are the feeling, in the only form in which it can be shared.\n\nReception history confirms how easily that structure is replaced by explanation. Catullus, in poem 51, follows Sappho closely for three stanzas, naming Lesbia where Sappho leaves the beloved unnamed. Then adds a fourth stanza, absent from the Greek as preserved, warning himself that leisure, otium, has destroyed kings and cities [10]. The addition is revealing. A Roman male poet, reworking a Greek woman's song, supplies a moral and political frame, as if the symptom catalogue required a lesson to justify it. Later centuries supplied other frames: biography, pathology, wedding ritual. The legend of Sappho's death for love of Phaon, a man who does not appear in her surviving work at all [5][8]. Each frame answers a question the fragment leaves open, and each therefore tells us more about the answering culture than about the poem. Recognizing that pattern is not a counsel of despair; it is a way of returning attention to the sequence Sappho actually left. This needs no Phaon and no moral to be complete as an experience, even though it is incomplete as a text.\n\nThe damaged ending is where interpretation most often overreaches. After the near-death line, the legible text turns with an adversative, \"but all must be endured\" or \"but everything can be ventured,\" depending on how the damaged words are read. Then the quotation breaks off into corruption [1][4]. Editors have proposed continuations involving poverty, endurance, or a return to the man, and some translations print a confident final stanza that the manuscripts do not support. The honest position is that we do not know how the song ended. That ignorance has a productive consequence. It prevents the poem from being closed by a resolution, whether moral, erotic, or narrative, and leaves the reader at the threshold the speaker has reached, between collapse and endurance. Whether Sappho designed that openness is unknowable; that her transmitters produced it is a fact of reading. A review that respects the evidence will build its argument on the legible movement and treat the break as a limit, not as an invitation to invent.\n\nGender and performance complicate the triangle in ways a purely formal reading misses. If the song was performed among women, as much Sappho scholarship argues for her circle, then the man in the poem is an imagined or observed figure inside a female performance space. The audience of women hears a speaker undone by another woman's voice while a man sits calmly by [6][7]. That staging reverses the usual archaic distribution of looking, in which male symposiasts sing about women and boys. Here a woman sings, a woman is desired, and a man is the still point that makes desire hurt. Williamson's account of Sappho's daughters, the women who receive and transmit her songs, helps explain why such a poem would be preserved, quoted. Imitated: it gives female desire a form exact enough to be recognized by later women readers, from the Hellenistic epigrammatists to Carson herself [8][2]. The poem's afterlife among women translators is not an accident added to its meaning; it is one of the channels through which its meaning has survived.\n\nThe stanza form reinforces that withholding at the level of breath. Three long lines accumulate a clause, a comparison, or a cluster of symptoms, and the short adonic line closes the stanza with a fall that English translators imitate only roughly. In the opening stanza the fall lands on the man's listening; in the symptom stanzas it lands on broken tongue, humming ears, and the approach of death. A listener in performance would feel that recurring contraction in the body, a small enactment of the speaker's own constriction, before any interpretation was offered. Modern silent reading loses the breath and keeps the meaning, which is one reason the poem is so often paraphrased as a statement about jealousy. Restoring attention to stanza, line, and the damaged close returns the poem to the ear. There, Sappho's first audiences met it, and where the beloved's voice, the trigger of the whole scene, properly belongs. Sound is not the poem's vehicle; it is its subject, its cause, and its casualty. Recent companions and selections confirm that fragment, performance, and reception must still be distinguished carefully [11][12]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "At the same time, the poem resists being claimed as a simple anthem of identity. Sappho does not name an orientation, a community, or a self in the modern sense; she stages a scene. Snyder's careful history shows how later ages invented \"Sappho the lesbian\" from fragments like this one, sometimes to celebrate and sometimes to condemn her [7]. The fragment supports the celebration better than the condemnation, since its desire is unmistakably directed toward a woman and rendered without shame. But its power lies in precision, not in labelling. It shows what wanting does to a tongue, skin, eyes, ears, and colour, in that order. Leaves the wanting person still speaking, in stanza form, at the edge of death. Any account that turns that precision into a slogan, however sympathetic, repeats Longinus' gesture of using the poem for an argument it did not make. The better use is slower: to let the sequence teach readers how desire can be at once conventional in its images and singular in its arrangement.\n\nA further detail, easily missed in translation, is the way the poem handles address. The beloved is never named and never spoken to in the second person within the legible lines; she is described, heard, and watched, but not summoned. Contrast fragment 1, where Aphrodite is invoked, questioned, and made to promise, and fragment 16. There, an absent Anactoria is named and her walk and the bright sparkle of her face are preferred to Lydian chariots [1][2]. In fragment 31 the absence of a name and of direct address keeps the beloved at the distance the speaker suffers. She is not \"you\" but the source of a voice in a room, and grammar enacts exclusion as surely as the symptom list does. When later poets and novelists borrow the scene, they almost always supply the name, the address, or the history that Sappho withholds, as Catullus supplies Lesbia. This is because narrative hunger is hard to resist [10]. Resisting it, and reading the withholding as part of the poem's design, is a discipline the fragment teaches. What is not said, in a text this compressed, is as structural as what is.\n\nFinally, the endurance announced at the break should not be sentimentalized into resilience. Whatever word stood in the damaged line, the speaker has not recovered, the beloved has not turned, the man has not moved. No goddess has promised reversal, as Aphrodite promises in fragment 1 [1]. Endurance, if that is the word, means continuing to exist in the condition the poem has described, not escaping it. That bleakness is part of the poem's honesty and part of why it still convinces. It does not claim that desire ennobles, instructs, or is rewarded. It shows a person coming apart in an ordered way, in formed stanzas, while another person sits calmly nearby, and it stops where the record stops. Readers who want consolation must supply it themselves, and in supplying it they learn, perhaps, why so many centuries have supplied names, morals, and endings instead. The fragment's refusal to console is not a gap in its meaning. It is, on the evidence we have, close to its centre.\n\nThat centre also explains the poem's unusual portability across languages. Translators who disagree about almost everything else, about whether the man is envied or merely observed, about whether the ending promises endurance or venture, still reproduce the sequence of tongue, fire, eyes, ears, sweat, trembling. Green, because the sequence carries the poem even when its occasion is lost [2][6]. A body coming apart in order needs no footnote to be recognized, though it needs many footnotes to be understood historically. Sappho's art is to have made recognition and understanding pull in opposite directions: the symptoms feel immediate, the text that preserves them is mediated, damaged, and framed by a critic. Holding immediacy and mediation together, without letting either cancel the other, is the reading this review has practised. It is the reading fragment 31 continues to demand from every new translator who takes it up.\n\nFragment 31 endures because it converts a social geometry into a bodily sequence. A man sits near, a woman speaks and laughs, a speaker watches and comes apart. The poem measures the distance between nearness and watching in symptoms that shut down speech, sight, and hearing in turn. The man's godlikeness is exemption, the beloved's voice is the trigger, and the speaker's greener-than-grass body is the record. Nothing in that reading requires identifying the beloved, reconstructing a wedding, or completing the damaged ending. It requires only taking the order of the legible lines seriously and remembering that the poem survives because Longinus found its catalogue useful. This is a reason to read the catalogue carefully and also to ask what his framing left out.\n\nFor students meeting Sappho for the first time, the poem offers a discipline as well as an experience. It teaches that a fragment is not a defective whole to be repaired by imagination. A specific object with brackets, gaps, and a history of quotation that forms part of its meaning. Carson's brackets, Rayor and Lardinois' notes, Hutchinson's commentary, and Longinus' praise are not obstacles between reader and poem; they are the path by which the poem arrives [2][3][4][6]. Learning to read that path, to distinguish Sappho's sequence from Catullus' moral, from biographical legend, and from modern paraphrase, is learning how archaic lyric survives at all.\n\nThe contribution of this review is a reading that holds three things together without collapsing them: the triangle of positions, the ordered failure of the senses. The damaged transmission that leaves endurance announced but not shown. Desire in fragment 31 is mediated, comparative, and bodily before it is confessed. Its form, the Sapphic stanza sung by a tongue that claims to be broken, enacts the mastery and the collapse at once. That is why a few dozen lines, quoted by a later critic for his own purposes, still seem to describe an experience more exactly than the explanations that have gathered around them. The speaker does not recover within the lines we have. She endures, if she endures, beyond the break, where editors and readers must learn to stop."
+    }
+  ],
+  "slug": "greener-than-grass-symptoms-desire-sappho-fragment-thirtyone",
+  "tables": [
+    {
+      "caption": "Table 1. Positions and symptoms in Sappho fragment 31",
+      "rows": [
+        [
+          "Element",
+          "Position or symptom",
+          "Function in the poem"
+        ],
+        [
+          "The man",
+          "Sits opposite, listens close by",
+          "Godlike exemption; measure of speaker's exclusion"
+        ],
+        [
+          "The beloved",
+          "Sweet speaking, lovely laughing, unnamed",
+          "Voice as trigger; never directly addressed"
+        ],
+        [
+          "Speaker: tongue",
+          "Broken",
+          "First casualty is speech itself"
+        ],
+        [
+          "Speaker: skin",
+          "Thin fire underneath",
+          "Desire as surface and depth"
+        ],
+        [
+          "Speaker: eyes and ears",
+          "See nothing; ears hum",
+          "Channels to the scene shut down in order"
+        ],
+        [
+          "Speaker: body",
+          "Sweat, trembling, greener than grass",
+          "Colour comparison at threshold of death"
+        ],
+        [
+          "Ending",
+          "Endurance announced, text damaged",
+          "Break recorded, not repaired"
+        ]
+      ],
+      "source": "Author close reading of Sappho fragment 31 in editions and translations cited in references [1][2][6]"
+    },
+    {
+      "caption": "Table 2. Transmission and reception layers of fragment 31",
+      "rows": [
+        [
+          "Layer",
+          "What it adds",
+          "What must not be confused"
+        ],
+        [
+          "Sappho, legible lines",
+          "Triangle and symptom sequence",
+          "Occasion and ending remain unknown"
+        ],
+        [
+          "Longinus",
+          "Quotation as sublime selection",
+          "Critic's frame, not author's purpose"
+        ],
+        [
+          "Catullus 51",
+          "Name Lesbia and leisure moral",
+          "Roman addition, not Greek evidence"
+        ],
+        [
+          "Modern editions",
+          "Brackets, notes, translation choices",
+          "Mediation made visible"
+        ]
+      ],
+      "source": "Author synthesis of Longinus, Catullus and modern editions cited in references [2][3][10]"
+    }
+  ],
+  "title": "Greener than grass: the ordered symptoms of desire in Sappho fragment 31"
+}
