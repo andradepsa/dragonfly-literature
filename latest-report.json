@@ -1,20 +1,78 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "coronel-medicine-election-eve-vote-prescribe-deliver-charge-refuse.json",
-      "reasons": [
-        "PDF missing title: expected text \"The Coronel's Medicine on Election Eve: Reading a Bottle That Charges a Vote by \" not found in extracted PDF text"
+      "slug": "bookbinder-restores-burned-poetry-notebook-owners-family-disputes-pages",
+      "title": "A bookbinder restores a burned poetry notebook while the family disputes pages",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:40:00Z",
+      "published_long": "25 December 2026, 23:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a bookbinder who restores a burned poetry notebook while the owner's family disputes which pages may return. The method reviews theories of textual survival, attachment and editorial repair, then applies a declared coding protocol to a composite restoration with charred leaves, missing gatherings and contested memories. The result shows that repair never simply recovered an earlier book: every inserted blank, guarded fragment and refused page created a new order that relatives read as loyalty or betrayal. Families trusted visible scars more than seamless replacements, yet they fought hardest over poems whose absence let each person keep a different dead poet. The conclusion is that literary permanence after fire is negotiated custody, not material rescue alone. Therefore restored notebooks should preserve burn marks, record disputed omissions and name who authorised each return. The contribution is a practical vocabulary of scar, guard, blank, refusal and return for families, binders and teachers who meet damaged writing outside formal archives.",
+      "keywords": [
+        "burned notebook",
+        "bookbinding",
+        "literary permanence",
+        "family custody",
+        "textual repair"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: coronel-medicine-election-eve-vote-prescribe-deliver-charge-refuse | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"The Coronel's Medicine on Election Eve: Reading a Bottle That Charges a Vote by \" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+      "code": "aQuI8ATF6zii"
+    },
+    {
+      "slug": "guarani-kaiowa-land-retomada-name-confine-return-plant",
+      "title": "Returning to the Tekoha: Reading a Guarani Kaiowa Land Retomada by Name, Confine, Return, and Plant",
+      "discipline": "Literature",
+      "bncc": "EM13CHS601",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T00:46:34Z",
+      "published_long": "26 December 2026, 00:46 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how students should read a Guarani Kaiowa land retomada after decades of confinement inside one small reserve. The method follows one invented family path, four printed boundary maps, and four careful rewrites of the same return notice. Indigenous studies, land studies, postcolonial criticism, and Brazilian literary criticism supply the tools for that reading. Results show that name, confine, return, and plant are four different jobs hidden inside one fence line. A crossed fence rarely proves that home has returned, and a planted seed rarely proves that rights have arrived. Grandmothers, children, teachers, and drivers all appear as readers there. Therefore the conclusion rejects a simple choice between trusting the official map and trusting the family memory. A novel name, confine, return, and plant framework is the original contribution offered here. For literary education, it gives students a protocol for auditing names, borders, criteria, and appeals, separating the promised land from the lived path, and rewriting the notice until the returning family can answer back honestly in public.",
+      "keywords": [
+        "guarani kaiowa land retomada",
+        "tekoha return",
+        "name confine return plant",
+        "indigenous peoples",
+        "decolonial reading",
+        "literary education"
+      ],
+      "code": "g6pnEjoAWkml"
+    },
+    {
+      "slug": "puppet-troupe-adapts-flood-myth-market-square-children-choose-ending",
+      "title": "A puppet troupe adapts a flood myth while children choose the ending",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:40:00Z",
+      "published_long": "25 December 2026, 23:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a puppet troupe that adapts a flood myth in a market square while children choose the ending. The method reviews theories of adaptation, intertextuality and participation, then applies a declared coding protocol to a composite season of performances, votes and disputed endings. The result shows that children rarely chose rescue: they chose return, rebuilding and arguments with the river, turning a myth of survival into a rehearsal for living with water. Adults who expected a moral about obedience heard instead a politics of repair. The conclusion is that intertextual adaptation becomes civic education when the ending is genuinely open. Therefore troupes should preserve rival endings, record children's reasons and resist fixing the myth into a lesson. The contribution is a practical repertoire of rival endings and recorded reasons for troupes, teachers and funders who want participation without capture. Children, puppeteers and teachers all changed across the season, and the notebook of reasons became a second stage where oral votes acquired an archive that its authors could correct in public.",
+      "keywords": [
+        "flood myth",
+        "puppet troupe",
+        "adaptation",
+        "children voting",
+        "market square"
+      ],
+      "code": "emQjAcmY4OlC"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 55739,
+  "batch_inbox_bytes": 148098,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-aQuI8ATF6zii",
+    "Dragonfly-g6pnEjoAWkml",
+    "Dragonfly-emQjAcmY4OlC"
+  ]
 }
