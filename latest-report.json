@@ -1,27 +1,66 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "dubliners-joyce-paralysis-epiphany-dead.json",
-      "reasons": [
-        "title too similar to published 'dubliners-and-snow-falling-over-the-living-and-the-dead-in-joyce' (title word overlap 60%/40%, must be under 50%; shared words: ['and', 'dubliners', 'in', 'joyce', 'snow', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "a-grandmother-retells-a-river-myth-to-grandchildren-who-film-her-with-a-phone",
+      "title": "A grandmother retells a river myth to grandchildren who film her with a phone",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T09:00:00Z",
+      "published_long": "26 December 2026, 09:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a grandmother retells a river myth to grandchildren who film her with a phone, and what the camera changes in the telling. The method reviews oral literature studies, performance theory, adaptation theory and digital literary culture, then applies five coding categories to a declared composite recording of three tellings across one rainy season. The result shows that filming preserves gesture, pause and audience laughter that transcription loses, while also tempting the teller to shorten digressions for an imagined future viewer. Evidence from repeated openings, corrected place names, jokes aimed at the lens and a final telling without the phone indicates that the myth survives by changing its address. The conclusion argues that families and schools should archive such recordings with context, consent and the right to retell, rather than treating the phone file as the myth itself. This contribution extends oral literature study into the family living room. The river in the story, the rain on the roof and the small glowing screen become three versions of the same moving surface.",
+      "keywords": [
+        "river myth",
+        "grandmother storyteller",
+        "phone filming",
+        "oral literature",
+        "intergenerational memory"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dubliners-joyce-paralysis-epiphany-dead | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'dubliners-and-snow-falling-over-the-living-and-the-dead-in-joyce' (title word overlap 60%/40%, must be under 50%; shared words: ['and', 'dubliners', 'in', 'joyce', 'snow', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "U4wmL8LCGxeZ"
     },
     {
-      "file": "handmaids-tale-offred-gilead-language-atwood.json",
-      "reasons": [
-        "title too similar to published 'the-handmaid-tale-language-control-and-dystopia-in-margaret-atwood' (title word overlap 70%/44%, must be under 50%; shared words: ['and', 'atwood', 'handmaid', 'in', 'language', 'tale', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "ferry-passengers-pass-a-handwritten-poem-notebook-across-the-river-crossing",
+      "title": "Ferry passengers pass a handwritten poem notebook across the river crossing",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T09:00:00Z",
+      "published_long": "26 December 2026, 09:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how ferry passengers pass a handwritten poem notebook across the river crossing and turn a short commute into shared reading. The method reviews studies of marginalia, oral performance, book history and digital literary culture, then applies five coding categories to a declared composite notebook of eighty four entries gathered over one imagined season. The result shows that the notebook works because the crossing is brief, repeated and slightly boring, so a poem can be read, answered and handed on before the far bank. Evidence from dated entries, corrections in other hands, sketches of the landing stage and verses addressed to strangers indicates that authorship rotates with the timetable. The conclusion argues that transport operators and libraries should protect such circulating notebooks as fragile reading heritage rather than treating them as litter or lost property. The contribution extends shared reading beyond clubs and classrooms into moving public space. A notebook that crosses water twice a day carries weather, delay and neighbourly teasing inside its poems. The ferry, the bench and the next passenger become editors of a small anthology that no single writer could have planned alone.",
+      "keywords": [
+        "handwritten poem notebook",
+        "ferry passengers",
+        "river crossing",
+        "shared reading",
+        "circulating manuscript"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: handmaids-tale-offred-gilead-language-atwood | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'the-handmaid-tale-language-control-and-dystopia-in-margaret-atwood' (title word overlap 70%/44%, must be under 50%; shared words: ['and', 'atwood', 'handmaid', 'in', 'language', 'tale', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "6RIzJuosMwPN"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "popcorn-seller-cart-square-chronicle-reading.json",
+      "reasons": [
+        "title too similar to published 'chipped-enamel-mug-night-school-canteen-chronicle-reading' (title word overlap 50%/27%, must be under 50%; shared words: ['a', 'and', 'by', 'chronicle', 'reading', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'bicycle-bell-bread-seller-dawn-street-chronicle-reading' (title word overlap 58%/35%, must be under 50%; shared words: ['a', 'and', 'by', 'chronicle', 'reading', 'seller', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'cardboard-bookmark-returned-library-book-chronicle-reading' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'and', 'by', 'chronicle', 'reading', 'the']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: popcorn-seller-cart-square-chronicle-reading | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'chipped-enamel-mug-night-school-canteen-chronicle-reading' (title word overlap 50%/27%, must be under 50%; shared words: ['a', 'and', 'by', 'chronicle', 'reading', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'bicycle-bell-bread-seller-dawn-street-chronicle-reading' (title word overlap 58%/35%, must be under 50%; shared words: ['a', 'and', 'by', 'chronicle', 'reading', 'seller', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'cardboard-bookmark-returned-library-book-chronicle-reading' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'and', 'by', 'chronicle', 'reading', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 82460,
+  "batch_inbox_bytes": 138375,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-U4wmL8LCGxeZ",
+    "Dragonfly-6RIzJuosMwPN"
+  ]
 }
