@@ -1,50 +1,54 @@
 {
   "approved": [
     {
-      "slug": "flamenco-cante-jondo-copla-oral-lyric-duende",
-      "title": "Cante Jondo: Flamenco Copla, Duende and the Oral Lyric of Andalusia",
+      "slug": "flaubert-bovary-agricultural-fair-counterpoint-dialogue",
+      "title": "Love Talk Over Prize Pigs: Counterpoint at the Agricultural Fair in Madame Bovary",
       "discipline": "Literature",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:22:00Z",
-      "published_long": "21 December 2026, 11:22 UTC (GMT)",
-      "abstract": "The flamenco copla compresses a life into a few lines whose meaning is completed by vocal strain, timing and duende. The problem is that tourist flamenco sells passion as spectacle, although cante is a demanding lyric art with strict forms and local memory. The objective is to explain how flamenco cante and its copla lyric works through the solea, mother of flamenco forms, sung slowly, the letra, a short verse of love, death or prison and the guitarist answering the singer's phrase. The approach compares flamenco scholarship, copla repertoires and Lorca on duende, using criteria of form, occasion, audience, transmission and power. The findings show that pena judgement against tablao schedule and Gitano lineage against national symbol are mechanisms inside the form, not background around it. Evidence from palmas handclapping marking compas rhythm and Lorca's duende as dark, earthly inspiration demonstrates how memory becomes public judgement during performance. Therefore the article contributes a model of flamenco cante and its copla lyric as performed, remembered and contested literature, with implications for teaching, archives and heritage policy in penas, tablaos and festivals in Andalusia.",
+      "published_at": "2026-12-21T15:57:39Z",
+      "published_long": "21 December 2026, 15:57 UTC (GMT)",
+      "abstract": "The objective of this article is to examine Counterpoint at the Agricultural Fair in Madame Bovary, asking how the counterpoint dialogue shapes knowledge, feeling and judgement in Madame Bovary. The method codes four episodes, the wedding and the convent memories, the ball at La Vaubyessard, the agricultural fair and the arsenic and the blind beggar, for agent, witness, place and consequence. Each episode is then tested against the strongest counter-reading, so that losses are named beside gains rather than explained away. The evidence shows that Rodolphe's seduction clichés alternate with officials awarding manure prizes, and the montage lets provincial rhetoric judge romantic rhetoric without a narrator's verdict. Across Yonville-l'Abbaye and the fairground and council room, the mechanism changes value as it moves between public ritual and private recognition. Characters such as Emma Bovary and Charles Bovary are therefore judged by distributions of information they only partly control. The analysis contributes a novel account of the counterpoint dialogue that teachers and critics can test scene by scene. In conclusion, the article argues that form in Madame Bovary is not decoration on a story but the means by which the story thinks. That conclusion matters beyond one title, because the same mechanism recurs wherever narrative must manage delay, thresholds and unequal knowledge.",
       "keywords": [
-        "flamenco",
-        "cante jondo",
-        "copla",
-        "duende",
-        "Andalusia"
+        "Madame Bovary",
+        "counterpoint",
+        "agricultural fair",
+        "free indirect style",
+        "provincial novel"
       ],
-      "code": "6QK89otlpQsL"
+      "code": "A4ZhsdL3gRxp"
     }
   ],
   "rejected": [
     {
-      "file": "fix-it-fanfiction-repairing-canon-death.json",
+      "file": "flannery-good-country-people-hulga-leg.json",
       "reasons": [
-        "abstract too similar to published 'beta-reading-fanfiction-editorial-community' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "PDF missing title: expected text \"Hulga's Wooden Leg and the Theft of Nothing in Good Country People\" not found in extracted PDF text"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fix-it-fanfiction-repairing-canon-death | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'beta-reading-fanfiction-editorial-community' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: flannery-good-country-people-hulga-leg | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Hulga's Wooden Leg and the Theft of Nothing in Good Country People\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "flaneuse-women-walking-city-literature-gaze.json",
+      "file": "flarf-internet-search-poetry-google-sculpting.json",
       "reasons": [
-        "generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe2 in position 15549: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+        "abstract too similar to published 'akaval-tamil-sangam-metre-four-feet' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "abstract too similar to published 'aubade-dawn-song-lovers-parting-morning' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "abstract too similar to published 'calligram-shaped-text-apollinaire-visual-poem' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "abstract too similar to published 'dodoitsu-seven-seven-seven-five-folk-song' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "abstract too similar to published 'dolnik-russian-accentual-metre-variable-interval' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: flaneuse-women-walking-city-literature-gaze | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (UnicodeDecodeError): 'utf-8' codec can't decode byte 0xe2 in position 15549: invalid continuation byte; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: flarf-internet-search-poetry-google-sculpting | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'akaval-tamil-sangam-metre-four-feet' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n2. abstract too similar to published 'aubade-dawn-song-lovers-parting-morning' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n3. abstract too similar to published 'calligram-shaped-text-apollinaire-visual-poem' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n4. abstract too similar to published 'dodoitsu-seven-seven-seven-five-folk-song' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n5. abstract too similar to published 'dolnik-russian-accentual-metre-variable-interval' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 123094,
+  "batch_inbox_bytes": 124514,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-6QK89otlpQsL"
+    "Dragonfly-A4ZhsdL3gRxp"
   ]
 }
