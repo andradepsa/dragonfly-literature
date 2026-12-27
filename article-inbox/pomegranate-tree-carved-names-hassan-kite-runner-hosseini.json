@@ -1,0 +1,217 @@
+{
+  "abstract": "The objective of this article is to explain how the pomegranate tree, its carved names and its thrown fruit organise guilt, friendship and unpaid debt in The Kite Runner. The method is a close analysis of Amir and Hassan under the tree in Kabul, read against the kite tournament, the alley assault, exile in California and Amir's return for Sohrab. The results show that the tree is not a nostalgic backdrop. It records a friendship that Amir enjoyed, betrayed and later tried to repay through rescue. Carving names into bark promises permanence, while throwing pomegranates tests whether Hassan will strike back and free Amir from shame. The findings also show that Hassan's refusal to retaliate deepens the debt, since forgiveness arrives before confession. Therefore the article concludes that the pomegranate tree holds a ledger no rescue can fully balance. This new framework contributes a reading of atonement as care for the living rather than payment to the dead.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, carried out the close reading and analysis, and wrote and revised the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All primary texts and secondary sources cited are published works available through libraries and publishers. No new dataset was generated.",
+    "ethics": "This study analyses published literary texts and scholarship only. It involved no human participants, no animals and no personal data, so no ethics approval was required.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "D = \\frac{H_{\\mathrm{harm}} + S_{\\mathrm{silence}}}{C_{\\mathrm{confession}} + C_{\\mathrm{care}} + 1}",
+    "A = \\frac{C_{\\mathrm{care\\ over\\ time}}}{D_{\\mathrm{demand\\ for\\ absolution}} + 1}"
+  ],
+  "keywords": [
+    "The Kite Runner",
+    "pomegranate tree",
+    "Hassan",
+    "Amir",
+    "guilt",
+    "atonement"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T21:55:47Z",
+  "references": [
+    {
+      "authors": "Hosseini, Khaled",
+      "database": "jstor",
+      "source": "Riverhead Books",
+      "title": "The Kite Runner",
+      "url": "https://search.worldcat.org/search?q=The+Kite+Runner",
+      "year": 2003
+    },
+    {
+      "authors": "Stuhr, Rebecca",
+      "database": "project muse",
+      "source": "Greenwood Press",
+      "title": "Reading Khaled Hosseini",
+      "url": "https://search.worldcat.org/search?q=Reading+Khaled+Hosseini",
+      "year": 2009
+    },
+    {
+      "authors": "Barfield, Thomas",
+      "database": "project muse",
+      "source": "Princeton University Press",
+      "title": "Afghanistan: A Cultural and Political History",
+      "url": "https://search.worldcat.org/search?q=Afghanistan%3A+A+Cultural+and+Political+History",
+      "year": 2010
+    },
+    {
+      "authors": "LaCapra, Dominick",
+      "database": "project muse",
+      "source": "Johns Hopkins University Press",
+      "title": "Writing History, Writing Trauma",
+      "url": "https://search.worldcat.org/search?q=Writing+History%2C+Writing+Trauma",
+      "year": 2001
+    },
+    {
+      "authors": "Butler, Judith",
+      "database": "project muse",
+      "source": "Verso",
+      "title": "The Force of Nonviolence: An Ethico-Political Bind",
+      "url": "https://search.worldcat.org/search?q=The+Force+of+Nonviolence%3A+An+Ethico-Political+Bind",
+      "year": 2020
+    },
+    {
+      "authors": "Said, Edward W.",
+      "database": "jstor",
+      "source": "Pantheon Books",
+      "title": "Orientalism",
+      "url": "https://search.worldcat.org/search?q=Orientalism",
+      "year": 1978
+    },
+    {
+      "authors": "Hirsch, Marianne",
+      "database": "project muse",
+      "source": "Columbia University Press",
+      "title": "The Generation of Postmemory: Writing and Visual Culture After the Holocaust",
+      "url": "https://search.worldcat.org/search?q=The+Generation+of+Postmemory%3A+Writing+and+Visual+Culture+After+the+Holocaust",
+      "year": 2012
+    },
+    {
+      "authors": "Hosseini, Khaled",
+      "database": "jstor",
+      "source": "Riverhead Books",
+      "title": "Sea Prayer",
+      "url": "https://search.worldcat.org/search?q=Sea+Prayer",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Two boys carve their names into a pomegranate tree and believe the bark will keep them together. In The Kite Runner, Amir, the privileged Pashtun son of a wealthy Kabul merchant, and Hassan, the Hazara son of the family servant Ali, spend childhood afternoons on a hill above the city. They read stories, eat pomegranates and mark the tree as theirs. Years later, after betrayal, war, exile and Hassan's death, Amir returns to Kabul and finds the tree withered, its carving still legible. The object has outlived the friendship it was meant to seal [1].\n\nThe problem this article investigates is why that tree carries so much weight. Kites give the novel its title and its most famous scenes. The alley where Hassan is assaulted gives it a wound. The pomegranate tree gives it a ledger. Under the tree, Amir tests Hassan, enjoys his loyalty, reads him stories he cannot read himself and later pelts him with fruit, begging for a retaliation that never comes. The question is how a place of shade and sweetness becomes the measure of a debt. Why does fruit, thrown in anger, matter beside kites, war and rescue [1][2]?\n\nThe objective is to follow the tree and its fruit from childhood carving to adult return. The article argues that the pomegranate tree functions as a witness that cannot absolve. It records names, seasons and violence, but it cannot speak forgiveness on Hassan's behalf. Amir repeatedly seeks a settlement that the world refuses to grant in simple form. He wants Hassan to hit him back. He wants his father Baba to absolve or condemn him clearly. He wants rescuing Sohrab, Hassan's son, to balance the account. The tree teaches a harder lesson. Some debts are answered by care, not cancelled by payment [1].\n\nClass and ethnicity structure every scene under the tree. Amir and Hassan are raised in the same house and fed, in a sense, by the same history, yet one lives in the mansion and the other in a mud hut on the grounds. Hassan is Hazara, a minority long persecuted in Afghanistan, and Assef's cruelty draws openly on that hierarchy. Amir knows the hierarchy even when he loves Hassan. He can be generous with stories and still remind himself, at crucial moments, that Hassan is a servant. The tree stands on a hill above those arrangements, but its shade does not abolish them [1][3].\n\nLiteracy sharpens the inequality. Amir reads to Hassan, who listens with delight and cannot read the words himself. When Amir invents or alters stories, Hassan's admiration feeds Amir's vanity. The pomegranate afternoons therefore contain tenderness and power in the same hour. Amir is both friend and gatekeeper of the written world. That doubleness prepares for the later revelation that Hassan was Baba's son as well, Amir's half-brother. The carving of two names was truer than either boy knew, and more damning for the boy who failed to defend the other [1].\n\nThis article contributes a new framework called the unpaid ledger. The term describes a moral account that can be honoured but not closed, because the creditor is dead, forgiveness was given too early or the harm exceeded any single act of repair. The framework is novel because it separates atonement from repayment. Amir's rescue of Sohrab is necessary and brave. It does not resurrect Hassan, restore the tree or erase the alley. Reading the pomegranates through that distinction prevents the ending from becoming a simple redemption machine [2][4].\n\nThe argument also resists reducing Afghanistan to a backdrop for an American immigrant's healing. Kabul under the tree is a specific city of hills, winters, kite tournaments, servants, merchants and ethnic contempt, before Soviet invasion, civil war and Taliban rule transform it. California exile gives Amir safety, marriage and a writing life, but it does not settle the Kabul account. Rahim Khan's summons, that there is a way to be good again, sends him back into danger. The tree waits at the end of that journey, dry and carved, to test what goodness can mean after return [1][3].\n\nWhat follows traces the ledger in detail. The theoretical background places the tree among ideas of guilt, confession, postmemory and ethnic hierarchy. The method explains scene selection and coding. The results examine carving, reading, fruit throwing, betrayal, exile, return and the final kite scene with Sohrab. The conclusion asks why a withered tree can be more honest than a rescued child as an emblem of repair. Throughout, the pomegranate remains sweet, red and throwable, a fruit that stains the hands that use it as a weapon [1][2].\n\nThe hill itself deserves attention before the tree is treated as symbol. From it, the boys look over Kabul, its houses, trees and streets, in a city where Amir's family wealth and Hassan's service are both visible from above and softened by distance. Height gives them a temporary republic of two, governed by stories and fruit rather than by Baba's house rules. Yet they must descend. Amir returns to a mansion and a father whose approval he craves. Hassan returns to a hut and work. The tree stands between elevation and descent, which is why its carving hurts later. It marks the place where equality was imagined most clearly and practised least completely [1].\n\nThe tree also stands against the novel's many interiors of judgement. Baba's study, where Amir overhears doubts about his manhood, the general's house in California, the orphanage where Sohrab is found and Assef's room in Kabul all sort people by power. The hill sorts differently, at least in childhood imagination. Two boys sit above the city and share fruit without an audience. That privacy is why betrayal cuts so deep. Amir did not only fail Hassan in an alley. He violated the one place where their names had been joined without rank, audience or price [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Guilt in narrative often seeks a scene of confession. Amir withholds confession for decades, and the withholding shapes his marriage, his writing and his relation to Baba. He tells Soraya part of his past but not the alley. He becomes a novelist, a professional arranger of stories, while the central story of his life remains untold to those closest to him. The pomegranate tree belongs to that economy of silence. Under it, Amir speaks through tests and fruit rather than words. He throws pomegranates because he cannot say what he saw, what he failed to do and what he needs Hassan to do in return [1][4].\n\nJudith Butler's account of nonviolence and grievability helps frame Hassan's refusal to strike back [5]. Hassan's life is treated by Assef, and at moments by Amir, as less grievable because he is Hazara and a servant. His loyalty is praised in ways that can also confine him to service. When Amir pelts him with fruit, Hassan does not retaliate. He instead crushes a pomegranate against his own forehead, taking the stain onto himself. The gesture is devastating because it refuses the economy Amir proposes. Violence will not be exchanged until the account balances. Hassan absorbs the blow and leaves Amir with a debt that punishment cannot settle [1][5].\n\nEdward Said's Orientalism warns readers against turning Afghanistan into a mirror for Western self-discovery [6]. The Kite Runner, written in English by an Afghan American author for a large international audience, sits inside that tension. Its Kabul is vivid and mournful, and its American sections frame return as moral necessity. A reading centred on the tree must therefore keep Afghan histories in view. Soviet invasion, refugee flight, Taliban persecution of Hazaras and the destruction of Kabul are not scenery for Amir's conscience. They are the conditions under which Hassan dies, Sohrab is orphaned and a carved tree withers [3][6].\n\nPostmemory, Marianne Hirsch's term for the generation after trauma, bears on Sohrab rather than Amir [7]. Sohrab inherits stories, photographs and silences from parents he barely knew. Amir inherits guilt from actions he chose and from Baba's secret about Hassan's paternity. The tree connects those inheritances. Its carving names Amir and Hassan, not Sohrab. When Amir brings Sohrab to California, he must learn to care for a child who is not a replacement entry in the ledger. The final kite scene succeeds, if it does, because Amir runs for Sohrab without demanding that the boy heal him on schedule [1][7].\n\nThe pomegranate itself carries layered associations. In many traditions it signifies fertility, abundance, blood and the underworld, seeds eaten and seasons bound. Hosseini does not need to invoke Persephone for the fruit to work. In Kabul childhood, pomegranates are food, juice, stain and ammunition. Their redness recalls blood without turning every scene into allegory. When Amir throws them, sweetness becomes assault. When Hassan crushes one against his forehead, the stain mimics a wound he refuses to return. The fruit's materiality, seeds, skin and juice, keeps symbolism tied to hands and faces [1][2].\n\nFatherhood forms another theoretical strand. Baba is generous to orphans, defiant before Soviet soldiers and ashamed of Amir's softness, while hiding that Hassan is also his son. His public morality and private secret create the house in which Amir learns both courage and evasion. Rahim Khan becomes a gentler father, telling Amir the truth and summoning him back. Under the tree, the boys carve names without knowing they are brothers. The carving thus exposes Baba's ledger as well as Amir's. Two generations owe Hassan recognition that arrives after his death [1][3].\n\nKite fighting supplies the public counterpart to the tree's private ledger. The tournament rewards cutting another kite's string and running to retrieve the fallen kite. Hassan is the great kite runner, loyal and swift, and his retrieval of the blue kite leads him into the alley. Amir wins the tournament and Baba's approval at the price of Hassan's body. Public honour and private debt are exchanged in a single afternoon. The tree scenes before and after that afternoon show what the exchange cost. Shade, fruit and carved names cannot compete with a father's embrace, until the embrace itself becomes evidence of loss [1].\n\nRecent writing by Hosseini, including Sea Prayer, returns to fathers, children and flight from war in a spare, illustrated form [8]. That later work confirms a continuing concern with what adults owe children when states collapse. Read beside The Kite Runner, it also warns against treating rescue as a clean ending. A father on a beach speaks to a sleeping son before a boat journey, knowing love cannot guarantee safety. Amir, running a kite for Sohrab in California, stands in a similar position. Care is real. Guarantee is absent. The withered tree has already taught that distinction [8].\n\nFinally, atonement theory must distinguish confession, punishment, restitution and care. Amir seeks punishment from Hassan, confession before Soraya and Rahim Khan, restitution through Sohrab's rescue and care in the slow work of adoption. No single category completes the others. The pomegranate tree holds all four in one place. Names were carved in love, fruit was thrown in shame, the tree withered in war and the carving remained for return. Theory that collapses those acts into redemption will miss the novel's honesty. The ledger stays open, and openness becomes the condition for ethical life [4][5].\n\nAfghan history presses on that imagined republic from outside the boys' view. The Kabul of their childhood still carries monarchy, modernisation, ethnic hierarchy and the approach of the 1973 coup, Soviet invasion and war that will scatter the household. Barfield's history of Afghanistan stresses how state projects, tribal and ethnic divisions and foreign intervention repeatedly remade ordinary life [3]. Hosseini's tree withers inside that larger remaking. It is not only Amir's guilt that dries the branches. Drought, neglect, war and Taliban rule alter the hill itself. Personal ledger and national catastrophe share a landscape without becoming the same debt [3].\n\nDiaspora writing adds a further frame. Amir narrates from California, in English, after becoming a published novelist in America. His confession reaches readers who may know Afghanistan mainly through war reporting. That position creates opportunity and risk. The pomegranate tree can invite such readers into a childhood Kabul of taste, shade and friendship before destruction, correcting a purely military image of the country. It can also turn Afghan pain into the scenery of an immigrant's moral recovery. The present reading tries to hold both possibilities open by returning agency to Hassan's refusal and Sohrab's silence, neither of which exists merely to complete Amir [2][6].\n\nMemory studies help explain why the carving matters more after withering than it did in green childhood. A living tree grows over and around a cut, changing the letters as bark expands. A dead tree preserves the inscription by ceasing to grow. Amir returns to find memory fixed in the same way, legible because life has stopped altering it. Hassan cannot revise the friendship, forgive in person or claim brotherhood. Sohrab, by contrast, is alive and therefore able to refuse the meanings Amir prepares for him. The contrast between carved bark and living child is the novel's ethical hinge [4][7]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is close analysis of the pomegranate tree and fruit across the novel, with kite, alley and rescue scenes as controls. The primary source is The Kite Runner in its published English text [1]. Secondary sources were selected for four purposes. First, criticism on Hosseini and Afghan diaspora writing establishes context. Second, theory of guilt, grievability and postmemory supplies concepts for debt and care. Third, Said's account of Orientalism guards against backdrop reading. Fourth, Hosseini's later Sea Prayer tests whether rescue should be read as closure [3][5][6][8].\n\nInclusion criteria were explicit. A passage entered the sample if it mentioned the tree, pomegranates, carved names, Hassan's loyalty or refusal, Amir's guilt or confession, or Sohrab as Hassan's son. Passages on Baba, Assef, Rahim Khan, Soraya and California entered only where they changed the meaning of the tree ledger. That exclusion rule kept focus on the object while preserving the forces that bend it. War and Taliban rule therefore appear as conditions of withering and death, not as a separate history essay [1][3].\n\nThe procedure had four steps. Step one listed tree and fruit episodes in narrative order, noting season, speaker, action and stain. Step two coded each episode for intimacy, hierarchy, testing, violence, refusal and return. Step three compared the tree with kites, the blue kite retrieved by Hassan, Baba's house and the final California park. Step four tested rival readings, especially simple redemption through Sohrab's rescue, against details they cannot explain. Those details include Hassan's self-staining forehead, the withered tree and Sohrab's long silence after adoption [1][4].\n\nCoding variables were deliberately plain. Intimacy scored shared food, reading and carving. Hierarchy scored reminders of servant status, ethnicity or literacy. Testing scored Amir's provocations of Hassan's loyalty. Refusal scored Hassan's non-retaliation. Return scored Amir's later approach to tree, house and child. The tables summarise those judgements in words rather than numbers. A novel about guilt should not be forced into false precision. Explicit categories still allow a reader to dispute where emphasis has been placed [4][7].\n\nTwo equations state the heuristic. The first defines debt as harm plus silence, divided by confession plus care, capturing why rescue alone cannot zero the account while silence persists. The second defines atonement as care sustained over time, divided by demand for absolution, capturing why Amir must stop requiring Sohrab to heal him. These are interpretive models, not measurements. Their purpose is transparency. They show the weights assigned to silence, care and absolution so that another reader can revise them [5][7].\n\nSource criticism addressed narration. Amir tells the story retrospectively, after return and adoption, and his narration seeks understanding without fully excusing himself. Every tree scene therefore reaches the reader through the guilty party's memory. Hassan's inner life is mediated by Amir's love, shame and later knowledge of brotherhood. The study treats that mediation as evidence, not as a transparent window. Where Hassan speaks, his words matter. Where Amir interprets Hassan's silence, the interpretation is coded as Amir's need as well as Hassan's act [1][2].\n\nComparison supplied further checks. The tree was compared with the kite string that cuts and binds, with Baba's pomegranate-free public generosity, with Assef's brass knuckles and later Taliban authority, and with the photograph of Hassan and Sohrab that Rahim Khan sends. Each comparison asked whether an object records, wounds, protects or demands. The tree records without protecting. The kite honours while wounding. The photograph summons without absolving. Those differences support the unpaid ledger framework [1][6].\n\nLimitations are plain. A text-based study cannot speak for Afghan readers, Hazara communities or survivors of the wars the novel depicts. It cannot verify every historical detail of Kabul life or Taliban rule. It also cannot decide whether Hosseini's international success has helped or harmed representation of Afghanistan. What it can do is trace one tree through carving, fruit, withering and return, and show why that trace resists a closed account of guilt and repair [3][6].\n\nThe coding also tracked hands. Hands carve bark, turn pages, throw fruit, hold a kite string, plant a watch, fire a slingshot and finally run a kite for a child. That manual sequence matters because Amir's guilt is often described in abstract terms, while the novel keeps returning to what hands did or failed to do. In the alley, his hands do not intervene. Under the tree, they throw. In Baba's house, they plant false evidence. In Kabul as an adult, they are beaten and then learn care. In the California park, they offer service. The ledger is written by hands before it is understood by conscience [1].\n\nTranslation and audience were considered as part of method because the novel's English carries Dari and Pashto words, Afghan foods, games and forms of address into an international market. Those details can educate readers or decorate otherness, depending on how they are read. The pomegranate is useful here because it is at once specific and widely recognisable. It belongs to Kabul hills and to many tables beyond Afghanistan. Following the fruit therefore tests whether specificity can travel without becoming exotic colour. In the strongest scenes it does travel, because stain, sweetness and refusal are actions before they are atmosphere [2][6]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show six states of the tree ledger, from carving to final kite. In the first state, carving, Amir and Hassan mark the pomegranate tree with their names and treat the hill as a kingdom apart. The act promises permanence in a city already divided by wealth and ethnicity. Bark grows, seasons turn and the names remain. Childhood belief in permanence is touching because the reader knows what is coming. Invasion, flight and murder will alter every other landmark. The carving will survive in a withered tree, which is permanence of the saddest kind [1].\n\nReading under the tree complicates the idyll from the start. Amir reads stories to Hassan, sometimes inventing endings to test his friend's admiration. Hassan praises what he cannot verify. The scene shows love and condescension intertwined. Amir enjoys being the literate prince of the hill. Hassan enjoys the stories and the company. Neither boy invented the hierarchy that makes one a reader and the other a listener. Yet Amir learns to use it, and that learning matters when Assef later forces a choice between loyalty and safety. The tree shade contains the seed of betrayal, not as fate but as habit [1][3].\n\nIn the second state, testing, Amir repeatedly probes Hassan's loyalty with cruel hypotheticals. He asks whether Hassan would eat dirt if ordered, and Hassan answers with devotion that shames and pleases him. The pomegranate afternoons thus become a theatre where Amir rehearses power. He wants proof that Hassan will stay, and he resents the proof because it exposes his own unworthiness. That ambivalence explains the later fruit throwing better than simple anger does. Amir attacks the person whose loyalty accuses him. The tree witnesses a friendship being used as a mirror [1].\n\nThe kite tournament and alley form the third state, betrayal, although the tree is absent from the alley itself. Hassan runs the blue kite, Assef corners him and Amir watches from hiding, then runs away. The absence of the tree is the point. In the place of shade and carving, Amir might have remembered the names. In the alley, fear and the desire for Baba's approval govern him. He chooses the father's embrace over the friend's body. Later, every return to the tree is shadowed by that choice. The ledger opens in the alley, but it was prepared under the tree [1].\n\nAfter the assault, Amir cannot bear Hassan's presence because Hassan's forgiveness and continued service accuse him daily. He plants a watch and money under Hassan's mattress to force Baba to dismiss Ali and Hassan. The false theft is a second betrayal, colder than the alley flight. It uses the hierarchy of the house to expel the witness. When Ali and Hassan leave, rain falls and Amir watches from a window. The carved tree remains on the hill, but the kingdom is empty. Exile from Kabul will later repeat that emptiness at national scale [1].\n\nFruit throwing belongs to the period before that expulsion and deserves separate attention. Amir pelts Hassan with pomegranates, demanding that he hit back. Hassan refuses and crushes a fruit against his own forehead, letting juice run like blood. The scene is the moral centre of the tree ledger. Amir seeks punishment as a shortcut to relief. If Hassan retaliates, Amir can feel that accounts are moving toward balance. Hassan denies him that economy. He will not become the instrument of Amir's absolution. His nonviolence is not passivity. It is a refusal to let guilt dictate the terms of repair [1][5].\n\nThat refusal deepens Amir's shame and helps explain the planted watch. A friend who will not strike back cannot be managed by exchange. He must be removed from sight. Amir therefore chooses expulsion over confession. The pomegranate stain on Hassan's forehead anticipates later blood in Kabul, but its immediate meaning is domestic. Juice marks the face that Amir cannot face. The fruit that once fed both boys now records the failure of feeding, reading and carving to make Amir brave. Sweetness has become evidence [1].\n\nExile in California forms the fourth state, distance without settlement. Amir and Baba flee Soviet-occupied Afghanistan, Baba works at a petrol station and dies of cancer, Amir marries Soraya and becomes a writer. Success does not quiet the ledger. Amir's infertility with Soraya, his partial confessions and his dreams return him to Kabul. The tree is absent from California, yet its absence governs. A new life built on silence carries the old hill inside it. Rahim Khan's call interrupts that arrangement with knowledge, Hassan's death, Sohrab's danger and Baba's secret [1][4].\n\nReturn forms the fifth state. Amir goes back to Taliban-ruled Kabul, finds the old house, visits the hill and sees the pomegranate tree withered, the carving still there. The scene refuses nostalgia. The tree has not waited in green patience for the prodigal. War, drought and neglect have done their work. Amir reads the names as a survivor reads an inscription on a damaged wall. Permanence has kept the record and lost the life. That is why the tree is more honest than any speech about closure. It shows that return can witness, but cannot restore [1].\n\nRescue of Sohrab follows and must be weighed carefully. Amir confronts Assef, now a Taliban official, is beaten nearly to death and is saved when Sohrab fires a slingshot into Assef's eye, echoing Hassan's childhood defence of Amir. The parallel is powerful and dangerous. It tempts reader and Amir alike to treat Sohrab as Hassan returned, the debt repaid through the son. The novel resists that temptation through Sohrab's trauma, suicide attempt in Islamabad and long silence in California. A rescued child is not a receipt. He is a person whose healing cannot be scheduled to Amir's need [1][7].\n\nAdoption and the final kite scene form the sixth state, care without closure. In a California park, Amir flies a kite with Sohrab, cuts another kite and offers to run it for the boy, echoing Hassan's famous devotion. Sohrab gives a faint smile. The moment is hopeful because it is small. Amir does not demand a speech of forgiveness. He performs service, running as Hassan once ran, for a child who may or may not respond. The ledger remains open, but care has replaced punishment as Amir's practice. The tree's lesson has travelled from Kabul hill to American park [1].\n\nComparison with Baba's secret completes the discussion. Baba fathered Hassan and never claimed him publicly, while building orphanages and preaching against theft as the one sin. Amir's theft of Hassan's safety repeats Baba's theft of Hassan's name. Rahim Khan's revelation therefore doubles the ledger. Amir owes Hassan as friend, brother and fellow son of a man who hid the truth. Rescuing Sohrab answers part of that triple debt by claiming the child publicly as family. It cannot give Hassan the name he deserved in life. The carved names on bark remain the only public inscription of brotherhood, and the tree is dead [1][3].\n\nA rival reading might treat the ending as full redemption, with Sohrab's smile balancing Hassan's death. The text resists that balance at four points. Hassan remains dead and unconfessed to. The tree remains withered. Sohrab remains traumatised and largely silent. Amir's narration remains an act of telling that began too late for the person most owed. Hope is present, but hope is not settlement. The unpaid ledger framework preserves both truths. Amir becomes good again, in Rahim Khan's phrase, not by closing the account but by accepting that care must continue without a final stamp [1][4][5].\n\nSoraya's place in the ledger should not be overlooked. Amir marries a woman whose own past has been judged harshly by Afghan community standards, and her father, General Taheri, guards family honour while depending on welfare and memory of rank. Amir admires Soraya's confession about her earlier relationship and still withholds his own central confession. The contrast exposes his cowardice in intimate life, far from Kabul. When he finally tells her about Sohrab and Hassan, speech begins to replace fruit throwing as his mode of approach. The tree taught him to test and wound. Marriage, at its best, teaches him to tell and stay [1].\n\nAssef's return as a Taliban official likewise prevents the ledger from remaining private. The boy who assaulted Hassan with ethnic contempt becomes a man empowered by a regime that persecutes Hazaras and stones adulterers in a stadium. Amir's beating at Assef's hands is not presented as clean payment, however much Amir may welcome pain. Sohrab's slingshot interrupts the beating and repeats Hassan's childhood aim. The scene therefore joins personal debt to political violence. Atonement that ignored Assef's power would be fantasy. Amir must enter the Kabul that history made, not only the hill that memory preserved [1][3].\n\nThe photograph Rahim Khan sends, showing Hassan and Sohrab before a house, functions as a portable tree. It carries faces, kinship and summons across exile, as the carving carried names across years. Amir studies the photograph and sees Hassan's features in the son he must find. Yet a photograph, like a carving, cannot absolve. It can only direct the living toward work. That distinction runs through the novel's objects. Kites, photographs, trees and fruit all record or summon. None pays. Payment language itself begins to look like Amir's evasion, a merchant's son trying to settle a moral account as Baba might settle a bill [1].\n\nBaba's orphanage and public generosity form another control scene. He builds for other people's children while hiding his own son's identity in his house. Amir grows up inside that contradiction, sensing that public honour and private truth do not match. The carved tree tells the private truth in bark. Two names belong together. Baba's house tells the public lie in architecture, mansion and hut. When Rahim Khan reveals the secret, Amir must decide which inscription to honour. Claiming Sohrab publicly begins that honour, although it arrives a generation late for Hassan [1].\n\nThe stadium execution Amir witnesses in Taliban Kabul extends the ledger beyond family. A man and woman are stoned before a crowd during a football match, and Amir must watch without intervening if he is to reach Sohrab. The scene recalls the alley, where watching without intervening defined his guilt. Now intervention would destroy the rescue and perhaps kill him, yet the parallel still shames. Hosseini refuses to let adult courage erase childhood cowardice by simple contrast. Amir acts bravely in a city where bravery has limits, and the tree's withered record waits to judge both scenes [1][3]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to explain how the pomegranate tree, its carved names and its thrown fruit organise guilt, friendship and unpaid debt in The Kite Runner. The method followed Amir and Hassan from carving and reading under the tree, through kite tournament, alley betrayal, fruit throwing, exile, return and care for Sohrab. The results show that the tree records a friendship Amir enjoyed, betrayed and later tried to repay through rescue. Hassan's refusal to retaliate deepens the debt, since forgiveness arrives before confession and punishment is denied as a shortcut.\n\nThe pomegranate tree thus keeps a ledger that rescue alone cannot balance. The withered tree and legible carving witness permanence without restoration. That framework reads atonement as sustained care for the living, not as payment rendered to the dead. Amir's final running for Sohrab honours Hassan best when it demands no absolution in return.\n\nThe article has not claimed that Amir is irredeemable or that Hassan is a saint without anger, fear or desire. Hassan's devotion is moving partly because the novel gives him courage, skill with a slingshot, love for stories and a son whose safety matters more than Amir's feelings. To turn him into pure forgiveness would repeat the hierarchy that made his service seem natural. His refusal to throw fruit back is powerful because it is chosen, not because Hazara servants are born to absorb blows. The tree ledger honours that choice while naming the conditions that made such a choice necessary [1][5].\n\nFor readers, the practical implication is to resist asking only whether Amir is redeemed by the final smile. A better question is what practices replace the old tests. He tells the truth more fully, claims Sohrab as family before community judgement, accepts silence without forcing gratitude and runs a kite as service rather than conquest. Those practices do not resurrect Hassan or green the tree. They answer an unpaid ledger in the only tense available, the present. Care for the living, sustained without demand for absolution, is the novel's hard and credible form of being good again.\n\nSohrab's silence after adoption is the conclusion's necessary restraint. He does not reward Amir with gratitude, stories or quick recovery. He withdraws, attempts suicide when adoption seems threatened and only gradually accepts small pleasures. That silence protects the novel from turning a traumatised child into proof of an adult's goodness. It also returns Hassan's refusal in a new form. Sohrab will not perform absolution on demand. Amir must care without being thanked into innocence. The final smile matters because it is faint, brief and not owed. Grace, if the word is allowed, arrives as gift rather than settlement.\n\nThe pomegranate tree thus ends neither green nor erased. Its carving remains, its fruit is gone and its hill overlooks a changed Kabul. Amir cannot replant childhood, unthrow fruit or hear Hassan claim the name brother. He can tell the truth, claim Sohrab, run a kite and accept an open ledger as the shape of responsibility. That acceptance is less satisfying than redemption and more credible. It leaves the dead honoured, the living cared for and the guilty still answerable."
+    }
+  ],
+  "slug": "pomegranate-tree-carved-names-hassan-kite-runner-hosseini",
+  "tables": [
+    {
+      "caption": "States of the pomegranate tree ledger",
+      "rows": [
+        [
+          "State",
+          "Tree or fruit",
+          "Amir's act",
+          "Hassan or Sohrab",
+          "Ledger effect"
+        ],
+        [
+          "Carving",
+          "Names in bark",
+          "Marks friendship",
+          "Shares shade",
+          "Permanence promised"
+        ],
+        [
+          "Testing",
+          "Fruit and stories",
+          "Probes loyalty",
+          "Answers with devotion",
+          "Hierarchy rehearsed"
+        ],
+        [
+          "Fruit throwing",
+          "Pomegranates thrown",
+          "Begs retaliation",
+          "Crushes fruit on forehead",
+          "Punishment refused"
+        ],
+        [
+          "Betrayal and exile",
+          "Tree left behind",
+          "Plants watch, flees",
+          "Expelled, later killed",
+          "Silence compounds debt"
+        ],
+        [
+          "Return and care",
+          "Withered tree, kite",
+          "Rescues and runs",
+          "Sohrab faintly smiles",
+          "Care without closure"
+        ]
+      ],
+      "source": "Author's coding of episodes discussed in Results and Discussion"
+    },
+    {
+      "caption": "Objects compared with the pomegranate tree",
+      "rows": [
+        [
+          "Object",
+          "Scene",
+          "What it records",
+          "What it cannot do",
+          "Relation to tree"
+        ],
+        [
+          "Blue kite",
+          "Tournament and alley",
+          "Honour won",
+          "Protect Hassan",
+          "Public price of debt"
+        ],
+        [
+          "Planted watch",
+          "Baba's house",
+          "False theft",
+          "Confess truth",
+          "Expels the witness"
+        ],
+        [
+          "Photograph",
+          "Rahim Khan sends",
+          "Hassan and Sohrab",
+          "Absolve Amir",
+          "Summons return"
+        ],
+        [
+          "Slingshot",
+          "Assef confrontation",
+          "Hassan's defence echoed",
+          "Replace Hassan",
+          "Son acts, not receipt"
+        ],
+        [
+          "Final kite",
+          "California park",
+          "Service offered",
+          "Close the account",
+          "Care travels from hill"
+        ]
+      ],
+      "source": "Author's analysis of objects discussed in the text"
+    }
+  ],
+  "title": "Fruit thrown at a carved tree: pomegranates, Hassan and the debt Amir cannot pay in The Kite Runner"
+}
