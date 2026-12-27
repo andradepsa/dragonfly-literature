@@ -1,36 +1,51 @@
 {
   "approved": [
     {
-      "slug": "night-school-sarau-printed-programme-order-recall-discussion-audit",
-      "title": "Listed First, Remembered Longer: How a Printed Programme Orders Attention at a Night-School Poetry Sarau",
+      "slug": "blind-preacher-fake-eyes-hazel-motes-wise-blood-oconnor",
+      "title": "The preacher who could not blind himself: exhibits, counterfeits and real blindness in Wise Blood",
       "discipline": "Literature",
-      "bncc": "EM13LP046",
-      "article_type": "theoretical",
+      "bncc": "",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T02:07:35Z",
-      "published_long": "27 December 2026, 02:07 UTC (GMT)",
-      "abstract": "The objective of this article is to audit how a printed programme orders attention at a night-school poetry sarau where students read their own poems. The method uses a declared composite model with twenty-four invented evenings and two hundred forty student poems. Twelve evenings provide a printed programme in performance order, and twelve rely on spoken announcements only. Discussion turns, one-week recall, and distinct interpretations are coded by early, middle, and late position. The results show that printed programmes redistribute attention without increasing its total. Early poems receive forty-eight percent of discussion turns with a programme, against thirty-six percent without one. Late poems fall from twenty-eight percent to twenty percent, and their recall falls from about fifty-six percent to forty-two percent. Total recall stays near sixty-two percent in both conditions. The conclusion is that programmes should orient listeners without ranking poets. Rotating order, withholding position numbers, printing titles without sequence, and discussing late poems first can protect fairness in shared literary reading.",
+      "published_at": "2026-12-26T23:14:32Z",
+      "published_long": "26 December 2026, 23:14 UTC (GMT)",
+      "abstract": "The objective of this study is to explain the ending of Flannery O'Connor's Wise Blood (1952). Hazel Motes founds the Church Without Christ. Yet the novel keeps producing exhibits for inspection. Asa Hawks stages his blindness. Hoover Shoats counterfeits Hazel's church and hires a double. Enoch Emery steals a mummy and offers it as a new jesus. Hazel treats his Essex automobile as justification and pulpit. The method is a structured analysis of these scenes. Each exhibit is coded by producer, test, audience and uncertified remainder. The results show a clear sequence. Every public exhibit is staged, stolen, sold or destroyed. Each test leaves a remainder that drives Hazel to the next exhibit. The fraudulent preacher flees his own advertisement. The sincere denier finally performs the advertised act. He blinds himself with lime and withdraws to Mrs Flood's house. The conclusion is that public evidence counterfeits itself in Taulkinham. Private suffering, witnessed without comprehension, becomes the nearest thing to light. This contribution extends grotesque and Christ-haunted readings of O'Connor. It offers a new framework for fictions of belief and unbelief.",
       "keywords": [
-        "night school",
-        "poetry sarau",
-        "printed programme",
-        "shared reading",
-        "student poets",
-        "Brazilian literature"
+        "Flannery O'Connor",
+        "Wise Blood",
+        "Hazel Motes",
+        "grotesque",
+        "religious evidence",
+        "Southern fiction"
       ],
-      "code": "N3VtMj2pJW44"
+      "code": "MVf5k5UKf64V"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "hexagons-total-library-babel-borges-librarian-order-suicide.json",
+      "reasons": [
+        "PDF missing title: expected text \"Hexagons of totality: order, despair and the librarian's hope in Borges's Librar\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hexagons-total-library-babel-borges-librarian-order-suicide | discipline: Literature | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Hexagons of totality: order, despair and the librarian's hope in Borges's Librar\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "letter-arrives-too-late-sensei-kokoro-soseki-guilt.json",
+      "reasons": [
+        "repeated series theme: title starts with 'the letter' like 2 already published in this discipline ['caminha-letter-1500-gift-exchange-gaze', 'embroidered-letter-rewritten-meaning-hester-scarlet-letter-hawthorne']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: letter-arrives-too-late-sensei-kokoro-soseki-guilt | discipline: Literature | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'the letter' like 2 already published in this discipline ['caminha-letter-1500-gift-exchange-gaze', 'embroidered-letter-rewritten-meaning-hester-scarlet-letter-hawthorne']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43695,
+  "batch_inbox_bytes": 125668,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-N3VtMj2pJW44"
+    "Dragonfly-MVf5k5UKf64V"
   ]
 }
