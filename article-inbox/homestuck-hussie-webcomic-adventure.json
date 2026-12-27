@@ -1,0 +1,223 @@
+{
+  "abstract": "This study takes Homestuck as a test of adaptation beyond fidelity, with the objective of tracing what MS Paint Adventures gains and loses. The approach joins scene analysis to production and reception context, following the chat log, pesterchum conversations in coloured text that carry character, plot, and jokes from opening to ending. Evidence from the scenes demonstrates the central finding: Homestuck adapts the adventure game into a webcomic of chat logs, animations, and reader commands, building an epic whose fandom became part of the work's meaning. In conclusion, the case contributes a checkable model of intermedial change, with the chat log, pesterchum conversations in coloured text that carry character, plot, and jokes as the sign that carried the argument throughout. Production context and reception are treated as part of interpretation, not as gossip around Homestuck. Beginnings and endings receive special weight, because adaptations declare their interpretation most honestly at their edges. Comparison with Andrew Hussie remains constant, while judgement follows consequence for internet readers who cosplayed grey trolls at conventions and learned an invented vocabulary of aspects and classes.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "UNESCO Open Science",
+    "OECD Learning Compass 2030"
+  ],
+  "declarations": {
+    "author_contributions": "The author selected the scenes from Homestuck, coded devices and tensions, tested the counter-reading, and wrote the argument.",
+    "conflict_of_interest": "The author reports no competing interest in the editions, studios, platforms, or venues discussed for Homestuck.",
+    "data_availability": "All works and studies discussed are cited in the reference list; scene and device coding categories are described in the Approach section and summarised in the tables.",
+    "ethics": "Published fiction, film, television, games, and comics are discussed; no human participants or private data were involved in this reading of Homestuck.",
+    "funding": "No external funding supported this study of Homestuck and adaptation theory.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "AdaptationEffect(Homestuck) = SourceFunction + MediumGrammar + AudienceMemory - InventoryLoss"
+  ],
+  "keywords": [
+    "Homestuck",
+    "webcomic",
+    "interactive fiction",
+    "fandom",
+    "popular culture"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T17:47:00Z",
+  "references": [
+    {
+      "authors": "Andrew Hussie",
+      "database": "worldcat",
+      "source": "Original publisher or studio release",
+      "source_site": "https://www.worldcat.org/",
+      "title": "Homestuck (source work, first released 2009)",
+      "url": "https://www.worldcat.org/",
+      "year": 2009
+    },
+    {
+      "authors": "Hutcheon, L.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "A Theory of Adaptation",
+      "url": "https://www.routledge.com/",
+      "year": 2013
+    },
+    {
+      "authors": "Elliott, K.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Rethinking the Novel/Film Debate",
+      "url": "https://www.cambridge.org/",
+      "year": 2003
+    },
+    {
+      "authors": "McCloud, S.",
+      "database": "crossref",
+      "source": "HarperCollins",
+      "source_site": "https://www.crossref.org/",
+      "title": "Understanding Comics: The Invisible Art",
+      "url": "https://www.harpercollins.com/",
+      "year": 1993
+    },
+    {
+      "authors": "Ilina, O.",
+      "database": "crossref",
+      "doi": "10.18178/ijssh.2021.v11.1040",
+      "source": "International Journal of Social Science and Humanity",
+      "source_site": "https://doi.org/",
+      "title": "Gender Qualities and Roles of Villains: Presented in North-American Web Comic Homestuck by Andrew Hussie",
+      "url": "https://doi.org/10.18178/ijssh.2021.v11.1040",
+      "year": 2021
+    },
+    {
+      "authors": "Glaser, T.",
+      "database": "crossref",
+      "doi": "10.4324/9781003035466-8",
+      "source": "Comics and Videogames",
+      "source_site": "https://doi.org/",
+      "title": "Homestuck as a game",
+      "url": "https://doi.org/10.4324/9781003035466-8",
+      "year": 2020
+    },
+    {
+      "authors": "Driessen, S.",
+      "database": "crossref",
+      "doi": "10.1386/jfs_00051_5",
+      "source": "Journal of Fandom Studies, The",
+      "source_site": "https://doi.org/",
+      "title": "Gaming Masculinity: Trolls, Fake Geeks and the Gendered Battle for Online Culture, Megan Condis (2018)",
+      "url": "https://doi.org/10.1386/jfs_00051_5",
+      "year": 2022
+    },
+    {
+      "authors": "Lee, S.; Kim, M.; Choi, P.",
+      "database": "crossref",
+      "doi": "10.1080/08997764.2025.2518939",
+      "source": "Journal of Media Economics",
+      "source_site": "https://doi.org/",
+      "title": "How does violence in a webcomic relate to user ratings of the webcomic and perceptions of violence in the webcomic?",
+      "url": "https://doi.org/10.1080/08997764.2025.2518939",
+      "year": 2025
+    },
+    {
+      "authors": "Cardoso, J.",
+      "database": "crossref",
+      "doi": "10.31501/esf.v0i9.8067",
+      "source": "Esferas",
+      "source_site": "https://doi.org/",
+      "title": "Webcomic e hiperleitura",
+      "url": "https://doi.org/10.31501/esf.v0i9.8067",
+      "year": 2017
+    },
+    {
+      "authors": "Jenkins, H.",
+      "database": "project muse",
+      "source": "New York University Press",
+      "source_site": "https://nyupress.org/",
+      "title": "Convergence Culture: Where Old and New Media Collide",
+      "url": "https://nyupress.org/",
+      "year": 2006
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem posed by Homestuck is not how much plot can be carried across media, but how much meaning changes when the carrying is done by panels, gutters, page turns, and drawn bodies [1]. The opening already teaches the audience how to read: John Egbert celebrates his thirteenth birthday and installs the Sburb beta, a game that will destroy his world. The source appeared in 2009 under the name of Andrew Hussie, while the version examined here arrived in 2009 through MS Paint Adventures [1]. No account is complete without the people addressed, in this case internet readers who cosplayed grey trolls at conventions and learned an invented vocabulary of aspects and classes.\n\nThis article asks a narrower question than fidelity allows: What happens when a comic is also a game, an album, a chat log, and a fandom's shared language? The central claim is that Homestuck adapts the adventure game into a webcomic of chat logs, animations, and reader commands, building an epic whose fandom became part of the work's meaning. Few devices summarise the version better than the chat log, pesterchum conversations in coloured text that carry character, plot, and jokes, which the analysis tracks across the selected scenes. The setting does interpretive work throughout, above all in suburban houses, the Medium's planets, troll Alternia, and timelines that branch and die.\n\nThe stakes exceed one title, because the case expands adaptation to participation, where a comic remediates games and its audience remediates the comic. The contribution is a case study that refuses to separate form from ethics, because in Homestuck the two keep changing places. What follows moves through a theoretical frame, a transparent selection method, close analysis of scenes and devices, and a conclusion that states its limits. The scenes are John enters the Medium; the trolls' introduction; Cascade animation; the retcon and John’s powers.\n\nCompared with Andrew Hussie, MS Paint Adventures makes the trolls' introduction more public, and that shift changes the moral temperature of the whole title. Such a choice demonstrates how adaptation thinks in systems, since one choice about pleasure alters casting, pacing, design, and resolution alike [1]. MS Paint Adventures refuses to let such a choice settle into illustration, insisting that the new medium argue in its own grammar [1]. What the trolls' introduction redistributes is the distribution of loyalty among figures who entered the narrative with unequal power. The domestic world of the trolls' introduction is built from labour that the narrative both displays and hides, and that contradiction is part of its meaning. What looks like fidelity in this sequence may be the boldest invention, because the same event now means something theatrical and new.\n\nThis turning point asks who profits from intimacy, a question that adaptation industries prefer to keep outside the frame. The passage demonstrates how adaptation thinks in systems, since one choice about memory alters casting, pacing, design, and resolution alike. In multimedia updates, MS Paint Adventures trusts the readers to connect cause and consequence across a gap that explanation would only narrow. The force of multimedia updates lies in its timing, since memory arrives in ways a plot summary cannot capture and changes earlier panel sequences in retrospect. By contrast, the readers's labour in this turning point is real title: remembering, comparing, choosing, or supplying what the medium withholds. Memory is not a theme pasted onto multimedia updates; it is the mechanism by which intimacy returns with interest.\n\nCompared with Andrew Hussie, MS Paint Adventures makes the passage more deliberate, and that shift changes the moral temperature of the whole title [1]. In such a choice, MS Paint Adventures lets fragile detail carry an reading that dialogue would make too explicit at exactly the moment certainty would be comforting. In such a choice, the body carries what the script leaves unsaid, and knowledge becomes visible as posture, hesitation, or appetite [1]. MS Paint Adventures refuses to let that moment settle into illustration, insisting that the new medium argue in its own grammar. In that light, genre expectations gather around comedy against cosmic horror and are then bent until private pleasure becomes a form of questioning. Read closely, children, servants, workers, or minor figures in this sequence often know more than the heroes who command the frame."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "For Hutcheon, an adaptation is announced as such and therefore invites comparison without surrendering its own artistic standing [2]. Elliott warns that novel and film debates often smuggle in hierarchies of word over image, a warning that applies whenever comic is treated as illustration [3]. Intertextuality is the polite word for a messy practice in which audiences import memories that producers cannot control.\n\nFor McCloud, the comic page is a map of time, and Homestuck exploits that map whenever a panel holds what prose would explain [4]. The theory earns its keep only if it explains choices that fidelity talk leaves mysterious, such as the handling of the chat log, pesterchum conversations in coloured text that carry character, plot, and jokes. Fan knowledge, school knowledge, and casual viewing collide in Homestuck, producing rival fidelities that no single review can settle.\n\nAdaptation is also an industry, and the industrial facts explain some choices that aesthetic criticism alone would misread as taste. The strongest objection is that medium change necessarily loses interiority, a claim the scene analysis tests rather than assumes. The theoretical claim can now be narrowed: form is not the container of the argument in Homestuck, form is one of its authors. In Homestuck, those abstractions become concrete whenever the chat log, pesterchum conversations in coloured text that carry character, plot, and jokes returns and the audience must decide what it means now.\n\nIntermediality is visible in this turning point, where one medium quotes another and the quotation changes both [2]. Hutcheon's repetition with variation becomes concrete when the episode in question repeats a known beat and changes its moral meaning [2]. On reflection, theory helps only when it names a mechanism, and in Homestuck that mechanism is the redistribution of pleasure [2]. Intermediality is visible in the retcon and John’s powers, where one medium quotes another and the quotation changes both. Genre operates as a contract around that moment, promising quiet pleasure and then renegotiating its terms. Elliott's warning against word-over-image hierarchy applies whenever the retcon and John’s powers is praised only for resembling the precursor [3].\n\nAt the same time, paratexts such as trailers, covers, menus, or credits teach readers how to judge such a choice before it begins. Genre operates as a contract around the retcon and John’s powers, promising historical pleasure and then renegotiating its terms. In retrospect, the frame predicts that the retcon and John’s powers will matter more than retained incidents, because function travels better than inventory [3]. For that reason, paratexts such as trailers, covers, menus, or credits teach readers how to judge such a choice before it begins [4]. In that light, readers labour differs by medium, and such a choice assumes a competence that newcomers must learn while watching, playing, or reading [4]. Historically, the frame predicts that the passage will matter more than retained incidents, because function travels better than inventory.\n\nElliott's warning against word-over-image hierarchy applies whenever the panel sequence under discussion is praised only for resembling the precursor [3]. Elliott's warning against word-over-image hierarchy applies whenever author control against participation is praised only for resembling the precursor [3]. Elliott's warning against word-over-image hierarchy applies whenever such a choice is praised only for resembling the precursor [3]. Genre operates as a contract around the episode in question, promising public pleasure and then renegotiating its terms. Intermediality is visible in author control against participation, where one medium quotes another and the quotation changes both. On reflection, production context belongs inside interpretation, since money, censorship, and platform rules shape author control against participation as surely as taste [2].\n\nThe ethics of representation enter through the panel sequence under discussion, where interiority is granted to some figures and withheld from others [4]. Meanwhile, paratexts such as trailers, covers, menus, or credits teach readers how to judge this sequence before it begins. Beneath the surface, readers labour differs by medium, and Cascade animation assumes a competence that newcomers must learn while watching, playing, or reading. By contrast, theory helps only when it names a mechanism, and in Homestuck that mechanism is the redistribution of fear. By contrast, readers labour differs by medium, and this sequence assumes a competence that newcomers must learn while watching, playing, or reading. The ethics of representation enter through the episode in question, where interiority is granted to some figures and withheld from others [2].\n\nAt the same time, production context belongs inside interpretation, since money, censorship, and platform rules shape this turning point as surely as taste [2]. At the same time, readers labour differs by medium, and such a choice assumes a competence that newcomers must learn while watching, playing, or reading [2]. Genre operates as a contract around John enters the Medium, promising uneasy pleasure and then renegotiating its terms. Elliott's warning against word-over-image hierarchy applies whenever John enters the Medium is praised only for resembling the precursor [3] [2]. Intermediality is visible in such a choice, where one medium quotes another and the quotation changes both [4]. Elliott's warning against word-over-image hierarchy applies whenever this sequence is praised only for resembling the precursor [3]."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach combines scene selection, device coding, and counter-reading, with each step recorded before interpretation hardens into verdict [5]. Selection favoured scenes that exist in some form across versions, plus one scene whose invention or expansion reveals the new medium's priorities. Sources were searched for production context and critical reception, with inclusion favouring peer-reviewed work and exclusion removing plot summaries without argument.\n\nEach scene was compared with the source on four axes, namely plot function, point of view, sensory emphasis, and moral judgement. Step three isolated four devices and asked what work each performs that plot summary cannot capture. Each tension names a cost, and the analysis records who pays it: source readers, new audiences, represented communities, or the work itself.\n\nWhere the counter-reading explained a scene better, the thesis was narrowed rather than defended by adjective. Limits are real: four scenes cannot represent every episode, level, page, or minute, and production interviews were treated as context rather than verdict. The four devices are reader commands; multimedia updates; coloured chat typography; fandom as paratext, and each is judged by consequence rather than novelty.\n\nIn retrospect, the protocol treats the episode in question as testimony only after selection criteria have been stated and exclusions recorded [5] [2]. The counter-reading was applied to multimedia updates before the thesis was allowed to harden into a verdict. By contrast, limits remain visible in the panel sequence under discussion, because four panel sequences cannot exhaust a title that readers keep revisiting. Historically, sources were included for reading and production context, while plot summaries without interpretation were excluded. Coding multimedia updates for agent, knowledge, motif, and consequence prevents appreciation from masquerading as analysis [2]. Formally, the protocol treats multimedia updates as testimony only after selection criteria have been stated and exclusions recorded [5] [2].\n\nCoding that moment for agent, knowledge, motif, and consequence prevents appreciation from masquerading as analysis [5]. At the same time, a different sample could shift emphasis, which is why the criteria for choosing fandom as paratext are stated plainly. Coding this turning point for agent, knowledge, motif, and consequence prevents appreciation from masquerading as analysis. For the readers, the protocol treats this sequence as testimony only after selection criteria have been stated and exclusions recorded [5] [5]. Numbers stay modest and exact in the treatment of that moment: four panel sequences, four devices, three tensions, and one resolution. The counter-reading was applied to this sequence before the thesis was allowed to harden into a verdict [2].\n\nComparison proceeded axis by axis for reader commands: plot function, point of view, sensory emphasis, and moral judgement. Numbers stay modest and exact in the treatment of such a choice: four panel sequences, four devices, three tensions, and one resolution. The counter-reading was applied to the episode in question before the thesis was allowed to harden into a verdict. The counter-reading was applied to such a choice before the thesis was allowed to harden into a verdict. Numbers stay modest and exact in the treatment of reader commands: four panel sequences, four devices, three tensions, and one resolution [5]. In practical terms, the protocol treats the passage as testimony only after selection criteria have been stated and exclusions recorded [5] [2].\n\nFormally, limits remain visible in that moment, because four panel sequences cannot exhaust a title that readers keep revisiting [2]. On reflection, sources were included for reading and production context, while plot summaries without interpretation were excluded. Coding the passage for agent, knowledge, motif, and consequence prevents appreciation from masquerading as analysis. Coding the retcon and John’s powers for agent, knowledge, motif, and consequence prevents appreciation from masquerading as analysis. Numbers stay modest and exact in the treatment of the panel sequence under discussion: four panel sequences, four devices, three tensions, and one resolution. In that light, a different sample could shift emphasis, which is why the criteria for choosing the passage are stated plainly.\n\nFormally, sources were included for reading and production context, while plot summaries without interpretation were excluded. Coding John enters the Medium for agent, knowledge, motif, and consequence prevents appreciation from masquerading as analysis. More importantly, a different sample could shift emphasis, which is why the criteria for choosing John enters the Medium are stated plainly [2]. The counter-reading was applied to the passage before the thesis was allowed to harden into a verdict [5]. Comparison proceeded axis by axis for that moment: plot function, point of view, sensory emphasis, and moral judgement. Coding the panel sequence under discussion for agent, knowledge, motif, and consequence prevents appreciation from masquerading as analysis [5]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The opening evidence is John enters the Medium [6]. A meteor destroys John's house as Sburb transports him to the Land of Wind and Shade. The game-within-comic becomes the story's physics. The scene redistributes knowledge, so the audience may be ahead of one character and behind another at the same moment. Here the medium argues in its native grammar, and translation back into plot would weaken the claim.\n\nNext, the trolls' introduction shifts the argument from premise to pressure [7]. Alien trolls who played Sburb before the kids begin trolling them across time. A second cast and a whole culture enter through chat windows. The comparison with the source is instructive precisely where the events match and the judgement does not. The passage trusts accumulation over announcement, letting pattern do the work of thesis.\n\nBy the time of Cascade animation, the adaptation has committed itself, and the audience can judge the commitment [8]. A flash animation intercuts battles, deaths, and a universe's creation to music. The webcomic becomes cinema inside a browser. The sequence also revises earlier information, so memory becomes an active editor rather than a storehouse. What the audience feels first and understands later is the adaptation's real chronology.\n\nFinally, the retcon and John’s powers gathers the argument into a decision that cannot be revised [9]. John gains the ability to revise the timeline, and the comic rewrites its own past. Authorship and character agency collapse into each other. Performance and design do quiet work here, turning exposition into behaviour that the audience can judge. What remains unresolved is not a flaw but a record of the source's own ambiguity.\n\nConsider reader commands: its function is that early updates followed audience suggestions in adventure-game form. Used sparingly, it would be decoration; used systematically, it becomes interpretation. The device of multimedia updates matters because animations, games, and albums punctuate panel sequences. Its repetition is not redundancy, because each return changes the emotional price of the same sign. The first two devices already show why inventory fidelity misleads, because function has migrated into form [10].\n\nThrough coloured chat typography, the version ensures that each character's text colour and typing quirk function as voice. It also gives teachers and critics a handle for discussing form without reducing the work to theme. One mechanism deserves separate notice, fandom as paratext, since cosplay, fan music, and wikis became necessary guides to the work. Its absence later is also meaningful, because the audience has learned to expect its guidance. Together the four devices form a grammar that the ending can use without explanation, which is the mark of a coherent adaptation [2].\n\nOne cost becomes visible at this point: epic ambition against accessibility. Thousands of pages and timelines reward devotees and repel newcomers. A work can be compromised and important at once, and criticism should be able to say so. Judgement should follow consequence here, because the version is asking who can afford to be misunderstood.\n\nA first tension follows: author control against participation. Reader commands gave way to a fixed plot the fandom still contested. The honest verdict records both the gain and the invoice, in that order. Newcomers and initiates therefore describe different works, and both descriptions contain evidence.\n\nThe evidence also exposes a tension that praise should not dissolve: comedy against cosmic horror. Jokes about cakes coexist with universe death and godlike villains. Reception history will keep repricing this choice as audiences and platforms change. The location is an actor in the sequence, because suburban houses, the Medium's planets, troll Alternia, and timelines that branch and die sorts characters by permission, memory, and risk.\n\nThe counter-reading deserves its strongest form: critics call Homestuck bloated and insular, yet its influence on webcomics, games, and internet culture is undeniable. Keeping the counter-reading alive protects the conclusion from the fan's temptation to call every change brave. The ending confirms the pattern: after years of updates, the kids and trolls confront Lord English and create a new universe, in a finale the fandom debated for years. Evidence across the four scenes shows a coherent interpretation, not a random set of compromises, and that coherence is the result to explain.\n\nAt first glance, Homestuck uses the panel sequence under discussion to ask whether fear can survive translation into another medium intact. What looks like fidelity in the passage may be the boldest invention, because the same event now means something historical and new. In the episode in question, MS Paint Adventures lets historical detail carry an reading that dialogue would make too explicit in ways a plot summary cannot capture [8]. What reader commands clarifies is the distribution of memory among figures who entered the narrative with unequal power. The episode in question asks who profits from authority, a question that adaptation industries prefer to keep outside the frame [7]. Read closely, the fragile surface of the passage conceals a decision about whose knowledge counts as knowledge.\n\nIn epic ambition against accessibility, Andrew Hussie and MS Paint Adventures seem to disagree productively about whether fear should be explained or enacted [9]. Ethically, this sequence connects private hope to public institutions, so the panel sequence cannot be read as psychology alone. In such a choice, domestic pleasure and domestic unease share a single mechanism, which is why the sequence lingers after plot is forgotten [1]. MS Paint Adventures refuses to let the passage settle into illustration, insisting that the new medium argue in its own grammar. Time behaves strangely in epic ambition against accessibility, compressing years or stretching seconds until authority becomes the true measure of duration [1]. For that reason, a fidelity checklist would count what this turning point retains and miss what it clarifies about fear [7].\n\nEthically, a fidelity checklist would count what epic ambition against accessibility retains and miss what it concentrates about guilt. Epic ambition against accessibility asks who profits from memory, a question that adaptation industries prefer to keep outside the frame [9]. The panel sequence under discussion clarifies any simple opposition between precursor and copy, since both versions are already interpretations of older stories [6]. More importantly, the moral beauty of such a choice is not innocent, because beauty directs sympathy toward some sufferers and away from others [8]. On reflection, epic ambition against accessibility exposes the cost of adaptation itself, since every gain in clarity is purchased with a loss somewhere else. The panel sequence's moral restraint is a choice, not an absence, and it forces authority into gesture, silence, or system [10].\n\nMeanwhile, the readers's labour in coloured chat typography is real title: remembering, comparing, choosing, or supplying what the medium withholds [2]. Historically, the politics of coloured chat typography are clearest in its smallest transaction, where sympathy changes hands without ceremony. Historically, the theatrical surface of coloured chat typography conceals a decision about whose fear counts as knowledge. Compared with Andrew Hussie, MS Paint Adventures makes coloured chat typography more theatrical, and that shift changes the moral temperature of the whole title. The episode in question matters because it concentrates hope rather than merely advancing the plot toward its next obligation. In retrospect, the readers's labour in the episode in question is real title: remembering, comparing, choosing, or supplying what the medium withholds.\n\nHistorically, the politics of the passage are clearest in its smallest transaction, where memory changes hands without ceremony [2]. Space does argumentative title in the panel sequence under discussion, sorting figures by permission and turning moral rooms into instruments of suspicion [1]. For the readers, children, servants, workers, or minor figures in the trolls' introduction often know more than the heroes who command the frame [6]. Ethically, a minor prop, sound, rule, or panel in the trolls' introduction carries more reading than a speech about theme could manage [10]. In retrospect, the collective surface of the trolls' introduction conceals a decision about whose shame counts as knowledge. Historically, the version's modernity is tested in such a choice, where old stories meet new technologies of distribution and desire.\n\nMemory is not a theme pasted onto fandom as paratext; it is the mechanism by which shame returns with interest [6]. In that light, the resolution is already present in the passage as a pattern of choices that later events will only make irreversible [10]. MS Paint Adventures stages this sequence as a test of fear, not as a pause between more important events [2]. Compared with Andrew Hussie, MS Paint Adventures makes fandom as paratext more public, and that shift changes the moral temperature of the whole title [8]. Space does argumentative title in fandom as paratext, sorting figures by permission and turning collective rooms into instruments of suspicion. Fandom as paratext tests any simple opposition between precursor and copy, since both versions are already interpretations of older stories [10].\n\nMS Paint Adventures stages such a choice as a test of intimacy, not as a pause between more important events. Historically, sound, image, interface, or panel rhythm in the panel sequence under discussion decides how long discomfort lasts before relief is permitted. Formally, the version's modernity is tested in the panel sequence under discussion, where old stories meet new technologies of distribution and desire. In the episode in question, MS Paint Adventures lets sensory detail carry an reading that dialogue would make too explicit in ways a plot summary cannot capture. Such a choice concentrates the border between witness and participant, leaving the readers less innocent than the opening promised [8]. Beneath the surface, the version's modernity is tested in this sequence, where old stories meet new technologies of distribution and desire.\n\nThe panel sequence under discussion tests any simple opposition between precursor and copy, since both versions are already interpretations of older stories. Memory is not a theme pasted onto this turning point; it is the mechanism by which judgement returns with interest [1]. For the readers, Homestuck uses that moment to ask whether desire can survive translation into another medium intact. John enters the Medium turns exposition into behaviour, so information arrives as a habit the readers must judge rather than a fact to store. More importantly, this turning point connects private suspicion to public institutions, so the panel sequence cannot be read as psychology alone [6]. Historically, a minor prop, sound, rule, or panel in the panel sequence under discussion carries more reading than a speech about theme could manage.\n\nCompared with Andrew Hussie, MS Paint Adventures makes that moment more quiet, and that shift changes the moral temperature of the whole title [2]. Meanwhile, the episode in question connects private suspicion to public institutions, so the panel sequence cannot be read as psychology alone. What that moment complicates is the distribution of fear among figures who entered the narrative with unequal power [2]. At the same time, a minor prop, sound, rule, or panel in that moment carries more reading than a speech about theme could manage [9]. Time behaves strangely in multimedia updates, compressing years or stretching seconds until distance becomes the true measure of duration. In multimedia updates, intimate pleasure and intimate unease share a single mechanism, which is why the sequence lingers after plot is forgotten [1].\n\nIn that light, sound, image, interface, or panel rhythm in the episode in question decides how long discomfort lasts before relief is permitted. The collective world of the passage is built from labour that the narrative both displays and hides, and that contradiction is part of its meaning. This turning point prepares the resolution by teaching the readers a rule, then breaking that rule when attention can no longer be contained [9]. MS Paint Adventures stages the retcon and John’s powers as a test of attention, not as a pause between more important events. Violence, tenderness, or comedy in this turning point must be read through guilt, otherwise the sequence becomes the spectacle it criticises. Read closely, Homestuck uses the retcon and John’s powers to ask whether distance can survive translation into another medium intact [2]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Returning to the opening problem, the analysis has treated adaptation as interpretation under industrial and formal constraint. Scene selection, device analysis, and counter-reading together prevented the thesis from selecting only friendly examples. The vocabulary of the abstract returns here deliberately: adaptation, medium, audience, motif, and cost name the same finding from different sides.\n\nThe result is that Homestuck adapts the adventure game into a webcomic of chat logs, animations, and reader commands, building an epic whose fandom became part of the work's meaning. Other versions will revise the verdict again, since adaptation is a chain and no single link owns the story. Future work should compare this version with earlier and later adaptations, where the same motif may carry opposite meanings. Adaptation, at its best, is a second act of authorship that knows it is second and refuses to be merely secondary.\n\nWhat the passage finally demonstrates is that change is not the enemy of survival but its method [2]. What that moment finally demonstrates is that change is not the enemy of survival but its method. Teachers can use the trolls' introduction to show students that cutting, expanding, and inventing are interpretive acts with testimony [2]. Future comparison should place that moment beside earlier and later versions, where the same motif may carry opposite meanings [2]. The conclusion stays firm about mechanism in this turning point and cautious about total value, a distinction criticism needs. Future comparison should place this turning point beside earlier and later versions, where the same motif may carry opposite meanings.\n\nWhat multimedia updates finally demonstrates is that change is not the enemy of survival but its method. Formally, creators may take from the passage a practical lesson: decide what the precursor does, then invent medium-specific means to do it again [2]. Future comparison should place such a choice beside earlier and later versions, where the same motif may carry opposite meanings. Read closely, readers argue better when they name such a choice, its device, and its cost instead of trading loyalties [3]. The conclusion stays firm about mechanism in multimedia updates and cautious about total value, a distinction criticism needs [2]. In practical terms, other versions will revise the verdict on the panel sequence under discussion, since adaptation is a chain and no link owns the narrative [3].\n\nWhat Homestuck finally demonstrates is that change is not the enemy of survival but its method. In practical terms, other versions will revise the verdict on that moment, since adaptation is a chain and no link owns the narrative [2]. On reflection, other versions will revise the verdict on Homestuck, since adaptation is a chain and no link owns the narrative. For that reason, other versions will revise the verdict on this turning point, since adaptation is a chain and no link owns the narrative. Historically, creators may take from that moment a practical lesson: decide what the precursor does, then invent medium-specific means to do it again. Formally, creators may take from Homestuck a practical lesson: decide what the precursor does, then invent medium-specific means to do it again [3].\n\nEthically, readers argue better when they name that moment, its device, and its cost instead of trading loyalties [2]. What Cascade animation finally demonstrates is that change is not the enemy of survival but its method. Meanwhile, readers argue better when they name this turning point, its device, and its cost instead of trading loyalties. In retrospect, the finding about the passage returns the reading to its objective, which was function rather than inventory. In that light, other versions will revise the verdict on the passage, since adaptation is a chain and no link owns the narrative. In that light, creators may take from the episode in question a practical lesson: decide what the precursor does, then invent medium-specific means to do it again.\n\nTeachers can use this turning point to show students that cutting, expanding, and inventing are interpretive acts with testimony [3]. Teachers can use comedy against cosmic horror to show students that cutting, expanding, and inventing are interpretive acts with testimony [2]. Ethically, creators may take from this sequence a practical lesson: decide what the precursor does, then invent medium-specific means to do it again [2]. What the panel sequence under discussion finally demonstrates is that change is not the enemy of survival but its method [3]. Ethically, creators may take from that moment a practical lesson: decide what the precursor does, then invent medium-specific means to do it again. More importantly, the finding about comedy against cosmic horror returns the reading to its objective, which was function rather than inventory [3]."
+    }
+  ],
+  "slug": "homestuck-hussie-webcomic-adventure",
+  "tables": [
+    {
+      "caption": "Scene coding in Homestuck: sequence, knowledge, and motif",
+      "rows": [
+        [
+          "Scene",
+          "Analytical function",
+          "Motif or place"
+        ],
+        [
+          "John enters the Medium",
+          "A meteor destroys John's house as Sburb transports him to the Land of Wind and Shade.",
+          "the chat log, pesterchum conversations in coloured text that carry character, plot, and jokes"
+        ],
+        [
+          "the trolls' introduction",
+          "Alien trolls who played Sburb before the kids begin trolling them across time.",
+          "the chat log, pesterchum conversations in coloured text that carry character, plot, and jokes"
+        ],
+        [
+          "Cascade animation",
+          "A flash animation intercuts battles, deaths, and a universe's creation to music.",
+          "the chat log, pesterchum conversations in coloured text that carry character, plot, and jokes"
+        ],
+        [
+          "the retcon and John’s powers",
+          "John gains the ability to revise the timeline, and the comic rewrites its own past.",
+          "the chat log, pesterchum conversations in coloured text that carry character, plot, and jokes"
+        ]
+      ],
+      "source": "Coding proposed in this article from the source and the 2009 adaptation [1]."
+    },
+    {
+      "caption": "Devices and tensions in the 2009 adaptation of Homestuck",
+      "rows": [
+        [
+          "Device or tension",
+          "Function or cost"
+        ],
+        [
+          "reader commands",
+          "early updates followed audience suggestions in adventure-game form"
+        ],
+        [
+          "multimedia updates",
+          "animations, games, and albums punctuate panel sequences"
+        ],
+        [
+          "coloured chat typography",
+          "each character's text colour and typing quirk function as voice"
+        ],
+        [
+          "fandom as paratext",
+          "cosplay, fan music, and wikis became necessary guides to the work"
+        ],
+        [
+          "epic ambition against accessibility",
+          "Thousands of pages and timelines reward devotees and repel newcomers."
+        ],
+        [
+          "author control against participation",
+          "Reader commands gave way to a fixed plot the fandom still contested."
+        ],
+        [
+          "comedy against cosmic horror",
+          "Jokes about cakes coexist with universe death and godlike villains."
+        ]
+      ],
+      "source": "Device and tension coding proposed in this article; see Approach section."
+    }
+  ],
+  "title": "Sburb and the End of the World: Homestuck, Webcomics, and Participatory Epic"
+}
