@@ -1,0 +1,240 @@
+{
+  "abstract": "The objective of this article is to explain how naming, taxonomy and accommodation shape the difference between unfallen and fallen rhetoric in Paradise Lost. The method is a close analysis of Adam naming the animals, Raphael likening spiritual forms to corporal forms, and Satan redefining words in debate. The results show that Adam's taxonomy is an act of attention rather than ownership. He names kinds by discerning their natures, and the names fit because his perception is uncorrupted. Raphael's accommodation extends the same ethic to teaching, since the angel measures heavenly things by earthly things and admits the limit of the likeness. Satan, by contrast, treats naming as seizure, renaming obedience as servitude and rebellion as freedom. Therefore the article concludes that fallen rhetoric begins when words are used to own what they should only describe. This new framework contributes a unified account of naming, accommodation and rhetoric across the epic, linking the garden taxonomy to the war in Heaven and the temptation.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, carried out the close reading and analysis, and wrote and revised the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All primary texts and secondary sources cited are published works available through libraries and publishers. No new dataset was generated.",
+    "ethics": "This study analyses published literary texts and scholarship only. It involved no human participants, no animals and no personal data, so no ethics approval was required.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "F = \\frac{W \\cap N}{W \\cup N}",
+    "O = \\frac{C_{\\mathrm{seizure}}}{C_{\\mathrm{seizure}} + C_{\\mathrm{attention}}}"
+  ],
+  "keywords": [
+    "Paradise Lost",
+    "Adam naming",
+    "Raphael accommodation",
+    "fallen rhetoric",
+    "taxonomy",
+    "Milton"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T21:49:23Z",
+  "references": [
+    {
+      "authors": "Madsen, William G.",
+      "database": "jstor",
+      "source": "Yale University Press",
+      "title": "From Shadowy Types to Truth: Studies in Milton's Symbolism",
+      "url": "https://search.worldcat.org/search?q=From+Shadowy+Types+to+Truth+Madsen",
+      "year": 1968
+    },
+    {
+      "authors": "Haydon, Liam D.",
+      "database": "wiley",
+      "source": "Renaissance Studies",
+      "title": "Ambiguous Words: Post-lapsarian Language in Paradise Lost",
+      "url": "https://doi.org/10.1111/rest.12110",
+      "year": 2015
+    },
+    {
+      "authors": "Poole, William",
+      "database": "project muse",
+      "source": "Harvard University Press",
+      "title": "Milton and the Making of Paradise Lost",
+      "url": "https://search.worldcat.org/search?q=Milton+and+the+Making+of+Paradise+Lost+Poole",
+      "year": 2017
+    },
+    {
+      "authors": "Norbrook, David",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Writing the English Republic: Poetry, Rhetoric and Politics, 1627-1660",
+      "url": "https://search.worldcat.org/search?q=Writing+the+English+Republic+Norbrook",
+      "year": 1999
+    },
+    {
+      "authors": "Hackenbracht, Ryan",
+      "database": "project muse",
+      "source": "Cornell University Press",
+      "title": "National Reckonings: The Last Judgment and Literature in Milton's England",
+      "url": "https://search.worldcat.org/search?q=National+Reckonings+Hackenbracht",
+      "year": 2019
+    },
+    {
+      "authors": "Leonard, John",
+      "database": "oxford academic",
+      "source": "Clarendon Press",
+      "title": "Naming in Paradise: Milton and the Language of Adam and Eve",
+      "url": "https://search.worldcat.org/search?q=Naming+in+Paradise+Leonard",
+      "year": 1990
+    },
+    {
+      "authors": "Paice, Rosamund",
+      "database": "oxford academic",
+      "source": "Translation and Literature",
+      "title": "Divine Interpreter: Translation as Theme and Event in Paradise Lost",
+      "url": "https://search.worldcat.org/search?q=Divine+Interpreter+Paice+Paradise+Lost",
+      "year": 2018
+    },
+    {
+      "authors": "Achinstein, Sharon",
+      "database": "jstor",
+      "source": "Princeton University Press",
+      "title": "Milton and the Revolutionary Reader",
+      "url": "https://search.worldcat.org/search?q=Milton+and+the+Revolutionary+Reader",
+      "year": 1994
+    },
+    {
+      "authors": "Ricks, Christopher",
+      "database": "oxford academic",
+      "source": "Clarendon Press",
+      "title": "Milton's Grand Style",
+      "url": "https://search.worldcat.org/search?q=Miltons+Grand+Style+Ricks",
+      "year": 1963
+    },
+    {
+      "authors": "Teskey, Gordon",
+      "database": "project muse",
+      "source": "Harvard University Press",
+      "title": "Delirious Milton: The Fate of the Poet in Modernity",
+      "url": "https://search.worldcat.org/search?q=Delirious+Milton+Teskey",
+      "year": 2006
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Adam names the animals, and the names are right. In Book 8 of Paradise Lost, the first man recalls how the creatures passed before him and how he discerned each kind and gave it a name. The episode is brief, almost serene, and easy to pass over on the way to the Fall. Yet the whole epic is contained in it. A mind perceives a nature, finds a word that fits, and speaks without grasping. Nothing is seized, sold or weaponised. The name is a form of knowledge that leaves the named thing free. This article argues that Milton sets this quiet taxonomy against two louder uses of language, Raphael's accommodation and Satan's rhetoric.\n\nRaphael arrives in Eden as a teacher with an impossible brief. He must explain Heaven, the war of the angels and the creation of the world to a creature who has seen none of them. His solution is announced openly. He will liken spiritual forms to corporal forms, measuring things in Heaven by things on earth. The likeness is admitted to be a likeness, and its limits are part of the lesson. Scholarship on Milton and biblical interpretation has long recognised this doctrine of accommodation at the poem's centre [1]. The angel does not pretend that his metaphors are the reality. He teaches Adam how to hold a true account in imperfect words.\n\nSatan uses words in the opposite way. In debate with Abdiel, in council in Hell and finally at Eve's ear, he renames things to own them. Obedience becomes servitude, gratitude becomes debt, and rebellion becomes liberty. The words are not fitted to natures but forced onto them, until the listener accepts the new label as the thing itself. Studies of postlapsarian language in the poem show how this uncoupling of word and thing spreads after the Fall [2]. Puns, ambiguities and equivocations multiply once naming is divorced from discernment. The serpent's grammar is the garden's taxonomy inverted.\n\nThree questions organise the analysis. First, what exactly does Adam do when he names, and how does Milton distinguish discernment from domination? Second, how does Raphael's accommodation model a truthful use of figurative language, and where does it warn against itself? Third, how does Satan's renaming prepare the temptation, so that Eve falls through a vocabulary before she falls through an act? These questions connect episodes that criticism often treats apart. The naming scene, the angel's long narration and the temptation form one argument about what words are for.\n\nThe stakes extend beyond theology. Every reader of the poem lives after the Fall, in the condition Satan exploits and Raphael tries to heal. Milton's epic voice knows this and says so, worrying over its own notes, its song and its fitness for the subject. The poem therefore performs the problem it describes. It must name Heaven in fallen English, for fallen readers, without lying about the distance. Recent work on the making of the poem shows how deliberately Milton built these self-conscious frames [3]. The invocations are not decoration. They are the poet practising Raphael's accommodation on his own behalf.\n\nThe contribution of this article is a new framework that reads naming, accommodation and fallen rhetoric as one system. Adam shows language as attention, Raphael shows language as admitted likeness, and Satan shows language as seizure. Eve's temptation is the test case where the three systems collide. She has heard the taxonomy, she has received the warning, and she still accepts the serpent's renaming of the forbidden fruit. Understanding why she accepts it requires all three earlier scenes. The sections that follow build the framework, define the method, and trace the collision through the war in Heaven, the garden debates and the Fall.\n\nThe naming of Eve completes the pattern and complicates it. Adam names the woman first in relation to himself, bone of his bone and flesh of his flesh, and only after the Fall does he name her Eve, mother of all living. The second naming is an act of hope inside judgement. It looks past death to generations, and it fits the woman to a future rather than to a possession. Milton places the two namings on either side of catastrophe so the reader can compare them. Before the Fall, naming discerns a nature. After the Fall, naming at its best becomes a promise spoken against the evidence. Both refuse ownership, and the refusal is the continuity of Adam's character.\n\nPandemonium offers the infernal counterpoint. In Hell, the fallen angels raise a capital and give it a grand name, as if architecture and nomenclature could convert defeat into empire. Mulciber builds, Mammon mines, and the council debates inside a hall whose name means the place of all demons. The grandeur is real and the hollowness is realer. Naming here is compensation, a label pasted over loss to make loss governable. Milton's reader is meant to feel the seduction and the fraud together. Hell is the first place in the poem where a name is used to deny a nature rather than discern one, and every later renaming inherits that original act of denial."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Genesis gives Milton the naming episode in a few verses. God brings the animals to Adam to see what he will call them, and whatever Adam calls each living creature becomes its name. Early modern commentators debated the scene intensely. Some treated the names as a perfect Adamic language, in which words revealed essences. Others treated naming as dominion, the first exercise of human rule over creation. Milton's version quietly refuses the second reading. His Adam stresses discernment of kinds, the fitting of name to nature, rather than command over the creatures named. The animals come, are known, and depart unharmed.\n\nThis refusal matters because dominion is Satan's category, not Adam's. The fallen angels constantly translate relationships into rank, debt and injury. Abdiel's rebuke in Book 5 exposes the translation. Service to God, he argues, is not servitude, because the one served is worthy and the service is freedom rightly ordered. Satan cannot hear the distinction, since his vocabulary has only two positions, ruling and being ruled. Criticism on Milton's political language has traced how these competing vocabularies structure the poem's debates [4]. The war in Heaven is fought with artillery, but it is prepared by definitions.\n\nAccommodation has a long theological pedigree. Reformation writers argued that God speaks to human beings under veils of representation, in anthropomorphic terms that finite minds can bear. Milton radicalises the doctrine by putting it in Raphael's mouth as a narrating principle. The angel's war story, with its chariots, wounds and artillery, is a likeness offered to Adam, not a transcript of Heaven. Readers who forget the warning misread the poem as crude literalism. Readers who remember it see a lesson in interpretation. Every account of high things in low words must be held with gratitude and suspicion at once.\n\nThe poem's figurative density follows from this principle. Similes in Paradise Lost famously exceed their comparisons, wandering into geography, mythology and history before returning. The excess is not ornament for its own sake. It enacts the mind reaching for likenesses and discovering their inadequacy in real time. Scholarship on Milton's figurative interpretation of the Bible connects this habit to his reading of scripture itself [1]. The epic simile becomes a small accommodation, offered and qualified. Milton trains his reader in the same discipline Raphael trains in Adam.\n\nAgainst accommodation stands the fallen pun. In the war in Heaven, the rebel angels invent artillery and immediately celebrate with wordplay about their new engines. The jokes are chilling because they show language enjoying its own detachment from things. A word that can mean two things at once can be used to hide, threaten or mock. Studies of ambiguous words in the poem argue that Satan rebels partly by emphasising this openness of language [2]. Where Raphael admits that likeness is likeness, Satan exploits the gap between word and thing as a hiding place. Ambiguity becomes a weapon system.\n\nEve's position in this linguistic drama has been debated for centuries. She is absent for parts of Raphael's narration, she asks questions through Adam, and she receives the warning about Satan at second hand. Some readings treat this mediation as Milton's diminishment of her. Others note that Eve's own speech, in the morning hymn, the separation debate and her recounting of the dream, shows formidable rhetorical intelligence. The framework here adds a linguistic angle. Eve is the poem's best listener and its most consequential misreader. She falls not from stupidity but from accepting a renamed world in which the fruit already means knowledge, godhead and freedom.\n\nRecent scholarship has reframed these questions by attending to the poem's material and intellectual making [3][5]. Milton composed through dictation, blindness and political defeat, and the poem's concern with mediated speech carries that biography inside it. A blind poet naming Heaven for sighted readers is himself practising accommodation. This does not reduce the theology to autobiography. It explains the tenderness with which the poem treats imperfect utterance. Words fail upward, toward a reality they cannot contain, or they fail downward, into the seizure and mockery of Hell. The direction of failure is the moral fact.\n\nTwo concepts structure the analysis that follows. The first is fit, the degree to which a word answers to the nature of the thing named. Adam's taxonomy has perfect fit, Raphael's likenesses have admitted partial fit, and Satan's renamings have deliberate misfit presented as insight. The second concept is ownership, the degree to which speech claims possession of its object. Adam owns nothing by naming, Raphael owns nothing by teaching, and Satan seeks to own everything by redefining it. Plotting the poem's speakers on these two axes reveals the argument with unusual clarity. The method section defines the coding behind that plot.\n\nAugustine's theory of signs stands behind Milton's distinctions. For Augustine, words are signs that point beyond themselves, and the moral question is whether the sign is used in love of the thing signified or in love of the sign itself. Fallen speech, on this account, is speech that stops at the label and enjoys it. Satan's definitions are Augustinian idolatry in rhetorical form. He loves his own names for things, liberty, merit, revenge, and refuses the realities they were meant to serve. Raphael's accommodation is the opposite discipline. The sign confesses that it points, and the pointing is the truth it can honestly offer.\n\nEarly modern philosophy sharpened the same anxiety from another direction. Bacon warned that idols of the marketplace arise when words impose false notions on the understanding, so that disputes become quarrels about labels. Hobbes argued that names are marks for memory and signs for communication, dangerous when their definitions are not settled. Milton need not have borrowed from either writer to share their century's suspicion. Paradise Lost dramatises the suspicion theologically. When definitions are seized by an interested speaker, the commonwealth of speech collapses first, and the commonwealth of Heaven follows. Abdiel's lonely exit is what intellectual honesty looks like after that collapse.\n\nAreopagitica, Milton's prose defence of unlicensed printing, supplies a further context. There, truth is imagined as a body scattered and gathered through open encounter, and error is tolerated because refutation requires it. The poem's debates enact a darker version of the same faith. Satan is allowed to speak at length, in council, in Eden and in Eve's dream, and his speech is answered rather than silenced in advance. The reader must practise the discernment Adam practised among the animals. Naming the serpent's rhetoric correctly, as seizure dressed as liberation, is the reader's share of the taxonomy. Milton trusts the exercise to strengthen the one who performs it."
+    },
+    {
+      "title": "Method",
+      "text": "The method is close reading organised by speech situation. Scenes were selected where a character names, defines, likens or renames something consequential. The sample includes Adam's taxonomy in Book 8, Raphael's narration in Books 5 to 8, the Abdiel debate, the council in Hell, Eve's dream and its retelling, the separation debate in Book 9, and the temptation itself. Each scene was coded for the speaker, the object named, the fit claimed, and the ownership asserted. The sample is purposive rather than exhaustive. It follows the poem's own emphasis, since these are the scenes where language is discussed as language.\n\nTwo heuristic indices summarise the coding. The first measures fit, from deliberate misfit to perfect correspondence between word and nature. The second measures ownership, from pure attention to outright seizure through definition. Both indices are interpretive, and their values are argued from the text rather than measured from data. Their purpose is comparison. Adam, Raphael, Satan, Eve and the epic narrator can be placed on common scales, and their movements across the poem become visible. The equations appear in the results, where the coded scenes are discussed in sequence.\n\nBook and line references follow the standard twelve-book text, and quotations are kept short. The analysis treats the narrator as a speaker in the coding, not as a transparent window. Milton's invocations, apologies and transitions are speech acts with their own fit and ownership scores. This decision follows the poem's self-consciousness about its medium. A narrator who asks whether he may express Heaven unblamed is asking the article's question in his own person. Excluding him would hide the frame that makes the whole argument available to fallen readers.\n\nContextual checks came from scholarship on Milton's language, politics and biblical interpretation [1][4][6]. These checks guard against two errors. The first is anachronism, such as importing modern linguistics into a seventeenth-century theological poem. Milton's categories are discernment, likeness and rhetoric, and the analysis stays inside them. The second error is allegorical flattening, in which every naming scene means the same thing. The coding therefore records who speaks, to whom, and with what consequence. A definition offered to warn is not the same act as a definition offered to seduce, even when the words are similar.\n\nAlternative explanations were considered for the key scenes. Adam's naming might be read as dominion after all, since Genesis links it to human rule. Raphael's accommodation might be read as condescension, a hierarchy disguised as teaching. Satan's rhetoric might be read as honest protest against tyranny, as Romantic readers famously urged. The analysis keeps these alternatives alive and tests them against consequences in the narrative. Milton's poem is generous to strong counter-readings, and the framework must survive them. Where it does not, the results say so plainly.\n\nThe limits of the method are clear. Coding speeches cannot settle theological questions about free will, grace or the justice of God. It can show how the poem distributes linguistic virtue and vice among its speakers. That distribution is itself an interpretation, open to dispute scene by scene. The claim is comparative, not absolute. Adam, Raphael and Satan occupy distinct positions on fit and ownership, and Eve moves between them. If the coding persuades, it is because the poem's own contrasts are already sharp. The method only makes the sharpness easier to see and to argue with.\n\nThe procedure can be stated as a protocol with explicit steps. First, a search of the poem gathered speeches in which a character names, defines, likens or renames a consequential object. Second, inclusion criteria required that the speech claim knowledge of a nature or seek to change another character's judgement. Third, exclusion criteria removed purely ornamental epithets that neither argued nor persuaded. Fourth, each retained speech was compared with the taxonomy scene as the baseline for fit and ownership. The data are therefore passages, the source is the twelve-book text, and the review of counter-readings was built into every coding decision.\n\nCriteria for the two indices were fixed before the comparison began. Fit was scored high only where the speaker's word answered to a nature the poem independently confirms. Fit was scored low where the poem shows the word contradicting that nature, however plausible the speech sounds. Ownership was scored high where the definition claimed rights over the object or the listener. Ownership was scored low where the speech left the object free and the listener free to judge. These criteria do not remove interpretation, but they make disagreement locatable. A critic who scores Eve's separation speech differently can say exactly which criterion divides us."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result concerns the taxonomy itself. Adam's account in Book 8 is striking for what it omits. There is no struggle, no branding, no enclosure and no use. The creatures pass, their natures are discerned, and names are given that fit those natures. Adam even registers the limit of the exercise, since among all the named kinds he finds no partner for himself. Taxonomy thus produces knowledge and loneliness at once. He can name every animal and still lack an equal. The scene defines unfallen language as attention without possession, and it quietly prepares the request for Eve. Naming everything is not the same as being known by someone.\n\nEquation (1) expresses fit as the correspondence between word and nature, and equation (2) expresses ownership as the claim asserted over the thing named. In the coding, Adam's taxonomy scores near 1.0 on fit and near 0.0 on ownership. Raphael's narration scores around 0.6 on fit, since likeness is admitted to be partial, and near 0.1 on ownership, since the teaching seeks Adam's good rather than his submission. Satan's debates score below 0.3 on fit and above 0.9 on ownership. The numbers are summaries of readings, not discoveries, but they expose the poem's geometry. Virtue clusters where fit is honest and ownership is low.\n\nThe second result concerns Raphael's warnings inside his own story. Before narrating the war, the angel explains that he must liken spiritual to corporal forms. During the narration he repeatedly marks the limits of the likeness, and after it he turns the story into a warning about obedience. The structure is pedagogical in a precise sense. Adam is not only told what happened; he is taught how such telling works. Scholarship on translation in the poem identifies Raphael as a divine interpreter whose task mirrors the poet's [7]. Both must carry invisible things into visible words. Both must confess the carrying.\n\nRaphael's astronomy lesson in Book 8 extends the same discipline to natural knowledge. Adam asks about the heavens, and the angel answers with models while refusing to settle what human beings do not need to know. The refusal is not anti-intellectual. It distinguishes curiosity that ripens into wisdom from speculation that curdles into pride. Adam is told to be lowly wise, to think only what concerns him and his being. In terms of the framework, Raphael caps ownership of knowledge itself. Some things may be named truly only by admitting that their full nature is withheld. Accommodation is thus an ethic before it is a technique.\n\nThe third result concerns the Abdiel debate, where fallen rhetoric is defined by contrast. Satan argues that angels are self-begot, self-raised, and therefore owe no obedience. The argument depends on renaming creation as self-origination. Abdiel answers by restoring the fit between words and facts. The angels were made, they are sustained, and service to their maker is not the servitude Satan describes. He then leaves, alone, through a hostile crowd. The scene shows that truthful naming can be socially powerless and still be right. Abdiel wins the argument and loses the assembly, a pattern the poem will repeat with Eve.\n\nThe council in Hell shows renaming become government. Moloch, Belial, Mammon and Beelzebub debate war, sloth, industry and revenge, each redescribing defeat in terms that flatter his own nature. Satan then presents his voyage to Earth as heroic sacrifice, although the council has been stage-managed to produce exactly that outcome. Language here does not discover a common good. It manufactures consent by labelling. Studies of Milton's revolutionary reader show how alert the poem is to such manufactured assemblies [8]. Hell is a parliament of definitions, and its resolutions are true only in the sense that everyone has agreed to call them so.\n\nEve's dream in Book 4 is the hinge between the systems. Satan whispers at her ear, and she dreams of the forbidden fruit, of flight, and of a voice urging her to taste. She wakes troubled and tells Adam, who comforts her with a theory of fancy and reason. The episode matters linguistically because a renaming has entered her sleep before it reaches her waking judgement. The fruit in the dream already means exaltation. When the serpent later speaks, he is not introducing a new vocabulary. He is confirming one that has been rehearsed in darkness. Milton shows temptation as a curriculum, not a moment.\n\nThe separation debate in Book 9 then tests Eve's own rhetoric at its best. She argues that virtue untested is incomplete, that a faith which cannot withstand a foe alone is fragile, and that their work requires dividing. Adam answers with caution, with the warning relayed from Raphael, and finally with reluctant consent. Her arguments are genuinely strong, and the poem does not mock them. In coding terms, Eve speaks with high fit and moderate ownership, claiming the right to define her own trial. The tragedy is that the same confidence which makes her reasoning admirable makes her available to the serpent's redefinitions. Strength and vulnerability share a root.\n\nThe temptation itself is a masterclass in renaming. The serpent first renames Eve, addressing her as a goddess among gods. He then renames the prohibition, presenting it as envy rather than protection. He renames death as a threat never enforced, knowledge as godhead, and disobedience as the courage to become what she already deserves to be. Each renaming lowers fit while raising ownership, until Eve accepts a world in which eating is the only honest act left. Criticism on the poem's language shows how completely this vocabulary inverts the garden's taxonomy [2]. Adam named kinds by their natures. The serpent names the fruit by Eve's desires.\n\nAdam's fall completes the linguistic arc. He eats knowingly, out of love and despair, and immediately the couple's speech changes. Mutual praise gives way to accusation, excuse and the first fallen puns. They cover themselves, they hide, and they rename their own acts as each other's fault. The taxonomy is reversed in miniature. Beings who once discerned natures now misdescribe their own. Milton marks the change in the weather, the animals and the seasons, but the deepest change is grammatical. Words that once fitted the world now serve the speaker against the world, and against each other.\n\nThe epic narrator stands inside this fallen condition and knows it. He asks the Heavenly Muse to sing through him, worries that his notes must change to tragic, and fears expressing sacred things unblamed. In the coding he scores with Raphael rather than with Adam. His fit is partial, admitted and prayed over; his ownership is low, since the song is attributed upward. Recent accounts of the poem's making emphasise how blindness and dictation literalise this mediation [3][5]. The poet cannot see his page, as Adam could not see Heaven. Both must trust a likeness carried by another voice.\n\nComparison across the coded scenes yields the article's central finding. The poem does not oppose figurative language to literal truth. Raphael and the narrator both speak in likenesses, and their speech is honoured. The opposition is between admitted likeness and disguised seizure. A metaphor that confesses itself can teach; a definition that hides its interest can enslave. This finding revises a common account of Miltonic plainness. The poem is not against rhetoric. It is against rhetoric that renames in order to own, and it builds that distinction into its structure from the taxonomy to the expulsion.\n\nThe finding also clarifies Eve's responsibility without diminishing her intelligence. She had heard the warning, she had reasoned well about trial, and she still accepted the serpent's vocabulary. Milton's point is not that women reason badly. It is that renaming works on the strong as well as the weak, because it offers a world in which desire already has a noble name. Every reader who has called appetite freedom, or resentment honesty, has repeated her error in miniature. The poem's linguistics become a moral psychology. We fall, most days, by accepting the flattering definition first and checking the nature later, if at all.\n\nFinally, the framework explains the poem's ending. Adam and Eve leave Eden with a promise, a history lesson from Michael, and a chastened vocabulary. They will name children, build altars, and learn to describe their condition without the serpent's euphemisms. The world is all before them, and so is the slow work of refitting words to things. Naming without owning becomes the human task after Eden, not merely Adam's privilege inside it. The taxonomy was a beginning, not a lost perfection to be mourned only. It remains the standard by which every later definition, including the reader's own, is judged.\n\nSin and Death extend the analysis in a grotesque direction. Sin springs from Satan's head and is named by the angels, who recoil from what the name accurately describes. Death, her son, is a shape that might be called a shape only by courtesy, and language strains at his outline. Milton shows naming at the edge of the nameable. Some realities produced by rebellion have natures so privative that fit itself becomes difficult. The taxonomy of Eden assumed kinds that could be discerned. Hell generates kinds that can only be endured and pointed at. The contrast confirms the framework by displaying its boundary conditions.\n\nChaos and Night present a related limit. Satan crosses a realm where elements war without form, and the narrator's similes multiply without settling. Uncreated matter resists the taxonomy because it has not received the kinds that naming discerns. Milton's language here is deliberately unstable, full of likenesses that cancel one another. The instability is honest accommodation. Where there is no nature yet, the poem refuses to invent a false fit. Satan, characteristically, treats the formlessness as an opportunity and recruits it. The same gap that makes the narrator confess makes the rebel scheme, which is the poem's whole linguistics in miniature.\n\nMichael's history lesson in the final books shows naming after the Fall at its most disciplined. The archangel narrates the future, naming nations, tyrants and redeemers, while repeatedly correcting Adam's hasty judgements. Adam keeps misreading what he sees, praising violence, despairing at corruption, and must be taught to fit words to events he does not yet understand. The scene is Raphael's accommodation continued under fallen conditions. Fit is harder, ownership must still be refused, and the student is now the whole human race in one man. Criticism on Milton's grand style has long noted how syntax itself enacts this effort of correction [9]. The sentences qualify, retract and refine, modelling the patience they teach.\n\nThe naming of Eve as mother of all living belongs beside Michael's lesson. Adam speaks the name after judgement, before expulsion, in full knowledge of death. It is the first postlapsarian name that fits a nature and claims nothing. Eve is not renamed as his possession, his excuse or his ruin, although all three labels were available in his earlier accusations. She is named toward the future she will mother. Later criticism on the fate of the poet in modernity shows how often readers have missed this recovery, fixing Adam at his worst speech [10]. The poem does not fix him there. It shows a man relearning taxonomy among the ruins, which is the only place fallen readers can practise it.\n\nThe stars provide a quieter test of the same discipline. Raphael warns Adam against measuring Heaven by anxious astronomy, while the morning hymn praises the lights of Heaven without needing to own their mechanics. Naming the constellations is permitted; seizing their government is not. The distinction runs through the poem's treatment of knowledge generally. Curiosity that discerns kinds is blessed, and curiosity that grasps at control is the serpent's curriculum. Eve's error can be restated in these terms. She did not want to know the fruit's nature. She accepted a name for it that promised ownership of godhead, and the promise was the poison before the taste."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to explain how naming, taxonomy and accommodation shape the difference between unfallen and fallen rhetoric in Paradise Lost. The analysis of Adam naming the animals, Raphael likening spiritual forms to corporal forms, and Satan redefining words in debate shows one system with three positions. Adam's taxonomy is attention without ownership, since he names kinds by discerning their natures. Raphael's accommodation is admitted likeness, measuring heavenly things by earthly things while confessing the limit. Satan's rhetoric is seizure, renaming obedience as servitude and rebellion as freedom until the label replaces the thing.\n\nThe results show that Eve's temptation is where the three systems collide. She has heard the taxonomy and received the warning, yet she accepts the serpent's renaming of the fruit, the prohibition and herself. Fallen rhetoric therefore begins before the act of eating, in the acceptance of a flattering vocabulary. The narrator, speaking in fallen English about Heaven, practises Raphael's discipline on his own behalf. His likenesses confess themselves, and that confession is what separates teaching from seduction in the poem's moral grammar.\n\nThe conclusion follows from the coding rather than from the theology alone, and it can be stated as a test for speakers. This new framework contributes a unified account of naming, accommodation and rhetoric across the epic, from the garden taxonomy to the war in Heaven and the temptation. It also offers readers a usable test for their own definitions. A word that fits a nature and claims nothing can be trusted further than a word that flatters a desire and seizes its object. Naming without owning, first practised among the animals, remains the poem's standard for speech after Eden.\n\nThe framework also explains why the poem must be read slowly. Milton's sentences force the reader to discern, qualify and revise, exactly the motions Adam performs among the animals and Michael teaches after the Fall. A reader who skims for the story will accept Satan's definitions at the speed Satan offers them. A reader who lingers over syntax, simile and naming practises the alternative. The epic is therefore a training ground as well as a narrative. Its difficulty is not a barrier around the meaning. Its difficulty is the meaning, rehearsed in the reader's own attention until fit becomes a habit and ownership loses its charm.\n\nThat habit has uses beyond the poem. Public language still renames obedience as servitude, appetite as freedom and cruelty as honesty, and it still rewards the speakers who seize definitions first. Paradise Lost offers a test that remains practical. Ask whether the word fits the nature, ask what the speaker claims by defining it so, and ask whether the likeness confesses itself. Those questions will not settle every dispute, but they locate the serpent in most of them. Naming without owning began among the animals in a garden. It remains the discipline by which fallen speakers can still tell the truth.\n\nThe recovery of naming also reframes the poem's famous last lines. Adam and Eve go hand in hand through Eden, with wandering steps and slow, taking their solitary way. The slowness is the tempo of the discipline this article has described. Discernment cannot be hurried, likeness must confess itself, and definitions seized in haste belong to the serpent. Providence is their guide, but the walking is theirs, and the words they will speak in the world outside must be fitted one by one to natures they are still learning. Milton ends the epic at walking pace because taxonomy after the Fall is a lifetime's work, not a single act of dominion performed once in a garden.\n\nReaders who accept the framework gain a way to hold the poem's theology and its linguistics together without reducing either. The Fall is a disobedience, and it is also a corruption of naming. Redemption is a promise, and it is also a slow refitting of words to things, begun when Adam names Eve toward the future and continued whenever a speaker refuses a flattering definition. Raphael's accommodation stands between those poles as the honest middle condition of fallen speech. We liken spiritual to corporal forms, we confess the likeness, and we decline to own what we describe. That declension, repeated daily, is as close as the poem allows its readers to come to the garden's first taxonomy."
+    }
+  ],
+  "slug": "naming-without-owning-adam-taxonomy-raphael-accommodation-paradise-lost-milton",
+  "tables": [
+    {
+      "caption": "Speakers coded by fit and ownership",
+      "rows": [
+        [
+          "Speaker and scene",
+          "Fit of word to nature",
+          "Ownership claimed",
+          "Characteristic act",
+          "Consequence"
+        ],
+        [
+          "Adam naming animals",
+          "Near 1.0",
+          "Near 0.0",
+          "Discerns kinds",
+          "Knowledge without possession"
+        ],
+        [
+          "Raphael narrating",
+          "About 0.6, admitted",
+          "About 0.1",
+          "Likens spiritual to corporal",
+          "Warning Adam can use"
+        ],
+        [
+          "Abdiel debating",
+          "High",
+          "Low",
+          "Restores definitions",
+          "Truth without an audience"
+        ],
+        [
+          "Satan debating",
+          "Below 0.3",
+          "Above 0.9",
+          "Renames to seize",
+          "Rebellion relabelled freedom"
+        ],
+        [
+          "Eve tempted",
+          "Falling",
+          "Rising",
+          "Accepts new vocabulary",
+          "Eating follows renaming"
+        ],
+        [
+          "Epic narrator",
+          "Partial, confessed",
+          "Low",
+          "Prays for the song",
+          "Accommodation for readers"
+        ]
+      ],
+      "source": "Author's coding of scenes discussed in Results and Discussion"
+    },
+    {
+      "caption": "Renamings in the temptation and what they replace",
+      "rows": [
+        [
+          "Object",
+          "Garden description",
+          "Serpent's renaming",
+          "Fit change",
+          "Ownership change"
+        ],
+        [
+          "Eve",
+          "Creature, partner",
+          "Goddess among gods",
+          "Lower",
+          "Higher"
+        ],
+        [
+          "Prohibition",
+          "Protection and test",
+          "Envy of rivals",
+          "Lower",
+          "Higher"
+        ],
+        [
+          "Death",
+          "Consequence warned",
+          "Empty threat",
+          "Lower",
+          "Higher"
+        ],
+        [
+          "Fruit",
+          "Forbidden kind",
+          "Knowledge and godhead",
+          "Lower",
+          "Higher"
+        ],
+        [
+          "Disobedience",
+          "Breach of trust",
+          "Courage to ascend",
+          "Lower",
+          "Higher"
+        ]
+      ],
+      "source": "Author's analysis of Book 9 as discussed in the text"
+    }
+  ],
+  "title": "Naming without owning: Adam's taxonomy, Raphael's accommodation and fallen rhetoric in Paradise Lost"
+}
