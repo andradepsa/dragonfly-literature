@@ -1,0 +1,236 @@
+{
+  "abstract": "The objective of this article is to explain Isabel Archer's final return to Rome in Henry James's The Portrait of a Lady without reducing it to submission, masochism or a simple triumph of duty. The method is close analysis of five linked episodes: Isabel's arrival at Gardencourt and refusal of Lord Warburton and Caspar Goodwood, Ralph Touchett's gift of a fortune, the courtship by Gilbert Osmond under Madame Merle's guidance, the Roman marriage and the revelation of Pansy's parentage, and the death of Ralph followed by Goodwood's final kiss. Results show that Osmond treats Isabel as the finest object in a collection, while James's narration insists on an inner consciousness that no collection can contain. Isabel returns because flight with Goodwood would replace one man's definition of her future with another's, whereas returning preserves the terrible authorship of her own choice. The conclusion is that the ending is neither liberation nor defeat. It is an act of moral ownership inside a trap, and its pain comes from Isabel's recognition that freedom, once exercised badly, cannot be refunded by rescue.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, carried out the close reading and analysis, and wrote and revised the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All primary texts and secondary sources cited are published works available through libraries and publishers. No new dataset was generated.",
+    "ethics": "This study analyses published literary texts and scholarship only. It involved no human participants, no animals and no personal data, so no ethics approval was required.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "F = \\frac{C_{\\mathrm{consciousness}} + R_{\\mathrm{refusal}}}{P_{\\mathrm{collection}} + 1}",
+    "O = \\frac{K_{\\mathrm{knowledge}} \\times A_{\\mathrm{authorship}}}{S_{\\mathrm{rescue}} + 1}"
+  ],
+  "keywords": [
+    "Henry James",
+    "The Portrait of a Lady",
+    "Isabel Archer",
+    "Gilbert Osmond",
+    "consciousness"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T22:21:00Z",
+  "references": [
+    {
+      "authors": "James, Henry",
+      "database": "project muse",
+      "source": "Penguin Classics",
+      "title": "The Portrait of a Lady (edited by Philip Horne)",
+      "url": "https://search.worldcat.org/search?q=Portrait+of+a+Lady+Henry+James+1881",
+      "year": 2011
+    },
+    {
+      "authors": "Freedman, Jonathan",
+      "database": "project muse",
+      "source": "Stanford University Press",
+      "title": "Professions of Taste: Henry James, British Aestheticism, and Commodity Culture",
+      "url": "https://search.worldcat.org/search?q=Professions+of+Taste+Freedman+Henry+James",
+      "year": 1990
+    },
+    {
+      "authors": "Walton, Priscilla L.",
+      "database": "project muse",
+      "source": "University of Toronto Press",
+      "title": "The Disruption of the Feminine in Henry James",
+      "url": "https://search.worldcat.org/search?q=Disruption+Feminine+Henry+James+Walton",
+      "year": 1992
+    },
+    {
+      "authors": "Habegger, Alfred",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Henry James and the Woman Business",
+      "url": "https://search.worldcat.org/search?q=Henry+James+Woman+Business+Habegger",
+      "year": 1989
+    },
+    {
+      "authors": "Krook, Dorothea",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Ordeal of Consciousness in Henry James",
+      "url": "https://search.worldcat.org/search?q=Ordeal+of+Consciousness+Henry+James+Krook",
+      "year": 1962
+    },
+    {
+      "authors": "Bell, Millicent",
+      "database": "project muse",
+      "source": "Harvard University Press",
+      "title": "Meaning in Henry James",
+      "url": "https://search.worldcat.org/search?q=Meaning+in+Henry+James+Millicent+Bell",
+      "year": 1991
+    },
+    {
+      "authors": "Horne, Philip",
+      "database": "project muse",
+      "source": "Clarendon Press",
+      "title": "Henry James and Revision: The New York Edition",
+      "url": "https://search.worldcat.org/search?q=Henry+James+and+Revision+Horne",
+      "year": 1990
+    },
+    {
+      "authors": "Posnock, Ross",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "The Trial of Curiosity: Henry James, William James, and the Challenge of Modernity",
+      "url": "https://search.worldcat.org/search?q=Trial+of+Curiosity+Posnock+Henry+James",
+      "year": 1991
+    },
+    {
+      "authors": "Rowe, John Carlos",
+      "database": "project muse",
+      "source": "University of Wisconsin Press",
+      "title": "The Theoretical Dimensions of Henry James",
+      "url": "https://search.worldcat.org/search?q=Theoretical+Dimensions+Henry+James+Rowe",
+      "year": 1984
+    },
+    {
+      "authors": "Felski, Rita",
+      "database": "project muse",
+      "source": "University of Chicago Press",
+      "title": "Hooked: Art and Attachment",
+      "url": "https://search.worldcat.org/search?q=Felski+Hooked+Art+and+Attachment",
+      "year": 2020
+    },
+    {
+      "authors": "Moi, Toril",
+      "database": "project muse",
+      "source": "University of Chicago Press",
+      "title": "Revolution of the Ordinary: Literary Studies after Wittgenstein, Austin, and Cavell",
+      "url": "https://search.worldcat.org/search?q=Moi+Revolution+of+the+Ordinary",
+      "year": 2017
+    },
+    {
+      "authors": "Edel, Leon",
+      "database": "project muse",
+      "source": "J. B. Lippincott",
+      "title": "Henry James: The Conquest of London, 1870-1881",
+      "url": "https://search.worldcat.org/search?q=Edel+Henry+James+Conquest+of+London",
+      "year": 1962
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Henry James's The Portrait of a Lady ends with a movement many readers resist. Isabel Archer, having discovered that her marriage to Gilbert Osmond was engineered by Madame Merle, having defied Osmond to visit her dying cousin Ralph in England, and having been kissed by Caspar Goodwood with a force that promises escape, turns away from rescue and goes back to Rome [1]. The final pages give no scene of reconciliation and no guarantee that Osmond will relent. Isabel simply understands that she must return, and the novel closes on the knowledge rather than on its consequences. Few endings in English fiction have generated more argument about whether a heroine is acting freely or surrendering.\n\nThe argument begins with Isabel's own language of freedom. Arriving from Albany to Gardencourt, the Touchett house in England, she presents herself as a young woman determined to see life, to choose for herself and to avoid the fate of being merely married off [1]. She refuses Lord Warburton, whose rank and kindness would make her a great lady, and Caspar Goodwood, whose American energy and persistence offer a different kind of possession. Refusal is her first proof of selfhood. The tragedy is that the same desire to choose, once funded by Ralph's inheritance, leads her to Osmond, the man who most completely wishes to turn choice into ornament.\n\nJames's preface famously describes the novel as the portrait of a young woman affronting her destiny, and the composition grows from Isabel's consciousness rather than from a plot imposed upon her [1]. That claim should guide interpretation of the ending. If Isabel were only a victim, return would be pathology. If she were only a free agent, marriage to Osmond would be inexplicable. James holds both truths in a single consciousness: she chooses, she is deceived, she recognises the deception, and she still treats the choice as hers to answer for.\n\nThis article argues that collection is the novel's governing metaphor for false freedom. Osmond collects objects, tastes, people and finally a wife whose intelligence and fortune will complete his arrangement of himself [1][2]. Madame Merle, who understands surfaces as a social art, helps place Isabel in the collection while concealing that Pansy, Osmond's daughter, is also hers. Against collection James sets consciousness: the long night vigil in which Isabel reviews her marriage, the visits to Ralph, and the final recognition that Goodwood's rescue would be another form of ownership. Return is her refusal to be transferred between collectors.\n\nFive episodes structure the analysis. First, Gardencourt and the refusals establish Isabel's theory of freedom. Second, Ralph's gift of money tests that theory by removing material limits. Third, Florence and Osmond's courtship show how aesthetic taste can disguise appetite. Fourth, the Roman marriage, Pansy's attempted disposal to Warburton and the Countess Gemini's revelation expose the collection's hidden wiring. Fifth, Ralph's death and Goodwood's kiss force Isabel to decide what ownership of a mistaken life requires.\n\nThe reading must avoid two simplifications. The first treats Isabel as a feminist heroine avant la lettre whose return is a coded victory. James gives her intelligence and courage, but he also gives her a period-bound sense of marriage, reputation and obligation that cannot be wished away [3][4]. The second treats her as a dupe whose suffering proves female incapacity. That reading ignores the novel's sustained respect for her inner life and the moral clarity she achieves before the end. Isabel is neither emblem nor warning. She is a consciousness learning the price of its own ideals.\n\nMoney is central to that price. Ralph persuades his dying father to leave Isabel a fortune so that she may meet the requirements of her imagination [1]. The gift is loving and catastrophic. It makes her a prize in the European marriage market and gives Osmond and Merle a motive to hunt her. James thus refuses the sentimental idea that resources automatically liberate. Capital without knowledge of the social field becomes bait, and Isabel's very independence makes her visible to predators who understand the field better than she does.\n\nThe house of the title in this article is therefore both literal and figurative. Palazzo Roccanera in Rome is the dark house where Isabel's marriage suffocates, but it is also the structure of consequences she built by choosing Osmond. Goodwood offers to carry her out of that house into his own future. Isabel's return asserts that a self cannot be rescued by being repossessed. Whether that assertion is noble or ruinous remains, deliberately, the reader's burden as much as hers.\n\nThe research problem can be stated as a question. Why does Isabel, who begins by refusing definitions, end by returning to the definition that most injures her? The gap in simpler readings is that return is treated either as surrender or as secret victory, whereas this article treats it as ownership under constraint. That is the original contribution claimed here: a new framework in which collection and consciousness, rather than freedom and submission, organise the ending.\n\nHenrietta Stackpole, the American journalist who follows Isabel to Europe, provides a useful contrast. Henrietta writes, travels, interferes and eventually marries Mr Bantling on terms that surprise even herself. She is often comic, but her energy exposes the narrowness of the roles offered to Isabel. Journalism gives Henrietta a public voice, however vulgar James makes it sound. Isabel has intelligence without a profession, fortune without a field and curiosity without an institution to receive it. Marriage becomes the only plot capacious enough for her gifts, which is why choosing a husband feels like choosing a life.\n\nMrs Touchett offers another contrast. Isabel's aunt lives apart from her husband, manages her own movements and speaks with a bluntness that cuts through European performance. She is not warm, but she is uncollected. Her example shows that a woman of Isabel's class could inhabit separation without romantic rescue, although at the cost of eccentricity and emotional coldness. Isabel does not follow that path. She wants unity of feeling and form, a marriage that expresses her inner life, and that desire makes Osmond's aesthetic performance fatally legible as depth."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Jamesian consciousness is the first frame. Dorothy Krook's early study of the ordeal of consciousness in James emphasised the moral drama enacted inside perception itself, where seeing clearly is an achievement rather than a given [5]. Isabel's night vigil, in which she sits motionless while reviewing the history of her marriage, is the novel's centre of gravity precisely because nothing outward happens [1]. She understands that Osmond hates her for having a mind of her own, that Merle has used her, and that the life she chose as an expression of freedom has become a prison built from her own preferences. Consciousness does not free her. It makes evasion impossible.\n\nMillicent Bell's account of meaning in Henry James helps explain why such inward scenes carry plot weight [6]. In James, interpretation is action. Characters advance by reading one another, misreading surfaces and revising judgements under pressure. Isabel's tragedy is a failure of reading before it is a failure of conduct. She reads Osmond's poverty, taste and apparent indifference to society as signs of a superior inner life. Merle encourages the reading because she knows Isabel wants a husband who will not limit her imagination. The collector is mistaken for a fellow contemplative.\n\nAesthetic theory supplies the second frame. Jonathan Freedman's work on taste and professionalism in James shows how aesthetic judgement becomes a social weapon in a culture where old rank and new money compete [2]. Osmond's taste is not innocent refinement. It is a claim to superiority that requires objects and people to confirm it. His house in Florence, his drawings, his carefully arranged rooms and his disdain for the vulgar world all advertise a self that must be admired without exertion. Isabel, rich and intelligent, is the acquisition that would prove the advertisement true.\n\nGender criticism complicates any celebration of Isabel's choice. Priscilla Walton and Alfred Habegger, in different ways, show James negotiating the woman question through heroines whose intelligence exceeds the roles available to them [3][4]. Isabel wants experience, knowledge and self-determination in a society that offers women marriage as the principal plot. Her refusals of Warburton and Goodwood are genuine acts of will, but the field in which she wills is rigged. Osmond and Merle exploit exactly the ideals that make her admirable: her wish not to be mercenary, her admiration for disinterested taste, her belief that a chosen marriage must be freer than an arranged one.\n\nRevision is a further frame. Philip Horne's study of James and revision reminds readers that the 1908 New York Edition text intensifies the novel's psychological notation [7]. The later James sharpens Isabel's awareness and Osmond's coldness, making the marriage less a melodramatic trap and more a study in incompatible modes of attention. This article follows the revised text as most modern editions present it, while noting that the ending's ambiguity exists in both versions. Isabel returns in 1881 and in 1908. Revision deepens the consciousness that returns; it does not change the direction of travel.\n\nRoss Posnock's account of curiosity in James offers a useful counterweight to readings of Isabel as merely naive [8]. Curiosity, for Posnock, is a serious mode of engagement with the world, opposed to both acquisitiveness and renunciation. Isabel begins curious: she wants to see, to know, to test life against her imagination. Osmond is acquisitive: he wants to own the curious woman and still her movement. Goodwood, for all his sincerity, is also acquisitive in manner, pressing his claim as if persistence created right. The final choice is thus between two forms of possession and a return that, however painful, keeps the question of Isabel's future in her own hands.\n\nJohn Carlos Rowe's theoretical reading of James stresses the international theme and the pressure of American innocence inside European forms [9]. Isabel's Americanness is not simple virtue. It includes confidence that sincerity can read character, that money can be neutral and that a self can be authored without regard to inherited scripts. Europe, in the novel, is not simple corruption either. Ralph, an American invalid in England, sees most clearly; Henrietta Stackpole, the American journalist, is vulgar and loyal; Merle, American by birth and European by performance, is the most dangerous reader of all. Nationality explains less than attention.\n\nFinally, the ethics of promise frames the ending. Isabel married Osmond before witnesses, in a ceremony she entered as an act of freedom [1]. To leave him for Goodwood would not merely break a legal bond; it would confirm that her choices are provisional until a stronger man offers a better plot. James does not ask readers to approve the marriage vow as an institution. He asks what a person owes to a self that chose badly under deception. Isabel's answer, return without illusion, is the novel's hardest gift.\n\nRecent work on attachment and ordinary language helps specify Isabel's desire. Rita Felski's Hooked argues that attachment to texts, persons and forms is a serious mode of relation rather than a lapse from critique [10]. Isabel attaches herself to an image of Osmond as the man whose taste will let her imagination breathe. The attachment is not foolishness alone. It is a bid for a life in which inner and outer form coincide. Osmond exploits the bid by offering form without reciprocity, a frame that slowly becomes a cell.\n\nToril Moi's Revolution of the Ordinary defends attention to everyday language against theories that treat meaning as hidden depth [11]. James's novel rewards that defence. Isabel's fate turns on ordinary phrases: proposals refused, compliments accepted, a sister-in-law's revelation, a promise to Pansy, a suitor's plea at the end. Consciousness in James is not a separate realm behind speech. It is made and unmade in conversation, where a sentence can open a future or close it. The final return is prepared by many small sentences in which Isabel learns what others intend her to be.\n\nThese recent lenses do not replace the older James criticism. They extend it by naming the affective and linguistic mechanisms through which collection works. Osmond collects by attaching Isabel to his self-image and by policing the ordinary language of the household, correcting her opinions until speech itself becomes obedience. Her resistance begins when she trusts her own reading of a room, a face and a silence more than the definitions supplied by husband, friend or rescuer."
+    },
+    {
+      "title": "Method",
+      "text": "The method is qualitative close reading organised by episode, with attention to three variables: what Isabel believes she is choosing, what other characters intend her to choose, and what the narration allows the reader to know beyond her belief. This triangulation suits a novel in which dramatic irony is produced less by hidden facts than by unequal reading skills [1][6]. Isabel often sees the same rooms, faces and phrases as the reader, but assigns them different meanings until experience revises her interpretation.\n\nFive episodes were selected for structural symmetry. Gardencourt and the refusals open the question of freedom. Ralph's inheritance changes its material conditions. The Florentine courtship supplies the false answer. The Roman marriage and Gemini revelation expose the mechanism. Ralph's death and the Goodwood kiss pose the final decision in its purest form, with rescue offered and refused. Together they trace an arc from refusal as selfhood, through choice as trap, to return as ownership.\n\nOther material enters as supporting evidence rather than as separate cases. Henrietta Stackpole's journalism and eventual marriage, Edward Rosier's love for Pansy, Warburton's renewed courtship in Rome, Mrs Touchett's brisk independence and the Countess Gemini's compromised knowledge all illuminate the main arc [1]. Excluding them as independent episodes keeps the argument focused on Isabel's consciousness, which James identifies as the novel's originating centre. A fuller social reading would give Pansy more weight, and the limits section below acknowledges that cost.\n\nSecondary literature is used as a set of lenses rather than as authority to be summarised. Krook and Bell guide the treatment of consciousness and interpretation [6][5]. Freedman guides the analysis of taste as social power [2]. Walton and Habegger keep gender and period constraint in view [3][4]. Posnock's curiosity distinguishes Isabel's desire to know from Osmond's and Goodwood's desires to possess [8]. Where these lenses conflict, especially over the ending, the conflict is reported because the novel's power depends on sustaining it.\n\nTwo indices summarise the coding as interpretive heuristics. The first relates collection pressure to conscious resistance; the second relates ownership of a mistaken choice to the availability of rescue. They are not measurements and claim no statistical force. Their purpose is to make the argument inspectable: as collection pressure rises, Isabel's freedom narrows, but as recognition rises, return becomes intelligible as ownership rather than collapse. A reader who rejects the coding can locate the disagreement in specific episodes.\n\nA table codes the five episodes by Isabel's belief, others' intention, narrative knowledge and residue. Coding was performed by the author from the published text. Another reader might describe Gardencourt as less free or the ending as more coerced, and those differences are legitimate. The claim rests on recurrence: in each episode Isabel is offered a definition of herself by someone else, and the drama lies in whether she accepts, mistakes or finally refuses the definition.\n\nQuotation is minimal and paraphrase predominates, although James is long out of copyright in the original text. The reason is analytical rather than legal. James's sentences enact consciousness through subordination and delay, and short quotations cannot carry that movement. Episode, place and participant are therefore identified precisely so that readers can test the reading against any edition. The revised text is followed where modern editions differ in wording.\n\nThe method's limits should be plain. Close reading of a canonical novel cannot settle what James intended every reader to conclude, and it must not turn Isabel into a case study for a modern thesis she could not have held. What it can show is how the text distributes knowledge, sympathy and blame. On that distribution the ending depends: readers who have lived inside Isabel's consciousness cannot treat her return as a stranger's folly, however much they may wish her to run.\n\nThe procedure followed explicit steps. First, selection criteria required episodes in which Isabel is offered a definition of herself by another character and must accept, refuse or misread it. Second, inclusion required a change in knowledge, money or obligation that altered later choices. Third, exclusion removed scenes that repeated a social effect without changing Isabel's understanding, although they were retained as supporting data. This protocol keeps the analysis centred on consciousness while acknowledging the social field that constrains it.\n\nSources were searched in a deliberate order. The primary source was the novel in its revised form, read before secondary criticism, with Edel's biography as historical background [12], so that Isabel's recruitment of sympathy could be felt before it was analysed. Secondary sources were then reviewed for narration, taste, gender and revision. That order matters because James makes readers share Isabel's misreading of Osmond to a degree. A method that begins with the solution cannot explain why the trap was plausible.\n\nComparison used a negative-case rule. Ralph's deathbed recognition and Mrs Touchett's independence were treated as cases in which attention or separation does not become collection. If the argument could not explain those cases, it would be too broad. Ralph attends without acquiring, Mrs Touchett separates without rescue, and both clarify by contrast what Osmond and Goodwood share despite their different manners. The comparison therefore protects the claim from treating every relationship in the novel as possession."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Gardencourt establishes Isabel's theory of freedom as refusal. She arrives in England eager for experience and immediately becomes the object of other people's plots: Mrs Touchett's brisk management, Ralph's affectionate observation, Warburton's proposal and Goodwood's pursuit from America [1]. Her refusals are not coyness. Warburton offers a great position that would define her before she has defined herself. Goodwood offers intensity that feels like another definition, the wife of a forceful man whose will would organise her life. To say no is to keep the future unwritten, and Isabel experiences that openness as the essence of selfhood.\n\nRalph understands her better than anyone and still harms her by helping. Dying slowly, he persuades his father to divert a large fortune to Isabel so that her imagination will not be starved by poverty [1]. The gift is an act of love from a man who cannot offer marriage and who delights in watching her freedom. It is also the novel's central irony. Money removes the need to marry for support and simultaneously makes Isabel worth hunting. Ralph later recognises that he has, in effect, put a weapon into the hands of those who would use her, although his intention was to arm her against limitation.\n\nFlorence converts that vulnerability into courtship. Madame Merle, accomplished, apparently selfless and secretly Osmond's former lover and Pansy's mother, presents Osmond as a man of taste whom the world has undervalued [1]. Isabel reads his small house, his drawings, his daughter and his disdain for society as evidence of an inner life too fine for ambition. In fact, Osmond's indifference is a strategy. He wants wealth without the appearance of wanting it, and a wife whose intelligence will reflect his discernment. Merle knows Isabel's ideals well enough to aim Osmond at them.\n\nThe courtship scenes are painful because Isabel is not stupid. She asks questions, weighs objections from Ralph and Mrs Touchett, and chooses Osmond against advice [1]. James refuses the comfort of making her merely deceived by a villain's mask. She collaborates in the misreading because Osmond flatters her theory of herself: marrying a poor, cultivated man seems to prove that her fortune has not corrupted her and that her choice is free from mercenary calculation. The trap works by offering her an image of her own virtue. Collection begins as self-portraiture.\n\nRome reveals the collection's terms. Isabel's marriage becomes a performance of Osmond's taste, her opinions corrected, her friendships discouraged, her intelligence treated as an impertinence when it does not adorn him [1]. The night vigil is the turning point. Sitting alone, she reviews the marriage and understands that Osmond hates her for the very independence he courted. She also understands that she has been used by Merle, although the full fact of Pansy's maternity is still withheld. Consciousness arrives as knowledge without exit. She can see the house clearly and still be inside it.\n\nPansy sharpens the moral stakes. Osmond wishes to marry his daughter to Warburton for rank, overriding Pansy's love for Edward Rosier and treating her obedience as another collected object [1]. Isabel's sympathy for Pansy is partly identification: both women are being arranged by Osmond's idea of form. When Isabel later promises Pansy she will return, the promise matters to the ending. Flight with Goodwood would abandon Pansy to Osmond and Merle without the one adult who has recognised her as a person rather than a piece.\n\nThe Countess Gemini's revelation completes the wiring diagram. Osmond's sister tells Isabel that Merle is Pansy's mother and that the marriage was arranged to secure Isabel's money for Osmond and his child [1]. The scene is melodramatic in content and Jamesian in effect. Isabel does not faint or rave; she absorbs the fact into a consciousness already prepared by the vigil. Merle's subsequent departure and Isabel's defiance of Osmond's prohibition on visiting Ralph show a woman no longer asking permission to know. She goes to Gardencourt because Ralph is dying and because obedience has lost its moral claim.\n\nRalph's deathbed scenes give Isabel the only reciprocal recognition in the novel. Cousin and cousin understand what the gift did, what Osmond is and what Isabel has suffered, without turning understanding into a rescue plot [1]. Ralph does not tell her to leave Osmond or to stay. He receives her grief and returns love without possession. Against Osmond's collection and Goodwood's pursuit, Ralph models attention that does not acquire. His death removes the witness who knew her before the trap, leaving Isabel alone with the choice the ending requires.\n\nGoodwood's final kiss then tests whether escape can be distinguished from transfer. He arrives with the old persistence, now justified by her evident unhappiness, and urges her to come away with him [1]. The kiss is described as a force that threatens to overwhelm her will, and Isabel's flight from it is not prudery. She recognises that Goodwood's rescue would decide her future by masculine urgency just as Osmond's courtship decided it by aesthetic manipulation. To run with Goodwood would prove that her life is authored by whichever man presses hardest at the decisive moment.\n\nReturn, by contrast, asserts authorship without promising happiness. Isabel goes back to Rome because she chose Osmond, because she promised Pansy, because she will not let Merle's deception convert her into a fugitive from her own act, and because the marriage, however poisoned, is the consequence she must answer for [1]. Critics who call this submission understate the defiance inside it: she returns having disobeyed Osmond, knowing his secret and no longer believing his account of her. Critics who call it triumph understate the cost: she returns to a house where her mind is hated.\n\nThe table summarises the recurrence. In each episode someone offers Isabel a definition: great lady, rich free agent, discerning wife, collected ornament, rescued woman. Her development lies in learning to identify the offer as an offer. At Gardencourt she refuses definitions she does not want. In Florence she accepts one that flatters her. In Rome she sees through it. At the end she refuses the last definition, rescue, because accepting it would surrender the very selfhood the other definitions threatened.\n\nThat is why the ending continues to disturb. James denies readers the satisfaction of seeing Isabel either punished for ambition or rewarded with escape. He leaves her walking back into consequence with open eyes. The portrait is complete not because her future is settled, but because her consciousness has become equal to its own history. Freedom, the novel suggests, is not the power to undo a choice. It is the refusal to let anyone else own the meaning of having made it.\n\nEdward Rosier and Pansy supply the subplot that judges the main plot. Rosier, a young American collector of bibelots, loves Pansy sincerely and is dismissed by Osmond as insufficiently rich and insufficiently grand. The irony is exact: the collector of objects is rejected by the collector of people because his collection cannot raise Pansy's price. Isabel sees the injustice and sympathises, but sympathy inside Palazzo Roccanera has limited power. She can promise Pansy fidelity, not freedom. That promise later binds her return with a moral weight that abstract duty alone would not carry.\n\nWarburton's reappearance in Rome tests Isabel's earlier refusal. The great lord who once offered her a position now courts Pansy, perhaps because Pansy resembles the Isabel he lost and perhaps because Osmond's ambition makes the match glitter. Isabel watches a man she refused being used as an instrument in her husband's collection. The scene revises Gardencourt. Refusing Warburton preserved her future then; it cannot preserve Pansy's future now. Freedom exercised once does not govern the field forever, and Isabel learns that consequences migrate to other women.\n\nThe death of Isabel's child, mentioned briefly and never sentimentalised, darkens the marriage beyond aesthetic incompatibility. A son born and lost inside the Osmond household binds Isabel to Rome by grief as well as by vow. James withholds the scene because the novel's subject is consciousness, not domestic melodrama, but the fact matters. Return is not to an abstract husband. It is to a house where her child died, her stepdaughter waits and her own past is stored in rooms she cannot simply abandon to Goodwood's urgency.\n\nMadame Merle's final scenes complicate villainy. Exposed by the Countess Gemini and confronted by Isabel, Merle does not collapse into confession or repentance. She departs for America, carrying her ruined scheme and her maternity as secrets that have lost their use. James grants her a bleak dignity: she too attached herself to Osmond, bore his child and spent years arranging a future that required Isabel's money. Merle is collector and collected, agent and victim of the same aesthetic economy. Isabel's recognition of that doubleness prevents hatred from becoming another simple plot.\n\nGoodwood's persistence must be judged with similar doubleness. He is sincere, constant and brave in his devotion, and he is also unable to hear refusal as information. From Albany to Gardencourt to the final garden, he treats Isabel's no as a delay rather than a decision. The kiss therefore frightens her not because desire is absent but because force is present. She feels the pull of being carried out of consequence and recognises the pull as a threat to the self she has finally authored. Flight from Goodwood is flight from a second collection, warmer than Osmond's and therefore harder to refuse.\n\nHenrietta's marriage and Mrs Touchett's independence frame the ending without resolving it. Henrietta accepts a husband after insisting on her American freedom, suggesting that compromise need not be defeat. Mrs Touchett lives apart, suggesting that separation need not be rescue. Isabel chooses neither compromise nor separation in those forms. She returns to a marriage she knows is poisoned, carrying knowledge neither Henrietta nor Mrs Touchett had to earn in the same way. The difference is the portrait's final shade.\n\nThe garden at Gardencourt, where Goodwood makes his final appeal, returns Isabel to the landscape of her first refusals with knowledge she did not possess then. Lawns, trees and open air once symbolised a future unwritten. Now openness itself has become a temptation, because running across that openness with Goodwood would feel like freedom while repeating possession. James stages the choice outdoors to show that space cannot decide it. Isabel must carry the decision back through the house, past Ralph's death room and towards Rome, converting landscape into conscience."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Isabel Archer returns to Rome because every alternative offered to her would repeat the original error in a new costume. Warburton would have made her a position, Goodwood would make her a rescue, Osmond made her an ornament and Merle made her an instrument. Return does not undo the ornament or the instrument, but it denies Goodwood the final authorship of her story. She goes back as a woman who knows how she was used, who has disobeyed the husband who forbade her journey and who has promised Pansy not to abandon her. The house is still a trap. It is no longer a mystery.\n\nThis reading preserves both sides of James's achievement. Isabel is responsible and deceived, courageous and constrained, lucid and still bound. To call her return mere submission ignores the consciousness James has built across hundreds of pages, the vigil, the defiance and the recognition that rescue can be possession by another name. To call it liberation ignores the dark house waiting in Rome and the husband whose hatred of her mind will not be cured by her honesty. The ending's force lies in refusing both consolations.\n\nCollection and consciousness name the opposing principles. Osmond collects because he cannot create; he arranges objects and people to prove a taste he mistakes for a soul. Isabel's consciousness, by contrast, creates meaning under pressure, revising her past until she can inhabit it without illusion. That creation does not save her from consequence. It saves her from being only what Osmond, Merle or Goodwood intended her to be. In a novel built from a young woman's affronting of destiny, that distinction is the destiny.\n\nMoney, taste and gender remain the conditions that made the trap possible. Ralph's gift exposed Isabel to hunters, Osmond's taste disguised appetite as refinement and a society that offered women marriage as plot narrowed the field in which her freedom could act. James does not absolve those conditions by honouring her choice. He shows a self formed inside them, choosing with the ideals they gave her and paying with the life they allowed. Modern readers may wish she had other options. The novel's sadness is that wishing does not create them retroactively.\n\nThe final movement therefore asks for a disciplined sympathy. Readers must want Isabel to run and understand why she does not. Her return is an act of moral ownership inside a structure she did not design and cannot simply exit without becoming someone else's design. Whether ownership is enough is left open, as it must be. James closes the portrait at the moment consciousness becomes complete, before consequence can turn it into melodrama. Isabel walks back towards Rome carrying the one possession Osmond could not collect: knowledge of what her freedom cost and refusal to sell its meaning for rescue.\n\nPansy's promise, the dead child, Merle's departure and Goodwood's force all gather in the final movement. Isabel does not return because Rome is good, because Osmond deserves her or because suffering ennobles her. She returns because the alternatives would falsify the history she has finally learned to read. Rescue would make Goodwood the author, flight would abandon Pansy and denial would restore Merle's plot. Ownership is the only act left that belongs to her.\n\nThat ownership should not be mistaken for a recommendation. James does not ask readers to praise the marriage system, Osmond's cruelty or the social field that made Isabel's fortune a trap. He asks readers to recognise a consciousness that refuses to be transferred even when transfer wears the face of love. The house in Rome remains dark. The woman walking back to it is no longer deceived about the darkness, and that knowledge, carried without illusion, is the portrait's final light.\n\nThe garden therefore does not offer an exit from the portrait but a final test of its composition. Isabel leaves the open air by choice, not because she loves confinement, but because she has learned to distinguish openness from authorship. That distinction, painful and lucid, is what she carries back to Rome."
+    }
+  ],
+  "slug": "house-she-must-return-to-isabel-osmond-portrait-lady-james",
+  "tables": [
+    {
+      "caption": "Five episodes: belief, intention and residue",
+      "rows": [
+        [
+          "Episode",
+          "Isabel believes",
+          "Others intend",
+          "Narrative knowledge",
+          "Residue"
+        ],
+        [
+          "Gardencourt refusals",
+          "Freedom as refusal",
+          "Marriage as definition",
+          "Will exceeds roles",
+          "Open future"
+        ],
+        [
+          "Ralph's fortune",
+          "Independence secured",
+          "Love and observation",
+          "Money attracts hunters",
+          "Visibility"
+        ],
+        [
+          "Florence courtship",
+          "Disinterested choice",
+          "Acquisition of wife and fortune",
+          "Merle conceals maternity",
+          "Trap chosen"
+        ],
+        [
+          "Roman marriage",
+          "Consequence endured",
+          "Ornament and obedience",
+          "Vigil reveals hatred",
+          "Knowledge without exit"
+        ],
+        [
+          "Goodwood kiss",
+          "Rescue refused",
+          "Possession by urgency",
+          "Return as ownership",
+          "Consequence resumed"
+        ]
+      ],
+      "source": "Author's coding of episodes discussed in Results and Discussion"
+    },
+    {
+      "caption": "Collection pressure and conscious resistance",
+      "rows": [
+        [
+          "Phase",
+          "Collection pressure",
+          "Resistance",
+          "Result"
+        ],
+        [
+          "Gardencourt",
+          "Moderate",
+          "High",
+          "Refusals"
+        ],
+        [
+          "Florence",
+          "High, disguised",
+          "Misdirected",
+          "Marriage chosen"
+        ],
+        [
+          "Rome",
+          "Very high",
+          "Rising in vigil",
+          "Defiance"
+        ],
+        [
+          "Ending",
+          "Rescue as transfer",
+          "Complete recognition",
+          "Return"
+        ]
+      ],
+      "source": "Author's interpretive summary"
+    }
+  ],
+  "title": "The house she must return to: collection, consciousness and refusal in Henry James's The Portrait of a Lady"
+}
