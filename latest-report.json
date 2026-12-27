@@ -1,12 +1,96 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "agricultural-fair-seduction-cliches-emma-rodolphe-madame-bovary-flaubert",
+      "title": "Manure and moonlight at the fair: seduction, cliché and civic ceremony in Madame Bovary",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:44:00Z",
+      "published_long": "26 December 2026, 23:44 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how borrowed language at the Yonville agricultural fair can be ridiculous and effective at once. The method codes the chapter's intercut voices by speaker, formula and interruption, treating adjacency as argument. The result is an alibi thesis. Civic ceremony gives Rodolphe's seduction of Emma cover, occasion and audience, while romantic fatality gives the fair a private meaning she can carry home. Catherine Leroux and her medal for a lifetime of service reveal the bargain Emma refuses. The conclusion is that Flaubert distributes irony across every discourse, including the reader's. Seduction and civic ceremony share formulas of inevitability, and exposure does not prevent belief when a formula names a real lack. Homais writes the public record while Emma's private record becomes debt and death. The window, the platform and the prize list distribute looking, speaking and paying unequally. Rodolphe's later dismissal letter repeats the fair's borrowed language. Criticism itself sits at the window and must hear its own formulas interrupted.",
+      "keywords": [
+        "Gustave Flaubert",
+        "Madame Bovary",
+        "Emma Bovary",
+        "Rodolphe",
+        "cliché",
+        "agricultural fair"
+      ],
+      "code": "dcmPUnfUN2qs"
+    },
+    {
+      "slug": "sea-poem-reply-reversed-rhyme-words-answer-audit",
+      "title": "The Sea Answers Backwards: Reversed Rhyme Words in a Reply Poem Audit",
+      "discipline": "Literature",
+      "bncc": "EM13LP050",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:21:01Z",
+      "published_long": "27 December 2026, 02:21 UTC (GMT)",
+      "abstract": "The objective of this article is to audit how reversed rhyme words shape a contemporary reply poem answering a famous sea poem. The method uses a declared composite model with twenty-four invented reading sessions and four hundred eighty invented readers. Half of the readers meet a reply that reuses the source poem's fourteen rhyme words in reverse order. The other half meet a matched reply that keeps the same themes but chooses fourteen fresh rhyme words. Readers then recognise the source, recall rhyme words, rate originality, and discuss what the sea means. The results show that reversed rhyme words raise source recognition and recall without removing perceived originality. Discussion turns more often toward return, homecoming, and unfinished voyages in the reversed condition. The cost is difficulty, because the inherited endings constrain syntax and delay easy paraphrase. The contribution of this novel audit is to treat rhyme order as a directional signal between poems. The conclusion is that the sea answers backwards when the reply walks the source poem's endings in reverse. Reversed rhyme words therefore make intertextual dialogue audible before any theme is explained.",
+      "keywords": [
+        "reply poem",
+        "reversed rhyme words",
+        "intertextuality",
+        "sea poem",
+        "Brazilian literature",
+        "close reading"
+      ],
+      "code": "6Q0NYcX9E1r3"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "condominium-meeting-play-proxy-votes-absent-voices-power-audit.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/12 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'short-play-condominium-meeting-power-dispute-review' title 'The Agenda Is the Plot: A Short Play of a Condominium Meeting' (title word overlap 50%/27%, must be under 40%; shared words: ['condominium', 'meeting', 'play']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: condominium-meeting-play-proxy-votes-absent-voices-power-audit | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/12 reference titles are about this theme (title/keywords); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'short-play-condominium-meeting-power-dispute-review' title 'The Agenda Is the Plot: A Short Play of a Condominium Meeting' (title word overlap 50%/27%, must be under 40%; shared words: ['condominium', 'meeting', 'play']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "convict-file-marshes-pip-great-expectations-dickens-debt.json",
+      "reasons": [
+        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'great-expectations-pip-magwitch-ambition-shame-dickens' title 'Great Expectations and the Price of Ambition: Pip, Magwitch, and the Education of Shame' (title word overlap 50%/27%, must be under 40%; shared words: ['expectations', 'great', 'magwitch', 'pip']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: convict-file-marshes-pip-great-expectations-dickens-debt | discipline: Literature | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'great-expectations-pip-magwitch-ambition-shame-dickens' title 'Great Expectations and the Price of Ambition: Pip, Magwitch, and the Education of Shame' (title word overlap 50%/27%, must be under 40%; shared words: ['expectations', 'great', 'magwitch', 'pip']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "grass-under-boot-soles-catalogues-multitude-whitman-song-myself.json",
+      "reasons": [
+        "PDF missing title: expected text \"Grass under boot-soles: catalogues, multitude and relinquishment in Whitman's So\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: grass-under-boot-soles-catalogues-multitude-whitman-song-myself | discipline: Literature | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Grass under boot-soles: catalogues, multitude and relinquishment in Whitman's So\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "rooted-olive-bed-test-penelope-odysseus-odyssey-homer.json",
+      "reasons": [
+        "theme already published or too similar to published 'the-odyssey-and-scar-recognition-on-a-returning-hero-in-homer' title 'The Odyssey and scar recognition on a returning hero in Homer' (title word overlap 50%/23%, must be under 40%; shared words: ['homer', 'odyssey', 'recognition']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: rooted-olive-bed-test-penelope-odysseus-odyssey-homer | discipline: Literature | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'the-odyssey-and-scar-recognition-on-a-returning-hero-in-homer' title 'The Odyssey and scar recognition on a returning hero in Homer' (title word overlap 50%/23%, must be under 40%; shared words: ['homer', 'odyssey', 'recognition']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "turkey-hearts-love-medicine-lipsha-erdrich-kinship-claims.json",
+      "reasons": [
+        "theme already published or too similar to published 'love-medicine-linked-stories-and-love-medicine-on-the-reservation' title 'Love Medicine: Linked Stories and Love Medicine on the Reservation' (title word overlap 40%/13%, must be under 40%; shared words: ['love', 'medicine']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: turkey-hearts-love-medicine-lipsha-erdrich-kinship-claims | discipline: Literature | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'love-medicine-linked-stories-and-love-medicine-on-the-reservation' title 'Love Medicine: Linked Stories and Love Medicine on the Reservation' (title word overlap 40%/13%, must be under 40%; shared words: ['love', 'medicine']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 297464,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-dcmPUnfUN2qs",
+    "Dragonfly-6Q0NYcX9E1r3"
+  ]
 }
