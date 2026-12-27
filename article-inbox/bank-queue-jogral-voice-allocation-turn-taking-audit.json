@@ -1,0 +1,336 @@
+{
+  "slug": "bank-queue-jogral-voice-allocation-turn-taking-audit",
+  "title": "Who Speaks in the Bank Queue? Voice Allocation and Turn Taking in a Student Jogral",
+  "language": "en",
+  "article_type": "theoretical",
+  "discipline": "Literature",
+  "journal": "Dragonfly Journal of Literature",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T00:55:18Z",
+  "bncc": "EM13LP054",
+  "classification": [
+    "Literature",
+    "Authorial Creation and Derived Productions"
+  ],
+  "abstract": "The objective of this article is to examine who speaks in a bank queue when students turn waiting into a jogral, a short choral speaking piece. Voice allocation and turn taking are the two measures used throughout the study. The method codes an invented student jogral of thirty six cues, divided into four equal parts. Each cue receives one voice kind, and each join between cues receives one handoff kind. Waiting motifs are counted separately, so objects and phrases do not hide behind loud voices. The results show that collective voices carry twenty of thirty six cues, while solo voices carry twelve. Echo and unison together shape twelve of thirty five handoffs, almost as many as direct answers. Ticket numbers form the largest waiting motif, ahead of clocks, chairs, phones, and rain. The conclusion is that the queue becomes audible as a small public, not as one hero with background noise. This contribution offers teachers a simple audit for choral scripts before rehearsal begins. It also protects quiet parts, because silence and whispering can be counted rather than forgotten. A bank queue, read this way, teaches timing, listening, fairness, and shared authorship.",
+  "keywords": [
+    "bank queue jogral",
+    "voice allocation",
+    "turn taking",
+    "choral speaking",
+    "waiting motifs",
+    "student authorship"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bank queue looks silent from the door. People stand, sit, glance at phones, and watch a number board. Yet anyone who has waited in one knows its sound. A chair scrapes. A ticket printer clicks. Someone sighs, asks a question, or laughs at the delay. The problem for a theatre class is how to stage that sound without turning it into a joke about strangers. The question guiding this article is simple to state and hard to answer well. Who speaks in the bank queue, and who is only heard as noise?\n\nThat question matters because a jogral is built from allocation. In Brazilian school practice, a jogral gives lines to solo voices, pairs, half groups, and the full group. The form can make a class sound united. It can also hide unfair choices inside a pleasant chorus. One confident student may receive every sharp line. Another may only repeat the final word. A third may stand in the back and move lips without a real cue. Counting cues does not solve those choices, but it makes them visible before rehearsal hardens them [1].\n\nThe invented piece studied here follows a modest scene. A retired teacher arrives early with a paper bill. A courier enters between deliveries and keeps checking a phone. Two clerks call numbers from behind glass. A child counts chairs. Rain begins at the door, and the queue compresses toward the dry side of the room. Nobody performs a grand speech. The drama comes from waiting, small courtesies, and the fear of losing a place. That modesty is deliberate, because queues test manners more than courage.\n\nA queue also has a strict public order. Numbers promise fairness, yet bodies negotiate exceptions. An older person may be offered a chair. A worker may ask whether a form can be checked quickly. A parent may leave and return, trusting neighbours to guard a place. These acts create a temporary public with rules, memory, and suspicion. Performance studies helps name that temporary public without pretending it is a parliament [2]. The bank hall becomes a stage only when students decide which sounds deserve lines.\n\nThere is a gap in how choral school pieces are often discussed. Teachers may praise energy, diction, and courage, all worthy aims. Less often do they ask how many cues each voice kind receives. Less often still do they ask how turns pass from one speaker to another. A script can sound collective while one voice explains everything. Another script can look fragmented while its echoes build a careful social rhythm. The unknown is therefore formal, not merely thematic. It concerns the join between voices as much as the words inside each line.\n\nThis article treats the jogral as literature made for mouths, ears, and bodies in a room. Reading it silently still matters, because line breaks show intended breath. Hearing it matters more, because overlap can turn courtesy into pressure. The analysis therefore stays close to the written script while imagining performance. It does not claim to report a real class or a real bank. Every cue, count, and character here is an invented composite, declared as such from the start. That honesty keeps the exercise useful without borrowing authority from people who never consented to be studied.\n\nThe contribution is a small audit with three ledgers. The first ledger counts voice kinds across thirty six cues. The second counts handoffs across the thirty five joins between cues. The third counts waiting motifs, the repeated objects and phrases that mark time. Together, the ledgers show whether collectivity is real or only announced. They also show where silence works as a turn rather than as empty space. A new framework is not claimed for all theatre. The claim is narrower and stronger: choral fairness can be inspected line by line.\n\nSuch inspection fits authorial creation in school. Students who write a jogral learn that form is an ethical choice. Giving the full group the last line is easy. Giving a quiet pair the line that changes the scene is harder. Letting an announcement interrupt a confession is harder still. These choices teach composition through consequence. They also teach revision, because a count can reveal a pattern that enthusiasm missed during drafting [3].\n\nThe bank queue is a good test case for another reason. Its official voice is not a person but a number. The board speaks, the printer speaks, and the clerk repeats the machine. Human voices answer, plead, joke, and sometimes refuse the order. A jogral can stage that contest without costumes or scenery. Solo lines can carry private worry. Pair lines can carry negotiation. Half choir lines can carry rumour moving along the row. Full choir lines can carry the moment when private delays become a shared complaint.\n\nReaders should not expect a celebration of banks. The piece criticises delay, opaque fees, and the fatigue of proving identity again. It also notices kindness that institutions rarely record. A stranger holds a door against the rain. Another reads a small print clause aloud for someone with tired eyes. The queue becomes a school of attention. That double view keeps the script from becoming either complaint or advertisement. It asks what people owe one another while a system makes them wait.\n\nThe sections that follow build the argument in order. Theoretical background gathers tools from theatre, narrative, reading, and dialogue. The approach defines the invented script, the coding rules, and the limits of counting. Development and discussion reports the three ledgers and tests rival readings. The conclusion returns to the opening question with the counts in hand. By the end, who speaks should mean more than who has the longest line. It should include who answers, who echoes, who interrupts, and who is allowed to remain silent."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Choral speaking sits between poem, play, and classroom exercise. That in-between position is its strength. A poem trains attention to sound and image. A play trains attention to action and conflict. A classroom exercise trains attention to participation. Augusto Boal argued that theatre can rehearse social change rather than merely picture it [4]. A bank queue jogral follows that line when students test fairness in miniature. The rehearsal is small, but the habits practised are real: listening, yielding, insisting, and repairing a missed cue.\n\nRichard Schechner describes performance as restored behaviour, action marked as not for the first time [2]. A queue is full of restored behaviour. People take tickets, guard places, and read boards in learned patterns. Students restore those patterns with slight exaggeration. The exaggeration reveals rules that daily life hides. When every head turns at a beep, the audience sees obedience and hope in one gesture. When nobody turns, the audience sees exhaustion. Performance theory therefore supports close attention to repeated small acts.\n\nDialogue theory adds a second lens. Mikhail Bakhtin treats utterances as answers to earlier utterances, even when they seem solitary [5]. A complaint about delay answers the number board. A joke answers the complaint. A clerk calling the next number answers both, whether kindly or not. In a jogral, echo is thus never mere repetition. Echo can agree, mock, soften, or steal. Coding echo as a handoff kind preserves that ambiguity while still counting its frequency. Interpretation then asks which echoes build solidarity and which ones flatten a solo voice.\n\nWalter Ong reminds readers that oral forms favour additive, participatory, and situational expression [6]. A queue script built for voices should not sound like an essay cut into lines. It needs formulae that ears can catch: numbers, greetings, warnings, and refrains. Repetition helps memory and lets late listeners rejoin. Yet repetition can also become a cage. If the full choir always repeats the same complaint, the piece stops discovering. Orality theory helps balance catchiness against change across the four parts of the script.\n\nNarrative theory contributes the idea of order and duration. Gerard Genette separates the order of events from the order of telling [7]. The jogral mostly follows clock order, from arrival to counter. Small flashbacks appear when a character recalls a previous visit. Those memories stretch a short wait into a longer history of waiting. Duration matters too. A thirty second silence on stage can feel longer than a page of talk. Counting cues alone would miss that weight, so the approach also records silence as a handoff.\n\nMieke Bal stresses that focalisation shapes who perceives and who is perceived [8]. In the queue, perception rotates. The retired teacher notices chairs and knees. The courier notices minutes and battery level. The clerk notices documents and missing signatures. The child notices shoes, rain, and the printer light. Voice allocation decides whose perception becomes public. If only the courier explains the scene, speed becomes the measure of everyone. If the child receives a turning line, play becomes a form of knowledge.\n\nReader response theory keeps the audience inside the analysis. Louise Rosenblatt describes reading as a transaction between reader and text [9]. A jogral audience completes that transaction with laughter, impatience, or recognition. Students performing for classmates know that many listeners have stood in similar lines. That recognition can tempt easy caricature. A careful script resists mocking accents, age, or poverty for a quick laugh. Respect is therefore a formal constraint, not decoration added after the jokes.\n\nRecent work on transformative reading asks what literature does to readers over time [10]. A queue piece may change how students notice public waiting after the performance ends. They may hear announcements differently. They may notice who gets interrupted in ordinary talk. Such effects cannot be proven from an invented script. Still, the aim shapes design choices. Lines that invite noticing are favoured over lines that only display cleverness. The audit then checks whether noticing is shared across voices.\n\nKarin Kukkonen links literary form to prediction, as readers anticipate what comes next [11]. A number board is a prediction machine. Each beep promises progress and threatens disappointment. The jogral exploits that promise through near numbers and false alarms. A ticket ending in seven is called, while three people hold numbers ending in seven. Prediction fails in public, and the chorus must absorb the error. Counting motifs such as ticket numbers shows how often the script renews that tension.\n\nErika Fischer-Lichte describes performance as an event produced between actors and spectators [12]. That view warns against treating the script as the whole work. Breath, spacing, gaze, and timing will alter every count in a real room. The present audit is therefore a rehearsal tool, not a verdict on performance quality. It can flag a starved voice kind before bodies enter. It cannot guarantee warmth, courage, or comic timing. Naming that limit protects both the numbers and the performers.\n\nPhilip Auslander questions simple oppositions between live and mediated performance [13]. The bank queue already mixes both. A screen calls numbers, a phone shows a balance, and a clerk speaks through glass. Students can stage those layers with voices alone. An announcement cue can sound flat and distant. A whisper can sound close and risky. Liveness here means risk in shared time, not purity from machines. The script uses mediation as a character without giving it a face.\n\nVictor Turner links ritual and theatre through social drama, where breach and redress become visible [14]. A queue breach is small: someone slips ahead, or a number is skipped. Redress may be a joke, an apology, or a clerk reopening the sequence. The jogral turns those micro dramas into structure. Each part contains one breach and one attempt at repair. That pattern gives waiting a plot without inventing a villain. It also gives the chorus a moral job beyond volume.\n\nErving Goffman helps read face work in public encounters [15]. People in queues protect face while asking favours. They smile, apologise, and pretend not to listen. A jogral can expose that labour by giving asides to pairs and whispers. The audience hears what politeness hides. Coding whisper as part of pair and solo cues keeps that labour visible. Without such coding, courtesy looks natural and costless, which it rarely is.\n\nCurricular alignment supports authorial creation and derived production in secondary schooling [16]. Students are expected to create, revise, and present texts for real audiences. A jogral about a bank queue meets that expectation in a compact form. It also invites discussion of work, age, money, and public services. The alignment does not prove literary quality. It explains why the exercise belongs in school and why fairness of participation matters. Theory, curriculum, and counting thus point in the same direction: form distributes dignity."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a structured audit of an invented script. The script has thirty six cues and four parts of nine cues each. The parts are Arrival, Ticket, Delay, and Counter. Each part moves the queue closer to service while raising a small social problem. Arrival establishes weather, chairs, and the first number. Ticket introduces the printer, the board, and a missing document. Delay stretches time through rain, battery anxiety, and rumour. Counter resolves service for some characters and leaves others still waiting.\n\nSelection of material follows one rule: everything counted must be declared. No real student script was collected. No real bank was observed for this article. Characters are composites built from common queue situations. That choice limits empirical claims and strengthens ethical clarity. The article can test a method and read a form. It cannot report how actual classes behave or how actual customers speak. Those questions would need consent, field notes, and a different design.\n\nThe first step assigns each cue exactly one voice kind. Solo means one named character speaks alone. Pair means two voices share a cue, in unison or in quick alternation. Half choir means one side of the group speaks, roughly half the performers. Full choir means every performer speaks, though not always in perfect unison. Announcement means the board, printer, or clerk through glass speaks in an institutional register. Whisper is marked inside solo and pair cues rather than counted as a separate kind. That rule avoids double counting a cue that is both paired and whispered.\n\nThe second step codes the thirty five handoffs between cues. Answer means the next cue responds directly to the previous cue. Echo means the next cue repeats or reshapes words just heard. Overlap means the next cue interrupts or starts before the previous cue ends. Unison entry means a larger voice kind enters on a shared phrase. Silence gap means a marked pause carries the turn before speech resumes. Each handoff receives one kind, chosen by its dominant function. Borderline cases are decided by stage direction first and by wording second.\n\nThe third step counts waiting motifs. A motif is a repeated object or phrase that marks time or fairness. Five motifs are tracked: ticket number, clock, chair, phone battery, and rain at the door. Each mention counts once per cue, even if a word repeats inside the cue. That rule prevents a long cue from inflating a motif. Motif counts therefore measure spread across the script, not verbal bulk. A motif appearing in nine cues touches a quarter of the piece. A motif appearing in three cues can still matter if it closes the action.\n\nCriteria for a balanced jogral are stated before results are read. Collective cues should form a majority, because the form promises shared voice. Solo cues should remain substantial, because character needs a face. Announcement cues should stay a minority, because institution should press on people without replacing them. Echo and unison should be frequent enough to bind the group. Overlap should be present but not dominant, because constant interruption turns listening into combat. Silence should appear at least three times, because waiting without pause becomes mere chatter.\n\nAnalysis compares counts, shares, and placement across the four parts. A share is a count divided by the relevant total. Voice shares use thirty six cues as the denominator. Handoff shares use thirty five joins. Motif shares use twenty seven motif mentions. Placement asks whether a kind clusters early, late, or evenly. Clustering can be expressive. Announcement cues may cluster near the counter. Rain may cluster when the door opens. The audit flags clustering and then asks whether the story earns it.\n\nComparison also uses a simple fairness check for solo lines. Four named characters receive solo cues: teacher, courier, child, and clerk at the glass. The check asks whether any character holds more than half the solo cues. It also asks whether each character receives at least one cue that changes information. A character with only jokes may be present yet powerless. A character with one decisive cue may matter more than counts suggest. Numbers open the question; reading answers it.\n\nInclusion and exclusion rules keep the audit honest. Stage directions are not counted as cues unless they require voiced sound. A beep written as a direction becomes an announcement cue only when performers vocalise it. Laughter written in brackets is not a cue. A repeated refrain counts each time it is cued, because performers must breathe it again. Titles, part names, and this article prose are excluded. The script word count is reported only to show scale, not to rank quality.\n\nThe protocol can be repeated by a teacher in one lesson. Students print the script and mark voice kinds with five colours. Pairs then code handoffs and defend borderline choices. The class totals the ledgers on the board. Revision follows from evidence rather than from taste alone. If solo cues cluster in one character, lines move. If echo dominates, some echoes become answers. If silence never appears, a pause is written where waiting should hurt. Method here is modest, transparent, and teachable.\n\nLimits must stay in view. Counting cannot hear tone, accent, or courage. It cannot know whether a full choir line will sound joyful or forced. It cannot measure whether an audience feels recognised or mocked. The invented script also reflects one imagination, with its blind spots. A real class would bring other queues, other languages, and other memories of banks. The audit should therefore start conversation, not end it. Its value lies in making choices discussable before they become habits.\n\nTwo rival readings are tested in the discussion. The first says the chorus merely decorates a solo story. The second says the institution speaks loudest despite few announcement cues. Both rivals are plausible. A majority of collective cues could still repeat solo ideas. A minority of announcements could still control every turn. The ledgers must therefore be read with placement and function. That caution follows the theory: form distributes dignity, but performance decides whether dignity is felt [12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns voice kinds. Solo cues number 12 of 36, a share of 0.333. Pair cues number 8, a share of 0.222. Half choir cues number 7, a share of 0.194. Full choir cues number 5, a share of 0.139. Announcement cues number 4, a share of 0.111. Collective cues, meaning pair plus half choir plus full choir, total 20 of 36. Their share is 0.556, a clear majority. The finding shows that collectivity is built into the script, not added as a final shout [2].\n\nThat majority needs careful reading. Pair cues do much of the social work. A pair can negotiate, gossip, translate small print, or guard a place. Half choir cues carry rumour and shared noticing. Full choir cues are rarer and therefore heavier. When all voices finally say that the number has not moved, the line lands because unison was saved. Evidence from placement supports that reading. Full choir cues appear once in Arrival, once in Ticket, once in Delay, and twice in Counter. The ending gathers voices without spending them early.\n\nSolo cues remain substantial at one third of the script. The retired teacher receives 4 solo cues. The courier receives 3, the child receives 3, and the clerk receives 2. No character holds more than half the solo cues. The teacher leads, yet the lead is modest. More important, each character changes information at least once. The child notices the printer light. The courier admits a delivery deadline. The clerk reveals a missing signature. The teacher offers a chair and later refuses pity. Presence and power are therefore related but not identical [8].\n\nAnnouncement cues are few, only 4 of 36. Their placement gives them force beyond their share. One announcement opens Ticket with a number far from the room. One interrupts Delay after a confession about debt. Two cluster in Counter, where service finally moves. The institution speaks rarely and still bends time around itself. That pattern supports the second rival reading in part. Loudness is not the same as control. A flat voice through glass can reset every hope in the room [13].\n\nHandoffs tell a second story. Direct answers number 14 of 35 joins, a share of 0.400. Echoes number 7, a share of 0.200. Unison entries number 5, a share of 0.143. Overlaps number 6, a share of 0.171. Silence gaps number 4, a share of 0.114. Echo plus unison total 12 of 35, a share of 0.343. That total nearly matches direct answers. The result indicates that binding the group matters almost as much as exchanging information [5].\n\nEcho deserves special attention because it can help or harm. In Arrival, echo repeats a greeting and makes the room warmer. In Ticket, echo repeats a number and spreads anxiety. In Delay, echo repeats a joke until it turns bitter. In Counter, echo repeats a name gently, so an older customer hears it in time. The same device changes moral colour across parts. Counting echo therefore starts interpretation rather than finishing it. A teacher should ask students to mark each echo as care, mockery, warning, or theft.\n\nOverlap is present but not dominant. Six overlaps in thirty five joins keep urgency alive. Two overlaps belong to the courier, whose phone keeps pulling attention. Two belong to announcement cues cutting across human speech. One belongs to the child, excited by rain. One belongs to a pair correcting a fee rumour. Overlap thus has sources, not just volume. If overlaps belonged only to confident characters, rehearsal would need repair. Here, interruption is distributed and often motivated by the system itself [15].\n\nSilence gaps number 4, meeting the stated criterion. One silence follows the first announcement. One follows the debt confession. One follows the child asking why numbers skip. One precedes the final full choir line. Each silence lets waiting become audible. Without those pauses, the script would describe delay while sounding brisk. With them, breath itself becomes evidence. Students often fear silence on stage. This script teaches that a held pause can be a cue with dignity, not a mistake to cover [12].\n\nWaiting motifs form the third ledger. Ticket numbers appear in 9 cues. Clocks appear in 6 cues. Chairs appear in 5 cues. Phone battery appears in 4 cues. Rain at the door appears in 3 cues. The total is 27 motif mentions. Ticket share is 0.333 of mentions. Clock share is 0.222, chair share is 0.185, battery share is 0.148, and rain share is 0.111. The board and ticket dominate, as they should in a bank. Yet bodily motifs together, chairs plus rain, total 8 mentions. Comfort and weather nearly match the ticket count.\n\nThat near match is the script in miniature. Official time runs through numbers and clocks, 15 mentions together. Lived time runs through chairs, battery, and rain, 12 mentions together. The gap is small enough to stage a contest. A purely institutional script would let numbers swallow the room. A purely lyrical script would forget why everyone is trapped. Here, neither side wins completely. Prediction stays tense because bodies keep answering the board [11].\n\nPlacement across parts sharpens the picture. Arrival has 3 solo cues, 2 pair cues, 2 half choir cues, 1 full choir cue, and 1 announcement. Ticket has 3 solo, 2 pair, 2 half choir, 1 full choir, and 1 announcement. Delay has 3 solo, 2 pair, 2 half choir, 1 full choir, and 1 announcement. Counter has 3 solo, 2 pair, 1 half choir, 2 full choir, and 1 announcement. The pattern is almost even, with a late tilt toward full choir. Evenness may sound dull, yet it protects the ending. The final gathering feels earned because earlier parts did not exhaust unison.\n\nScript scale also matters. The invented jogral has about 1440 spoken words. Arrival carries 340 words, Ticket 360, Delay 380, and Counter 360. Delay is longest, which fits its function. Cue density stays near 2.5 cues per 100 words in each part. No part becomes a monologue with choral decoration. That steadiness supports the first rival reading test. The chorus does not merely decorate a solo story, because collective cues hold the majority in every part. Solo meaning still matters, but it travels through other voices.\n\nA harder question concerns fairness inside collective cues. A half choir can still hide shy students. A pair can still be dominated by one partner. Counts by voice kind cannot see inside the group. Teachers should therefore add a casting ledger during rehearsal. Each student should receive at least one cue where their voice is necessary. Necessity can mean starting an echo, holding a silence, or speaking the word that changes a number. Small necessity beats large exposure for many learners [1].\n\nGender, age, and work also need reading beyond counts. The teacher is older and female, the courier younger and male, the clerk female, and the child ungendered in directions. Those choices could harden stereotypes if played carelessly. The script counters them in specific lines. The teacher reads small print better than the courier. The courier shows tenderness about a delivery for a hospital. The clerk bends a rule kindly and explains the cost. The child asks the sharpest question about fairness. Casting should rotate across rehearsals so no student is trapped in one social mask [4].\n\nLanguage register carries another lesson. Announcement cues use numbers, imperatives, and polite formulae. Solo cues use memory, worry, and humour. Pair cues use negotiation and aside. Half choir cues use rumour and shared observation. Full choir cues use short declarative lines that everyone can own. Students thus learn register as social action. A polite formula can still wound when it arrives too late. A joke can still care when it gives someone time to breathe [6].\n\nThe audit also reveals a weakness. Rain appears only 3 times, yet rain motivates the final compression of the queue. Its late importance may feel underprepared. Revision could add one early rain mention inside an existing pair cue. That change would raise rain to 4 mentions without adding a cue. Ticket mentions would stay at 9, and total mentions would become 28. The example shows how audit leads to surgical revision. One phrase moves, and the ending gains roots.\n\nA second weakness concerns the clerk. The clerk receives 2 solo cues and speaks inside announcement cues. That double position is expressive, because the clerk is both person and system. Still, the clerk never receives a pair cue with a customer. A brief pair cue at the glass could humanise the counter without slowing the ending. Revision might convert one Counter solo cue into a pair cue. Solo total would fall to 11, pair total would rise to 9, and collective share would become 21 of 36, or 0.583. The script would gain contact across the glass.\n\nThese revisions are offered as options, not commands. A class may prefer the clerk distant, to stress institutional coldness. Another class may prefer contact, to stress shared fatigue. The audit cannot choose the politics of the piece. It can show what each choice costs in voice share. That is enough for a school method. Students learn that form has consequences they can name, debate, and revise together [3].\n\nComparison with a solo monologue clarifies the contribution. A monologue about the queue could be moving and easier to cast. It would centre one consciousness and let others become scenery. The jogral refuses that ease. It distributes perception, interruption, echo, and silence. That distribution is the literary point. Waiting is social before it is personal, even when it hurts personally. Choral form matches the subject because a queue already is a chorus that has not agreed to sing [14].\n\nComparison with a realistic play scene also helps. Realism might need a counter, chairs, costumes, and a working board. The jogral needs bodies, breath, and a marked line on the floor. Low scenery lowers cost and raises attention to voice. Schools with few resources can still stage complex public life. That practical virtue matters. A form that travels lightly can be rehearsed in a classroom, corridor, or library corner. Portability is not a minor detail in public education [16].\n\nThe findings therefore answer the opening question in layers. Solo voices speak character. Pair voices speak negotiation. Half choir voices speak rumour and noticing. Full choir voices speak shared judgement. Announcement voices speak institutional time. Silence speaks waiting itself. Who speaks in the bank queue? Everyone, but not equally, not always kindly, and not without a system pressing on the turns. The audit makes that answer inspectable cue by cue."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to examine who speaks in a bank queue when students turn waiting into a jogral. Voice allocation and turn taking supplied the measures, and waiting motifs kept objects inside the reading. The method coded thirty six cues, thirty five handoffs, and twenty seven motif mentions in an invented student script. That small scale is a virtue for teaching. A class can repeat the audit, dispute borderline cues, and revise with evidence in one lesson.\n\nResults show collective voices carrying twenty of thirty six cues. Solo voices carry twelve, and announcement voices carry only four. Echo and unison shape twelve of thirty five handoffs, close to fourteen direct answers. Ticket numbers lead the waiting motifs with nine mentions, ahead of clocks, chairs, phone battery, and rain. Silence appears four times and carries real turns. These numbers support the conclusion that the queue becomes audible as a small public.\n\nThat conclusion matters beyond one invented script. Choral pieces can announce unity while hiding unfair allocation. They can also distribute dignity through echo, pair work, half choir noticing, and saved unison. Counting does not guarantee a good performance. It does protect quiet parts from being forgotten during drafting and rehearsal. Teachers gain a language for revision that students can contest fairly.\n\nThe contribution is therefore practical and literary at once. Students learn that a bank queue is not background noise behind a hero. It is a temporary public with rules, breaches, repairs, jokes, and fatigue. Voice allocation decides whose perception counts. Turn taking decides whether listening survives pressure. Waiting motifs decide whether official time or lived time leads the scene.\n\nFuture work should test the audit with real student scripts, under consent and with care. Real classes may produce other voice kinds, other motifs, and other silences. They may also reject the bank queue and choose a clinic, bus stop, or school office. The ledgers should travel to those scenes and change where needed. What should not change is the habit of asking who speaks, who answers, who echoes, who interrupts, and who may remain silent with dignity.\n\nA final caution concerns the seduction of tidy numbers. Voice allocation can look balanced while rehearsal still favours the loudest students. Turn taking can look varied while one pair always receives the decisive lines. Waiting motifs can look rich while the audience remembers only a joke about delay. The audit therefore needs a second pass after bodies enter the room. Teachers should watch who starts cues, who rescues missed entries, and who is looked at during silence. Those observations complete the ledgers without replacing them.\n\nStudents should also keep authorship over revision. A teacher may point to a starved voice kind or a missing silence. The class should decide whether the pattern is a flaw or a deliberate pressure. That decision is literary judgement, not arithmetic obedience. It teaches that form serves meaning and that meaning can argue back. A jogral revised this way belongs to its makers in a deeper sense. Their names may never appear on a bank board, yet their voices have learned how a small public sounds, waits, answers, and finally moves. The bank queue will still be there tomorrow, with its board, chairs, rain, and tired patience. A class that has audited its own jogral will hear that queue differently. It will notice the solo worry, the pair negotiation, the half choir rumour, and the full choir judgement. It will also notice silence doing quiet work. That noticing is the lasting result, and it begins whenever students ask who speaks and refuse a lazy answer."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Voice kinds across 36 cues in the invented bank queue jogral.",
+      "source": "Author's coding of the declared invented script.",
+      "rows": [
+        [
+          "Voice kind",
+          "Cues",
+          "Share"
+        ],
+        [
+          "Solo",
+          "12",
+          "0.333"
+        ],
+        [
+          "Pair",
+          "8",
+          "0.222"
+        ],
+        [
+          "Half choir",
+          "7",
+          "0.194"
+        ],
+        [
+          "Full choir",
+          "5",
+          "0.139"
+        ],
+        [
+          "Announcement",
+          "4",
+          "0.111"
+        ],
+        [
+          "Total",
+          "36",
+          "1.000"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 2. Handoff kinds across 35 joins between cues.",
+      "source": "Author's coding of the declared invented script.",
+      "rows": [
+        [
+          "Handoff kind",
+          "Joins",
+          "Share"
+        ],
+        [
+          "Answer",
+          "14",
+          "0.400"
+        ],
+        [
+          "Echo",
+          "7",
+          "0.200"
+        ],
+        [
+          "Overlap",
+          "6",
+          "0.171"
+        ],
+        [
+          "Unison entry",
+          "5",
+          "0.143"
+        ],
+        [
+          "Silence gap",
+          "4",
+          "0.114"
+        ],
+        [
+          "Total",
+          "35",
+          "1.000"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 3. Waiting motifs across 27 mentions in the invented script.",
+      "source": "Author's coding of the declared invented script.",
+      "rows": [
+        [
+          "Waiting motif",
+          "Cues mentioning",
+          "Share of mentions"
+        ],
+        [
+          "Ticket number",
+          "9",
+          "0.333"
+        ],
+        [
+          "Clock",
+          "6",
+          "0.222"
+        ],
+        [
+          "Chair",
+          "5",
+          "0.185"
+        ],
+        [
+          "Phone battery",
+          "4",
+          "0.148"
+        ],
+        [
+          "Rain at the door",
+          "3",
+          "0.111"
+        ],
+        [
+          "Total",
+          "27",
+          "1.000"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "C_{collective} = 20 / 36 = 0.556",
+    "S_{solo} = 12 / 36 = 0.333",
+    "A_{announcement} = 4 / 36 = 0.111",
+    "E_{echo+unison} = 12 / 35 = 0.343",
+    "R_{answer} = 14 / 35 = 0.400",
+    "T_{ticket} = 9 / 27 = 0.333",
+    "W_{official} = 15 / 27 = 0.556"
+  ],
+  "declarations": {
+    "ethics": "The jogral, characters, cues, counts, and bank scene in this article are invented composite constructions declared as such. No real students, customers, bank, or readers were studied.",
+    "funding": "No funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented script and its coding are fully described in the article itself.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "references": [
+    {
+      "authors": "Heathcote, Dorothy; Bolton, Gavin",
+      "year": 1995,
+      "title": "Drama for Learning: Dorothy Heathcote's Mantle of the Expert Approach to Education",
+      "source": "Heinemann",
+      "url": "https://www.heinemann.com/",
+      "database": "MLA International Bibliography",
+      "source_site": "www.heinemann.com"
+    },
+    {
+      "authors": "Schechner, Richard",
+      "year": 2020,
+      "title": "Performance Studies: An Introduction",
+      "source": "Routledge",
+      "url": "https://www.routledge.com/",
+      "database": "MLA International Bibliography",
+      "source_site": "www.routledge.com"
+    },
+    {
+      "authors": "Elbow, Peter",
+      "year": 1973,
+      "title": "Writing Without Teachers",
+      "source": "Oxford University Press",
+      "url": "https://academic.oup.com/",
+      "database": "oxford academic",
+      "source_site": "academic.oup.com"
+    },
+    {
+      "authors": "Boal, Augusto",
+      "year": 1979,
+      "title": "Theatre of the Oppressed",
+      "source": "Pluto Press",
+      "url": "https://www.plutobooks.com/",
+      "database": "MLA International Bibliography",
+      "source_site": "www.plutobooks.com"
+    },
+    {
+      "authors": "Bakhtin, Mikhail M.",
+      "year": 1981,
+      "title": "The Dialogic Imagination: Four Essays",
+      "source": "University of Texas Press",
+      "url": "https://utpress.utexas.edu/",
+      "database": "MLA International Bibliography",
+      "source_site": "utpress.utexas.edu"
+    },
+    {
+      "authors": "Ong, Walter J.",
+      "year": 1982,
+      "title": "Orality and Literacy: The Technologizing of the Word",
+      "source": "Routledge",
+      "url": "https://www.routledge.com/",
+      "database": "MLA International Bibliography",
+      "source_site": "www.routledge.com"
+    },
+    {
+      "authors": "Genette, Gerard",
+      "year": 1980,
+      "title": "Narrative Discourse: An Essay in Method",
+      "source": "Cornell University Press",
+      "url": "https://www.cornellpress.cornell.edu/",
+      "database": "JSTOR",
+      "source_site": "www.cornellpress.cornell.edu"
+    },
+    {
+      "authors": "Bal, Mieke",
+      "year": 2017,
+      "title": "Narratology: Introduction to the Theory of Narrative",
+      "source": "University of Toronto Press",
+      "url": "https://utorontopress.com/",
+      "database": "MLA International Bibliography",
+      "source_site": "utorontopress.com"
+    },
+    {
+      "authors": "Rosenblatt, Louise M.",
+      "year": 1995,
+      "title": "Literature as Exploration",
+      "source": "Modern Language Association",
+      "url": "https://www.mla.org/",
+      "database": "MLA International Bibliography",
+      "source_site": "www.mla.org"
+    },
+    {
+      "authors": "Fialho, Olivia",
+      "year": 2019,
+      "title": "What Is Literature For? The Role of Transformative Reading",
+      "source": "Cogent Arts and Humanities",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "www.tandfonline.com"
+    },
+    {
+      "authors": "Kukkonen, Karin",
+      "year": 2020,
+      "title": "Probability Designs: Literature and Predictive Processing",
+      "source": "Oxford University Press",
+      "url": "https://academic.oup.com/",
+      "database": "oxford academic",
+      "source_site": "academic.oup.com"
+    },
+    {
+      "authors": "Fischer-Lichte, Erika",
+      "year": 2008,
+      "title": "The Transformative Power of Performance: A New Aesthetics",
+      "source": "Routledge",
+      "url": "https://www.routledge.com/",
+      "database": "Project MUSE",
+      "source_site": "www.routledge.com"
+    },
+    {
+      "authors": "Auslander, Philip",
+      "year": 2008,
+      "title": "Liveness: Performance in a Mediatized Culture",
+      "source": "Routledge",
+      "url": "https://www.routledge.com/",
+      "database": "MLA International Bibliography",
+      "source_site": "www.routledge.com"
+    },
+    {
+      "authors": "Turner, Victor",
+      "year": 1982,
+      "title": "From Ritual to Theatre: The Human Seriousness of Play",
+      "source": "PAJ Publications",
+      "url": "https://www.pajpublications.com/",
+      "database": "Project MUSE",
+      "source_site": "www.pajpublications.com"
+    },
+    {
+      "authors": "Goffman, Erving",
+      "year": 1959,
+      "title": "The Presentation of Self in Everyday Life",
+      "source": "Anchor Books",
+      "url": "https://www.penguinrandomhouse.com/",
+      "database": "JSTOR",
+      "source_site": "www.penguinrandomhouse.com"
+    },
+    {
+      "authors": "Ministério da Educação",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular",
+      "source": "Ministério da Educação",
+      "url": "https://www.gov.br/mec/pt-br",
+      "database": "bncc",
+      "source_site": "www.gov.br"
+    }
+  ]
+}
