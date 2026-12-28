@@ -1,43 +1,93 @@
 {
   "approved": [
     {
-      "slug": "interface-narrator-electronic-literature-reading",
-      "title": "The interface as narrator: electronic literature and the rhetoric of clicking",
+      "slug": "intermediality-rajewsky-media-borders-fiction",
+      "title": "Intermediality after Rajewsky: Media Borders, Ekphrastic Desire and Transmedial Storytelling",
       "discipline": "Literature",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "This article examines interface narration in electronic literature through the linked problems of interface, click, and permission. Its objective is to test whether in electronic literature the interface narrates by permitting, delaying, and refusing the reader's moves. The method combines close analysis of contrasting scenes, comparison with rival critical accounts, and attention to delay and refusal. Cases include a hypertext that hides its ending and a poem revealed by hovering, chosen because they resist easy celebration. The results show that interface gains force only when link and loop remain visible as costs. Evidence from the readings also indicates that clicking may be mistaken for agency, a limit the argument incorporates rather than denies. The conclusion therefore offers a new framework for interface narration in electronic literature, joining appreciation, suspicion, and accountability. It contributes to literary theory by specifying conditions under which reader labour can be claimed without turning interpretation into advocacy. Attention to interface keeps the discussion answerable to wording, sequence, address, and institutional setting rather than to taste alone. Attention to click keeps the discussion answerable to wording, sequence, address, and institutional setting rather than to taste alone.",
+      "published_at": "2026-12-21T16:07:00Z",
+      "published_long": "21 December 2026, 16:07 UTC (GMT)",
+      "abstract": "This study of intermediality as relations between media inside and across artworks moves between Rajewsky's three categories, W. G. Sebald's photographs, and the awkward evidence of the novel as film script. The objective is comparative, asking where a novel, film, or game borrows another medium's procedures, not just its content, and that borrowing reshapes perception holds and where it breaks. The approach combines close analysis, historical comparison, and coding for ethics, scale, form, audience, and institution. Evidence shows a patterned result: form, audience, and institution together decide what intermediality can mean in practice. The resistant evidence matters because calling everything intermedial empties the term of analytical force, a difficulty the argument keeps in view. The article contributes criteria by which readers can judge claims about intermediality against particular passages. Questions of intermediality, rajewsky, media, borders recur across the ten cases and their teaching uses. Historical comparison prevents present habits from masquerading as timeless rules of intermediality. Attention to collaboration keeps claims answerable to passages, performances, and readers. In conclusion, therefore, Mark Z. Danielewski's House of Leaves confirms the pattern while marking its boundary for future research and teaching.",
       "keywords": [
-        "interface",
-        "click",
-        "permission",
-        "literary theory",
-        "close reading"
+        "intermediality",
+        "Rajewsky",
+        "media borders",
+        "transmedia",
+        "adaptation"
       ],
-      "code": "zjyAJeVA5g2r"
+      "code": "WeOXmCfRkqhs"
+    },
+    {
+      "slug": "interview-vampire-amc-rice-lestat-series",
+      "title": "Interview with the Vampire, Again: AMC, Anne Rice, and Queer Gothic Television",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:20:00Z",
+      "published_long": "21 December 2026, 17:20 UTC (GMT)",
+      "abstract": "The objective of this article is to examine Interview with the Vampire through the interview recording, a technology that promises truth while both teller and listener manipulate it, asking how a story changes when it changes medium. Its method is structured close analysis of four scenes (Lestat's courtship in Storyville, Claudia's creation and rage, the Mardi Gras massacre, the Theatre des Vampires trial), four devices, and three tensions in the 2022 version. What the evidence shows, scene by scene, is that AMC adapts Rice by making Louis a Black Creole businessman in 1910s New Orleans and the interview itself a marital argument, so vampirism becomes a story about race, desire, and unreliable memory. A counter-reading is tested rather than dismissed, so losses are named beside gains, and the conclusion contributes a usable account of adaptation for gothic viewers and Rice readers negotiating beloved characters recast across race and century. Production context and reception are treated as part of interpretation, not as gossip around Interview with the Vampire. Beginnings and endings receive special weight, because adaptations declare their interpretation most honestly at their edges.",
+      "keywords": [
+        "Interview with the Vampire",
+        "Anne Rice",
+        "gothic television",
+        "adaptation",
+        "queer horror"
+      ],
+      "code": "SGU4IT0MvXEi"
     }
   ],
   "rejected": [
     {
-      "file": "interlude-hall-performance-tudor-drama.json",
+      "file": "internal-rhyme-rap-verse-line-architecture.json",
+      "reasons": [
+        "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[8]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: internal-rhyme-rap-verse-line-architecture | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "intertextuality-kristeva-riffaterre-echo-allusion.json",
       "reasons": [
         "PDF must be 10-15 pages: 9"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: interlude-hall-performance-tudor-drama | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: intertextuality-kristeva-riffaterre-echo-allusion | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "intimacy-direction-consent-choreography-desire.json",
+      "reasons": [
+        "PDF must be 10-15 pages: 9"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: intimacy-direction-consent-choreography-desire | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "literature-character-reception-public-lectures-evidence-and-practice-522.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'literature-drama-essay-examination-preparation-evidence-and-practice-2' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-character-reception-public-lectures-evidence-and-practice-522 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'literature-drama-essay-examination-preparation-evidence-and-practice-2' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "literature-narrator-reception-reading-circles-evidence-and-practice-521.json",
+      "reasons": [
+        "abstract too similar to published 'literature-drama-essay-examination-preparation-evidence-and-practice-2' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-narrator-reception-reading-circles-evidence-and-practice-521 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'literature-drama-essay-examination-preparation-evidence-and-practice-2' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 86555,
+  "batch_inbox_bytes": 300639,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-zjyAJeVA5g2r"
+    "Dragonfly-WeOXmCfRkqhs",
+    "Dragonfly-SGU4IT0MvXEi"
   ]
 }
