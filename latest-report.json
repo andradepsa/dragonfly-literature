@@ -1,12 +1,43 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "itaparica-eustaquidos-epic-saint-bahia",
+      "title": "A Saint in Octaves: Itaparica and the Baroque Epic of Saint Eustace",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T13:55:24Z",
+      "published_long": "21 December 2026, 13:55 UTC (GMT)",
+      "abstract": "This study examines A Saint in Octaves: Itaparica and the Baroque Epic of Saint Eustace, reading Eustaquidos (1769) by Frei Manuel de Santa Maria Itaparica in Ilha de Itaparica and Bahian convents. The objective is to explain how stag with cross, sacred octaves and Bahian landscape organise this sacred epic poem. The method is scene-based close reading joined to formal and historical analysis of a hunter converted by a stag and octaves praising the bay. Results show that stag with cross operates as structure rather than decoration, that convent libraries revises the meaning of detachment from wealth, and that Camoes-style octaves carrying hagiography, allegory and local description carries the social argument. The finding clarifies the debate over whether the epic is belated imitation or a local appropriation of sacred epic. In conclusion, the article contributes a novel framework for teaching and translating Frei Manuel de Santa Maria Itaparica, showing why stag with cross, sacred octaves, Bahian landscape, convent libraries and long baroque remain live questions for Brazilian readers and comparative study.",
+      "keywords": [
+        "Itaparica",
+        "sacred epic",
+        "Saint Eustace",
+        "baroque Brazil",
+        "Franciscan poetry"
+      ],
+      "code": "RriFzRd922Lt"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "ivan-junqueira-os-mortos-elegy-poetry.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ivan-junqueira-os-mortos-elegy-poetry | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 77906,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-RriFzRd922Lt"
+  ]
 }
