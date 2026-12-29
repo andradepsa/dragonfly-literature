@@ -1,0 +1,271 @@
+{
+  "abstract": "The objective of this article is to audit three endings of an invented condominium meeting short play. The method is a declared invented composite model comparing a vote ending, a minutes reading epilogue, and a signature scene. Six literary goods are coded on transparent zero-to-five scales. They are decision recall, dissent visibility, character interiority, comic deflation, closure, and accountability. The results show clear trade-offs among the endings. The vote ending preserves interiority at 4.6 but leaves accountability at 2.2. The minutes epilogue raises decision recall to 4.7 and closure to 4.5. The signature scene raises dissent visibility to 4.6 and accountability to 4.9. Composite means are 3.25, 4.08, and 4.22 respectively. The conclusion is that reading minutes reorganizes memory, while collecting signatures tests consent. The unsigned space left by one refusing resident preserves dissent inside the official record. The article offers teachers, directors, and playwrights a reusable audit framework. It shows how a humble administrative document can become the most literary object on stage.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The play, condominium, residents, secretary, minutes, signatures, counts, and scores in this article are invented composite constructions declared as such. No real condominium, resident, secretary, student, teacher, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{vote} = (3.1+2.4+4.6+4.4+2.8+2.2)/6 = 19.5/6 = 3.25",
+    "M_{minutes} = (4.7+3.9+3.2+3.8+4.5+4.4)/6 = 24.5/6 = 4.08",
+    "M_{signature} = (4.5+4.6+3.7+3.4+4.2+4.9)/6 = 25.3/6 = 4.22",
+    "D_{accountability} = 4.9 - 2.2 = 2.7",
+    "D_{dissent} = 4.6 - 2.4 = 2.2",
+    "D_{recall} = 4.7 - 3.1 = 1.6",
+    "D_{interiority} = 4.6 - 3.2 = 1.4"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "condominium meeting play",
+    "minutes epilogue",
+    "signature scene",
+    "documentary theatre",
+    "dramatic closure",
+    "dissent visibility"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:53:45Z",
+  "references": [
+    {
+      "authors": "Wolfe, Joanna",
+      "database": "ieee",
+      "source": "IEEE Transactions on Professional Communication",
+      "source_site": "ieeexplore.ieee.org",
+      "title": "Meeting Minutes as a Rhetorical Genre: Discrepancies Between Professional Writing Textbooks and Workplace Practice",
+      "url": "https://doi.org/10.1109/TPC.2006.885837",
+      "year": 2006
+    },
+    {
+      "authors": "Pfister, Manfred",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "The Theory and Analysis of Drama",
+      "url": "https://doi.org/10.1017/CBO9780511553998",
+      "year": 1988
+    },
+    {
+      "authors": "Gröndahl, Laura",
+      "database": "crossref",
+      "source": "Nordic Theatre Studies",
+      "source_site": "tidsskrift.dk",
+      "title": "Speaking about Reality: Verbatim Techniques in Contemporary Finnish Documentary Theatre",
+      "url": "https://doi.org/10.7146/nts.v28i2.25601",
+      "year": 2017
+    },
+    {
+      "authors": "Austin, John L.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "global.oup.com",
+      "title": "How to Do Things with Words",
+      "url": "https://global.oup.com/",
+      "year": 1962
+    },
+    {
+      "authors": "Taylor, Diana",
+      "database": "Duke University Press",
+      "source": "Duke University Press",
+      "source_site": "www.dukeupress.edu",
+      "title": "The Archive and the Repertoire: Performing Cultural Memory in the Americas",
+      "url": "https://www.dukeupress.edu/The-Archive-and-the-Repertoire",
+      "year": 2003
+    },
+    {
+      "authors": "Bakhtin, Mikhail M.",
+      "database": "University of Texas Press",
+      "source": "University of Texas Press",
+      "source_site": "utpress.utexas.edu",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1981
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "Paratexts: Thresholds of Interpretation",
+      "url": "https://doi.org/10.1017/CBO9780511549373",
+      "year": 1997
+    },
+    {
+      "authors": "Elam, Keir",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "The Semiotics of Theatre and Drama",
+      "url": "https://www.routledge.com/The-Semiotics-of-Theatre-and-Drama/Elam/p/book/9780415280181",
+      "year": 2002
+    },
+    {
+      "authors": "Lehmann, Hans-Thies",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "Postdramatic Theatre",
+      "url": "https://www.routledge.com/Postdramatic-Theatre/Lehmann/p/book/9780415268134",
+      "year": 2006
+    },
+    {
+      "authors": "Fischer-Lichte, Erika",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "The Transformative Power of Performance: A New Aesthetics",
+      "url": "https://doi.org/10.4324/9780203894989",
+      "year": 2008
+    },
+    {
+      "authors": "Changpueng, Piyatida; Patpong, Pattama",
+      "database": "crossref",
+      "source": "Indonesian Journal of Applied Linguistics",
+      "source_site": "ejournal.upi.edu",
+      "title": "Genre Analysis of Minutes of Meetings Conducted in English by Thai Engineers",
+      "url": "https://doi.org/10.17509/ijal.v11i1.34584",
+      "year": 2021
+    },
+    {
+      "authors": "Rössler, Julia",
+      "database": "crossref",
+      "source": "Gramma: Journal of Theory and Criticism",
+      "source_site": "ejournals.lib.auth.gr",
+      "title": "The Poetics of the Real in Moisés Kaufman and the Tectonic Theater Project's The Laramie Project and Lynn Nottage's Ruined: American Documentary Theatre in/after Postmodernism",
+      "url": "https://doi.org/10.26262/gramma.v28i0.9517",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A condominium meeting rarely ends when the argument ends. Someone still has to write what was decided. Someone else must sign that written version. Between the shouting and the signature, a second text is born. That second text is quieter, shorter, and much more powerful. It decides which neighbour becomes a proposer. It decides which neighbour becomes a mere objection. It also decides which neighbour disappears altogether.\n\nThe catalogue theme behind this article is a short play about a condominium meeting that turns into a dispute over power. The present audit takes one new angle on that theme. It asks what happens when the minutes are read aloud as an epilogue. It then asks what changes when signatures are collected on stage. The question sounds administrative, yet it is deeply literary. An epilogue tells an audience how to remember everything before it. A signature turns memory into a binding public act.\n\nMinutes are already known as a rhetorical genre with real workplace force [1]. They do not simply store a meeting for later consultation. They select decisions, assign tasks, and project a group forward [1]. Drama theory likewise treats the ending as a structural position, not a decoration [2]. Documentary theatre adds a third pressure to the scene. It stages records and asks spectators to judge their truth claims [3]. A condominium play sits exactly where those three pressures meet.\n\nImagine the final vote in such a play. Eight residents have argued about a leaking roof. They have disputed a noisy party room for two scenes. They have also fought over a caretaker contract. The chair calls the vote at last. Five hands rise for the repair fund. Three hands stay folded in visible protest. In a conventional ending, the lights would fall there. The audience would leave with the vote as the last image.\n\nNow imagine a different final image instead. The secretary stands with a single sheet of paper. She reads the minutes in a flat, careful voice. Every name returns in the third person. Every insult becomes a polite recorded concern. The roof leak becomes item one. The party room becomes item two. The caretaker becomes item three, approved with reservations. Nobody on stage looks quite like the person described.\n\nThat mismatch is the literary engine of this article. The lived meeting was loud, embodied, and unfinished. The written meeting is calm, compressed, and strangely final. Spectators must compare two versions of the same neighbours. They must decide whether calm means fairness. They must also decide whether compression means erasure. The epilogue therefore reopens the play at the moment of closing.\n\nA third ending pushes the tension one step further. After the reading, the secretary passes the sheet around. Each resident must sign beneath the official version. One resident signs quickly and leaves. Another reads every line before signing. A third signs with a theatrical flourish. One resident refuses and holds the pen in the air. That refusal becomes the true final line of the play.\n\nThe signature scene matters because signing is never neutral. A signature can mean agreement with the decision. It can also mean only presence at the meeting. It can mean exhaustion, fear, politeness, or surrender. On stage, those meanings become visible in the hand. A trembling hand tells one story. A hand that signs without reading tells another. A hand that stops above the paper tells a third.\n\nThis article audits three endings of one invented condominium meeting short play. The first ending stops at the vote. The second adds a minutes reading epilogue. The third adds the signature scene after the reading. All characters, lines, counts, and scores are invented composite constructions. They are declared as invented throughout the article. No real condominium, resident, secretary, or meeting was studied.\n\nThe audit compares six literary goods across the three endings. Decision recall asks whether spectators retain what was decided. Dissent visibility asks whether the losing side remains present. Character interiority asks whether inner motives stay alive. Comic deflation asks whether bureaucracy punctures inflated egos. Closure asks whether the ending feels complete. Accountability asks whether responsibility can be traced to names.\n\nThese six goods rarely rise together without cost. A tidy record can weaken interiority. A vivid quarrel can weaken decision recall. A strong signature can strengthen accountability. The same signature can also flatten a character into a function. The audit makes those trade-offs explicit and checkable. Its numbers are coding judgments inside a declared model. They are not measurements of any real audience.\n\nThe central claim can be stated before the evidence. The minutes epilogue improves recall, closure, and accountability. It also risks turning dissent into a footnote. The signature scene restores dissent to the body. It gives the losing resident one last visible act. For that reason, the third ending earns the highest composite score. Its advantage is narrow, and the narrowness itself is instructive.\n\nLiterature teaching gains something concrete from this comparison. Students often treat genre as a label attached to a text. A play is drama, minutes are bureaucracy, signatures are law. The three endings show genre as an action instead. Each ending redistributes voice, memory, and power. Reading the minutes changes who owns the story. Signing the minutes changes who must answer for it.\n\nThe article proceeds in four movements after this introduction. The theoretical background joins speech acts, archive theory, and paratext. The approach defines the invented play and the coding rules. The development compares the three endings scene by scene. The conclusion states what teachers and playwrights can reuse. Throughout, the condominium remains small on purpose. Small rooms make power easier to see.\n\nThe audit also speaks to readers who never attend meetings. Everyone has been summarized by somebody else's document. A school report, a medical note, and a work appraisal all compress a person. The condominium play makes that universal experience theatrical. Spectators recognize their own names inside official sentences. They feel the small violence of being paraphrased. That recognition gives the epilogue emotional reach beyond housing politics.\n\nThere is also a question of who holds the pen. Secretaries are often treated as neutral recording machines. The play refuses that comforting fiction from the start. Its secretary chooses verbs, orders items, and softens insults. Those choices are literary choices with political consequences. Auditing the epilogue therefore audits authorship inside bureaucracy. The least powerful-looking character may control the final text."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Speech act theory gives the first tool for this audit. Austin argued that utterances can do things, not only describe things [4]. A vote in a meeting is a clear example. Saying approved changes what residents must pay. Saying rejected changes what a caretaker may do. The words work because a procedure surrounds them. Chairs, quorums, agendas, and minutes form that procedure.\n\nThe minutes reading repeats those acts in a new key. The secretary does not propose the roof repair again. She reports that the repair was approved. Yet her report also performs a fresh act. It certifies one version as the official past. Spectators hear description and certification at the same time. That double function explains the epilogue's peculiar authority.\n\nTaylor distinguishes the archive from the repertoire of embodied memory [5]. The archive holds documents that seem to endure unchanged. The repertoire lives in gestures, speech, movement, and presence [5]. A condominium quarrel belongs first to the repertoire. Raised voices, crossed arms, and slammed doors carry its meaning. The minutes drag that repertoire into the archive. Paper promises to outlast the bodies in the room.\n\nThe signature scene stages a collision between archive and repertoire. The sheet demands a stable name in ink. The hand brings hesitation, anger, or haste to that name. Archive and repertoire therefore meet on one small surface. Taylor's distinction helps spectators name that collision precisely [5]. Neither side simply wins the encounter. The document gains a body, and the body gains a record.\n\nBakhtin adds the question of competing voices inside one text [6]. A dialogic text lets social languages answer one another. The minutes pretend to speak with one institutional voice. Yet quoted concerns still echo inside that voice. A resident's fury survives as a recorded reservation. Another resident's joke survives as a note about noise. The epilogue is thus less monologic than it sounds.\n\nThat survival matters for dissent visibility. Bakhtin's framework warns against treating official speech as empty [6]. Official speech can absorb other voices without silencing them fully. It can also bend those voices toward institutional purposes. The audit therefore asks two questions about every recorded line. Whose words survived the compression into minutes? In what altered form did those words survive?\n\nGenette's paratext theory clarifies the epilogue's threshold position [7]. Paratexts guide how a text is received and interpreted. Titles, prefaces, and epilogues stand at such thresholds [7]. Minutes inside a play work as an internal paratext. They comment on the meeting while belonging to the fiction. They tell spectators which events should count as decisions. They also tell spectators which events were only noise.\n\nA threshold can welcome readers or control them. The secretary's calm voice may reassure the audience. It may also instruct the audience to forget the shouting. Genette helps separate those two effects analytically [7]. Reassurance concerns tone and orientation. Control concerns selection and hierarchy. The minutes epilogue usually does both at once.\n\nElam's semiotics of theatre directs attention to stage signs [8]. A sheet of paper is never only a sheet on stage. It can signify law, memory, threat, or farce. A pen can signify consent or coercion. A table can become a border between officials and residents. Elam's model keeps those sign functions visible during analysis [8]. The audit codes them through closure and accountability scores.\n\nThe same prop changes meaning across the three endings. Without an epilogue, the paper stays in a folder. With a reading, the paper becomes a voice. With signatures, the paper becomes a travelling witness. Each resident must touch it or refuse it. The prop therefore accumulates meaning through handling. Semiotics explains why such a small object can dominate an ending.\n\nLehmann describes postdramatic theatre as loosening the hierarchy of text [9]. Voice, body, space, and media can rival the written script. A minutes epilogue seems to reverse that loosening. It returns authority to a written document at the end. Yet the signature scene complicates that return. Bodies interrupt the document with pauses and refusals. The ending becomes postdramatic inside a bureaucratic frame.\n\nThat paradox is central to the play's literary interest. The most textual moment produces the most bodily suspense. Spectators watch hands more than they listen to items. Lehmann's account helps explain that shift of attention [9]. Text remains present, but it no longer rules alone. The pen, the pause, and the averted face share authority.\n\nFischer-Lichte emphasizes bodily co-presence in performance events [10]. Actors and spectators share space, time, and mutual perception. A signature scene exploits that co-presence intensely. The audience waits while a character decides to sign. Silence in the auditorium mirrors silence on stage. Fischer-Lichte's feedback loop becomes almost literal here [10]. Spectators feel their own impatience enter the scene.\n\nCo-presence also explains comic deflation in the epilogue. Grand speeches shrink when read back in flat prose. A resident who sounded heroic becomes item two, paragraph one. The audience laughs because bodies remember the inflation. The document supplies the deflating contrast. Laughter then judges both the resident and the record.\n\nWolfe's genre study returns the discussion to practical minutes [1]. Effective minutes solidify consensus and hold people accountable [1]. They also risk becoming information dumps without purpose. A stage epilogue must avoid that dump effect. Every recorded item needs a visible human cost. Otherwise the reading becomes exposition after the drama. The audit penalizes endings where items lose their owners.\n\nPfister's drama analysis supplies the structural vocabulary for endings [2]. Final scenes gather earlier motifs and redistribute knowledge. The minutes can gather roof, noise, and caretaker motifs efficiently. Signatures can redistribute knowledge about loyalty and fear. Pfister's framework keeps the audit from praising novelty alone [2]. An ending must integrate what the play has built.\n\nGröndahl shows how verbatim documents stage claims about reality [3]. Framing a text as authentic draws attention to its repetition. The minutes epilogue uses exactly that framing device. Spectators know the sheet is fictional within the play. Still, its official style borrows documentary authority. Gröndahl's analysis warns that authenticity is performed, not possessed [3].\n\nTogether, these theories predict a specific pattern of trade-offs. The vote ending should maximize interiority and comic energy. The reading ending should maximize recall and closure. The signature ending should maximize dissent and accountability. No ending should maximize everything at once. The approach section turns that prediction into a checkable model.\n\nGenre theory completes the theoretical frame for the audit. A genre is a recurrent response to a recurrent situation. Meetings recur, disputes recur, and records recur after them. Minutes answer that recurrence with stable moves and formulas [11]. Drama answers recurrence with conflict, reversal, and recognition. The short play forces both answers into one room. Their friction produces the epilogue's distinctive energy.\n\nRecognition deserves special emphasis in this context. Classical recognition reveals identity or hidden knowledge. Here recognition reveals how one has been written. A resident hears herself described as a noise objection. She recognizes her words and rejects their costume. That double movement is comic and painful at once. It also explains why objections interrupt the reading.\n\nThe signature adds a legal shadow to recognition. Signing can bind a person to a version of events. Refusing can protect a person from that binding. Austin's performative frame clarifies both acts [4]. Neither act merely reports an inner state. Each act changes the signer's public position. The stage makes that change visible in real time."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model. It compares three endings of one invented short play. The play has eight residents and one secretary. The chair is also a resident with a vote. The setting is a condominium party room at night. Plastic chairs, a folding table, and a leaking ceiling define the space. A bucket catches drips throughout the final scene.\n\nThree agenda items structure the invented meeting. Item one concerns a roof repair fund. Item two concerns party room noise after ten. Item three concerns renewal of the caretaker contract. Each item produces one decision and one dissent. The roof fund passes by five votes to three. The noise rule passes by six votes to two. The caretaker renewal passes by five votes to three.\n\nEnding A stops immediately after the third vote. The chair thanks everyone with visible exhaustion. One losing resident kicks a chair leg softly. The bucket drips once in the silence. Lights fall before anyone reaches the door. No minutes are read in this ending. No signature is requested on stage.\n\nEnding B continues for eighteen spoken minutes lines. The secretary reads the heading, attendance, and three decisions. She names proposers, objectors, and vote counts. She reads reservations in neutral institutional language. Five objections interrupt her reading from the chairs. She answers each objection by pointing to the sheet. Lights fall on the sheet held upright.\n\nEnding C repeats the same eighteen lines. The secretary then passes the sheet and a pen. Seven residents sign in seven different manners. One resident refuses and returns the pen unused. Nine objections or comments accompany the signing round. The final image is the unsigned space on the page. Lights fall while the secretary studies that blank.\n\nGenre research on minutes supports this move-based construction [11]. Changpueng and Patpong found recurrent moves in meeting minutes [11]. Headings, openings, contents, closings, and attachments organize the genre. The invented epilogue compresses those moves into eighteen lines. Compression is deliberate and declared. It lets spectators compare record and quarrel within one scene.\n\nDocumentary theatre scholarship supports the signature variation [12]. Rössler examines how documentary plays build a poetics of the real [12]. Ethical negotiation matters when real-seeming records meet spectators. The invented play borrows that negotiation without using real testimony. Its record is fictional, and the article says so repeatedly. The ethical question becomes formal rather than biographical.\n\nSix scales code the literary goods named earlier. Each scale runs from zero to five. Zero means the good is absent from the ending. Five means the good dominates the ending memorably. Half points mark strong but incomplete presence. The coding is an author's judgment inside the model. Another reader could code differently and still use the framework.\n\nDecision recall measures retention of the three decisions. A spectator should recall fund, noise rule, and contract. Dissent visibility measures presence of the losing residents. Their objections should remain identifiable after the vote. Character interiority measures access to motives and feelings. Comic deflation measures bureaucratic puncturing of inflated speech. Closure measures felt completeness of the final image. Accountability measures traceability of responsibility to named people.\n\nTable 1 reports the six scale scores by ending. Composite means average the six scores without weighting. Equal weighting is a declared simplification. A teacher could weight dissent more heavily for a civics lesson. A director could weight closure more heavily for a festival. The equations make every average easy to recompute.\n\nTable 2 reports countable features of the invented endings. Minutes lines count spoken lines from the sheet. Signatures count names actually written on stage. Objections count spoken interruptions during the epilogue. Names spoken count residents named in the epilogue. Long pauses count silences longer than three seconds. These counts anchor the scale judgments in visible stage events.\n\nThree safeguards keep the model honest. First, every invented element is declared as invented. Second, every score can be traced to a described stage event. Third, every calculation is shown with its arithmetic. The model claims no audience measurement and no fieldwork. Its value lies in comparison, not in false precision.\n\nThe audit also checks internal consistency across endings. Ending B cannot score high on signatures it never shows. Ending A cannot score high on recorded accountability. Ending C must pay some cost for its extra duration. That cost appears in comic deflation and closure. A model without costs would merely crown the longest ending.\n\nCitation order follows first appearance in the article. Theoretical claims stay attached to their sources. Invented events carry no citations, because they are model constructions. That separation protects readers from confusing evidence types. It also mirrors the play's own problem. Records and inventions must never wear the same costume unnoticed.\n\nTwo coding rules deserve explicit statement here. First, an objection counts only when spoken aloud. Silent head shaking does not enter Table 2. Second, a signature counts only when ink touches paper. Holding the pen without signing counts as refusal. These rules keep counts tied to observable stage events. They also prevent generous coding from inflating the signature ending.\n\nThe scales were coded after the counts were fixed. That order matters for methodological honesty. Counts describe what the invented staging contains. Scales judge what those contents accomplish literarily. Keeping the steps separate exposes judgment to criticism. A critic can accept the counts and reject the scores. The framework survives that rejection intact."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Ending A trusts the quarrel to carry the meaning. Its strongest score is character interiority, at 4.6. Spectators leave remembering faces, tempers, and humiliations. The resident who kicked the chair leg remains vivid. The chair's exhaustion also remains vivid. Nobody has translated those bodies into institutional prose yet.\n\nThe same ending scores only 3.1 on decision recall. Three votes blur together in the shouting. Spectators may remember that something passed. They may forget which item passed by which margin. The roof fund and caretaker contract are especially confusable. Both passed five to three in the model. Without a recap, their similarity becomes a memory trap.\n\nDissent visibility in Ending A reaches only 2.4. Losing residents are present, but their reasons scatter. One objected to cost, another to noise, another to trust. The final vote compresses those reasons into folded arms. Folded arms show refusal without explaining it. The audience sees dissent as posture rather than argument.\n\nComic deflation scores 4.4 in the vote ending. Inflated speeches collide with the dripping bucket. A resident praises community while moving away from the leak. Another demands silence while shouting over the chair. The comedy arises from bodies contradicting words. No document is needed for that contradiction.\n\nClosure, however, stays weak at 2.8. The lights fall before consequences begin. Nobody owns the repair fund on stage. Nobody promises to enforce the noise rule. The caretaker's future remains an abstract vote. Spectators may enjoy the abruptness as realism. Still, the play's three motifs remain ungathered.\n\nAccountability is weakest in Ending A, at 2.2. Responsibility dissolves into the collective shout. The chair can later claim a different count. A resident can deny having proposed anything. The missing record becomes a future conflict seed. That seed is dramatically promising but analytically untraceable.\n\nEnding B transforms the same material through reading. Decision recall jumps to 4.7, the highest recall score. The secretary repeats fund, noise rule, and contract in order. Vote counts attach numbers to each decision. Names attach owners to each proposal. Repetition after conflict works as a memory scaffold.\n\nDissent visibility rises to 3.9 in the reading ending. Objectors are named beside their reservations. Their reasons survive in compressed institutional phrases. Cost concern, sleep concern, and trust concern remain distinguishable. Yet the phrases sound calmer than the people felt. Dissent becomes legible at the price of temperature.\n\nCharacter interiority falls to 3.2 under the reading. Motives flatten into recorded positions. The resident who feared debt becomes a budget reservation. The resident who feared loneliness becomes a noise objection. Spectators gain clarity about positions. They lose access to the fears beneath positions.\n\nComic deflation remains strong at 3.8 in Ending B. Flat prose punctures earlier grandiloquence efficiently. A speech about dignity becomes a note about party hours. A speech about betrayal becomes a contract reservation. The laughter now targets language itself. Bureaucracy reveals how easily passion becomes paperwork.\n\nClosure rises to 4.5 when the minutes are read. The sheet held upright gathers the three motifs. Roof, noise, and caretaker return in one object. The audience receives a final inventory of consequences. That inventory feels complete even when residents grumble. Form closes while feelings remain open.\n\nAccountability reaches 4.4 in the reading ending, consistent with minutes holding people accountable [1]. Proposers, objectors, and counts are publicly named. The secretary's voice makes denial harder. Still, nobody has signed the sheet yet. A resident could later dispute the secretary's wording. The record exists, but assent remains untested, so its authenticity claim stays performed rather than settled [3].\n\nEnding C begins where Ending B ends. Its decision recall is 4.5, slightly below the reading alone. Signing activity competes with listening memory. Spectators watch hands and forget one vote count. The small recall loss is a deliberate model cost. Duration and spectacle always tax attention somewhere.\n\nDissent visibility reaches 4.6 in the signature ending. The refusing resident embodies dissent after the record closes. Her unsigned space remains visible in the final image. Other residents sign with comments that revive objections. Nine interruptions keep disagreement audible during assent. Dissent is no longer only a recorded reservation.\n\nCharacter interiority recovers to 3.7 during signing. Each manner of signing reveals a motive. Haste suggests exhaustion or indifference. Slow reading suggests fear of being trapped. A flourish suggests vanity surviving defeat. Refusal suggests principle, pride, or both. The hand becomes a soliloquy without words.\n\nComic deflation falls to 3.4 in Ending C. Signing slows the bureaucratic joke down. Suspense replaces some laughter near the end. The pen passing from hand to hand creates ceremony. Ceremony can still be funny, but less sharply. The model records that tonal cost honestly.\n\nClosure scores 4.2 in the signature ending. The blank unsigned space prevents perfect completion. That incompleteness is meaningful rather than accidental. Spectators leave with an image of unresolved consent. Some directors may prefer Ending B for tidiness. The audit values the meaningful blank more highly.\n\nAccountability reaches 4.9, the highest score in Table 1. Seven signatures attach names to the record. One refusal attaches a name to non-assent. Both assent and refusal become traceable acts. The sheet can now answer future disputes. It also preserves the dispute it was meant to settle.\n\nComposite means summarize the trade-offs without hiding them. Ending A averages 3.25 across the six scales. Ending B averages 4.08 across the same scales. Ending C averages 4.22, narrowly ahead of Ending B. The gap between B and C is only 0.14. That narrow gap warns against triumphalist conclusions.\n\nTable 2 explains why the gap stays narrow. Ending B and Ending C share eighteen minutes lines. Both name all eight residents in the epilogue. Ending C adds seven signatures and four extra objections. It also adds three extra long pauses. Those additions buy dissent and accountability with time.\n\nThe equations isolate the largest single gains. Accountability gains 2.7 points from Ending A to Ending C. Dissent visibility gains 2.2 points across the same span. Decision recall gains 1.6 points from vote to reading. Interiority loses 1.4 points from vote to reading. Each gain therefore carries a named loss nearby.\n\nA classroom exercise can reproduce this audit quickly. Students read the three endings aloud in groups. Each group codes the six scales independently. Groups then compare scores and defend disagreements. The disagreement itself teaches genre awareness. Students learn that minutes are interpretations, not mirrors.\n\nDirectors can use the model during rehearsal. If recall feels weak, strengthen the reading's repetitions. If dissent feels erased, slow the signature round. If comedy dies, shorten pauses before the refusal. If closure feels false, keep the unsigned blank lit. Each adjustment maps to one scale in Table 1.\n\nPlaywrights can also vary the secretary's loyalty. A secretary allied with the chair reads smoothly. A secretary allied with dissenters lingers on reservations. A frightened secretary reads too fast to be challenged. Each loyalty changes dissent visibility without changing decisions. The minutes become characterization, not exposition.\n\nThe condominium setting keeps these choices legible. Neighbours must continue living beside one another. Unlike jurors, they cannot simply disperse forever. The signature therefore predicts tomorrow's corridor encounter. That future encounter haunts the final image. Small-scale power acquires long temporal reach.\n\nLimitations remain clear and should not be softened. The model invents its play, counts, and scores. It tests no real audience and observes no real meeting. Its scales simplify complex theatrical experience. Equal weighting may not suit every teaching purpose. The framework invites recoding rather than demanding agreement, much as documentary plays invite ethical negotiation with spectators [12].\n\nEven with those limits, the comparison yields a usable result. Reading minutes aloud is a literary act with measurable trade-offs. Collecting signatures is a second act, not a repeat. The first act organizes memory. The second act tests consent. A short play can stage both acts in minutes.\n\nThe secretary's performance style can shift every score. A bored reading lowers comic deflation and closure. A triumphant reading raises accountability but lowers sympathy. A nervous reading raises interiority through visible fear. Directors should therefore cast the secretary as carefully as the chair. The epilogue is a solo disguised as paperwork. Its tempo governs the audience's final judgment.\n\nLighting offers another lever for the same effects. Ending B can isolate the sheet in a narrow beam. Ending C can widen the light as the sheet travels. The unsigned blank can remain lit after other faces darken. Such choices visualize the archive and repertoire tension [5]. They also guide spectators toward the audit's central image.\n\nSound design can reinforce the bucket motif across endings. Ending A ends with one drip in silence. Ending B can place drips between agenda items. Ending C can stop the drips during the refusal. The leak then comments on institutional time. Repairs are approved, yet water keeps falling meanwhile. That irony prevents the record from sounding victorious.\n\nThe play also invites comparison with courtroom drama. Courts separate testimony, verdict, and written judgment. Condominiums compress those functions into one evening. Neighbours testify, vote, record, and sign themselves. That compression explains the genre's comic pressure. Nobody in the room is professionally neutral. Every official act is performed by an interested amateur.\n\nGender and age can deepen the signature scene further. An older resident may sign slowly from habit. A younger resident may photograph the sheet instead. A new tenant may ask what signing legally means. Each response imports a different documentary culture. The audit's scales can absorb those variations. Dissent and interiority would likely rise with them.\n\nTranslation raises a final practical consideration for teachers. Minutes formulas differ across languages and legal cultures. The literary mechanism nevertheless travels well. Every culture summarizes meetings and requests assent somehow. Students can compare local formulas with the invented epilogue. That comparison turns genre awareness into cultural literacy."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to compare three endings. The method used a declared invented composite model. The results show a consistent pattern of trade-offs. The vote ending preserves interiority and comic energy. The reading ending maximizes recall and closure. The signature ending maximizes dissent and accountability.\n\nThe conclusion is that minutes belong inside literary analysis. They are not paperwork after the real drama ends. Read aloud, they reorganize memory and redistribute voice [1][3]. Signed on stage, they test consent through the body [5][10]. Refused on stage, they preserve dissent in a blank space.\n\nGenre teaching can use that blank space productively. Students can ask who wrote the record. They can ask whose words survived compression [6][7]. They can ask what a signature actually means [4]. Those questions join drama, bureaucracy, and ethics in one scene.\n\nThe condominium meeting remains a humble setting. Its humility is precisely its analytical strength. Roof leaks, noise rules, and caretaker contracts affect daily life. Neighbours cannot escape the consequences of their votes. The epilogue and signature make those consequences visible.\n\nFuture variations could test other documentary thresholds. A recorded voice could replace the secretary's reading. A projected signature could replace ink on paper. Each variation would shift recall, dissent, and accountability differently. The six scales offer a stable language for comparison.\n\nFor now, the unsigned space deserves the final word. It shows that closure need not mean unanimity. It shows that records can preserve disagreement honestly. A play that ends with that blank trusts its audience. It asks spectators to remember both decision and dissent.\n\nThe audit's narrow margin between endings is itself a finding. Bureaucratic closure and embodied dissent pull in opposite directions. A playwright must choose which pull the final image serves. Choosing consciously is better than drifting into a vote. The six scales make that choice discussable in rehearsal. They also make it discussable in the classroom.\n\nReaders should remember the declared limits of the model. Its play is invented, and its scores are judgments. Its value lies in the comparisons it enables. Other readers can recode the endings and argue back. That argument would continue the play's own subject. Who gets to write the record, and who must sign it?\n\nOne last image gathers the argument without repeating it. The secretary folds the signed sheet into a folder. The folder closes over seven names and one blank. Outside the party room, the corridor lights buzz. Neighbours who fought all evening now share an elevator. Their silence there is the epilogue after the epilogue. Literature lives in that silence as much as in documents. The audit simply teaches readers where to listen for it.\n\nThe contribution of this article is a new framework for ending audits. Its novel move is to treat minutes and signatures as rival closures. That new approach extends documentary theatre analysis into everyday bureaucracy [3][12]. It also gives literature teachers a concrete classroom instrument. Students can code endings, dispute scores, and defend alternative weightings. Directors can test whether recall or dissent should govern the final image. Playwrights can decide who holds the pen before writing the quarrel. The framework therefore travels beyond one invented condominium. Any committee, classroom, union, or council scene can be audited this way. Wherever a group writes itself down, the same questions return."
+    }
+  ],
+  "slug": "condominium-meeting-short-play-minutes-reading-epilogue-signature-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by ending in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Vote ending",
+          "Minutes epilogue",
+          "Signature scene"
+        ],
+        [
+          "Decision recall",
+          "3.1",
+          "4.7",
+          "4.5"
+        ],
+        [
+          "Dissent visibility",
+          "2.4",
+          "3.9",
+          "4.6"
+        ],
+        [
+          "Character interiority",
+          "4.6",
+          "3.2",
+          "3.7"
+        ],
+        [
+          "Comic deflation",
+          "4.4",
+          "3.8",
+          "3.4"
+        ],
+        [
+          "Closure",
+          "2.8",
+          "4.5",
+          "4.2"
+        ],
+        [
+          "Accountability",
+          "2.2",
+          "4.4",
+          "4.9"
+        ],
+        [
+          "Composite mean",
+          "3.25",
+          "4.08",
+          "4.22"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Countable stage features by ending in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Vote ending",
+          "Minutes epilogue",
+          "Signature scene"
+        ],
+        [
+          "Minutes lines read",
+          "0",
+          "18",
+          "18"
+        ],
+        [
+          "Signatures written",
+          "0",
+          "0",
+          "7"
+        ],
+        [
+          "Objections during epilogue",
+          "0",
+          "5",
+          "9"
+        ],
+        [
+          "Residents named in epilogue",
+          "0",
+          "8",
+          "8"
+        ],
+        [
+          "Long pauses over three seconds",
+          "1",
+          "4",
+          "7"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "The Unsigned Space: Minutes Reading Epilogue and Signature Scene in a Condominium Meeting Short Play"
+}

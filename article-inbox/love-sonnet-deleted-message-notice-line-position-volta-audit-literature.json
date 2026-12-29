@@ -1,0 +1,266 @@
+{
+  "abstract": "The objective of this article is to audit how the position of a deletion-notice changes a love sonnet about cellphone messages written in classical form. The method builds one declared invented composite sonnet and moves the single deletion notice line, 'This message was deleted', to line 3, line 9, or line 13. Each placement is coded on six literary scales from 0 to 5, covering suspense, beloved agency, rhyme integrity, turn clarity, rereading pull, and dignity. The results show that deletion notice placement at the volta, line 9, reaches the highest composite mean, 4.38, against 3.63 in the closing couplet region and 3.27 early in the octave. The volta placement leads suspense, agency, turn clarity, and rereading pull, while the early placement best protects rhyme integrity. The conclusion is that the deletion notice works most strongly when deletion itself performs the sonnet turn. Placed early, it becomes a puzzle to solve. Placed late, it becomes a punchline that risks cruelty. Placed at the volta, it lets absence revise desire without inventing the missing words.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model, coding anchors, tables, and equations are fully described in the article itself.",
+    "ethics": "The sonnet, lovers, messages, scores, and discussion counts in this article are invented composite constructions declared as such. No real person, couple, chat, student, or community was studied, and no deleted message was recovered or reproduced.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{early} = (3.1+2.8+4.6+2.7+3.4+3.0)/6 = 19.6/6 = 3.27",
+    "M_{volta} = (4.7+4.2+3.9+4.8+4.6+4.1)/6 = 26.3/6 = 4.38",
+    "M_{late} = (4.0+3.5+3.2+3.8+4.4+2.9)/6 = 21.8/6 = 3.63",
+    "D_{volta-early} = 4.38 - 3.27 = 1.11",
+    "D_{volta-late} = 4.38 - 3.63 = 0.75",
+    "C_{total} = 9 + 18 + 14 = 41",
+    "S_{volta} = 18/41 = 0.439 = 43.9\\%",
+    "M^{w}_{volta} = (26.3+3.9)/7 = 30.2/7 = 4.31"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "love sonnet",
+    "deleted message notice",
+    "volta",
+    "cellphone messages",
+    "classical form",
+    "lyric address"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:48:29Z",
+  "references": [
+    {
+      "authors": "Regan, Stephen",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "academic.oup.com",
+      "title": "The Sonnet",
+      "url": "https://academic.oup.com/",
+      "year": 2019
+    },
+    {
+      "authors": "Warner, Mark; Lascau, Laura; Cox, Anna L.; Brumby, Duncan P.; Blandford, Ann",
+      "database": "acm digital library",
+      "source": "CHI Conference on Human Factors in Computing Systems",
+      "source_site": "dl.acm.org",
+      "title": "Oops...: Mobile Message Deletion in Conversation Error and Regret Remediation",
+      "url": "https://doi.org/10.1145/3411764.3445118",
+      "year": 2021
+    },
+    {
+      "authors": "Sodré, Paulo Roberto; Quevedo, Rafael Campos",
+      "database": "scielo",
+      "source": "Estudos de literatura brasileira contemporânea",
+      "source_site": "www.scielo.br",
+      "title": "Vestígios do topos do panegírico na poesia de Geraldo Carneiro",
+      "url": "https://doi.org/10.1590/2316-40184915",
+      "year": 2016
+    },
+    {
+      "authors": "Culler, Jonathan",
+      "database": "Harvard University Press",
+      "source": "Harvard University Press",
+      "source_site": "www.hup.harvard.edu",
+      "title": "Theory of the Lyric",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 2015
+    },
+    {
+      "authors": "Dubrow, Heather",
+      "database": "Cornell University Press",
+      "source": "Cornell University Press",
+      "source_site": "www.cornellpress.cornell.edu",
+      "title": "Echoes of Desire: English Petrarchism and Its Counterdiscourses",
+      "url": "https://www.cornellpress.cornell.edu/",
+      "year": 1995
+    },
+    {
+      "authors": "Plecháč, Petr; Šeļa, A.",
+      "database": "europe pmc",
+      "source": "PLOS ONE",
+      "source_site": "europepmc.org",
+      "title": "A local sequence alignment approach to recognizing fixed poetic forms across languages",
+      "url": "https://doi.org/10.1371/journal.pone.0340514",
+      "year": 2026
+    },
+    {
+      "authors": "Lau, Jey Han; Cohn, Trevor; Baldwin, Timothy; Brooke, Julian; Hammond, Adam",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Deep-speare: A joint neural model of poetic language, meter and rhyme",
+      "url": "https://doi.org/10.48550/arXiv.1807.03491",
+      "year": 2018
+    },
+    {
+      "authors": "Sharabi, Liesel L.; Roaché, David J.; Pusateri, Kimberly B.",
+      "database": "taylor francis",
+      "source": "Communication Studies",
+      "source_site": "www.tandfonline.com",
+      "title": "Texting Toward Intimacy: Relational Quality, Length, and Motivations in Textual Relationships",
+      "url": "https://doi.org/10.1080/10510974.2019.1634117",
+      "year": 2019
+    },
+    {
+      "authors": "Pettigrew, Jonathan",
+      "database": "taylor francis",
+      "source": "Marriage & Family Review",
+      "source_site": "www.tandfonline.com",
+      "title": "Mobile Text Messaging and Connectedness Within Close Interpersonal Relationships",
+      "url": "https://doi.org/10.1080/01494920903224269",
+      "year": 2009
+    },
+    {
+      "authors": "Coyne, S. M.; Stockdale, L.; Busby, D.; Iverson, B.; Grant, D. M.",
+      "database": "wiley",
+      "source": "Family Relations",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "I luv u :)!: A descriptive study of the media use of individuals in romantic relationships",
+      "url": "https://doi.org/10.1111/j.1741-3729.2010.00639.x",
+      "year": 2011
+    },
+    {
+      "authors": "Holtzman, Susan; Kushlev, Kostadin; Wozny, Alisha; Godard, Rebecca",
+      "database": "sage journals",
+      "source": "Journal of Social and Personal Relationships",
+      "source_site": "journals.sagepub.com",
+      "title": "Long-distance Texting: Text Messaging Predicts Relationship Satisfaction in Long-distance Relationships",
+      "url": "https://doi.org/10.1177/02654075211043296",
+      "year": 2021
+    },
+    {
+      "authors": "Gershon, Ilana",
+      "database": "Cornell University Press",
+      "source": "Cornell University Press",
+      "source_site": "www.cornellpress.cornell.edu",
+      "title": "The Breakup 2.0: Disconnecting over New Media",
+      "url": "https://www.cornellpress.cornell.edu/",
+      "year": 2010
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A phone screen can preserve an absence with bureaucratic calm. The chat shows a time, a grey notice, and no confession. 'This message was deleted' tells the reader that something was said and then withdrawn. It gives evidence of speech while refusing the speech itself. Few modern sentences are so small and so theatrical. A love sonnet written today about cellphone messages therefore faces a ready-made dramatic object. The deletion notice is already a line about desire, shame, timing, and control. The question is where that line belongs inside fourteen lines.\n\nThe catalogue theme behind this article joins assimilation, rupture, and permanence in Brazilian literature. A contemporary love sonnet about mobile messages, kept in classical form, is a clear case of that triangle. The sonnet assimilates the phone into an old architecture of address. It ruptures decorum by admitting ticks, screens, and deletion notices. It also preserves the older drama of a speaker waiting for a beloved who may not answer. Stephen Regan traces the sonnet from medieval Italy to present-day poets and stresses its discipline joined to permutation [1]. That double character matters here. The form is strict enough to make one displaced line audible.\n\nDeletion in messaging is not silence in any simple sense. Warner and colleagues show that mobile message deletion lets people try to unsay what they sent [2]. Their study also notes that many applications leave an indicator for all parties. The receiver learns that deletion happened, but not what vanished. Deletion thus communicates twice, first through the missing content and then through its visible removal. A poem that imports the deletion notice imports that double communication. It also imports an ethical problem about imagining another person's withdrawn words.\n\nBrazilian contemporary poetry has repeatedly tested old topics inside new scenes. Sodré and Quevedo examine a modern poem that revives the panegyric of the beloved woman, a topic with troubadour ancestry [3]. Their reading warns against treating classical reuse as simple continuity. A reused form changes the topic, and the topic changes the form. The deleted-message sonnet works in that same tense exchange. Petrarchan praise meets an interface notice. Courtly distance meets a button pressed in panic.\n\nThis article audits one narrow decision inside that exchange. It asks whether the deletion notice should appear early in the octave, at the volta, or near the close. The audit uses a declared invented composite model, not a real poem, chat, couple, or classroom. Three placements of the same deletion notice line are compared under identical coding rules. The comparison is literary rather than statistical in ambition. Its numbers make judgement inspectable, not objective in a laboratory sense.\n\nThe thesis is that line 9, the volta position, gives the deletion notice its strongest literary work. At that hinge, deletion stops being background information and becomes the turn itself. The octave can build hope around ordinary messages, greetings, and waiting. The deletion notice then cancels the expected reply at the exact point where the sonnet traditionally revises its stance. The sestet must interpret an absence instead of receiving an answer. That structure honours both the classical form and the modern interface.\n\nThe rival placements clarify the claim by contrast. At line 3, the deletion notice creates an early mystery that the remaining lines must explain. Suspense rises, yet the beloved can shrink into a riddle for the speaker to solve. At line 13, the deletion notice arrives as a late shock inside the closing movement. That shock is memorable, but it can turn pain into a punchline. The audit therefore weighs force against dignity, and surprise against agency.\n\nThree cautions govern the whole argument. First, the missing message must never be invented as if recovered. Second, the beloved's deletion may mean error, privacy, regret, or simple correction. Third, a high composite score does not prove that every good sonnet should place deletion at line 9. The model compares placements inside one controlled composite. Real poems may earn other placements through rhyme, voice, humour, or narrative preparation.\n\nThe article proceeds in four movements after this introduction. The theoretical background joins sonnet architecture, lyric address, Petrarchan counterdiscourse, and messaging research. The approach defines the composite sonnet, the three placements, and the coding scales. The development section reads the scores placement by placement and tests counterarguments. The conclusion returns to the catalogue theme of permanence through rupture. Throughout, the deletion notice is treated as a formal event, not as a gimmick pasted onto old verse.\n\nA further reason to audit placement is that readers meet the deletion notice before they meet the poem. Many already know the small humiliation of watching a notice replace a sentence. They bring that memory into the sonnet without being asked. The poet can exploit that recognition cheaply, as a topical wink. Or the poet can discipline it, letting fourteen lines slow down a reflex of suspicion. This article argues for discipline. Recognition opens the door, but form decides what the reader does inside the room. Placement is where that decision becomes visible, because the same grey sentence can accuse, tease, or transform depending on its neighbours. A careful audit therefore serves readers as well as writers. It names the moment when topicality becomes structure, and it refuses to call every topical effect a formal success. That refusal matters in a literary culture where phone imagery can date quickly. Screens change, buttons move, and notices are redesigned. Waiting, withdrawal, and the wish to unsay endure longer than any interface. The sonnet that binds those durable acts to a volta has a chance to outlive its device. The sonnet that only displays the device will age with the screenshot.\n\nThe contribution of this article is a novel placement audit for a familiar digital sentence. Its new model treats the deletion notice as a movable formal unit with measurable literary trade-offs. That approach extends sonnet criticism beyond imagery and theme into interface position. It also gives teachers a repeatable exercise with explicit criteria. Originality here does not mean claiming that no poet has written about deleted messages. It means isolating one decision that poets make, often intuitively, and showing its consequences scale by scale. The audit can be disputed, replicated, or adapted to other forms. That disputability is part of its value for literary study."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The classical sonnet is a small room with load-bearing walls. Fourteen lines are divided into linked units that invite sequence, antithesis, and accumulation. In the Italian pattern, two quatrains form an octave and two tercets form a sestet. In the English pattern, three quatrains lead to a closing couplet. Portuguese-language sonnets often keep the octave and sestet division with decasyllabic lines. Regan emphasises the sonnet's compressed shape and its dynamic internal divisions [1]. A single interface notice placed inside that shape cannot remain neutral decoration.\n\nThe volta is the turn where thought changes direction. It often falls between octave and sestet, at line 9. It can also arrive later, especially before a final couplet. The turn may answer a problem, qualify praise, reverse blame, or accept loss. Its force depends on preparation. A volta that merely surprises can feel mechanical. A volta that re-reads earlier images can feel inevitable. The deleted deletion notice is unusually suited to that re-reading function. It retroactively changes every hopeful message that came before it.\n\nLyric address complicates the scene further. Jonathan Culler describes triangulated address, in which the reader is reached through address to someone or something else [4]. A love sonnet speaks to the beloved, yet its real audience overhears that speech. The deletion notice adds a third party, the platform, whose grey sentence interrupts both lover and reader. That interruption is not spoken by the speaker. It is not spoken by the beloved either. It is a system notice wearing the clothes of narration.\n\nThis triangulated structure explains the deletion notice's peculiar authority. Ordinary lyric complaint can be doubted as exaggeration. The notice looks factual, timestamped, and indifferent. Yet it withholds the only fact the speaker wants. Culler also stresses the lyric present, the event of address renewed in reading [4]. Each rereading deletes the message again. The beloved withdraws again, and the speaker must turn again. Form makes a fleeting interface event repeatable without making it recoverable.\n\nPetrarchan tradition gives the audit its older mirror. The beloved is distant, silent, idealised, or cruel, while the speaker elaborates that distance into verse. Heather Dubrow shows that English Petrarchism always contained counterdiscourses against its own conventions [5]. Poets mocked, resisted, and revised the silenced mistress and the suffering speaker. A deleted message updates that counterdiscourse with a new kind of silence. The beloved has acted, visibly, by removing something. Silence is no longer only absence of reply. It is an edited presence.\n\nThat agency must be handled carefully. In older sonnets, the beloved's silence can become raw material for male eloquence. In the phone sonnet, deletion can likewise become raw material for the speaker's performance. The audit therefore includes beloved agency as a separate scale. A placement scores well only if the beloved remains a person with reasons, not a locked box. Dubrow's counterdiscursive lens helps keep that ethical pressure visible [5]. The poem should question the speaker's wish to know, not merely reward it.\n\nBrazilian reuse of classical topics adds a local literary frame. Sodré and Quevedo read contemporary revival of the panegyric topic as an anachronistic key rather than a museum copy [3]. The sonnet about cellphone messages follows that logic. Decasyllables and rhyme do not ennoble the phone by costume. They expose how old the new anxiety is. Lovers have always reread signs, waited for letters, and interpreted delay. The interface only makes delay measurable and deletion visible.\n\nFixed forms can also be studied as patterned recurrence across corpora. Plecháč and Šeļa use rhyme-scheme alignment to recognise forms such as the sonnet across six European traditions [6]. Their work reminds critics that form is not only a theme but a repeatable pattern. Rhyme position therefore belongs in the audit. A deletion notice line that breaks rhyme may gain realism while losing formal binding. A deletion notice absorbed into rhyme may sound elegant while hiding the violence of deletion.\n\nComputational sonnet modelling sharpens that point from another direction. Lau and colleagues model poetic language, metre, and rhyme jointly for sonnet generation [7]. Their results separate surface regularity from readability and emotion. A line can scan and rhyme yet still fail as poetry. Conversely, a deliberately flat system notice can succeed by refusing lyric polish. The audit's rhyme-integrity scale captures only one side of that tension. It must be read beside suspense, agency, and dignity.\n\nMessaging research supplies the social grammar behind the device. Deletion indicators alert receivers to an event without revealing content, unless the message was read first [2]. Warner and colleagues connect deletion to error, regret, and remediation after communication goes wrong [2]. Those motives matter for interpretation. A deleted confession, a deleted typo, and a deleted insult are different acts. The deletion notice flattens them into one grey sentence. Poetry begins where that flattening becomes unbearable.\n\nThe theoretical claim can now be stated plainly. The deletion notice is a rival volta already present in everyday communication. It turns a conversation by removing one of its terms. Placing it at the sonnet's own volta aligns two turns, one technological and one formal. Placing it elsewhere sets those turns in competition. Competition can be fruitful, especially for comedy or mystery. Alignment, however, should produce the clearest revision of desire. The approach section turns that expectation into a checkable composite model.\n\nThe history of the sonnet also warns against treating fourteen lines as a neutral container. Regan shows the form moving between courtly love, political argument, devotion, and protest [1]. Each migration kept the small room while changing who was allowed to speak inside it. A deleted-message sonnet continues that migration into platform speech. The platform, however, is not a muse, a patron, or a beloved. It is a corporation's interface speaking in a passive, agentless style. That style deserves critical attention. 'This message was deleted' hides the deleter inside grammar, even when everyone knows who pressed the button. The sonnet can expose that hidden agency by surrounding the notice with accountable human voices. Or it can imitate the notice and hide its own speaker behind cleverness. The agency and dignity scales exist to catch that difference. They ask whether form restores persons to a sentence designed to erase them. In that sense, the audit is also a small lesson in reading interfaces as literature. Grey system prose has rhetoric, tense, and ideology. It prefers events without actors and outcomes without reasons. Lyric poetry, at its best, returns actors and reasons to view without violating privacy. The tension between those two prose and verse ethics is the poem's real subject. Deletion is only its most visible symptom."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite model built for audit rather than fieldwork. Every sonnet line, score, comment count, and reader response in this section is invented. No real couple, phone, chat export, student, or published poem was studied. The model combines ordinary features of a contemporary Brazilian love sonnet about cellphone messages. Its purpose is to isolate deletion notice position while holding the surrounding poem steady. That isolation is artificial, and the artificiality is declared rather than disguised.\n\nThe base composite has fourteen decasyllabic lines in Portuguese sonnet architecture, described here in English. Lines 1 to 8 form the octave, with two quatrains rhyming ABBA ABBA. Lines 9 to 14 form the sestet, with two tercets rhyming CDC DCD. The speaker addresses a beloved who has answered warmly on earlier evenings. Ordinary details carry the octave, including a bus window, a kitchen light, and a phone charging beside the bed. Those details are invented composites, chosen for recognisable domestic scale.\n\nOnly one line changes position across the three versions. The deletion notice line reads, in English presentation, 'This message was deleted'. In placement A, it replaces line 3, early in the first quatrain. In placement B, it replaces line 9, the first line of the sestet and the volta. In placement C, it replaces line 13, the first line of the final tercet. The other thirteen lines keep their order, images, and rhyme duties as far as the substitution allows. Where rhyme must bend, that bending is coded rather than hidden.\n\nSix literary scales, each from 0 to 5, structure the coding. Suspense measures how strongly the placement makes the reader wait for meaning. Beloved agency measures whether the beloved remains a person with plausible reasons. Rhyme integrity measures how well the deletion notice respects the scheme without sounding forced. Turn clarity measures how clearly the poem revises its stance after deletion. Rereading pull measures the wish to return to earlier lines with new knowledge. Dignity measures restraint toward both speaker and beloved.\n\nScores were assigned by the author under written anchors before totals were calculated. A score near 5 means the placement performs that good with little collateral damage. A score near 3 means the good is present but compromised. A score near 1 would mean the placement actively defeats that good. The anchors prevent the total from becoming a vague impression. They do not remove judgement, because literary coding cannot remove judgement honestly. They make the judgement traceable scale by scale.\n\nA second invented count set records discussion behaviour for each placement. Comments, questions, deletion notice mentions, and beloved-defence comments are counted separately. These counts imitate a reading-group discussion without claiming one occurred. They test whether a placement merely scores well or also generates talk. Beloved-defence comments are especially important. They mark moments when imagined readers resist the speaker's interpretation. A placement that produces many questions but no defence may be turning the beloved into a puzzle.\n\nThe arithmetic is deliberately simple and fully checkable. Each composite mean is the sum of six scale scores divided by six. Differences between placements are subtracted from the rounded means shown in the tables. Comment shares divide one placement count by the total across placements. No hidden weighting is used in the headline means. A later sensitivity note asks what happens if rhyme integrity is weighted double. That check protects the conclusion from depending on one friendly formula.\n\nResearch on textual intimacy informs the coding anchors without supplying the scores. Sharabi, Roaché, and Pusateri define textual relationships as intimacy sustained primarily through text messaging [8]. Their work shows that text-only bonds can carry real relational quality. Pettigrew likewise found that texting can assert autonomy while maintaining connectedness [9]. Those findings stop the audit from treating phone love as inherently shallow. The sonnet's pain is credible because the medium can sustain closeness.\n\nThree limits bound the model from the start. First, one composite sonnet cannot represent all contemporary sonnets. Second, deletion notice wording and timing differ across applications and languages. Third, readers who have been hurt by deletion may judge dignity more harshly than the coding does. The model therefore supports a placement argument, not a universal rule. Its value lies in making trade-offs visible before taste hardens into verdict.\n\nTwo coding decisions need explicit defence before the results are read. First, the deletion notice keeps the same wording in every placement, even where metre suffers. Changing the wording to fit each line would confuse position with phrasing. The audit wants the cost of the identical sentence in different structural jobs. Second, the beloved never speaks in the composite except through earlier ordinary messages described by the speaker. That asymmetry mirrors the deletion notice problem itself. It also creates a risk that the coding rewards the speaker's framing. The beloved-defence count is the counterweight to that risk. Where imagined readers defend the beloved, the poem has left room for another interpretation. Where they do not, eloquence may be winning too easily. A third decision concerns language presentation. The composite is described in English, while its imagined rhyme architecture follows Portuguese sonnet practice. That translation is declared so that rhyme claims stay modest. The audit compares structural positions, not the music of specific Portuguese line endings. Readers who write sonnets in Portuguese can test the placements in decasyllables themselves. The model invites that replication rather than pretending to replace it.\n\nThe procedure followed a fixed protocol in five steps. Step one selected the catalogue theme and defined the base composite sonnet. Step two applied inclusion criteria for ordinary domestic details and exclusion criteria for any real chat material. Step three moved the identical deletion notice to lines 3, 9, and 13 for comparison. Step four coded each placement against the six criteria, using the anchors as the analysis source. Step five compared means, counts, and the rhyme-weighted sensitivity check before any verdict was written. This method keeps selection, data invention, and interpretation in separate compartments. A reader can therefore reject the invented data while still using the protocol on a real poem. The review of messaging research informed the anchors, but no external sample was treated as evidence for the scores. That separation is the methodological safeguard of the whole audit."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show alignment beating both mystery and shock. Placement B, at the volta, reaches a composite mean of 4.38. Placement C, near the close, reaches 3.63. Placement A, early in the octave, reaches 3.27. The gap between volta and early placement is 1.11 points on a five-point scale. The gap between volta and late placement is 0.75 points. Those gaps are large inside this small model because B leads four of the six scales. It does not win by one spectacular effect.\n\nSuspense explains part of the advantage. Placement B scores 4.7 for suspense, against 4.0 for C and 3.1 for A. Early deletion spends its mystery too soon, because eight more lines must keep explaining it. Late deletion is startling, yet little poem remains to absorb the startle. Volta deletion arrives after hope has been built and before interpretation must begin. The reader waits through the sestet for a meaning that the poem rightly refuses to supply. Suspense becomes ethical as well as narrative.\n\nTurn clarity shows the widest separation. Placement B scores 4.8, while C scores 3.8 and A scores 2.7. At line 9, the deletion notice itself performs the revision that the volta promises. The octave says, in effect, that messages have kept love warm. The notice replies that one message has been taken back. The sestet then judges the speaker's wish to recover it. That sequence is legible without being simplistic. Form and interface turn together, so neither needs to shout.\n\nBeloved agency also favours the volta placement. Placement B scores 4.2, C scores 3.5, and A scores 2.8. Early deletion invites detective work about what the beloved hid. Late deletion invites a verdict about what the beloved did. Volta deletion leaves the sestet room to imagine error, fear, privacy, or correction. Research on romantic media use warns that texting can express affection, broach conflict, or hurt a partner [10]. The poem should keep those possibilities open. B keeps them open longest.\n\nRhyme integrity is the one scale where the early placement leads. Placement A scores 4.6, B scores 3.9, and C scores 3.2. Early in the octave, surrounding rhymes can cushion the flat system sentence. At the volta, the deletion notice must carry a new rhyme sound into the sestet. That burden is audible, and the coding penalises it. Near the close, the same flatness can sound like a dropped stitch. The result is a useful embarrassment for the thesis. The best placement still costs formal smoothness.\n\nThat cost may nevertheless be expressive. A perfectly rhymed deletion notice can sound too pleased with itself. Slight formal friction marks the notice as foreign matter inside lyric speech. Lau and colleagues separate rhyme and metre success from emotional readability in generated sonnets [7]. The same separation applies here in reverse. A small rhyme wound can increase emotional truth. The audit keeps the penalty visible instead of converting every flaw into a virtue by declaration.\n\nRereading pull strongly favours placement B, at 4.6 against 4.4 for C and 3.4 for A. After volta deletion, earlier domestic details change colour. The charging phone becomes a vigil. The kitchen light becomes evidence of waiting. The bus window becomes a screen for imagined replies. Late deletion also sends readers backward, but mainly to hunt for clues. Early deletion sends readers forward for explanation. Volta deletion sends readers both ways, which is the sonnet's native movement.\n\nDignity completes the profile. Placement B scores 4.1, A scores 3.0, and C scores 2.9. Early placement can make the speaker look obsessed from the third line onward. Late placement can make the poem enjoy the beloved's withdrawal as a twist. Volta placement allows the sestet to practise restraint in public. The speaker can admit wanting the missing words and still refuse to invent them. That refusal is the moral centre of the composite sonnet.\n\nThe invented discussion counts support the same reading. Placement B generates 18 comments, against 14 for C and 9 for A. It also generates 12 questions, the highest count in the model. Deletion notice mentions reach 16 for B, close to 15 for C and above 11 for A. Most tellingly, beloved-defence comments reach 10 for B, against 5 for C and 3 for A. Readers in the model argue for the beloved most when deletion turns the poem. Talk becomes interpretation rather than gossip.\n\nLong-distance texting research helps explain why that talk matters. Holtzman and colleagues found that frequent, responsive texting predicted satisfaction in long-distance relationships [11]. Responsiveness is therefore not a trivial metric inside romantic messaging. A deleted message breaks responsiveness while announcing the break. The sonnet sestet becomes a space where responsiveness is mourned and redefined. The speaker answers absence with form, not with surveillance. That distinction separates lyric attention from control.\n\nIlana Gershon's ethnography of breakup media adds a further warning. People judge romantic messages by medium as well as content, because medium carries social meaning [12]. Deleting a confession is judged differently from never sending one. Sending a sonnet after deletion would also be judged by its medium and timing. The composite poem is therefore not a message to be sent at midnight. It is a made object that studies the wish to send. That distance protects both parties inside the fiction.\n\nCounterarguments deserve direct answers. A defender of placement A could praise its mystery and rhyme protection. Some sonnets do thrive as puzzles, especially comic or detective sonnets. In a love sonnet, however, mystery easily becomes entitlement. The speaker starts to demand the deleted text as proof of love. The model's low agency score for A records that slide. A different poem, with a self-mocking speaker, could earn the early placement honestly.\n\nA defender of placement C could praise its shock and memorability. Final-tercet deletion resembles a door closing after the argument seemed settled. That effect suits poems about betrayal, finality, or cruel timing. Its weakness is dignity, because the beloved gets no answering space. The poem ends by exhibiting withdrawal rather than interpreting it. Where the aim is accusation, C may be right. Where the aim is revision of desire, C arrives too late to revise.\n\nA sensitivity check tests whether the verdict depends on equal weighting. If rhyme integrity is counted twice, placement A gains most because it leads that scale. Even then, B remains ahead in the model, because its leads in turn clarity and agency are wider. The exact weighted means are given in the equations for checking. This robustness matters for classroom use. Students can dispute the anchors while still seeing which disagreements would change the ranking. Argument becomes visible instead of theatrical.\n\nFor teaching, the audit offers a compact exercise in form and ethics. Students can move one deletion notice line through a sonnet and defend each position. They must discuss rhyme, volta, agency, and the temptation to invent missing words. The catalogue skill of recognising assimilation, rupture, and permanence becomes practical. Classical form is not a costume for modern content. It is a decision system that changes what modern content can mean. Deletion, placed well, proves that system still works.\n\nOne more comparison clarifies why the volta placement protects the beloved. In placement A, the reader meets deletion before affection has been established. Suspicion therefore becomes the poem's first interpretive habit. Every later kindness from the beloved is read as evidence in a case. In placement C, affection is established and then apparently betrayed at the door. The reader leaves with the betrayal ringing louder than the kindness. In placement B, affection and deletion are held in balance for six closing lines. Neither cancels the other completely. That balance is why beloved-defence comments rise in the model. Readers can say that a person may delete from fear and still have meant the earlier warmth. They can also say that warmth does not oblige anyone to keep a message visible. Both statements defend personhood against the speaker's hunger for a single meaning. Coyne and colleagues show that romantic media use carries positive and negative communication together [10]. The volta placement preserves that togetherness inside the poem. Early and late placements simplify it into mystery or verdict. Simplification can be powerful, but here it costs truth. The composite sonnet aims at truth under pressure, not at a twist. Its best line is therefore the one that refuses to explain the missing line. That refusal, placed at the turn, becomes an ethic of reading. It teaches the speaker, and the reader behind the speaker, to stop at the edge of another person's withdrawn words."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The deletion-notice is a small sentence with formal ambitions. It announces speech, withdraws speech, and leaves the withdrawal visible. Inside a love sonnet about cellphone messages, its position decides its genre. Early, it makes a mystery. Late, it makes a shock. At the volta, it makes a turn. The declared invented composite model supports that ranking with checkable scores. Placement at line 9 reaches 4.38, ahead of 3.63 near the close and 3.27 early in the octave.\n\nThe victory is not costless, and the cost should stay in view. Early placement protects rhyme integrity better than the volta placement. A poet who values smoothness above revision may choose otherwise. A comic sonnet may also choose otherwise and succeed. The audit claims only that alignment of technological deletion with formal volta best serves this composite. Suspense, agency, turn clarity, rereading pull, and dignity move together there. That convergence is the article's central evidence.\n\nThe older sonnet tradition is neither discarded nor merely quoted in that convergence. Regan's history shows a form surviving through discipline and permutation [1]. Dubrow's counterdiscourses show lovers' speech already arguing with its own conventions [5]. Culler's triangulated address explains why a system notice can interrupt lover and reader at once [4]. Warner and colleagues explain why deletion communicates instead of simply erasing [2]. Together, those sources frame permanence as work, not nostalgia.\n\nBrazilian literature's assimilations and ruptures are visible in miniature here. The phone enters the sonnet, but the sonnet also enters the phone's grammar of waiting. Decasyllables slow down a medium built for instant reply. Rhyme binds what the interface left grey and unbound. The beloved's deleted words remain deleted, which is the poem's ethical achievement. Love is shown by refusing to fabricate the missing message. Form becomes a way to honour absence without owning it.\n\nFuture work could test other deletion notices, other forms, and other languages. A villanelle would repeat deletion until it became refrain or obsession. A haiku would have no room for the sestet's ethical repair. A sonnet in Portuguese decasyllables would test rhyme costs more strictly than this English presentation can. Each variant would still face the same question of position. Where does an interface sentence stop being content and start governing form? This audit answers for one classical case. The governing point is the volta, where the poem already expects to change its mind. Deletion changes the conversation's mind in everyday life. Aligning those changes lets an old form recognise a new wound without pretending the wound is old. That recognition, exact and restrained, is why the deletion notice belongs at line 9.\n\nThere is also a quieter lesson for readers of contemporary Brazilian poetry. Assimilation is often praised as openness, and rupture as courage. Permanence can sound like the conservative term in that trio. This sonnet suggests the opposite ordering. Permanence of the volta is what lets rupture be understood rather than merely displayed. Without the turn, deletion is gossip about a phone. With the turn, deletion becomes a judgement on the speaker's desire to possess every word. The classical form thus protects the modern beloved from the modern speaker. Few defences of tradition are as practical as that one. It does not ask poets to imitate Camões or Bilac. It asks them to notice which old joints still bear weight. The volta bears weight here because absence needs a hinge. Fourteen lines give that hinge a room, a rhyme, and a witness. The witness is the reader, who must also learn not to invent the missing message. In that shared restraint, the love sonnet finds its contemporary dignity."
+    }
+  ],
+  "slug": "love-sonnet-deleted-message-notice-line-position-volta-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by deletion-notice placement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Line 3 early",
+          "Line 9 volta",
+          "Line 13 late"
+        ],
+        [
+          "Suspense",
+          "3.1",
+          "4.7",
+          "4.0"
+        ],
+        [
+          "Beloved agency",
+          "2.8",
+          "4.2",
+          "3.5"
+        ],
+        [
+          "Rhyme integrity",
+          "4.6",
+          "3.9",
+          "3.2"
+        ],
+        [
+          "Turn clarity",
+          "2.7",
+          "4.8",
+          "3.8"
+        ],
+        [
+          "Rereading pull",
+          "3.4",
+          "4.6",
+          "4.4"
+        ],
+        [
+          "Dignity",
+          "3.0",
+          "4.1",
+          "2.9"
+        ],
+        [
+          "Composite mean",
+          "3.27",
+          "4.38",
+          "3.63"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Invented discussion counts by deletion-notice placement in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Line 3 early",
+          "Line 9 volta",
+          "Line 13 late"
+        ],
+        [
+          "Comments",
+          "9",
+          "18",
+          "14"
+        ],
+        [
+          "Questions",
+          "5",
+          "12",
+          "8"
+        ],
+        [
+          "Deletion notice mentions",
+          "11",
+          "16",
+          "15"
+        ],
+        [
+          "Beloved-defence comments",
+          "3",
+          "10",
+          "5"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "This Message Was Deleted: Deletion-Notice Position and the Volta in a Love Sonnet of Cellphone Messages"
+}

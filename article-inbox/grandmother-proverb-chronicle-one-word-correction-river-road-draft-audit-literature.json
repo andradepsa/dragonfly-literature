@@ -1,0 +1,271 @@
+{
+  "abstract": "The objective of this article is to audit one-word correction in an invented grandmother proverb chronicle. The narrator misremembers river as road, and his grandmother corrects the proverb at her kitchen table. The method is a declared invented composite model comparing three drafts of the same chronicle. Draft A keeps the road version, Draft B silently restores river, and Draft C stages the correction scene. Six literary goods are coded on transparent zero-to-five scales with countable draft features. The results show composite means of 2.50, 3.67, and 4.65 for the three drafts respectively. Silent accuracy improves proverb fidelity, but shown correction also raises grandmother agency and narrator honesty. The conclusion is that the correction scene, not accuracy alone, gives the chronicle its structure. One restored word returns danger, dependence, and elder authority to the borrowed saying. The article offers writers and teachers a reusable audit for quoted proverbs, songs, and prayers.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The chronicle, grandmother, narrator, kitchen, proverb, drafts, counts, and scores in this article are invented composite constructions declared as such. No real grandmother, narrator, student, teacher, or family was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{A} = (2.1+1.8+2.4+3.6+2.2+2.9)/6 = 15.0/6 = 2.50",
+    "M_{B} = (4.8+3.4+3.1+3.9+3.0+3.8)/6 = 22.0/6 = 3.67",
+    "M_{C} = (4.6+4.9+4.8+4.4+4.7+4.5)/6 = 27.9/6 = 4.65",
+    "D_{shown-silent} = 4.65 - 3.67 = 0.98",
+    "D_{agency} = 4.9 - 1.8 = 3.1",
+    "D_{honesty} = 4.8 - 2.4 = 2.4",
+    "D_{tension} = 4.7 - 2.2 = 2.5"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "grandmother proverb",
+    "chronicle correction",
+    "river and road",
+    "intertextuality",
+    "oral memory",
+    "narrator honesty"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:01:56Z",
+  "references": [
+    {
+      "authors": "Siqueira, Rejane Brandão; Santos, Edson Cordeiro dos; Silva, Jennifer Pena Vasconcellos da",
+      "database": "scielo",
+      "source": "Bakhtiniana: Revista de Estudos do Discurso",
+      "source_site": "www.scielo.br",
+      "title": "“It Is an Affective Memory”: Proverbs as a Cultural Practice of Self-Care and Care for Others",
+      "url": "https://doi.org/10.1590/2176-4573e67118",
+      "year": 2025
+    },
+    {
+      "authors": "Candido, Antonio",
+      "database": "Ática",
+      "source": "Para gostar de ler: crônicas, vol. 5, Ática",
+      "source_site": "www.academia.edu",
+      "title": "A vida ao rés-do-chão",
+      "url": "https://www.academia.edu/5291264/A_VIDA_AO_R%C3%89S_DO_CH%C3%83O_",
+      "year": 1980
+    },
+    {
+      "authors": "Mieder, Wolfgang",
+      "database": "Greenwood Press",
+      "source": "Greenwood Press",
+      "source_site": "www.bloomsbury.com",
+      "title": "Proverbs: A Handbook",
+      "url": "https://www.bloomsbury.com/ca/proverbs-9780313326981/",
+      "year": 2004
+    },
+    {
+      "authors": "Norrick, Neal R.",
+      "database": "crossref",
+      "source": "De Gruyter Mouton",
+      "source_site": "doi.org",
+      "title": "How Proverbs Mean",
+      "url": "https://doi.org/10.1515/9783110881974",
+      "year": 1985
+    },
+    {
+      "authors": "Ong, Walter J.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "doi.org",
+      "title": "Orality and Literacy",
+      "url": "https://doi.org/10.4324/9780203328064",
+      "year": 1982
+    },
+    {
+      "authors": "Galvão, Ana Maria de Oliveira; Batista, Antônio Augusto Gomes",
+      "database": "scielo",
+      "source": "Cadernos de Pesquisa",
+      "source_site": "www.scielo.br",
+      "title": "Oralidade e escrita: uma revisão",
+      "url": "https://doi.org/10.1590/s0100-15742006000200007",
+      "year": 2006
+    },
+    {
+      "authors": "Kristeva, Julia",
+      "database": "crossref",
+      "source": "Columbia University Press",
+      "source_site": "doi.org",
+      "title": "Desire in Language",
+      "url": "https://doi.org/10.7312/kris21455",
+      "year": 2024
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "University of Nebraska Press",
+      "source": "University of Nebraska Press",
+      "source_site": "books.google.com",
+      "title": "Palimpsests: Literature in the Second Degree",
+      "url": "https://books.google.com/books?id=KbYzNp94C9oC",
+      "year": 1997
+    },
+    {
+      "authors": "Assmann, Jan",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "Cultural Memory and Early Civilization",
+      "url": "https://doi.org/10.1017/cbo9780511996306",
+      "year": 2011
+    },
+    {
+      "authors": "Taylor, Diana",
+      "database": "crossref",
+      "source": "Duke University Press",
+      "source_site": "doi.org",
+      "title": "The Archive and the Repertoire",
+      "url": "https://doi.org/10.1215/9780822385318",
+      "year": 2003
+    },
+    {
+      "authors": "Zaikauskienė, Dalia",
+      "database": "crossref",
+      "source": "The Storytelling Human",
+      "source_site": "doi.org",
+      "title": "The Contemporary Consumer and Creator of Proverbs, or Why Do We Need Proverbs Today?",
+      "url": "https://doi.org/10.1515/9781644694244-007",
+      "year": 2020
+    },
+    {
+      "authors": "Nikolić, Davor",
+      "database": "crossref",
+      "source": "Rhetoric in the Digital Age",
+      "source_site": "doi.org",
+      "title": "Wise People Create Proverbs and Proverbs Create Wise People – On Rhetoric of Proverbs and Proverbs in Rhetoric",
+      "url": "https://doi.org/10.17234/9789533793337.07",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A chronicle can begin with a sentence the narrator did not invent. In the invented chronicle audited here, that sentence is a grandmother proverb about crossing water alone. The narrator first remembers the proverb with the word road instead of river. His grandmother hears the draft read aloud at her kitchen table. She corrects exactly one word, and the correction changes the whole chronicle. This article asks what that single correction does to the grandmother proverb chronicle. The problem is precise: a misremembered proverb can sound smooth while quietly falsifying its source. Road gives the saying a general moral about solitary travel and tiredness. River restores a concrete scene of banks, current, wet shoes, and risk. The correction therefore moves the chronicle from decoration toward testimony. Recent research treats proverbs as affective memory and as care between generations [1]. That framing fits the kitchen scene, where correction is also a form of attention. The grandmother does not lecture the narrator about folklore in general terms. She taps the table once and repeats the proverb with river restored. The chronicle genre welcomes such small scenes because it stays close to daily life [2]. Candido describes the Brazilian chronicle as a minor genre near ordinary speech [2]. Minor here means unpretentious, not unimportant, and the distinction matters for this audit. A grandmother proverb belongs exactly at that ground level of language. It arrives with coffee, a chipped cup, and a window facing the street.\n\nThe narrator had polished the saying until it sounded like his own aphorism. Her correction returns the proverb to a voice older than his draft. Proverb scholarship stresses that such sayings carry traditional views in memorable form [3]. Mieder defines the proverb through wisdom, fixed form, and transmission across generations [3]. Fixed form is the point the narrator violated with one substituted noun. He kept the rhythm, the balance, and the moral, but lost the river. The audit compares three drafts of the same invented grandmother proverb chronicle. Draft A keeps only the misremembered road version from beginning to end. Draft B silently replaces road with river and hides the original error. Draft C keeps both versions and stages the grandmother correction scene openly. Each draft is a declared invented composite, not a recovered family document. No real grandmother, narrator, kitchen, or river crossing was studied here. The composite is invented so that every count and score can be checked. Readers can recount proverb occurrences, speech lines, objects, gestures, and admissions. The contribution is a reusable audit for intertextual borrowing inside short prose. Writers often quote elders, songs, prayers, and sayings inside personal chronicles. Editors usually ask whether the quotation is accurate, attributed, and necessary. This article adds a fourth question about whether the correction itself is shown. Showing the correction changes who holds authority inside the chronicle scene. In Draft A, the narrator owns the proverb and the grandmother barely speaks.\n\nIn Draft B, the text is accurate but the grandmother still remains silent. In Draft C, the grandmother edits the narrator in front of the reader. That editorial act becomes the chronicle event, not a footnote to it. The river word also reorganizes the imagery of every surrounding paragraph. Road invites buses, dust, milestones, and a solitary walker at noon. River invites a ferry rope, muddy banks, and someone waiting on the far side. The moral shifts from endurance alone toward dependence on help and timing. A road can be crossed alone with enough patience and strong legs. A river in flood punishes exactly that confidence, which is the proverb point. The grandmother correction thus restores the danger that makes the saying wise. Without the river, the proverb merely advises company on a long walk. With the river, it warns against pride before a force stronger than the body. The audit codes six literary goods on transparent zero to five scales. They are proverb fidelity, grandmother agency, narrator honesty, scene concreteness, intertextual tension, and rereading yield. Scores are author coding of the invented composite, declared as such throughout. Composite means are 2.50 for Draft A, 3.67 for Draft B, and 4.65 for Draft C. The gap between silent accuracy and shown correction is 0.98 points. That gap is the central result of this grandmother proverb chronicle audit. Accuracy alone improves the draft, but visible correction improves it much more. Teachers can use the three drafts to discuss quotation, memory, and respect.\n\nStudents often fix a quotation silently and believe the work is finished. The audit shows why the scene of being corrected may deserve the page. It also warns against turning elders into ornamental sources of folk wisdom. A grandmother who only supplies a proverb is a device, not a person. A grandmother who corrects one word becomes a reader, editor, and character. The chronicle gains tension because the narrator must surrender his polished sentence. His surrender is small, comic, and recognizable to anyone corrected by an elder. The article proceeds from proverb theory to method, then to draft comparison. It ends with limits, because an invented composite cannot prove reader response. What it can prove is internal: counts, scores, and textual consequences align. The river correction is one word, but the audit treats it as structure."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Proverb meaning depends on form, context, and the situation of utterance. Norrick studies how proverbs mean through semantic structure and conversational use [4]. A proverb is not a free-floating moral that survives any noun substitution. Its image carries the reasoning, and the image here is the river. Replace river with road and the reasoning quietly becomes a different lesson. The saying still sounds proverbial, which is why the error survives drafting. Rhythm and parallelism can disguise a semantic loss from a hurried writer. Norrick helps explain why the narrator trusted the road version so easily [4]. The sentence felt complete because its grammar and cadence were complete. Only the grandmother, who owned the usage history, heard the missing water. Oral tradition stores knowledge in formulas that reward exact recall [5]. Ong argues that oral cultures preserve thought through memorable, repeatable patterns [5]. A proverb is such a pattern, compressed for carrying across years. The grandmother carries the pattern in speech, gesture, and kitchen routine. The narrator carries a written approximation, already edited by his own taste. Writing fixes the approximation and gives the error a false permanence. Galvão and Batista review how orality and literacy reshape each other historically [6]. Their review warns against treating writing as simple progress over speech [6]. In the chronicle, writing is the weaker memory and speech corrects it. That reversal gives Draft C its intertextual and ethical charge. Intertextuality names the presence of one text inside another text [7].\n\nKristeva develops the idea that texts absorb and transform earlier utterances [7]. The grandmother proverb enters the chronicle as an earlier utterance with authority. Draft A absorbs it without marking the debt or the distortion. Draft B absorbs it accurately but still hides the moment of transfer. Draft C marks the transfer as dialogue, disagreement, and repair. Genette classifies relations between a later text and an earlier hypotext [8]. The proverb functions as a miniature hypotext inside the chronicle hypertext [8]. One corrected word is enough to change that relation from imitation to citation. Citation with correction admits that the earlier voice can talk back. That admission is rare in short personal prose about family elders. Memory studies add a second frame beyond intertextual relation. Assmann treats cultural memory as organized remembrance carried by texts and rituals [9]. A family proverb is cultural memory at household scale, repeated at need. The kitchen table becomes a small archive where the saying is checked. Unlike a printed archive, this archive can interrupt, laugh, and refuse. The grandmother refusal to accept road is archival work performed aloud. She protects the river because the river protects the meaning. Taylor distinguishes the archive of documents from the repertoire of embodied practice [10]. The proverb lives in both registers at once inside the chronicle. As archive, it is a quotable sentence with a correct wording. As repertoire, it is timing, tone, a tapped table, and a look.\n\nDraft B preserves the archive and deletes most of the repertoire. Draft C preserves both, which explains its higher agency and concreteness scores. Contemporary proverb use also involves creation, not only inheritance [11]. Zaikauskienė asks why people still need proverbs and how they remake them [11]. The narrator remakes the proverb accidentally, through faulty memory and polish. The grandmother remakes it deliberately, by restoring the word that matters. Creation and correction are therefore two sides of the same transmission. Nikolić examines proverb rhetoric and the wisdom proverbs themselves produce [12]. Wise people create proverbs, and proverbs create wise people, in that account [12]. The chronicle stages exactly that loop between grandmother and narrator. She is wise because she remembers, and he becomes wiser by being corrected. The proverb creates the scene in which both forms of wisdom appear. Chronicle theory completes the frame because genre decides what counts as event. A novel might treat one corrected word as a minor detail. A chronicle can build its whole arc around a kitchen interruption [2]. Candido links the chronicle to daily sensibility and unpretentious language [2]. That link licenses the audit focus on a single noun. The smaller the genre, the larger one word can loom. Siqueira and colleagues connect proverb remembrance with care for self and others [1]. Care here is not sentimentality but accuracy offered to another person. The grandmother cares for the narrator by refusing his smoother sentence. She also cares for absent speakers who carried the river version before her.\n\nDraft C lets readers witness that double care in action. The theoretical expectation is therefore clear before any scoring begins. Draft A should score lowest on fidelity, agency, and honesty. Draft B should recover fidelity while leaving agency and honesty middling. Draft C should lead where correction, voice, and scene reinforce each other. The method section turns that expectation into countable draft features. It also states the limits of author coding in plain language. Theory supplies the goods, but the composite supplies the evidence. Neither alone would justify the conclusion about shown correction. Together they make the audit replicable for other borrowed sayings. A song refrain, prayer line, or work chant could be audited similarly. The key move is comparing silent repair against staged repair. That comparison travels beyond this grandmother, river, and road. It asks writers who corrected the quotation and whether readers may watch. The answer shapes authority, memory, and respect inside the finished text."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model with three comparable drafts. Each draft tells the same kitchen visit in roughly nine hundred words. The narrator brings a chronicle draft to his grandmother on Sunday afternoon. She listens while shelling beans into a blue enamel bowl. The proverb appears near the opening, middle, and closing of each draft. Only the treatment of the river correction changes between versions. Draft A prints the road version three times without any challenge. The grandmother serves coffee, nods, and says two short lines total. Draft B prints the river version three times, also without challenge. A narrator aside admits that memory sometimes edits family sayings. Draft C prints road once, stages the correction, then prints river twice. The grandmother speaks nine lines and interrupts the reading three times. Holding plot constant isolates the correction as the single variable. Scene, characters, objects, and chronicle length stay nearly identical across drafts. Differences in scores can therefore be traced to correction treatment alone. Six literary goods are coded on zero to five scales. Proverb fidelity measures closeness to the grandmother river wording and image. Grandmother agency measures whether she acts, judges, and changes the text. Narrator honesty measures admissions of error, debt, and uncertainty. Scene concreteness measures named objects, gestures, and sensory detail. Intertextual tension measures friction between borrowed saying and new chronicle. Rereading yield measures what a second reading discovers beyond the moral. A score of zero means the good is absent from the draft.\n\nA score of five means the good organizes the whole chronicle. Intermediate scores follow written anchors fixed before coding began. For fidelity, five requires river wording plus the danger of crossing alone. Three requires correct wording with the danger left implicit or decorative. One requires a recognizable proverb whose central image has been replaced. For agency, five requires the grandmother to alter the narrator text. Three requires her to comment without changing any written line. One requires her presence as audience, host, or quoted source only. Similar anchors govern honesty, concreteness, tension, and rereading yield. The author coded all three drafts, which is a declared limitation. No independent coder, classroom trial, or reader survey was conducted. Scores are therefore transparent judgments, not measurements of real readers. Countable features support the judgments with checkable draft evidence. Table 2 counts proverb occurrences, grandmother speech lines, and named objects. It also counts correction gestures and explicit narrator admissions. These counts cannot prove literary quality by themselves. They can prove that Draft C contains more correction, speech, and admission. The composite mean averages the six goods with equal weights. Equal weighting is a stated choice, not a discovered law. A fidelity-first editor might weight proverb accuracy above every other good. A memoir teacher might weight narrator honesty above scene concreteness. The audit reports every component score so readers can reweight them. Equations show each mean and the largest component differences. Arithmetic is deliberately simple so any reader can verify it.\n\nThe method also fixes citation practice for the theoretical frame. References appear in order of first citation across all sections. Each section cites sources where a claim needs support. Proverb theory supports fidelity, orality supports agency, and memory supports tension. Chronicle theory supports treating one corrected word as a full event. The invented composite is declared in the abstract, method, and declarations. No real family saying is claimed, quoted, or reconstructed here. The river proverb itself was composed for this audit model. That invention prevents false attribution to any actual grandmother. It also prevents borrowing authority from an unnamed folk tradition. The audit studies draft mechanics, not the authenticity of a tradition. Readers who adapt the method should use sayings they may quote. Permission, attribution, and context remain separate ethical duties for real material. A staged correction never licenses inventing an elder voice. In real chronicles, the correction scene must have actually happened. Otherwise the writer manufactures agency while claiming honesty. The composite avoids that trap by declaring its invented status everywhere. Within those limits, the comparison is replicable and falsifiable. Another writer can build three drafts around a corrected refrain. The same six goods and five counts can then be applied. Different scores would refine, not merely repeat, the present result. The approach therefore serves both this chronicle and future audits. It turns a kitchen interruption into an inspectable literary mechanism. What matters is not the bean bowl or the blue enamel.\n\nWhat matters is who may correct the borrowed sentence, and visibly. The procedure followed five explicit steps with fixed selection criteria. Step one selected the catalogue theme of a chronicle from a grandmother proverb. Step two composed the invented river proverb and its road variant. Step three drafted the three versions under identical scene constraints. Step four applied the coding protocol with anchors, counts, and exclusion rules. Step five compared component scores before computing any composite mean. Inclusion required every draft to contain the kitchen visit and proverb. Exclusion removed decorative reflection that only one draft contained. The sample is three drafts, declared as a model, not fieldwork data. Source material is the composite itself, fully described for review. Analysis compares scores, counts, and textual mechanisms across the drafts. Review of the protocol checks that no draft received extra length. Method markers matter because replication needs procedure, not impression [4]. Proverb semantics guided the fidelity criteria in the protocol [4]. Oral formula theory guided the agency criteria for spoken correction [5]. Cultural memory guided the tension criteria for borrowed sayings [9]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Draft A fails first on proverb fidelity, scoring only 2.1 of 5. The road version appears three times with confident, polished repetition. Each repetition makes the error harder for readers to suspect. The narrator presents the saying as inherited wisdom, not fallible memory. His grandmother says two lines, neither about the proverb wording. She asks about sugar and mentions rain later that evening. Agency therefore scores 1.8, the lowest component in Draft A. She hosts the scene but cannot edit the chronicle inside it. Narrator honesty scores 2.4 because debt is acknowledged only vaguely. He thanks her for old sayings without admitting any uncertainty. Scene concreteness reaches 3.6 through coffee, beans, bowl, and window. Objects are named, but none of them changes the text. Intertextual tension scores 2.2 because borrowing feels smooth and decorative. The proverb illustrates a moral the narrator already believed. Rereading yield scores 2.9, since the second reading finds little new. The composite mean for Draft A is 15.0 divided by 6, or 2.50. Draft B repairs the wording and immediately raises fidelity to 4.8. River restores banks, current, and the danger of crossing alone. The chronicle imagery improves even before any scene changes. Ferry rope and muddy shoes replace dust and milestones. Yet the grandmother still does not know she was misquoted. She speaks four lines, mostly about the beans and the weather. Agency rises only to 3.4 because presence is not editorship. Narrator honesty reaches 3.1 through one general admission about memory.\n\nHe confesses that memory edits sayings, but hides this specific edit. Scene concreteness scores 3.9 with seven named objects in the kitchen. Intertextual tension scores 3.0 because accuracy creates respect without friction. Rereading yield scores 3.8, rewarding readers who notice the river image. The composite mean for Draft B is 22.0 divided by 6, or 3.67. Silent accuracy thus gains 1.17 points over the misremembered draft. That gain confirms that one noun carries real literary weight. Draft C begins with the same road error, read aloud proudly. The grandmother stops shelling beans at the word road. She says that nobody in her family crossed a road in that saying. Her first correction gesture is a spoon tapped against the bowl. The narrator laughs, then realizes she is entirely serious. She repeats the proverb slowly, with river given its full weight. He crosses out road in pencil while she watches the page. That visible crossing-out becomes the chronicle turning point. Fidelity scores 4.6, slightly below Draft B at 4.8. The small loss reflects one printed road occurrence retained for honesty. Accuracy is nearly complete, but the error remains on record. Agency scores 4.9 because the grandmother alters the written text. She interrupts three times, judges the draft, and dictates the repair. Narrator honesty scores 4.8 through four explicit admissions of error. He admits polishing, guessing, smoothing, and preferring his own cadence. Scene concreteness scores 4.4 with eleven named objects and gestures.\n\nSpoon, bowl, pencil, page, coffee, beans, and window all work. Intertextual tension scores 4.7 because two versions compete on the page. Road and river argue about what kind of danger wisdom names. Rereading yield scores 4.5 because the opening error changes meaning later. Readers return to the first paragraph knowing the grandmother will object. The composite mean for Draft C is 27.9 divided by 6, or 4.65. Shown correction gains 0.98 points over silent accuracy in Draft B. It gains 2.15 points over the misremembered Draft A. The largest component gain is grandmother agency, up 3.1 points. Narrator honesty gains 2.4 points between Draft A and Draft C. Intertextual tension gains 2.5 points across the same comparison. Fidelity gains 2.5 points despite retaining the road error once. These differences show that correction is not cosmetic revision. It redistributes authority, honesty, and attention inside the chronicle. Table 2 supports the scores with simple countable features. Proverb occurrences rise from 3 in Draft A to 5 in Draft C. Grandmother speech lines rise from 2 to 9 across the drafts. Named concrete objects rise from 6 to 11 in Draft C. Correction gestures rise from 0 to 3, all in Draft C. Narrator admissions rise from 0 to 4 across the comparison. Counts and scores move together, which strengthens the audit internally. Neither counts nor scores prove that real readers will prefer Draft C. They prove that Draft C contains the mechanisms theory predicts.\n\nOral correction restores the formula that writing had damaged [5]. Embodied repertoire returns through spoon, pause, repetition, and gaze [10]. Affective memory becomes care when accuracy is offered aloud [1]. The chronicle stays at ground level while gaining structural tension [2]. Counterarguments deserve direct answers before the conclusion. One objection says Draft C embarrasses the narrator for effect. The embarrassment is mild, brief, and repaid by grandmother authority. Another objection says showing error weakens the proverb authority. The audit suggests the opposite: correction proves the saying has guardians. A third objection says silent accuracy respects elders more quietly. Quiet respect that hides misquotation protects the writer, not the elder. Draft B is polite, accurate, and still centered on narrator control. Draft C risks comedy and surrender, which the chronicle genre welcomes. A fourth objection concerns length, since correction scenes take space. Draft C spends roughly ninety extra words on interruption and repair. Those words replace decorative reflection, so total length stays comparable. The audit therefore does not reward mere expansion of the chronicle. It rewards reallocating words from narrator polish to grandmother speech. That reallocation is the practical lesson for writers and teachers. When a borrowed saying matters, budget lines for its guardian. Let the guardian interrupt, correct, refuse, or laugh at the draft. Record the repair instead of laundering the quotation into smoothness. The river then does its work: danger, dependence, and humility. Road remains only as evidence of what the narrator tried.\n\nTogether, road and river tell the truth about transmission. Proverbs survive because someone still cares enough to correct them [11]. They also create the wisdom they appear merely to quote [12]. The grandmother becomes wiser in readers eyes by defending river. The narrator becomes wiser by accepting correction in public. That double movement is the chronicle real subject. The proverb was never only about crossing water alone. It was about who may tell the writer he remembered wrong. Draft C is the only version where that question gets answered. Its 4.65 mean reflects mechanism, not magic or sentimentality. Remove the correction scene and the score falls toward Draft B. Remove river accuracy and the score falls toward Draft A. Both elements are necessary, and neither is sufficient alone. That necessity is the strongest result of the composite audit. Three further tests check whether the result depends on this proverb alone. First, imagine the correction reversed, with road restored over river. The grandmother would then defend dry land, milestones, and solitary endurance. Scores would follow whichever version she authorized, not the noun itself. Authority, not water, is the mechanism the audit isolates. Second, imagine the grandmother correcting pronunciation rather than the central image. Fidelity would rise less, because the proverb reasoning would stay intact. Agency and honesty could still rise if the scene were shown. The composite gain would shrink, which the model predicts correctly. Third, imagine the narrator correcting himself from a printed collection.\n\nFidelity would match Draft B, but agency would stay low. A book cannot tap a spoon, pause, or watch the pencil. The repertoire would remain absent even with perfect archive accuracy [10]. These variants confirm that Draft C combines two distinct goods. It restores the authorized wording and stages the authorization itself. Classroom use follows naturally from the three-draft comparison. Students can mark every proverb occurrence in each draft version. They can count grandmother speech lines and narrator admissions themselves. Then they can argue whether equal weighting of goods is fair. A fidelity-first student may rank Draft B above Draft C. That disagreement is productive because component scores stay visible. The audit teaches quotation as relationship, not only as accuracy. It also teaches that elders in prose deserve editorial power. Family chronicles often quote grandparents as colorful background voices. Background quotation extracts wisdom while denying the speaker any judgment. Draft C refuses that extraction by letting judgment change the page. The refusal aligns with proverb remembrance as care between generations [1]. It also aligns with contemporary proverb creation through active reuse [11]. Correction is reuse with memory, standards, and affection combined. Limitations remain substantial and must bound every claim made here. The composite is invented, so no real grandmother was consulted. Author coding may favor the draft the author designed to win. Equal weights are conventional, and other weights change the margins. Reader response, classroom learning, and publication success were not measured.\n\nThe proverb was composed for the model, not collected from tradition. Nothing here proves how any actual family saying should be handled. Real cases add consent, privacy, dialect, translation, and grief. A deceased grandmother cannot correct a draft at the kitchen table. Writers then owe readers a note about source and uncertainty. Silent repair may be the only honest option in such cases. The audit still helps by naming what silent repair loses. It loses visible agency, staged honesty, and intertextual friction. Naming the loss lets writers compensate with attribution and context. They can state who taught the saying and where memory wavers. They can print variants instead of choosing one polished version. Variant printing is Draft C logic without an invented scene. It honors transmission as a history of hearings, not a single text. That history is exactly what proverb scholarship reconstructs [3]. Semantic analysis explains why variants are not interchangeable decorations [4]. Oral formula explains why guardians remember the authorized image [5]. Literacy review explains why print can freeze a weaker hearing [6]. Intertextuality explains why the borrowed voice should remain audible [7]. Transtextual relation explains how one noun reclassifies the borrowing [8]. Cultural memory explains why a household saying carries collective weight [9]. Each reference earns its place by explaining one audit component. No reference is decorative, and none is asked to prove scores. Scores come from the composite; theory explains their meaning. That division of labor keeps the article honest about evidence.\n\nIt also makes the audit portable to songs, prayers, and chants. Any borrowed formula with a living guardian can be tested. Build the misremembered, silently repaired, and correction-staged drafts. Count occurrences, speech lines, objects, gestures, and admissions. Code fidelity, agency, honesty, concreteness, tension, and rereading yield. Report components before means, and declare invention or source status. Then let readers reweight the goods for their own purposes. The method is small, like the chronicle genre it serves. Its smallness is a virtue when the object is one word. River, not road: the grandmother correction carries the whole design."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit one-word correction in a grandmother proverb chronicle. The method compared three drafts of a declared invented composite model. Draft A kept road, Draft B silently restored river, and Draft C staged correction. Composite means were 2.50, 3.67, and 4.65 respectively. The conclusion is that shown correction outperforms silent accuracy. Accuracy restores proverb fidelity, but correction also restores grandmother agency. It raises narrator honesty, scene concreteness, intertextual tension, and rereading yield. One restored word returns danger and dependence to the borrowed saying. River warns against pride before a force stronger than the body. Road merely advises company, which is a weaker and different moral. The grandmother correction therefore carries structure, not local color. Writers should budget lines for the guardian of a borrowed proverb. Teachers can use the three drafts to teach quotation as relationship. Editors can ask who corrected the saying and whether readers may watch. That question joins accuracy, attribution, and necessity as editorial tests. Limits remain: the composite is invented and coding is authorial. No real reader, grandmother, or family tradition was studied here. Within those limits, counts, scores, and theory align consistently. Proverbs survive because someone cares enough to correct them aloud. The chronicle succeeds when the narrator lets that correction stand. River, not road, is the sentence the grandmother actually gave. Keeping her correction on the page is the honest way to quote her. The audit also clarifies what accuracy means for borrowed oral material.\n\nAccuracy is not only matching words to an authorized version. It is showing how the writer came to possess those words. Possession without provenance turns inheritance into private property. Provenance in Draft C is a scene: hearing, error, correction, repair. That scene costs ninety words and earns nearly a full point. Few revisions in short prose buy so much structure so cheaply. The grandmother proverb chronicle therefore models a general editorial principle. When a saying carries authority, let its guardian exercise authority. When memory fails, print the failure beside the repair. When the elder cannot appear, declare source, variant, and uncertainty. Each choice protects readers from a smoothness the writer did not earn. Each choice also protects elders from becoming ornamental folk devices. The river image survives because correction is treated as care [1]. The chronicle form survives because daily speech remains its ground [2]. Future audits can test refrains, prayers, chants, and work songs. They should keep component scores visible and weights open to dispute. They should declare invention, consent, and source status without evasion. They should count speech, gestures, admissions, and occurrences before averaging. Above all, they should ask who may correct the borrowed sentence. If the answer is nobody, the quotation is probably decoration. If the answer is the grandmother, the chronicle has found its event. Her spoon, her pause, and her river reorganize the narrator page. He leaves the kitchen with fewer polished words and better ones.\n\nThat exchange, small and exact, is what the audit finally recommends. One final image summarizes the whole grandmother proverb chronicle audit. The narrator arrived with a road he could cross alone in prose. He left with a river he could not cross without listening first. Between those journeys stands one corrected word and one tapped spoon. The chronicle records the crossing from ownership to apprenticeship. That record is why Draft C earns its 4.65 composite mean. It is also why silent accuracy, at 3.67, remains unfinished work. And it is why the misremembered road draft, at 2.50, fails. Fidelity, agency, honesty, concreteness, tension, and rereading rise together. No single good explains the gain; correction activates all six. Writers who borrow sayings should therefore stage the repair when possible. Readers deserve to see wisdom change hands, not only change wording. Grandmothers deserve editorship, not ornamental quotation, inside family chronicles. River, not road, keeps that editorship visible on the page."
+    }
+  ],
+  "slug": "grandmother-proverb-chronicle-one-word-correction-river-road-draft-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by draft in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Draft A road",
+          "Draft B silent river",
+          "Draft C shown correction"
+        ],
+        [
+          "Proverb fidelity",
+          "2.1",
+          "4.8",
+          "4.6"
+        ],
+        [
+          "Grandmother agency",
+          "1.8",
+          "3.4",
+          "4.9"
+        ],
+        [
+          "Narrator honesty",
+          "2.4",
+          "3.1",
+          "4.8"
+        ],
+        [
+          "Scene concreteness",
+          "3.6",
+          "3.9",
+          "4.4"
+        ],
+        [
+          "Intertextual tension",
+          "2.2",
+          "3.0",
+          "4.7"
+        ],
+        [
+          "Rereading yield",
+          "2.9",
+          "3.8",
+          "4.5"
+        ],
+        [
+          "Composite mean",
+          "2.50",
+          "3.67",
+          "4.65"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Countable draft features in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Draft A road",
+          "Draft B silent river",
+          "Draft C shown correction"
+        ],
+        [
+          "Proverb occurrences",
+          "3",
+          "3",
+          "5"
+        ],
+        [
+          "Grandmother speech lines",
+          "2",
+          "4",
+          "9"
+        ],
+        [
+          "Named concrete objects",
+          "6",
+          "7",
+          "11"
+        ],
+        [
+          "Correction gestures",
+          "0",
+          "0",
+          "3"
+        ],
+        [
+          "Narrator admissions",
+          "0",
+          "1",
+          "4"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "River, Not Road: One-Word Correction in a Grandmother Proverb Chronicle"
+}
