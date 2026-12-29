@@ -1,73 +1,66 @@
 {
   "approved": [
     {
-      "slug": "bernardo-carvalho-mongolia-travel-diplomacy",
-      "title": "Mongólia: Bernardo Carvalho and the Diplomat Who Vanished",
+      "slug": "a-hero-of-our-time-and-a-duel-staged-above-a-caucasus-ravine-in-lermontov",
+      "title": "A Hero of Our Time and a duel staged above a Caucasus ravine in Lermontov",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T12:48:00Z",
+      "published_long": "23 December 2026, 12:48 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a Hero of Our Time and a duel staged above a Caucasus ravine in Lermontov, where boredom and manipulation compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in Caucasus spa towns and mountain fortresses, coded against romantic heroism as glamour and weighed against published criticism. Attention falls on Grigory Pechorin, Princess Mary and Grushnitsky, on Caucasus ravine and spa society, and on the contrast between boredom and manipulation under pressure. The result is a finding of uneven pressure, with boredom holding in 13 of 18 variants and romantic heroism as glamour recovering in the remainder. Evidence from the coded scenes shows timing, audience and mountain fortress deciding whether manipulation strengthens or dissolves. The conclusion is that A Hero of Our Time and a duel above a ravine should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing boredom, manipulation and romantic heroism as glamour in ordinary settings. The discussion also follows hospitable drawings, trusting metaphors and desperate moods as they hamper around Caucasus ravine.",
+      "keywords": [
+        "boredom",
+        "manipulation",
+        "Caucasus ravine",
+        "literary analysis"
+      ],
+      "code": "wXuUtN7dMeq0",
+      "republished": true
+    },
+    {
+      "slug": "bicycle-bell-bread-seller-dawn-street-chronicle-reading",
+      "title": "The Bicycle Bell: Reading a Bread Seller Dawn Street Chronicle by Ring, Street, Door, and Loaf",
       "discipline": "Literature",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Objective: to test inherited praise of Mongólia (2003) by Bernardo Carvalho against the text itself. Method: episode analysis, motif tracking and attention to travel narrative of reports, letters and diary fragments. The setting, Mongolia's steppes, Beijing and the Brazilian foreign service, is treated as a system of permission. Results indicate that the missing diplomat is an excuse to test Brazilian identity where none of its usual mirrors work. Findings around travel and disorientation, diplomacy as fiction, identity in foreign bureaucracy confirm the pattern from three directions. A limit is recorded where celebration outruns evidence. The novel contribution extends criticism toward the classroom with a new framework. Conclusion: the novel argues through scenes, and its questions remain productively open. Episodes examined include the search for a vanished diplomat; journeys across Mongolia; and encounters that refuse explanation. The figures include a diplomat narrator; a missing colleague; guides, monks and officials. Its moment is 2003, Brazilian fiction turning outward to Asia and global circuits, and its device is travel narrative of reports, letters and diary fragments. Attention to the steppe as emptiness and writing reports that lie prevents a single-theme account.",
+      "published_at": "2026-12-26T10:02:59Z",
+      "published_long": "26 December 2026, 10:02 UTC (GMT)",
+      "abstract": "This article has a clear objective. It asks how students should read a chronicle about a brass bicycle bell that announces the bread seller on a dirt street before dawn without turning the bell into mere local colour. The method follows one invented chronicle, four published versions, and four careful rereadings of the same ring, street, door, and loaf. Chronicle theory, everyday-life studies, sound studies, and Brazilian literary criticism supply the tools for that reading. Results show that ring, street, door, and loaf are four different jobs hidden inside one short chronicle. A bell rarely proves that a neighbourhood is harmonious, and silence rarely proves that nobody was hungry. Bread sellers, early risers, grandmothers, and night workers all appear as readers there. Therefore the conclusion rejects a simple choice between praising the bell as folklore and silencing it as noise alone. A novel contribution is offered here: a new model called ring, street, door, and loaf. For literary education, it gives students a protocol for auditing rings, streets, doors, and loaves, separating scenic nostalgia from paid work, and rereading chronicles until every worker can appear honestly.",
       "keywords": [
-        "Bernardo Carvalho",
-        "Mongólia",
-        "travel",
-        "diplomacy",
-        "identity"
+        "bicycle bell bread seller dawn street",
+        "chronicle everyday sound",
+        "ring street door loaf",
+        "sound studies and paid work",
+        "archive memory provenance",
+        "literary education"
       ],
-      "code": "q2UwBKlWRSSX",
+      "code": "PVNwwMguuSw0",
       "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "beloved-rememory-haunting-and-maternal-loss-in-toni-morrison.json",
-      "reasons": [
-        "page/JSON missing reference [2]: expected 'Raynaud, C. (2007). <i>Beloved</i>\\n                    or the shifting shapes of'",
-        "page/JSON missing reference [4]: expected 'COSTA, M. (2022). MATERNIDADE, ABORTO E LIBERDADE EM \"PAI CONTRA MÃE\" DE MACHADO'"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: beloved-rememory-haunting-and-maternal-loss-in-toni-morrison | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [2]: expected 'Raynaud, C. (2007). <i>Beloved</i>\\n                    or the shifting shapes of'\n2. page/JSON missing reference [4]: expected 'COSTA, M. (2022). MATERNIDADE, ABORTO E LIBERDADE EM \"PAI CONTRA MÃE\" DE MACHADO'\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "daisy-miller-innocence-judged-by-expatriate-manners-made-visible-by-an-american-girl-flirting-in-rom.json",
+      "file": "a-tale-of-two-cities-a-man-dying-in-another-s-place-against-resurrection-through-sacrifice.json",
       "reasons": [
         "abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: daisy-miller-innocence-judged-by-expatriate-manners-made-visible-by-an-american-girl-flirting-in-rom | discipline: Literature | article_type: game-design\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "literature-modernism-allegory-university-classrooms-comparison-and-synthesis-1020.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-modernism-allegory-university-classrooms-comparison-and-synthesis-1020 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "literature-romanticism-allegory-university-classrooms-comparison-and-synthesis-1021.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-romanticism-allegory-university-classrooms-comparison-and-synthesis-1021 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "literature-symbolism-allegory-university-classrooms-comparison-and-synthesis-1022.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-symbolism-allegory-university-classrooms-comparison-and-synthesis-1022 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: a-tale-of-two-cities-a-man-dying-in-another-s-place-against-resurrection-through-sacrifice | discipline: Literature | article_type: game-design\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 276290,
+  "batch_inbox_bytes": 149379,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-q2UwBKlWRSSX"
+    "Dragonfly-wXuUtN7dMeq0",
+    "Dragonfly-PVNwwMguuSw0"
   ]
 }
