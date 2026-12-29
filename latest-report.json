@@ -1,72 +1,43 @@
 {
   "approved": [
     {
-      "slug": "cetology-folio-octavo-duodecimo-moby-dick-melville",
-      "title": "Cetology in Folio, Octavo, and Duodecimo: shelving whales in Moby-Dick",
+      "slug": "locked-drawer-manuscript-custody-turn-screw-james",
+      "title": "The locked drawer: manuscript custody in The Turn of the Screw",
       "discipline": "Literature",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T23:30:00Z",
-      "published_long": "28 December 2026, 23:30 UTC (GMT)",
-      "abstract": "Objective: this article examines cetology in Herman Melville's Moby-Dick as a classification of whales by book size, Folio, Octavo, and Duodecimo, in Chapter 32. Method: structured close reading coded Ishmael's authorities, definitions, magnitude classes, named species, admitted gaps, and later whale chapters that test the system against anatomy, whiteness, fossil magnitude, and the final chase. Results: the analysis shows that Ishmael classifies by format because format admits what taxonomy hides. A whale is a spouting fish with a horizontal tail for the purposes of a whaling book, an architect's plan rather than a builder's finished house, and a system left open for future whales. Counterexamples matter, because Linnaeus was right that whales are mammals, Ishmael's species are uneven, and Ahab's monomania refuses every open system. Conclusion: cetology therefore contributes a model of encyclopedic humility in the novel, in which shelving whales like books teaches readers to hold knowledge, commerce, wonder, and incompleteness together without mistaking a catalogue for the sea.",
+      "published_at": "2026-12-28T23:18:00Z",
+      "published_long": "28 December 2026, 23:18 UTC (GMT)",
+      "abstract": "Objective: this article examines the locked drawer in Henry James's The Turn of the Screw as a custody chain for a governess's manuscript, from her deathbed gift to Douglas, through a Christmas Eve reading at a country house, to the unnamed narrator's transcript. Method: structured close reading coded who holds the pages, who may read them aloud, who identifies the figures at Bly, and which letters are written, withheld, or never sent. Results: the analysis shows that ambiguity is produced by custody as much as by ghosts. Douglas vouches for the governess without letting her speak, Mrs Grose names Quint and Miss Jessel from descriptions, and Miles dies after finally naming Quint in the governess's arms. Counterexamples matter, because the children may be corrupted, the governess may be hallucinating, and Bly itself may afford the encounters she reports. Conclusion: the locked drawer therefore contributes a model of framed testimony in which provenance replaces verification, and a story kept safe for twenty years becomes more, not less, dangerous when finally read aloud.",
       "keywords": [
-        "Moby-Dick",
-        "Herman Melville",
-        "cetology",
-        "whales",
-        "classification"
+        "The Turn of the Screw",
+        "Henry James",
+        "frame narrative",
+        "governess",
+        "manuscript"
       ],
-      "code": "ONu8gVKDd7fQ"
-    },
-    {
-      "slug": "deposition-without-court-justine-creature-frankenstein-shelley",
-      "title": "A deposition without a court: Justine, the creature, and Frankenstein",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T23:10:00Z",
-      "published_long": "28 December 2026, 23:10 UTC (GMT)",
-      "abstract": "Objective: this article examines Frankenstein as a chain of depositions that never reaches a competent court, from Justine Moritz on trial in Geneva to the creature pleading on the Mer de Glace and Victor confessing to Robert Walton in the Arctic. Method: structured close reading coded who speaks, who records, who withholds, and what material object stands in for proof, including William's portrait, a false confession, letters, and a promised female companion. Results: the analysis shows that testimony fails in opposite ways at each level. Justine speaks plainly and is executed, the creature speaks eloquently and is refused a hearing that binds, and Victor speaks at length only when no remedy remains. Counterexamples matter, because Elizabeth's witness, Walton's listening, and the creature's own murders complicate any simple claim that hearing alone would save anyone. Conclusion: the deposition chain therefore contributes a model of narrative justice in which a story can be fully told, carefully transcribed, and still arrive too late, in the wrong room, before the wrong judge.",
-      "keywords": [
-        "Frankenstein",
-        "Justine Moritz",
-        "testimony",
-        "Mary Shelley",
-        "frame narrative"
-      ],
-      "code": "0TLUKiLJoUli"
+      "code": "YeSXQwKsw3Wg"
     }
   ],
   "rejected": [
     {
-      "file": "a-suitable-boy-reading-a-mother-searching-for-a-husband-through-love-caste-and-a-new-nation.json",
+      "file": "palm-oil-proverbs-social-jurisprudence-things-fall-apart-achebe.json",
       "reasons": [
-        "abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "theme already published or too similar to published 'things-fall-apart-proverbs-and-colonial-rupture-in-chinua-achebe' title 'Things Fall Apart proverbs and colonial rupture in Chinua Achebe' (title word overlap 50%/31%, must be under 40%; shared words: ['apart', 'fall', 'proverbs', 'things']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: a-suitable-boy-reading-a-mother-searching-for-a-husband-through-love-caste-and-a-new-nation | discipline: Literature | article_type: game-design\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "the-mahabharata-kinship-destroyed-by-a-rigged-game-made-visible-by-dice-thrown-in-a-royal-hall.json",
-      "reasons": [
-        "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: the-mahabharata-kinship-destroyed-by-a-rigged-game-made-visible-by-dice-thrown-in-a-royal-hall | discipline: Literature | article_type: game-design\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: palm-oil-proverbs-social-jurisprudence-things-fall-apart-achebe | discipline: Literature | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'things-fall-apart-proverbs-and-colonial-rupture-in-chinua-achebe' title 'Things Fall Apart proverbs and colonial rupture in Chinua Achebe' (title word overlap 50%/31%, must be under 40%; shared words: ['apart', 'fall', 'proverbs', 'things']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 165546,
+  "batch_inbox_bytes": 78554,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ONu8gVKDd7fQ",
-    "Dragonfly-0TLUKiLJoUli"
+    "Dragonfly-YeSXQwKsw3Wg"
   ]
 }
