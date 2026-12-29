@@ -1,0 +1,204 @@
+{
+  "abstract": "Objective: this article examines proverbs in Chinua Achebe's Things Fall Apart as palm-oil for words and as a working system of social jurisprudence in Umuofia. Method: structured close reading coded who speaks each proverb, to whom, in what dispute or ceremony, and with what consequence for status, memory, or decision. Results: the analysis shows that proverbs do not decorate conversation. They license speech, soften refusal, warn the proud, praise achievement, and carry precedent into present judgement. Counterexamples matter, because Okonkwo often refuses the indirection proverbs require, women and osu are not equally licensed to use them, and colonial courts replace proverbial hearing with written charges and messengers. Conclusion: proverbs therefore contribute a model of oral law in the novel, in which eating words with palm-oil means making judgement digestible without making it weak, and losing that medium helps explain why things fall apart in Umuofia and in Okonkwo's own household, where words served without palm-oil finally choke the man who refused to season them for others.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature",
+    "African novel",
+    "Postcolonial criticism"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the framework, performed the close reading, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All textual evidence comes from the published work and the cited scholarship; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study analyses a published literary work and cited scholarship.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Judgement = Proverb + Licence + Precedent - Colonial Court"
+  ],
+  "keywords": [
+    "Things Fall Apart",
+    "Chinua Achebe",
+    "proverbs",
+    "Igbo oral tradition",
+    "colonial court"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T23:22:00Z",
+  "references": [
+    {
+      "authors": "Winda N., Chintya; Suhadi, Jumino; Purwarno",
+      "database": "crossref",
+      "doi": "10.18502/kss.v3i19.4841",
+      "source": "KnE Social Sciences",
+      "title": "Proverbs in Chinua Achebe's Novel Things Fall Apart",
+      "url": "https://doi.org/10.18502/kss.v3i19.4841",
+      "year": 2019
+    },
+    {
+      "authors": "Kammampoali, Bawa",
+      "database": "crossref",
+      "doi": "10.46827/ejls.v3i2.325",
+      "source": "European Journal of Literary Studies",
+      "title": "Proverbial Materials in the Oral Tradition of the Igbo: A Study of Chinua Achebe's Magnum Opus",
+      "url": "https://doi.org/10.46827/ejls.v3i2.325",
+      "year": 2022
+    },
+    {
+      "authors": "Lombardo, A. L.",
+      "database": "crossref",
+      "doi": "10.58221/mosp.v112i2.7681",
+      "source": "Moderna Språk",
+      "title": "Heterogeneity and Self-Referentiality in Things Fall Apart's Proverbs",
+      "url": "https://doi.org/10.58221/mosp.v112i2.7681",
+      "year": 2018
+    },
+    {
+      "authors": "Shalghin, Akram H.; et al.",
+      "database": "crossref",
+      "doi": "10.58256/s5m3s971",
+      "source": "Research Journal in Advanced Humanities",
+      "title": "Proverbs against Empire: Heteroglossia and Decolonial Realism in Achebe's Things Fall Apart",
+      "url": "https://doi.org/10.58256/s5m3s971",
+      "year": 2026
+    },
+    {
+      "authors": "Essuman, Jonathan; ResCue, Elvis; Yeboah, Philomena Ama Okyeso",
+      "database": "crossref",
+      "doi": "10.38159/ehass.2021281",
+      "source": "E-Journal of Humanities, Arts and Social Sciences",
+      "title": "A Pragma-Stylistic Approach to Analysing Proverbs in Chinua Achebe's Things Fall Apart and Arrow of God",
+      "url": "https://doi.org/10.38159/ehass.2021281",
+      "year": 2021
+    },
+    {
+      "authors": "Okuroğlu Özün, Şule",
+      "database": "crossref",
+      "doi": "10.33207/trkede.597888",
+      "source": "Trakya University Journal of Social Sciences",
+      "title": "The Distortion of Cultural Identity in Chinua Achebe's Things Fall Apart",
+      "url": "https://doi.org/10.33207/trkede.597888",
+      "year": 2019
+    },
+    {
+      "authors": "Gikandi, Simon",
+      "database": "crossref",
+      "doi": "10.4148/2334-4415.1263",
+      "source": "Studies in 20th & 21st Century Literature",
+      "title": "Chinua Achebe and the Post-colonial Esthetic: Writing, Identity, and National Formation",
+      "url": "https://doi.org/10.4148/2334-4415.1263",
+      "year": 1991
+    },
+    {
+      "authors": "Ugochukwu, Françoise",
+      "database": "project muse",
+      "doi": "10.2979/reseafrilite.45.2.168",
+      "source": "Research in African Literatures",
+      "title": "Things Fall Apart: Achebe's Legacy, from Book to Screen",
+      "url": "https://doi.org/10.2979/reseafrilite.45.2.168",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Proverbs are the palm-oil with which words are eaten. Chinua Achebe gives that sentence early in Things Fall Apart, published in 1958, and readers often quote it as local colour. It is more exact than that. Palm-oil makes food rich, smooth, and digestible. It also stains, preserves, and carries flavour from one dish to another. A proverb in Umuofia does similar work for speech. It lets a hard judgement be swallowed, a refusal be offered without insult, and an old precedent season a new dispute [1].\n\nThe scene around the sentence is practical. Okoye, a musician, visits Unoka, Okonkwo's father, to ask for repayment of a loan. Unoka is charming, improvident, and in debt to many people. He does not say no directly. He talks, laughs, points to marks on the wall for larger debts, and lets proverbial indirection carry the refusal. Okoye understands and leaves without his money. Nothing has been decided by force, yet everything has been communicated. The palm-oil has done its work, and the creditor has eaten words instead of cowries [1][2].\n\nThe question guiding this article is what kind of law such speech performs. Umuofia has no king, no written code in the novel's first movement, and no professional judges. It has elders, egwugwu, oracles, kinship, titles, and conversation. The gap in many readings is between proverb as folklore and proverb as institution. Folklore can be collected. Institution must be obeyed, evaded, or broken at a cost. Achebe's proverbs belong to the second category as much as the first [2][3].\n\nOkonkwo is the great counterexample inside his own culture. He is a wrestler, farmer, and title-holder who has built status against his father's failure. He fears being thought weak, and that fear makes him impatient with indirection. Where Unoka eats words with palm-oil, Okonkwo wants speech to strike like a machete. He beats wives, shoots at Ekwefi, kills Ikemefuna under clan order while being warned not to, and finally kills a court messenger when the clan will not rise. His tragedy is not only that colonialism arrives. It is that he cannot use the medium his culture provides for digesting conflict [3][4].\n\nColonial power then replaces that medium. Missionaries bring a church, converts, and a new account of gods. The District Commissioner brings courts, messengers, prison, and a book in which Okonkwo will become a paragraph. Written charges do not need palm-oil. They need a cell, a fine, and men with sticks. The novel's final irony is that the Commissioner thinks a reasonable paragraph will suffice for a man whose life was judged, praised, warned, and remembered through proverbs [4][5].\n\nThe objective is to read proverbs as social jurisprudence rather than ornament. Who speaks? To whom? In what dispute, ceremony, or visit? With what consequence for status, memory, or decision? Those questions turn a quoted saying into an act. They also expose unequal licence. Elders, titled men, and skilled speakers eat words together. Women, children, and osu do not sit at every table. Palm-oil nourishes, but it is not served to everyone in the same measure [1][6].\n\nKola nut belongs beside palm-oil in that opening world. A visitor is offered kola, prayers are said, and conversation begins inside ritual. Speech in Umuofia is rarely naked information. It arrives with food, drink, greeting, genealogy, and saying. To refuse that seasoning is to refuse relationship. Okonkwo often wants facts without ceremony, obedience without discussion, and manhood without the long talk by which elders make decisions edible. His impatience is therefore social before it is psychological. He is a man trying to eat words dry in a culture that knows dry words choke [5].\n\nAchebe's English must carry that seasoning to readers outside Umuofia. He does not leave Igbo words untranslated as decoration, nor does he flatten proverbs into English moral slogans. Palm-kernels, lizards, toads, birds, and dry bones keep their images. The reader tastes something foreign and intelligible at once. That double taste is the novel's decolonial method. English is made to eat Igbo words with palm-oil, instead of Igbo life being served as raw material for an English paragraph [4].\n\nThe title, taken from Yeats, can mislead readers into expecting only collapse. Things fall apart, but first they hold together through media that must be understood on their own terms. Wrestling, yam barns, bride-price, funerals, egwugwu, oracles, and proverbs form a working order with cruelty inside it. Achebe refuses both colonial contempt and romantic rescue. Proverbial jurisprudence is the clearest place to see that refusal, because the same saying can console an exile and return a beaten wife to her husband [6].\n\nNwoye's conversion shows what happens when a young hearer finds another seasoning. He has been troubled by twins crying in the forest and by Ikemefuna's death, questions his father beats out of him. Christian hymns answer with a poetry of brotherhood that Umuofia's proverbs, as served by Okonkwo, do not offer him. The issue is not simply belief in one God against many. It is which table lets a son speak his grief without being called womanish. Colonialism wins hearers where proverbial licence has already failed them [4][6].\n\nThat refusal begins at home. Okonkwo's wives and children learn to read his temper as weather. Ekwefi, Nwoye, and Ezinma live inside a compound where speech can become beating without the long seasoning elders would require in public. A man who cannot eat words with palm-oil at home will not suddenly learn at a clan meeting. Achebe scales the failure outward. Compound, village, clan, and colony are connected by serving order. When the smallest table is ruled by fear, larger tables inherit a speaker who mistakes volume for authority [6][7]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Winda, Suhadi, and Purwarno catalogue proverbs in Things Fall Apart and their functions in Igbo conversation [1]. Counting matters because it prevents the palm-oil sentence from standing alone as a slogan. Achebe returns to proverbial speech at visits, disputes, funerals, wrestling, marriage negotiations, and warnings. The catalogue shows a system distributed across social life. A single proverb can praise, rebuke, or refuse depending on speaker and occasion. Function cannot be read from wording alone [1].\n\nBawa Kammampoali studies proverbial materials in Igbo oral tradition through Achebe's novel [2]. Oral tradition is not a warehouse of old sayings. It is a way of storing precedent in memorable form so that judgement can travel without writing. A proverb about a child who washes his hands eating with kings carries a theory of achievement. A proverb about an old woman uneasy when dry bones are mentioned carries a theory of memory and guilt. Storage and judgement are the same act [2].\n\nA. L. Lombardo examines heterogeneity and self-referentiality in the novel's proverbs [3]. The sayings do not all speak with one voice. Some praise individual striving, others warn against pride, others mock the weak or console the bereaved. That heterogeneity is a strength of oral law. Precedent can be selected for the case at hand, and selection itself is argument. Two elders can cite different proverbs and thereby disagree without either man issuing a direct command. Palm-oil lets disagreement remain edible [3].\n\nShalghin and colleagues read proverbs against empire through heteroglossia and decolonial realism [4]. Achebe writes in English bent toward Igbo speech, so proverbs carry another language's logic inside the coloniser's tongue. That carrying is resistance, but not simple resistance. The novel must make Umuofia intelligible to readers who do not eat words that way. Every proverb therefore translates and withholds at once. It gives an image, palm-kernels, a toad, a bird, and leaves the social licence that makes the image binding partly untranslated [4].\n\nEssuman, ResCue, and Yeboah take a pragma-stylistic approach to proverbs in Things Fall Apart and Arrow of God [5]. Pragmatics is the right discipline for palm-oil. Meaning depends on who may say what to whom, with what smile, pause, or kola nut. A proverb spoken by an elder to a young man warns. The same words spoken by a debtor to a creditor evade. Spoken by a wife in a compound, they may judge a husband who cannot answer without losing face. Style is not decoration on force. Style is the force [5].\n\nŞule Okuroğlu Özün reads distortion of cultural identity in the novel [6]. Identity in Umuofia is not a costume of yam barns and wrestling. It is a set of media, proverb, oracle, egwugwu, title, and kinship, through which persons know who they are. Colonialism distorts identity by replacing media before it replaces beliefs. A court that cannot hear proverbial precedent will misread a dispute as disorder. A church that calls ancestral speech darkness will make converts deaf to their own elders. Distortion begins as a change in how words are eaten [6].\n\nSimon Gikandi argues that mastery of figurative language is central to social survival and control in Achebe [7]. That claim gives proverbs their edge. To speak well is to rule a room without raising a hand. To speak badly, bluntly, or at the wrong time is to lose status even when the facts are on your side. Okonkwo's strength is physical and agricultural. His weakness is figurative. He can throw Amalinze the Cat and fill a barn with yams, but he cannot season judgement so that others can swallow it [7].\n\nFrançoise Ugochukwu traces the novel's legacy from book to screen [8]. Adaptation must decide what to do with proverbs that English readers already meet in translation. A film can show palm-oil, kola, wrestling, and egwugwu masks. It struggles to show licence, the invisible permission that makes a saying binding. That struggle confirms the present argument. Proverbs are not lines to be subtitled. They are a jurisdiction. When the jurisdiction falls, the lines remain quotable and lose their court [8].\n\nOral law should not be confused with absence of law. Written codes can be consulted by strangers. Proverbial precedent must be carried by persons whose memory, age, and status authorise them. That carrying makes law social in a strong sense. A judgement is valid because elders, ancestors, kin, and hearers recognise the saying and the speaker together. Remove the recognition, as the Commissioner's court does, and the same words become folklore, noise, or evidence of disorder. Jurisdiction lives in recognition [2][7].\n\nHeterogeneity protects that jurisdiction from becoming a single command. Lombardo's proverbs argue with one another across the novel [3]. Strive, but do not boast. Speak, but season speech. Remember ancestors, but do not let dry bones rule the living. A storehouse of contrary precedents lets elders fit judgement to case and person. It also lets a skilled speaker evade, as Unoka does, by choosing the saying that makes refusal sound like wisdom. Flexibility is both justice and loophole [3].\n\nPragmatics adds the body to that flexibility. A proverb is served with a smile, a pause, a cup of palm-wine, a kola nut broken in prayer. Essuman and colleagues help readers attend to those serving conditions [5]. The same words from a titled elder and from a young wife do not land with the same force. Achebe's scenes mark who sits, who stands, who pours, and who is sent away. Social jurisprudence is choreographed. Palm-oil is never only a metaphor. It is also food, labour, and the hands that prepared the meal [5]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is structured close reading in four steps. First, the sample was selected by an inclusion rule. A scene entered the sample if a proverb, proverb-like saying, or explicit comment on figurative speech changed a decision, status, or relationship. That rule captures Unoka and Okoye, Okonkwo's rise, the egwugwu hearing, marriage and funeral speech, exile in Mbanta, and the final meeting before the messenger's death. Decorative sayings with no consequence were noted but not coded as jurisprudence [1][2].\n\nSecond, each scene was coded against five criteria. Speaker asks who is licensed to use the proverb. Hearer asks who must eat the words. Occasion asks whether the setting is visit, dispute, ceremony, warning, or praise. Precedent asks what past case or image the saying carries. Consequence asks what decision, refusal, shame, or memory follows. Coding speaker separately from wording is essential, because the same proverb can nourish or insult depending on the hand that serves it [3][5].\n\nThird, the analysis compared paired scenes. Unoka's indirection with Okoye was compared with Okonkwo's bluntness to wives and sons. The egwugwu hearing of Uzowulu and Mgbafo was compared with the Commissioner's court. Obierika's reflective speech was compared with Okonkwo's silence or rage. Uchendu's teaching in Mbanta was compared with missionary preaching. Pairing shows proverbial law succeeding, failing, and being replaced under different jurisdictions [4][6].\n\nFourth, exclusion criteria removed material that could not change speech licence. Yam farming, wrestling, and warfare entered only when proverbs judged them. Christian doctrine entered only when it altered who could speak or be heard. A review of secondary sources then checked the coding against catalogue, oral-tradition, heterogeneity, decolonial, pragmatic, identity, and figurative-mastery readings. The aim was not to count every saying. It was to show how sayings govern [1][7].\n\nThe source text was the published novel, with proverb wording treated as Achebe's English rendering rather than as a transparent Igbo original [4]. No claim depends on recovering a single authentic form behind that rendering. Counts in scholarship vary with criteria, which itself supports the argument that proverbs are acts, not pebbles. That protocol keeps the claim answerable to scenes any reader can reopen. It also marks a limit. Social jurisprudence is an analytic model, not Achebe's term, and it should be judged by whether it connects palm-oil, hearing, exile, and colonial court better than folklore alone [8].\n\nA further step separated proverb wording from proverb act. Wording was recorded in Achebe's English, with image and apparent moral noted. Act was coded by speaker, hearer, occasion, and consequence. That separation prevents a catalogue from becoming a list of African wisdom detached from power. A saying about washing hands means one thing in narration of Okonkwo's rise and another if spoken to shame a poor man at a feast. The method follows the serving, not only the recipe [1][3].\n\nThe analysis also tracked silence as a coded outcome. Okonkwo's refusal to discuss Ikemefuna, Nwoye's unanswered questions, Mgbafo's absence from her own hearing, and the clan's question after the messenger's death are not gaps in dialogue. They are results of licence. Who may speak, who must eat, and who is spoken for are the data. Silence was coded only when a scene made its cost visible, as when a child converts because hymns hear what proverbs at home would not [4][6].\n\nComparison with Arrow of God was used as a check through Essuman and colleagues, not as a second sample [5]. Ezeulu's priestly speech and colonial imprisonment repeat the collision of media in another key. That comparison confirms that Achebe returns to proverbial jurisdiction across his Igbo novels. It also warns against treating Things Fall Apart as a transparent ethnography. Achebe is composing scenes in which speech acts succeed or fail. The novelist's art is part of the evidence, not a window to be wiped clean [5][8].\n\nLimitations were recorded during coding. Achebe's English proverbs are literary renderings, not field recordings. Counts vary because scholars draw the boundary between proverb, idiom, and narrator's aphorism differently. Women's speech is less fully represented than men's public speech, which may reflect both Umuofia's licence and the novel's focalisation through Okonkwo. Those limits shape the claim. Social jurisprudence is read from scenes Achebe chose to stage, with attention to who is missing from the table as well as who presides [1][6].\n\nA final check asked whether each coded scene could be retold as folklore without loss. If a proverb could be lifted into a list and the scene still made sense, it was not counted as jurisprudence. If lifting it removed refusal, judgement, consolation, or shame, it was counted. That test is severe, and deliberately so. It keeps the argument from claiming every colourful saying as law. Only sayings that change what people may do next are treated as palm-oil in the strong sense. The rest remain part of Achebe's verbal richness, honoured but not overclaimed [1][2]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Unoka's visit from Okoye establishes proverbial law as refusal without rupture. Unoka cannot pay, will not say so plainly, and uses humour, debt marks, and saying to send his creditor away still a neighbour. Modern readers may call that evasion. Umuofia calls it conversation. The debt remains unpaid, but the relationship survives to be eaten another day. Palm-oil does not create cowries. It prevents a shortage of cowries from becoming a feud. That is a modest jurisdiction, and Achebe begins with it so that larger hearings can be understood [1][5].\n\nOkonkwo's rise is narrated through proverbs he half believes. If a child washes his hands, he can eat with kings. If a man says yes, his chi says yes also. Those sayings praise striving and make Okonkwo's escape from Unoka's shadow intelligible. Yet they also license a dangerous individualism. A man who has washed his hands may think every table owes him a place. Achebe lets proverbial wisdom contain its own warning. The same storehouse that praises achievement warns that a proud heart can eat a man, and that when the moon is shining the cripple becomes hungry for a walk he cannot take [2][3].\n\nThe egwugwu hearing shows proverbial jurisprudence at full stretch. Uzowulu has beaten his wife Mgbafo, her brothers have taken her away, and the masked ancestral spirits hear the case in public. Speech is formal, precedent-laden, and theatrical. The judgement orders Uzowulu to bring palm-wine and beg his wife's return, while warning her brothers not to interfere if he behaves. Modern readers may find the remedy inadequate to violence. Inside Umuofia, however, the hearing has done what a court must do. It has named fault, staged authority, and returned a household to a monitored peace [5][7].\n\nThat hearing also exposes unequal licence. Mgbafo does not plead her own case in the manner a modern court would require. Men speak, ancestors judge, and a wife is returned to a husband who beat her. Palm-oil makes that judgement digestible to the clan. It may not make it just to Mgbafo. Achebe does not hide that cost. Proverbial law preserves community by seasoning hierarchy. Women eat words served by others more often than they serve them. Any celebration of oral law that ignores that serving order becomes folklore in the bad sense [6].\n\nObierika is the novel's best eater of words. He thinks, questions, and speaks reflectively about Ikemefuna, twins, osu, and the white man's power. Where Okonkwo acts to prove he is not weak, Obierika asks what an act will mean. His proverbial intelligence is not softness. It is jurisdiction over himself. He can hold precedent and doubt in one sentence. That capacity lets him survive exile, visit Okonkwo, and finally tell the Commissioner that Okonkwo was a great man whom the white man's court drove to suicide. Even that judgement will be reduced to a paragraph [4][7].\n\nUchendu in Mbanta teaches Okonkwo the proverbial meaning of motherland. A man belongs to his fatherland when life is sweet, but seeks his motherland when sorrow comes. The saying is not sentiment. It is a theory of jurisdiction. Mbanta receives the exile, gives land, and lets Okonkwo rebuild without the titles Umuofia took away. Proverbs there console by placing personal disaster inside a known pattern. Okonkwo hears the teaching and still counts years until return. He can eat the words. He cannot digest the lesson that a man is not only his father's opposite [2][6].\n\nMissionary speech enters as a rival way of eating words. Mr Brown converses, learns, and builds a school and hospital. Mr Smith condemns. Converts like Nwoye hear in Christian hymns an answer to questions Umuofia would not let him ask about twins and Ikemefuna. The church does not merely offer new beliefs. It offers new licence to speak and be heard, especially to those whom proverbial law served last. Osu, mothers of twins, and disappointed sons find a table where their words are seasoned differently. That attraction is part of colonialism's power, not a footnote to it [4][6].\n\nThe killing of the sacred python and the burning of the church show media colliding. Enoch unmasks an egwugwu, an act that kills an ancestral spirit in public. The clan retaliates by destroying the church. Each side understands the other's medium well enough to wound it. A mask, a building, a proverb, and a court summons are all ways of making authority visible. When Okonkwo and other leaders are imprisoned, humiliated, and fined, the Commissioner's jurisdiction teaches its lesson on their bodies. Words without palm-oil arrive with messengers and sticks [5][8].\n\nOkonkwo's final act is therefore a failure of speech before it is a failure of war. At the clan meeting, he wants Umuofia to rise as it would have in the old days. A messenger orders the meeting to stop. Okonkwo kills him and waits for the clan to follow. Instead, voices ask why he did it. That question is the sound of proverbial jurisdiction no longer binding. No elder seasons his act into precedent. No egwugwu stages it as judgement. He has served words without palm-oil to a people who can no longer eat together, and he knows it before he hangs himself [3][7].\n\nCounterexamples prevent proverbs from becoming a lost golden age. Unoka uses indirection to avoid debts. Elders use precedent to return a beaten wife. Okonkwo uses achievement sayings to justify hardness. The clan uses custom to kill Ikemefuna and abandon twins. Palm-oil can make injustice digestible as well as judgement. Achebe's realism requires that admission. Oral law is law, with law's capacity to preserve order and to wound those whom order serves least. Colonial courts are not condemned because they are written. They are condemned because they hear badly and call that hearing civilisation [6].\n\nAcross the coded scenes, proverbs govern by making precedent edible. They license elders, warn the proud, refuse creditors, praise wrestlers, console exiles, and stage ancestral judgement. They also exclude women, osu, and children from full serving rights. When missionaries and commissioners replace that medium with church, school, court, and book, they do not bring law to lawlessness. They bring a rival jurisdiction that cannot taste what it judges. Things fall apart when words can no longer be eaten together [1][4].\n\nWrestling and yam praise show proverbs governing honour before conflict arrives. Okonkwo threw Amalinze the Cat, filled barns, took titles, and married wives through achievement the clan can narrate. Sayings about washed hands and a man's chi turn labour into reputation. Reputation then licenses speech. A titled man may be heard in meetings where a poor man would be laughed at, as Unoka was. Proverbial law thus begins in praise. It tells the community whose words will later be edible because his barns are full and his wrestling throw is remembered [2][7].\n\nMarriage negotiations extend that governance into kinship. Bride-price, palm-wine, and formal speech between families turn desire into alliance. Akueke's marriage is arranged through visits, jokes, and counted sticks for cowries. The scene is comic and serious at once. Words must be seasoned so that bargaining does not become insult. A family that speaks too bluntly about money shames itself. A family that speaks too vaguely leaves the union uncertain. Palm-oil lets price and honour be eaten in the same mouthful [1][5].\n\nFunerals test proverbial memory under grief. Ezeudu's funeral, with guns, drums, egwugwu, and praise, honours a great man and accidentally kills his son by Okonkwo's exploding gun. The clan's judgement distinguishes male and female crime, intention and accident, and sends Okonkwo into exile. That distinction is jurisprudence, however harsh. Precedent gives a name to disaster so that community can continue. Okonkwo, who wanted speech to strike, is judged by categories he cannot argue with. He must eat words served by custom [3][6].\n\nIkemefuna's death is the darkest serving. The oracle decrees the boy must die, elders warn Okonkwo not to bear a hand because the boy calls him father, and Okonkwo strikes to prove he is not weak. Proverbial and oracular speech here creates a boundary he violates. The warning was palm-oil for a hard judgement. It would have let him obey the clan without killing a son in all but blood. His refusal to eat that seasoning wounds Nwoye, haunts Okonkwo, and prepares conversion and collapse. Achebe makes figurative mastery a matter of life and death [7].\n\nEkwefi's storytelling to Ezinma offers a women's counter-table. Mother and daughter exchange tales of tortoise, birds, and cleverness in the compound, away from men's meetings. Those stories educate, console, and judge in another register. They do not overturn public licence, but they show that proverbial intelligence lives where formal jurisdiction does not sit. Ezinma, who should have been a boy in her father's eyes, learns speech from her mother and from Chielo the priestess. Achebe lets readers taste a jurisdiction the clan does not officially serve [6].\n\nChielo's possession by Agbala further complicates who may speak. As priestess, she can enter Okonkwo's compound at night, demand Ezinma, and curse resistance. A woman's voice becomes divine licence, terrifying and absolute. That licence does not make ordinary wives equal at the egwugwu hearing. It shows Umuofia recognising speech beyond male elders when gods speak through a woman. Colonial church will later offer women and osu another beyond. Rival jurisdictions compete by licensing voices the ordinary table excludes [4][6].\n\nObierika's questions about twins and osu are proverbial law turning against itself. He wonders why a man should suffer for an offence against a goddess when the offence was inadvertent, and why twins must be thrown away. Those questions do not become reform. They remain thought, conversation, and visit to an exiled friend. Yet they matter because they show precedent can be doubted from inside. Achebe does not need missionaries to invent conscience. Umuofia produces its own unease, seasoned enough to be spoken to a friend and not yet strong enough to change custom [3][7].\n\nThe Commissioner's final paragraph is therefore not a small irony. It is the replacement of a whole jurisdiction by a book. Okonkwo's life, judged by wrestling, titles, exile, warnings, and proverbs, becomes material for The Pacification of the Primitive Tribes of the Lower Niger. A paragraph will suffice, the Commissioner thinks, because his court has already taught him to hear African speech as disorder. Readers who have eaten words with palm-oil for twenty-five chapters know what that paragraph cannot digest. Achebe ends by making us feel the loss of a medium, not only the death of a man [4][8].\n\nAcross those scenes, serving order is the hidden constitution. Elders serve precedent to young men. Husbands serve command to wives. Mothers serve stories to daughters. Priestesses serve gods to compounds. Missionaries serve hymns to the excluded. Commissioners serve charges to prisoners. Each serving creates a people who can eat together or a people who choke. Proverbs are palm-oil because they decide, mouthful by mouthful, whether judgement will nourish community or poison it [1][5]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to examine proverbs in Things Fall Apart as palm-oil for words and as social jurisprudence in Umuofia. The method coded speaker, hearer, occasion, precedent, and consequence across visits, hearings, exile, and colonial court. The results show proverbs licensing speech, softening refusal, warning pride, praising achievement, and carrying precedent into judgement. Unoka evades a creditor, egwugwu return a wife, Uchendu consoles an exile, and Obierika judges a friend whom the Commissioner will reduce to a paragraph.\n\nCounterexamples keep that conclusion from becoming nostalgia. Okonkwo refuses indirection and cannot digest Uchendu's teaching. Women and osu are not equally licensed to serve proverbs. Palm-oil can make a beaten wife's return digestible to the clan without making it just to her. Colonial courts replace proverbial hearing with written charges, messengers, prison, and fines, while the church offers new licence to those the old table served last.\n\nProverbs therefore contribute a model of oral law in Achebe's novel. Eating words with palm-oil means making judgement digestible without making it weak. Losing that medium helps explain why things fall apart, not because Umuofia had no law, but because its law lived in conversation. When conversation is replaced by a court that cannot hear precedent, a great man's life becomes a reasonable paragraph in another man's book.\n\nFor teaching, proverbial jurisprudence gives students a task beyond collecting sayings. For each proverb, name the speaker, hearer, occasion, precedent, and consequence. Ask who is not at the table and what silence costs. Compare Unoka refusing Okoye, egwugwu judging Uzowulu, Uchendu consoling Okonkwo, and the Commissioner imprisoning leaders. Those comparisons connect folklore to law and law to colonial replacement. They also prevent Okonkwo from being read as a simple hero of tradition. He breaks his culture's medium while claiming to defend its honour.\n\nThe model also clarifies Achebe's English. Proverbs are not sprinkled to prove authenticity. They bend English toward Igbo judgement, forcing outside readers to eat words in a way their own courts and novels may not require. That bending is decolonial realism in practice. A reader who quotes palm-oil without asking who serves it has tasted the flavour and missed the jurisdiction. Achebe asks for slower eating.\n\nPalm-oil, proverbs, Umuofia, and colonial court thus name a single arrangement. Words are eaten together when precedent seasons judgement and licence lets hearers swallow refusal, warning, praise, or grief. Things fall apart when that table is overturned, when Okonkwo serves violence dry, when church and court license rival hearers, and when a commissioner's paragraph replaces a life. The novel preserves the taste of a jurisdiction it shows being lost.\n\nThat severity matters for readers outside Umuofia. It is easy to admire proverbs as wisdom and miss the court they convene. A saying about a toad jumping in daytime, a bird flying without perching, or an old woman and dry bones is not a fortune cookie. It is precedent served to a hearer who must decide, refuse, repent, or remember. When Achebe makes English carry that serving, he asks outside readers to sit at a table whose rules they did not set. The discomfort of that seat is part of the novel's education.\n\nIt also matters for Okonkwo's memory. Obierika tells the Commissioner that Okonkwo was a great man, and the Commissioner hears material for a paragraph. Between those sentences lies the whole collision of jurisdictions. Greatness in Umuofia was narrated through wrestling, barns, titles, warnings, and proverbs. Greatness in the Commissioner's book will be pacification, example, and administrative lesson. Achebe's novel stands between them, eating words with palm-oil so that readers can taste what the paragraph will flatten.\n\nReaders who keep that table in view will not ask whether Umuofia had law before the Commissioner arrived. They will ask what kind of law it was, whom it fed, whom it starved, and why a rival court could not hear it. Those are the questions palm-oil was meant to season, and they remain digestible only if judgement is served with precedent, licence, and memory together."
+    }
+  ],
+  "slug": "palm-oil-proverbs-social-jurisprudence-things-fall-apart-achebe",
+  "tables": [
+    {
+      "caption": "Table 1. Coding scheme for proverbial jurisprudence",
+      "rows": [
+        [
+          "Feature",
+          "Question asked",
+          "Evidence"
+        ],
+        [
+          "Speaker",
+          "Who is licensed?",
+          "Elder, debtor, egwugwu"
+        ],
+        [
+          "Hearer",
+          "Who must eat words?",
+          "Creditor, wife, exile"
+        ],
+        [
+          "Occasion",
+          "Visit, dispute, ceremony?",
+          "Okoye visit, egwugwu hearing"
+        ],
+        [
+          "Precedent",
+          "What image is carried?",
+          "Palm-kernels, child, toad"
+        ],
+        [
+          "Consequence",
+          "What decision follows?",
+          "Refusal, return, warning"
+        ]
+      ],
+      "source": "Author analysis of the published work"
+    },
+    {
+      "caption": "Table 2. Rival jurisdictions of speech",
+      "rows": [
+        [
+          "Medium",
+          "Authority",
+          "Hearing",
+          "Failure"
+        ],
+        [
+          "Proverb",
+          "Elders and ancestors",
+          "Precedent made edible",
+          "Excludes women and osu"
+        ],
+        [
+          "Church",
+          "Missionary and converts",
+          "Hymn and doctrine",
+          "Calls ancestral speech darkness"
+        ],
+        [
+          "Court",
+          "Commissioner and messengers",
+          "Written charge and fine",
+          "Cannot taste what it judges"
+        ],
+        [
+          "Book",
+          "Commissioner as author",
+          "Paragraph on Okonkwo",
+          "Life reduced to example"
+        ]
+      ],
+      "source": "Author analysis of the published work"
+    }
+  ],
+  "title": "Palm-oil for words: proverbs as social jurisprudence in Things Fall Apart"
+}
