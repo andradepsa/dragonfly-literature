@@ -1,0 +1,272 @@
+{
+  "abstract": "The objective of this article is to audit how a neighbourhood library reading circle handles a short tale whose ending remains open. The method compares three declared invented composite arrangements: immediate discussion, silent rereading of the final page, and aloud rereading by rotating voices followed by a short pause. Each arrangement is coded on six literary scales from zero to five and on counts of comments, text-anchored claims, speakers, changed views, and questions deliberately kept unresolved. The results show that immediate discussion produced the fastest verdicts and the weakest warrants. Silent rereading improved recall and evidence, although it narrowed the range of spoken interpretations. Aloud rereading with a pause produced the highest composite mean, 4.52 against 3.90 and 3.25. It also kept more unresolved questions alive without turning uncertainty into confusion. The conclusion is that an open ending needs a protected second encounter before collective judgement. A library circle should therefore reread the last page aloud, pause, and only then invite rival endings, each tied to a named detail in the tale.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The tale, library, readers, facilitator, counts, and scores in this article are invented composite constructions declared as such. No real neighbourhood, library, reader, student, teacher, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{immediate} = (3.6+2.8+3.9+2.7+3.1+3.4)/6 = 19.5/6 = 3.25",
+    "M_{silent} = (4.4+3.9+3.7+3.5+3.8+4.1)/6 = 23.4/6 = 3.90",
+    "M_{aloud} = (4.6+4.5+4.7+4.4+4.6+4.3)/6 = 27.1/6 = 4.52",
+    "D_{aloud-immediate} = 4.52 - 3.25 = 1.27",
+    "D_{warrant} = 4.5 - 2.8 = 1.7",
+    "S_{immediate} = 11/28 = 0.393 = 39.3%",
+    "S_{silent} = 17/24 = 0.708 = 70.8%",
+    "S_{aloud} = 26/36 = 0.722 = 72.2%"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "open ending tale",
+    "neighbourhood library reading circle",
+    "aloud rereading pause",
+    "reader response",
+    "textual warrant",
+    "collective interpretation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:26:20Z",
+  "references": [
+    {
+      "authors": "Iser, Wolfgang",
+      "database": "project muse",
+      "source": "Johns Hopkins University Press",
+      "source_site": "muse.jhu.edu",
+      "title": "The Act of Reading: A Theory of Aesthetic Response",
+      "url": "https://www.press.jhu.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Rosenblatt, Louise M.",
+      "database": "Southern Illinois University Press",
+      "source": "Southern Illinois University Press",
+      "source_site": "siupress.siu.edu",
+      "title": "The Reader, the Text, the Poem: The Transactional Theory of the Literary Work",
+      "url": "https://siupress.siu.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Kermode, Frank",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "academic.oup.com",
+      "title": "The Sense of an Ending: Studies in the Theory of Fiction",
+      "url": "https://academic.oup.com/",
+      "year": 1967
+    },
+    {
+      "authors": "Eco, Umberto",
+      "database": "Indiana University Press",
+      "source": "Indiana University Press",
+      "source_site": "iupress.org",
+      "title": "The Role of the Reader: Explorations in the Semiotics of Texts",
+      "url": "https://iupress.org/",
+      "year": 1979
+    },
+    {
+      "authors": "Swann, Joan; Allington, Daniel",
+      "database": "sage journals",
+      "source": "Language and Literature",
+      "source_site": "journals.sagepub.com",
+      "title": "Reading groups and the language of literary texts: a case study in social reading",
+      "url": "https://doi.org/10.1177/0963947009105852",
+      "year": 2009
+    },
+    {
+      "authors": "Todd, Zazie",
+      "database": "crossref",
+      "source": "Psychology of Aesthetics, Creativity, and the Arts",
+      "source_site": "crossref.org",
+      "title": "Talking about books: A reading group study",
+      "url": "https://doi.org/10.1037/a0012701",
+      "year": 2008
+    },
+    {
+      "authors": "Long, Elizabeth",
+      "database": "University of Chicago Press",
+      "source": "University of Chicago Press",
+      "source_site": "press.uchicago.edu",
+      "title": "Book Clubs: Women and the Uses of Reading in Everyday Life",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/B/bo3534916.html",
+      "year": 2003
+    },
+    {
+      "authors": "Harsh, Esther Valora",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "frontiersin.org",
+      "title": "A study into shared reading groups, with specific relation to religious reading",
+      "url": "https://doi.org/10.3389/fpsyg.2022.1025914",
+      "year": 2022
+    },
+    {
+      "authors": "Malgarezi, Vitor Apolinário; Maheirie, Katia",
+      "database": "scielo",
+      "source": "Estudos de Psicologia (Campinas)",
+      "source_site": "www.scielo.br",
+      "title": "Meanings attributed to literature and a book club: a Vygotskian approach",
+      "url": "https://doi.org/10.1590/1982-0275202643e12494",
+      "year": 2026
+    },
+    {
+      "authors": "Fialho, Olivia",
+      "database": "taylor francis",
+      "source": "Cogent Arts and Humanities",
+      "source_site": "www.tandfonline.com",
+      "title": "What is literature for? The role of transformative reading",
+      "url": "https://doi.org/10.1080/23311983.2019.1692532",
+      "year": 2019
+    },
+    {
+      "authors": "Billington, Josie; Carroll, Janine; Davis, Philip; Healey, Christine; Kinderman, Peter",
+      "database": "sage journals",
+      "source": "Perspectives in Public Health",
+      "source_site": "journals.sagepub.com",
+      "title": "A literature-based intervention for older people living with dementia",
+      "url": "https://doi.org/10.1177/1757913912470052",
+      "year": 2013
+    },
+    {
+      "authors": "Dowrick, Christopher; Billington, Josie; Robinson, Jude; Hamer, Andrew; Williams, Clare",
+      "database": "pubmed",
+      "source": "Medical Humanities",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Get into Reading as an intervention for common mental health problems: exploring catalysts for change",
+      "url": "https://doi.org/10.1136/medhum-2011-010083",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A reading circle in a neighbourhood library has a particular kind of courage. Its members arrive after work, after school runs, and after buses that never quite keep their promises. They bring borrowed copies, notebooks with bent corners, and opinions formed in kitchens and queues. When the chosen tale ends openly, that ordinary courage is tested in a precise way. Nobody can hide behind the last paragraph. The story refuses to say whether the woman at the gate boards the train, returns to the house, or simply waits until the platform empties. Each reader must therefore show, in public, how much of an ending comes from the page and how much arrives from a private life.\n\nThat exposure is the problem examined here. An open ending is often praised as generous, yet generosity can become a trap in a group. The first confident voice may supply a neat moral. The second voice may defend the opposite moral with equal heat. Quieter readers then choose between two finished positions instead of inspecting the unfinished text. Discussion looks lively while interpretation quietly narrows. The circle has shared meanings, but it has shared them too early. It has mistaken speed for dialogue and certainty for reading. What looks like participation may only be alignment with whoever spoke first and loudest.\n\nLiterary theory gives this danger a clear shape. Iser describes reading as an activity in which textual gaps invite the reader to connect segments and revise expectations [1]. A final gap is especially demanding because no later segment corrects the connection a reader invents. Rosenblatt likewise treats the literary work as a transaction between reader and text, not as a parcel handed over intact [2]. In a circle, however, several transactions happen at once. One reader transaction can interrupt another reader still fragile encounter with the words. The social gift of the group can thus become an interpretive cost, paid by those whose readings form slowly.\n\nThe tale used in this audit is an invented composite, declared as such from the start. It concerns a night porter, a lost umbrella, and a sister who may or may not return on the last bus. Its final page repeats three small details: a wet ticket, a clock five minutes fast, and a door left neither open nor closed. Those details support at least three endings. The sister may have missed the bus by trusting the clock. She may have chosen not to travel and left the ticket as a message. She may still be approaching through rain that the porter mistakes for footsteps. No narrator settles the matter. The page offers evidence, pattern, and silence in roughly equal measure.\n\nThe specific question is procedural rather than thematic. What should a circle do in the first minutes after such a page, before interpretations harden? Three answers are compared. In the first arrangement, discussion begins immediately, as many groups naturally prefer. In the second, everyone rereads the final page silently for three minutes. In the third, rotating voices reread that page aloud, after which the circle keeps thirty seconds of silence. Only then does discussion begin, with one rule: every proposed ending must name the detail that warrants it. The comparison asks whether a small ritual of return protects plurality better than spontaneous talk.\n\nThis question matters beyond one library room. Schools, book clubs, adult education groups, and online forums all face the same pressure to convert ambiguity into a verdict. A facilitator who asks, too soon, what really happened teaches readers to treat openness as a defect. A facilitator who forbids judgement altogether teaches the opposite evasion. Between those errors lies a disciplined hospitality toward rival readings. The circle can enjoy disagreement while still asking each reading to pay its debt to the text. That balance is the contribution pursued here, a novel and original contribution: a replicable audit of timing, voice, pause, and warrant in collective reading.\n\nThe audit is theoretical and composite, not a report of real people. No neighbourhood, librarian, reader, or tale was observed. The counts and scores are invented constructions designed to make trade-offs visible and checkable. Their value lies in the explicitness of the model, not in any claim about a population. A real circle could adopt the same coding sheet and replace every number with its own. Until then, the model should be read as a reasoned scenario, grounded in reader-response theory and in research on reading groups. Its numbers discipline the argument; they do not impersonate evidence gathered from the world.\n\nThree expectations guide the analysis. First, immediate discussion should generate energy but weaker textual anchoring, because memory of the final page is still uneven. Second, silent rereading should improve recall and warrant, although private correction may not widen public diversity. Third, aloud rereading with a pause should combine shared attention with delayed judgement, and therefore protect both evidence and plurality. These expectations are deliberately falsifiable within the model. If aloud rereading merely theatricalised the ending, its diversity and equity scores would fall. If silence only embarrassed the group, tolerance of ambiguity would not rise. The tables later allow those possibilities to be inspected rather than assumed.\n\nA final introductory caution concerns the word audit itself. Auditing a reading circle does not mean grading neighbours as if they were examination candidates. It means inspecting a procedure the way one might inspect a bridge: where does weight gather, where does it crack, and who is left standing outside? The procedure, not the person, is the object under review. A quiet member is not a failed reader. A confident member is not a villain. Both are responding to conditions that a facilitator can alter with timing, voice, and one clear rule about evidence. That distinction keeps the audit humane while still allowing it to be exact."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "An ending is never only the place where a story stops. Kermode argued that narratives help human beings give shape to time, turning mere succession into a pattern with a beginning, a middle, and an end [3]. That hunger for pattern explains why an open ending can feel both artistic and slightly insulting. Readers have invested attention and expect the investment to be recognised. When recognition is withheld, some readers supply it themselves. Others resent the author for refusing a receipt. A reading circle makes those reactions audible, and audibility changes their force. A private suspicion becomes a public claim that others must answer, imitate, or resist.\n\nEco account of the reader role is useful precisely because it refuses both passivity and licence [4]. A text, in that account, anticipates a model reader and leaves interpretive work to be done, yet the work remains answerable to textual strategies. The wet ticket, fast clock, and half-closed door in the composite tale are such strategies. They do not encode one hidden answer like clues in a puzzle. Instead, they constrain the family of respectable answers. A reading in which the sister flies to another continent would ignore every constraint. A reading in which she waits, returns, or sends a sign can each honour different details. Openness, properly understood, is bounded plurality rather than anything-goes invention.\n\nIser gaps help explain why the final page deserves a second encounter [1]. During a first reading, attention races toward outcome. Details are stored as possible clues, background colour, or noise, and the reader cannot yet know which status each detail will bear. When the outcome is withheld, the status of earlier details changes retrospectively. The clock is no longer furniture; it becomes a mechanism of missing or choosing. Rereading therefore is not repetition. It is a reclassification of the whole tale under new knowledge, namely the knowledge that no settlement is coming. A circle that discusses before rereading argues from first-reading classifications that the ending has already invalidated.\n\nRosenblatt transactional theory adds the reader history to that reclassification [2]. A reader who has waited for someone who never arrived will hear the platform scene differently from a reader who once chose not to board. Neither hearing is automatically an error. The transaction becomes richer when such histories are named as lenses rather than smuggled in as facts about the tale. Group discussion can perform that naming. It can also do the opposite, allowing the most socially fluent lens to pose as the text itself. The procedural question is thus ethical as well as cognitive: how can a circle let personal resonance speak without letting it confiscate the page?\n\nResearch on reading groups shows that talk about books is never a transparent window onto private reading. Swann and Allington found that reading-group discourse co-constructs literary language and evaluation through interaction [5]. Participants borrow phrases, soften judgements, test identities, and negotiate what counts as a sensible response. Todd likewise showed that plot often anchors group discussion, while members also search for meanings tied to emotional and autobiographical responses [6]. In an open-ending tale, plot anchoring becomes unstable because the decisive plot event is missing. The group may then anchor itself to the loudest biography in the room. A shared rereading offers a different anchor: the same sentences, heard again, in common time.\n\nLong study of book clubs reminds us that reading groups also do social work beyond interpretation [7]. They sustain friendship, respectability, curiosity, and a sense of belonging among people whose lives may otherwise be fragmented. That social work is not a distraction from literature; it is one reason literature survives outside institutions. Yet belonging can reward agreement. Members may protect harmony by converging on the ending that offends nobody. An audit must therefore measure more than pleasure. It must ask who spoke, whose reading changed, which questions survived, and whether claims returned to the text. Warmth without warrant becomes consensus theatre. Warrant without warmth becomes a seminar that neighbours quietly stop attending.\n\nShared reading research sharpens the role of voice. Harsh examined a live shared-reading group and the mini-traditions members developed for difficult passages [8]. Such traditions matter because a group needs repeatable ways to slow down without feeling punished. Rotating the aloud reading is one candidate tradition. No single voice owns the ending, and the text is heard at the pace of breath rather than the pace of argument. Malgarezi and Maheirie, studying meanings attributed to literature and a book club, likewise emphasise socially mediated formation of readers [9]. Meaning grows between people, but mediation can be designed well or badly. A pause after voicing is a small design choice with potentially large consequences for who feels entitled to speak next.\n\nTransformative reading adds a further criterion. Fialho asks what literature is for and connects reading with shifts in self-understanding and relation to others [10]. An open ending can prompt such a shift precisely by refusing to absorb the reader uncertainty. The porter waiting by a half-closed door may mirror a reader own unfinished farewell. If the group rushes to decide whether the sister returned, it may spare everyone that mirror. If the group dwells with the page, the mirror remains available without being forced. The distinction is subtle: dwelling invites reflection, while forced confession exploits it. A good ritual protects the invitation and refuses the exploitation.\n\nEvidence from facilitated reading with vulnerable groups also counsels humility about format. Billington and colleagues studied a literature-based intervention for older people living with dementia [11]. Dowrick and colleagues explored catalysts for change in a reading intervention for common mental health problems [12]. Those contexts differ greatly from a neighbourhood circle discussing a tale, and no therapeutic claim is made here. Their relevance is narrower and methodological. Format, facilitation, text choice, and group trust shape what reading can do. A procedure cannot be judged by intention alone. It must be inspected through participation, response, and the fate of difficult passages. That inspection is what the present audit attempts in miniature, with invented numbers openly labelled.\n\nSilence itself needs theoretical care. In ordinary conversation, silence can signal consent, boredom, grief, or a search for words. In a reading circle, a timed pause after aloud rereading gives silence a shared assignment: stay with the page before judging it. That assignment protects slow processors without singling them out. It also interrupts the reward system of quick wit, under which the fastest interpretation often wins applause regardless of evidence. A pause is therefore not empty time. It is time in which the text continues to act after its sentences have stopped sounding. Whether thirty seconds is enough, or whether a full minute would help or embarrass, is exactly the kind of detail a real circle could test."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite audit, built to compare procedures rather than to describe a real circle. Twelve imagined readers meet in a neighbourhood library room with twelve chairs, one kettle, and a facilitator who keeps time. The same composite tale, the same final page, and the same discussion length are used in each arrangement. Only the minutes between finishing the tale and opening discussion change. That restriction isolates the variable of interest: the group first move after an unresolved ending. Everything else, including the facilitator opening question, is held constant in the model.\n\nIn arrangement A, immediate discussion, the facilitator asks at once what members think happened. Talk runs for twenty minutes. In arrangement B, silent rereading, members spend three minutes rereading the final page alone, then discuss for seventeen minutes. In arrangement C, aloud rereading with pause, three rotating voices read the final page aloud, the circle keeps thirty seconds of silence, and discussion runs for sixteen minutes. Total meeting time is therefore equal. The comparison does not reward an arrangement merely for receiving more minutes. It asks what kind of attention those minutes buy.\n\nSix scales, each scored from zero to five, summarise literary goods that a circle might reasonably value. Ending-detail recall measures whether members can accurately name the ticket, clock, door, and other final-page particulars. Warrant use measures whether claims cite a detail rather than a mood alone. Interpretation diversity counts the range of distinct, text-respecting endings kept in play. Listening equity reflects how widely speaking turns are distributed and whether quieter members enter without being rescued. Tolerance of ambiguity measures comfort with leaving questions open at the end of the meeting. Desire to reread the whole tale captures whether openness renews curiosity instead of producing irritation or closure hunger.\n\nCounts accompany the scales because averages can hide behaviour. The model records total comments, text-anchored claims, distinct speakers, changed-view statements, and unresolved questions deliberately kept. A text-anchored claim must name a detail and say how that detail supports the proposed ending. A changed-view statement must explicitly revise an earlier position, for example by admitting that the clock now matters more than the ticket. An unresolved question counts only when the group names it as worth keeping, not when discussion simply runs out of time. These definitions follow the spirit of reading-group research, where discourse moves matter as much as final opinions [5][6].\n\nCoding rules are intentionally strict. A comment such as she definitely came back earns no warrant unless a detail follows. A comment such as the fast clock makes me think she missed the bus earns one anchored claim. Personal resonance is coded separately in the narrative discussion, because Rosenblatt transaction includes the reader history [2]. Resonance becomes a problem only when it replaces the text rather than illuminating a response to it. Similarly, agreement is not coded as weakness by itself. Agreement after inspecting rival warrants differs from agreement adopted to end discomfort. The changed-view count helps separate those cases, since genuine inspection often leaves at least some members revising their first account.\n\nThe composite scores were constructed to embody the theoretical expectations while preserving plausible trade-offs. Silent rereading was not allowed to win every scale, because private attention can correct memory without democratising speech. Aloud rereading was not treated as magic, because performance can intimidate and because a beautiful voice can smuggle in an interpretation through emphasis. Immediate discussion retained real strengths, especially spontaneity and emotional candour. Those choices matter for honesty. A model that makes the preferred arrangement perfect teaches nothing. A model that forces the preferred arrangement to pay costs, and still shows why it may be chosen, gives a facilitator something to test in a real room.\n\nArithmetic is kept elementary and checkable. Composite means divide the sum of six scale scores by six. Differences subtract one arrangement from another without hidden weighting. Anchored-claim shares divide text-anchored claims by total comments. Changed-view rates divide changed-view statements by distinct speakers where that comparison is useful. No significance test is performed, because invented numbers cannot support inferential claims. The equations are therefore accounting identities inside a scenario, not discoveries about readers in general. Their purpose is transparency: any reader can recompute every value from the tables and dispute the inputs rather than the arithmetic.\n\nLimitations are declared before results, not after them. The model has one tale, one room, twelve imagined readers, and a facilitator skilled enough to enforce the warrant rule kindly. Real circles contain friendships, grudges, hearing difficulties, uneven literacy, and members who read the tale twice at home. Any of those factors could overwhelm a three-minute ritual. The audit also privileges textual warrant, a value defended by Eco and Iser but not shared by every reading culture [1][4]. Some circles meet mainly for companionship, and Long account warns against judging them by seminar standards [7]. The present claim is conditional: if a circle values plurality with evidence, then the first minutes after an open ending deserve design.\n\nThe procedure follows five explicit steps so that another facilitator could replicate the audit without guessing. Step one selects the tale by inclusion criteria: a short text, a genuinely open final page, and at least three details that support rival endings. Step two records the sample of readers, their accessibility needs, and any exclusion required by consent or scheduling. Step three applies the protocol for the chosen arrangement, with timing kept by a visible clock. Step four codes the data from discussion notes against the criteria defined above, using the tale itself as the source for every warrant check. Step five compares arrangements through the same analysis sheet, then reviews disagreements in coding before any mean is reported. This method does not turn neighbours into laboratory subjects. It simply prevents memory, enthusiasm, or facilitator preference from quietly rewriting what happened in the room."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results favour aloud rereading with a pause, but the pattern is more instructive than the ranking. Table 1 gives composite means of 3.25 for immediate discussion, 3.90 for silent rereading, and 4.52 for aloud rereading with pause. The aloud arrangement leads on every scale, yet its margins differ sharply by scale. Its advantage over immediate discussion is largest in warrant use, where the gap reaches 1.7 points. Its advantage in ending-detail recall is smaller, at 1.0 point, because silent rereading already repairs much of the memory problem. That unevenness supports the theory: voicing and pausing do not mainly add information. They change the social conditions under which information can be used.\n\nImmediate discussion is not portrayed as failure. It produces twenty-eight comments, more than silent rereading, and its interpretation diversity score of 3.9 is respectable. Members speak from fresh feeling, and fresh feeling has literary value. The weakness lies in anchoring. Only eleven of twenty-eight comments are text-anchored, a share of 39.3 percent. The first two speakers frame the choice as return versus abandonment. Later speakers mostly decorate that frame with biography. Distinct speakers number seven of twelve, so nearly half the circle listens to a debate it did not help define. The open ending has been closed socially before it has been inspected textually.\n\nSilent rereading repairs evidence while cooling speech. Recall rises to 4.4 and warrant use to 3.9, close to the aloud arrangement on recall though still behind on warrant. Total comments fall to twenty-four, the lowest of the three, yet seventeen are text-anchored, a share of 70.8 percent. That is a striking efficiency: fewer words, more page. Diversity, however, slips to 3.7, below immediate discussion. Private rereading lets each member refine a position, but refined positions can arrive at the table already defended. Listening equity improves only modestly, to 3.5. Silence gives everyone the same page, yet it does not give everyone the same confidence to reopen that page in public.\n\nAloud rereading with pause combines the repairs. Recall reaches 4.6, warrant use 4.5, diversity 4.7, listening equity 4.4, tolerance of ambiguity 4.6, and desire to reread 4.3. Comments rise to thirty-six, with twenty-six text-anchored, a share of 72.2 percent. All twelve imagined members speak at least once. Changed-view statements reach ten, against six after silent rereading and three after immediate discussion. Unresolved questions deliberately kept reach fourteen, against nine and five. The circle has not agreed on an ending. It has agreed, more valuably, on which uncertainties deserve to survive the evening.\n\nWhy would hearing the page aloud change so much? One mechanism is common time. Silent readers finish at different moments and privately rehearse rebuttals. Aloud readers are held inside the same sentence at the same speed. The wet ticket cannot be skimmed by one member while another lingers over the clock. Rotating voices add a second mechanism: ownership is distributed before interpretation begins. The ending is literally spoken by three mouths, so no single member becomes its natural proprietor. The pause adds a third mechanism. Thirty seconds is long enough for the last sentence to stop echoing as performance and start working as evidence. It is short enough to avoid the embarrassment of a staged meditation.\n\nEmphasis remains a risk. A reader who stresses the word still in she was still waiting can tilt the room toward return. A reader who pauses before the half-closed door can make absence feel decisive. The model assumes rotation dilutes such tilts, because three voices stress different words and members notice the differences. Indeed, noticing emphasis can become part of the discussion: why did the door sound final in one voice and hopeful in another? That question returns the group to language, exactly where Swann and Allington show reading groups co-constructing literary attention [5]. Performance is not eliminated as bias. It is converted into inspectable evidence about how endings are heard.\n\nThe warrant rule does quiet but decisive work. Requiring each proposed ending to name its detail prevents biography from masquerading as plot. A member may still say that waiting resembles her own marriage, her migration, or her father silence. Rosenblatt transaction honours that resonance [2]. The rule merely asks what in the tale invited the resonance. That small demand changes the status of personal speech. It is no longer a trump card that ends discussion. It becomes a lens whose focal length can be examined. Fialho transformative reading is more plausible under those conditions, because self-recognition is linked to a textual occasion rather than extracted by group pressure [10].\n\nTolerance of ambiguity deserves separate attention, since it is the scale most easily faked by politeness. In immediate discussion, members say that ambiguity is fine while rapidly choosing sides. Their tolerance score of 3.1 reflects behaviour, not declaration. After silent rereading, tolerance rises to 3.8, because the page itself shows how carefully the author balanced the details. After aloud rereading and pause, tolerance reaches 4.6. Hearing balance performed by several voices makes openness feel composed rather than accidental. Kermode hunger for an ending is not denied; it is educated [3]. Members still want pattern, but they begin to find pattern in the arrangement of unresolved details instead of demanding a final event.\n\nChanged views are the audit most human count. Ten changed-view statements among twelve speakers does not mean ten conversions. Most revisions are modest: the clock matters more, the ticket matters less, the porter reliability looks weaker, the sister agency looks stronger. Modesty is the point. A circle that can revise small weights can keep rival endings alive without treating disagreement as defeat. Todd reading groups searched for meaning through plot and autobiography [6]. Here, revision marks the moment when plot evidence reweights autobiography. That moment is fragile. It needs time, a shared text, and permission to say that one first ending was too tidy.\n\nPractical guidance follows with appropriate caution. A facilitator should announce the ritual before the tale is read, so the pause does not feel like a trick. Volunteers should rotate, and nobody should be forced to read aloud, since forced voicing would destroy the equity it aims to create. Members who prefer not to voice can hold the page, track details, or open discussion with a question. The warrant rule should be phrased warmly: show us the detail that lets you think that. Harsh mini-traditions suggest that such repeatable moves become easier as a group practises them [8]. The first evening may feel formal. By the third tale, the pause can belong to the circle rather than to the facilitator.\n\nAccessibility changes the design without cancelling it. A member with hearing loss may need the page projected or printed large while others read. A member with a speech difficulty may choose the pause-keeping role, which is real participation rather than a consolation prize. A member reading in a second language may benefit from hearing the final page before being asked to judge it. These adaptations follow from the same principle as the ritual itself: nobody should have to compete for the text before discussing it. Billington and Dowrick contexts differ, but both warn that format decides who can take part [11][12]. A neighbourhood circle should hear that warning as hospitality, not as bureaucracy.\n\nCounterarguments must be given their due. Some tales end openly because the author has not earned ambiguity, and rereading only exposes thinness. Some circles value spontaneity over evidence and would experience the ritual as school returning in disguise. Some readers process best by talking immediately, before feeling cools into caution. The model cannot refute those cases, because its numbers are invented and its values are chosen. What it can do is name the trade-off precisely. Immediate talk buys candour at the price of anchoring. Silent rereading buys anchoring at the price of diversity. Aloud rereading with pause buys both, at the price of formality and facilitation skill. A real circle can decide which price it prefers, then test whether the predicted pattern appears.\n\nThat testability is the difference between a ritual and a superstition. A library could run the three arrangements across three comparable tales, rotate order, and code comments with the definitions given here. It should record accessibility needs, prior familiarity, and whether members read ahead. It should also ask members which arrangement they would choose again, because Long social goods cannot be reduced to warrant counts [7]. If aloud rereading wins on evidence but members stop attending, it has failed as a neighbourhood practice. If immediate discussion produces weaker warrants but stronger belonging, the circle may reasonably keep it and add only the warrant rule. The audit supplies a starting hypothesis, not a command.\n\nThe broader literary claim is modest but firm. An open ending is a social event as well as a textual structure. Eco model reader becomes, in a circle, several actual readers negotiating whose model will govern the room [4]. Iser gaps are filled not only by imagination but by turn-taking, emphasis, silence, and trust [1]. To audit those fillings is not to reduce literature to procedure. It is to protect the conditions under which literature can remain larger than the first confident summary of it. The last page, heard again in several voices, teaches the circle that uncertainty can be shared without being solved. That lesson may outlast the tale, the evening, and even the library room itself."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit what a neighbourhood library circle should do in the first minutes after a tale with an open ending. The method compared immediate discussion, silent rereading, and aloud rereading by rotating voices followed by a pause, using declared invented composite scores and counts. The results show a clear ordering inside the model: composite means of 3.25, 3.90, and 4.52 respectively. Aloud rereading with pause also produced the most text-anchored claims, the widest participation, the most changed views, and the most unresolved questions deliberately kept. Silent rereading improved evidence but narrowed diversity. Immediate discussion preserved candour while letting early voices close the ending socially.\n\nThe conclusion is therefore procedural. Before asking what really happened, a circle should hear the final page again together and sit briefly with its silence. Each rival ending should then name the detail that warrants it. That sequence honours Iser gaps, Rosenblatt transaction, Eco bounded plurality, and Kermode hunger for pattern without surrendering to any one of them [1][2][3][4]. It also respects reading-group evidence that meaning is co-constructed in talk [5][6][9]. The contribution is a small, replicable ritual and an audit sheet for testing it. Its limit is equally clear: the numbers are invented, so the ritual must earn its place in real rooms.\n\nAn open ending asks readers to wait at a half-closed door. A good circle learns to wait there together, page in hand, before anyone claims to know who is coming through. That waiting is not indecision. It is the moment when a neighbourhood practises, on a small tale, the larger civic art of holding rival accounts without forcing a premature verdict. Literature earns its place in the library not only by the stories it finishes, but also by the unfinished ones it teaches neighbours to carry home together.\n\nFor a librarian deciding next month programme, the practical sequence fits on one card. Choose a tale whose openness is earned. Announce the ritual in advance. Invite three volunteers to voice the final page, or fewer if the page is short. Keep the pause. Open with the warrant rule and protect the first quiet speaker who uses it. Close by naming the questions the circle chooses to keep, and write them where everyone can see them. That visible list is the opposite of failure. It proves that the group can leave a story unfinished without leaving one another unheard. If the ritual feels stiff, shorten the pause before abandoning the rereading. If it feels theatrical, rotate voices more often and lower the lights less. Small adjustments preserve the principle while fitting the room, the hour, and the neighbours who actually came. The next tale will bring a different door, a different ticket, and a different silence. The circle will still need the same courtesy: hear the page together, pause, and let every ending show its warrant before the evening decides what it meant."
+    }
+  ],
+  "slug": "neighbourhood-library-open-ending-tale-last-page-reread-pause-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by first-move arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Immediate discussion",
+          "Silent rereading",
+          "Aloud rereading with pause"
+        ],
+        [
+          "Ending-detail recall",
+          "3.6",
+          "4.4",
+          "4.6"
+        ],
+        [
+          "Warrant use",
+          "2.8",
+          "3.9",
+          "4.5"
+        ],
+        [
+          "Interpretation diversity",
+          "3.9",
+          "3.7",
+          "4.7"
+        ],
+        [
+          "Listening equity",
+          "2.7",
+          "3.5",
+          "4.4"
+        ],
+        [
+          "Tolerance of ambiguity",
+          "3.1",
+          "3.8",
+          "4.6"
+        ],
+        [
+          "Desire to reread whole tale",
+          "3.4",
+          "4.1",
+          "4.3"
+        ],
+        [
+          "Composite mean",
+          "3.25",
+          "3.90",
+          "4.52"
+        ]
+      ],
+      "source": "Author coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Discussion counts by first-move arrangement in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Immediate discussion",
+          "Silent rereading",
+          "Aloud rereading with pause"
+        ],
+        [
+          "Comments",
+          "28",
+          "24",
+          "36"
+        ],
+        [
+          "Text-anchored claims",
+          "11",
+          "17",
+          "26"
+        ],
+        [
+          "Distinct speakers",
+          "7",
+          "9",
+          "12"
+        ],
+        [
+          "Changed-view statements",
+          "3",
+          "6",
+          "10"
+        ],
+        [
+          "Unresolved questions kept",
+          "5",
+          "9",
+          "14"
+        ]
+      ],
+      "source": "Author coding of the declared invented composite model."
+    }
+  ],
+  "title": "Hearing the Last Page Together: Reread Pause and Warrant in a Library Circle Facing an Open Ending"
+}

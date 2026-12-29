@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to audit how tide refrain deletion and addressee pronoun change reshape a contemporary sea poem reply. Three versions of one invented reply poem are compared. The full reply repeats a tide refrain four times and addresses the sea as you. The second version deletes that refrain while keeping the direct address. The third version keeps the refrain but changes you to it throughout. The method is a declared invented composite model with twenty-four reading sessions and four hundred eighty invented readers. It codes source recognition, address intimacy, image recall, ambiguity tolerance, ecological attention, and rereading desire on zero-to-five scales. The results show that the full reply leads on recognition, intimacy, recall, and rereading desire, with a composite mean of 4.37. Deleting the refrain lowers recognition to 3.9 and raises ambiguity tolerance to 4.4. Changing you to it lowers intimacy to 2.9 but raises ecological attention to 4.5. The conclusion is that refrain and pronoun do different literary work. The refrain carries memory between poems, while the pronoun decides whether the sea is partner, witness, or object.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The poems, readers, sessions, comments, counts, and scores in this article are invented composite constructions declared as such. No real poet, reader, student, teacher, class, or shoreline community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{full} = (4.6+4.7+4.5+3.8+4.2+4.4)/6 = 26.2/6 = 4.37",
+    "M_{deleted} = (3.9+4.3+3.6+4.4+3.7+3.8)/6 = 23.7/6 = 3.95",
+    "M_{shifted} = (4.4+2.9+4.1+4.1+4.5+3.9)/6 = 23.9/6 = 3.98",
+    "R_{full} = 138/160 \\times 100 = 86.25\\%",
+    "R_{deleted} = 104/160 \\times 100 = 65.00\\%",
+    "D_{recognition} = 86.25 - 65.00 = 21.25",
+    "D_{intimacy} = 4.7 - 2.9 = 1.8",
+    "D_{partner} = (132-41)/160 \\times 100 = 91/160 \\times 100 = 56.875"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "sea poem reply",
+    "tide refrain",
+    "addressee pronoun",
+    "apostrophe",
+    "intertextuality",
+    "blue humanities"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:35:08Z",
+  "references": [
+    {
+      "authors": "Kristeva, Julia",
+      "database": "Columbia University Press",
+      "source": "Columbia University Press",
+      "source_site": "cup.columbia.edu",
+      "title": "Desire in Language: A Semiotic Approach to Literature and Art",
+      "url": "https://cup.columbia.edu/",
+      "year": 1980
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "University of Nebraska Press",
+      "source": "University of Nebraska Press",
+      "source_site": "www.nebraskapress.unl.edu",
+      "title": "Palimpsests: Literature in the Second Degree",
+      "url": "https://www.nebraskapress.unl.edu/",
+      "year": 1997
+    },
+    {
+      "authors": "Bakhtin, Mikhail M.",
+      "database": "University of Texas Press",
+      "source": "University of Texas Press",
+      "source_site": "utpress.utexas.edu",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1981
+    },
+    {
+      "authors": "Culler, Jonathan",
+      "database": "jstor",
+      "source": "Diacritics",
+      "source_site": "www.jstor.org",
+      "title": "Apostrophe",
+      "url": "https://doi.org/10.2307/464857",
+      "year": 1977
+    },
+    {
+      "authors": "Johnson, Barbara",
+      "database": "jstor",
+      "source": "Diacritics",
+      "source_site": "www.jstor.org",
+      "title": "Apostrophe, Animation, and Abortion",
+      "url": "https://doi.org/10.2307/464649",
+      "year": 1986
+    },
+    {
+      "authors": "Riffaterre, Michael",
+      "database": "Indiana University Press",
+      "source": "Indiana University Press",
+      "source_site": "iupress.org",
+      "title": "Semiotics of Poetry",
+      "url": "https://iupress.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Rosenblatt, Louise M.",
+      "database": "Southern Illinois University Press",
+      "source": "Southern Illinois University Press",
+      "source_site": "siupress.siu.edu",
+      "title": "The Reader, the Text, the Poem: The Transactional Theory of the Literary Work",
+      "url": "https://siupress.siu.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Eco, Umberto",
+      "database": "Indiana University Press",
+      "source": "Indiana University Press",
+      "source_site": "iupress.org",
+      "title": "The Role of the Reader: Explorations in the Semiotics of Texts",
+      "url": "https://iupress.org/",
+      "year": 1979
+    },
+    {
+      "authors": "Mentz, Steve",
+      "database": "wiley",
+      "source": "Literature Compass",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Toward a Blue Cultural Studies: The Sea, Maritime Culture, and Early Modern English Literature",
+      "url": "https://doi.org/10.1111/j.1741-4113.2009.00655.x",
+      "year": 2009
+    },
+    {
+      "authors": "Bloomfield, Mandy",
+      "database": "project muse",
+      "source": "Configurations",
+      "source_site": "muse.jhu.edu",
+      "title": "Widening Gyre: A Poetics of Ocean Plastics",
+      "url": "https://doi.org/10.1353/con.2019.0033",
+      "year": 2019
+    },
+    {
+      "authors": "Obermeier, Christian; Menninghaus, Winfried; von Koppenfels, Martin; Raettig, Tim; Schmidt-Kassow, Maren; Otterbein, Sascha; Kotz, Sonja A.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "www.frontiersin.org",
+      "title": "Aesthetic and Emotional Effects of Meter and Rhyme in Poetry",
+      "url": "https://doi.org/10.3389/fpsyg.2013.00010",
+      "year": 2013
+    },
+    {
+      "authors": "Lea, R. Brooke; Elfenbein, Andrew; Rapp, David N.",
+      "database": "springer",
+      "source": "Memory & Cognition",
+      "source_site": "link.springer.com",
+      "title": "Rhyme as Resonance in Poetry Comprehension: An Expert-Novice Study",
+      "url": "https://doi.org/10.3758/s13421-021-01167-0",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A contemporary poem that answers a famous sea poem begins with a debt. The newer poem must honour the older one without becoming its footnote. It must also speak in its own weather, harbour, and historical moment. Readers therefore listen for two voices at once. One voice belongs to the present speaker on the present shore. The other voice echoes from an earlier poem about departure, return, or drowning. This double listening is the central problem examined here. The question is which small formal choices make the older voice audible. A repeated tide refrain can carry that echo in plain hearing. A single pronoun can also change the relationship being staged. Addressing the sea as you makes the water a partner. Calling the sea it makes the water an observed object. Those choices look minor beside theme, imagery, and stanza shape. Yet they may decide whether a reply poem feels intimate or distant. They may also decide whether readers recognise the source poem at all.\n\nIntertextuality names this condition of writing after other writing. Kristeva treats the text as a mosaic of earlier utterances, absorbed and transformed [1]. That account suits a reply poem especially well. The reply does not merely mention an earlier sea poem. It rearranges inherited words, rhythms, and gestures of address. Genette gives a complementary vocabulary for such derivation and transformation [2]. In his terms, the later poem is grafted onto an earlier one. The graft can be affectionate, corrective, parodic, or quietly disobedient. A sea poem reply often mixes several of those attitudes. It may thank the source for its music while refusing its consolation. It may keep the shoreline but change who is allowed to speak. It may preserve a refrain while doubting the promise inside it. The audit below separates two such grafting devices. One device is repetition through a tide refrain. The other device is direct address through a second-person pronoun.\n\nThe invented reply poem used in this audit has eighteen lines. Its speaker stands beside a harbour wall after a storm. Crates, ropes, gulls, diesel, and wet stone fill the foreground. A famous older sea poem stands behind the scene, unnamed in the text. The reply never quotes that source poem directly. Instead, it repeats one invented refrain four times. The refrain says that the tide returns what the shore refuses. Each return of the line changes slightly in emotional pressure. First it sounds like comfort after loss. Later it sounds like accusation against the land. Near the end it sounds almost like a warning. The speaker also addresses the sea as you nine times. That pronoun turns description into conversation, however one-sided. The sea never answers in words within the poem. Its waves, foam, and withdrawal become the imagined replies.\n\nTwo altered versions isolate the contribution of each device. The refrain-deleted version removes all four refrain lines. Fourteen lines remain, with the you address untouched. The pronoun-shifted version keeps all eighteen lines and the refrain. It changes every you addressed to the sea into it. Verb forms are adjusted only where grammar requires adjustment. Images, line order, and stanza breaks otherwise stay constant. This narrow comparison is deliberate and artificial. Real poems rarely change one feature at a time. Real readers also bring uneven knowledge of the source poem. The artificiality nevertheless makes an audit possible. It shows what each device contributes when other features hold still. It also prevents broad claims about beauty from hiding mechanisms. The issue is not which version wins in the abstract. The issue is what each version makes easier or harder to perceive.\n\nThe contribution of this article is a new audit framework for reply poems. It treats refrain deletion and pronoun change as separable literary operations. That separation extends intertextual reading beyond quotation hunting [1][2]. A reply can signal its partner through rhythm rather than citation. It can also refuse partnership through grammar rather than argument. Both operations are easy to overlook in thematic summary. A summary would say that all three versions concern tides and loss. Such a summary would miss the changing status of the sea. In one version the sea is addressed as a you. In another version the sea is described as an it. In a third version the returning tide line disappears entirely. Those differences shape memory, intimacy, ambiguity, and ecological attention. They also shape whether readers want to hear the poem again.\n\nSea poetry carries a long history of apostrophe and longing. Speakers address waves, winds, ships, absent lovers, and dead sailors. The present audit narrows that history to one controlled contrast. It asks whether the refrain or the pronoun carries recognition. It asks which device carries intimacy with the nonhuman world. It asks whether distance can sharpen ecological attention instead of weakening it. It also asks whether ambiguity grows when guidance is removed. Those questions matter for teaching intertextual relations in school. Students often identify allusion only when a name appears. They may miss echoes carried by repetition and address. A formal audit gives them handles for subtler evidence. It also gives poets a language for revising reply poems. Deleting a refrain is not merely shortening a poem. Changing a pronoun is not merely fixing grammar. Each edit redistributes memory and relationship across the whole text.\n\nThe argument developed below is therefore double. The tide refrain mainly carries intertextual memory and image recall. The addressee pronoun mainly carries intimacy and relational stance. Neither device is decorative, and neither works alone. Their combination produces the fullest reply effect in the composite model. Their separate removal produces instructive losses and unexpected gains. Deletion opens ambiguity even as it weakens recognition. Pronoun shifting cools intimacy even as it sharpens ecological observation. Those trade-offs are the real findings of the audit. A good reply poem may exploit either trade-off deliberately. A careless revision may trigger either trade-off by accident. Reading closely means noticing which price has been paid.\n\nA further reason for this narrow audit is revision practice. Poets often revise by instinct, cutting repetition that feels excessive. Teachers often advise students to avoid personifying nature too easily. Both habits can improve a draft in particular cases. Both can also destroy the mechanism that makes a reply legible. Without the refrain, the predecessor poem may vanish from hearing. Without the pronoun, the sea may stop being an interlocutor. The audit gives revision a diagnostic vocabulary. It asks what a cut removes besides words. It asks what a pronoun change removes besides familiarity. Those questions are portable beyond sea poetry. They apply to elegies answering earlier elegies. They apply to sonnets answering classical sonnets. They apply wherever form carries memory between texts [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Bakhtin helps explain why a reply poem feels dialogic even alone. Every utterance responds to earlier utterances and anticipates later ones [3]. The reply poem makes that general condition visible and deliberate. Its speaker answers a predecessor while also addressing the sea. Two dialogues therefore overlap inside the same eighteen lines. One dialogue runs between poems across literary history. The other dialogue runs between speaker and water in the scene. Confusing those dialogues produces weak readings of reply poems. A reader may notice the sea address but miss the predecessor. Another reader may spot the predecessor but ignore the pronoun. The audit keeps both dialogues in view simultaneously. Refrain deletion mainly weakens the dialogue between poems. Pronoun shifting mainly weakens the dialogue with the sea. That initial mapping is useful but too tidy. Each device also leaks into the other dialogue. The refrain is spoken to the sea, after all. The pronoun also echoes how the source poem spoke.\n\nCuller treats apostrophe as a defining embarrassment of lyric poetry [4]. Apostrophe addresses what cannot normally answer back. The speaker turns toward a bird, urn, wind, or sea. That turn creates presence through language alone. It also exposes the wish behind the creation. Addressing the sea as you performs exactly that wish. The speaker wants relation, reply, blame, or consolation. The waves provide movement but not verbal consent. Readers overhear the address and judge its sincerity. Some readers find the you tender and brave. Others find it sentimental or anthropocentric. Changing you to it removes the apostrophic turn. Description replaces appeal, and observation replaces appeal for answer. The poem becomes cooler, more reportorial, and less exposed. That cooling is not automatically a failure. It may register respect for nonhuman otherness. It may also register emotional withdrawal after disappointment.\n\nJohnson extends the stakes of apostrophe beyond lyric convention [5]. In her account, address animates what is absent or inanimate. The addressed entity gains presence, agency, and a kind of life. That animation is precisely what pronoun shifting withdraws. An it can act physically without becoming a partner. Waves can strike, withdraw, carry, and deposit objects. Those verbs grant force without granting conversational standing. A you, by contrast, can be thanked or accused. It can be asked to return a boat or a body. It can be forgiven for taking what the shore refused. The refrain gains meaning from that moral grammar. Without you, the refrain sounds like a natural law. With you, the refrain sounds like a negotiated promise. The same repeated sentence therefore changes speech-act status. Repetition alone does not fix interpretation. Address frames how repetition should be heard.\n\nRiffaterre adds a readerly mechanism for poetic indirection [6]. Poems signal that surface details point toward an underlying matrix. Ungrammaticalities, repetitions, and displaced images prompt retroactive reading. A tide refrain works as such a signal. Its return asks readers to reinterpret earlier shoreline images. Crates and ropes stop being mere harbour decoration. They become things refused, returned, or transformed by water. The refrain also points beyond the reply poem itself. Readers who know the source poem hear an older cadence. Readers who do not know it still feel formal insistence. Repetition creates a sense that something must matter. Deleting the refrain removes that insistence. Images remain vivid, but their connective logic loosens. Ambiguity rises because fewer cues rank the images. Recognition falls because the echo loses its metronome. The poem becomes more open and less anchored at once.\n\nRosenblatt frames reading as a transaction between reader and text [7]. Meaning happens during that encounter, not before it. Readers bring memories of other poems, coasts, and losses. The text offers cues that guide stance and attention. A refrain is a strong cue for aesthetic stance. It invites readers to dwell, anticipate, and hear return. A pronoun is a cue for relational stance. It invites readers to imagine who may be addressed. Transaction theory warns against treating scores as text properties alone. The composite readers below enact one possible transaction. Other communities might prize distance over intimacy. Coastal workers might hear the you as practical speech. Students might hear it as textbook personification. Those differences do not invalidate the audit. They mark the boundary of its composite design. The model compares versions under one declared reading protocol.\n\nEco similarly gives readers cooperative work to perform [8]. Texts presuppose a model reader with certain competences. A reply poem presupposes some memory of its source. It may also teach that memory through formal echoes. The refrain can function as such teaching. Even uninformed readers learn that return matters. Informed readers connect return with the older poem. Pronoun choice presupposes a different competence. Readers must decide whether apostrophe is sincere, ironic, or habitual. Eco's open text leaves gaps for that decision. Deleting the refrain widens one gap considerably. Shifting the pronoun narrows another gap by refusing address. Openness is therefore not a single scale. A version can open interpretation while closing relation. It can also close interpretation while opening relation. The audit separates those movements instead of praising openness generally.\n\nBlue humanities scholarship reframes the sea as more than setting. Mentz argues for maritime culture as a serious literary field [9]. The sea is not only a metaphor for human feeling. It has histories of labour, trade, violence, and ecology. A reply poem that says you to the sea risks metaphorical capture. The water becomes a mirror for the speaker's grief. A reply poem that says it risks the opposite reduction. The water becomes scenery, resource, or measurable system. Neither pronoun escapes ideology by itself. Context decides whether address honours or appropriates the sea. Bloomfield shows how contemporary ocean poetry engages material waste [10]. Plastic, gyres, and debris resist purely symbolic reading. Our invented harbour contains crates, ropes, and diesel for that reason. The refrain about return also implicates material circulation. What the shore refuses may be refuse in both senses. That pun is available only when repetition stresses return.\n\nEmpirical poetry research supports taking small formal cues seriously. Obermeier and colleagues found effects of meter and rhyme on appraisal [11]. Regular form heightened aesthetic appreciation and emotional intensity in their study. A refrain is a larger-scale regularity than rhyme. It gives readers a predictable point of return. Prediction can produce pleasure, dread, or ironic disappointment. Lea and colleagues show that rhyme can reactivate earlier poetic content [12]. Sound cues help memory reach backward across lines. A repeated tide line should similarly reactivate source associations. It also reactivates earlier images within the reply itself. Those findings do not prove the composite scores below. They make the direction of the model plausible. They also caution against treating form as packaging. Meter, rhyme, refrain, and pronoun are cognitive cues. They guide memory before interpretation becomes explicit. Literary audit can borrow that insight without becoming laboratory science.\n\nThese frameworks converge on one methodological caution. No single device owns a fixed meaning across contexts. A refrain can console, accuse, mock, or merely fill metre. A pronoun can honour, appropriate, plead, or perform habit. Meaning emerges from placement, frequency, and surrounding imagery. In the invented reply, the refrain returns after scenes of refuse. That placement links return with responsibility for discarded things. The pronoun appears beside verbs of asking, thanking, and blaming. That placement links address with moral expectation. Coding therefore follows local function, not device labels alone. Kristeva's mosaic and Genette's graft both require such attention [1][2]. Bakhtin's dialogue likewise depends on who is imagined listening [3]. Theory supplies questions; the composite model supplies comparable cases."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite model, not fieldwork. Every poem, reader, session, comment, and score here is invented. No real class, reading group, poet, or shoreline was studied. The model combines ordinary features of school and community reading. Twenty-four invented sessions each contain twenty invented readers. Eight sessions read the full reply version. Eight sessions read the refrain-deleted version. Eight sessions read the pronoun-shifted version. That gives one hundred sixty readers per version. The total invented readership is four hundred eighty readers. Each session hears the source sea poem described briefly first. The description names its theme but withholds its wording. Readers then hear one reply version read aloud twice. They discuss the poem before completing individual response cards. This protocol mirrors a plausible classroom sequence. It is nevertheless a constructed scenario for audit purposes.\n\nThe source poem in the model is also invented. It is described as a famous sea poem about return. Its speaker waits for a boat that never arrives. Its best-known gesture is direct address to the water. The reply poem answers that gesture from a later harbour. It keeps the waiting motif but changes the cargo. Instead of a boat, the tide returns crates and rope. Instead of heroic departure, the scene stresses refuse and repair. That transformation follows the grafting logic described earlier [2]. Readers are told only the source theme and gesture. They are not told which formal devices are being tested. Recognition therefore depends on cues inside the reply. The refrain and pronoun become evidence under examination. This design avoids turning recognition into a trivia contest. It asks whether form can summon a predecessor unaided.\n\nSix scales structure the coding of reader response. Source recognition measures whether readers connect reply and source. Address intimacy measures felt closeness between speaker and sea. Image recall measures memory for harbour objects after discussion. Ambiguity tolerance measures comfort with unresolved meaning. Ecological attention measures notice of waste, care, and shoreline systems. Rereading desire measures wanting to hear the poem again. Each scale runs from zero to five. Zero means the response is absent in the composite coding. Five means the response is strong and repeatedly articulated. Scores are session-level composite means, rounded to one decimal. They are invented to display a coherent audit pattern. Their value lies in comparison, not population inference. No significance test is appropriate for invented data. Arithmetic means and differences are therefore reported transparently. Every number can be checked from the tables provided.\n\nDiscussion counts supplement the six scales. Coders in the model count readers who recognise the source. They count readers who name the tide refrain in comments. They count readers who paraphrase the sea as a partner. They count readers who mention climate or shoreline care. They count readers who request a rereading of the poem. They also count total discussion turns per version. Each count uses the same denominator where relevant. Recognition, partner paraphrase, and rereading use one hundred sixty readers. Discussion turns use eight sessions per version. Percentages are calculated directly from those denominators. Differences are reported in readers and percentage points. This keeps the arithmetic visible and modest. The model does not hide behind composite indices alone. Table one reports scale means and composite means. Table two reports counts that readers can verify by division.\n\nSelection criteria for the three versions were strict. Only the refrain or the pronoun could change. Line order, imagery, and stanza breaks had to remain stable. The refrain-deleted version therefore has fourteen lines. The other two versions each have eighteen lines. That length difference is part of the deletion effect. It is not treated as a separate confound to remove. A real deletion always shortens and re-paces a poem. The pronoun-shifted version preserves length exactly. Nine instances of you become nine instances of it. Possessive and verb forms change only for grammar. No image is softened to compensate for lost intimacy. No ecological vocabulary is added to the shifted version. Any rise in ecological attention must come from stance alone. That constraint makes the comparison interpretable within the model. It also mirrors a disciplined revision exercise for students.\n\nAnalysis proceeds in three steps. First, composite means compare overall response across versions. Second, scale differences identify which device carries which effect. Third, discussion counts test whether talk matches scale patterns. A device is called a carrier when removal changes its scale most. Refrain deletion should mainly affect recognition and recall. Pronoun shifting should mainly affect intimacy and partner paraphrase. Ecological attention and ambiguity are treated as secondary effects. They reveal trade-offs rather than simple losses. The audit also checks for ceiling and floor artefacts. No scale mean reaches the maximum of five. No scale mean falls below two point nine. Differences therefore remain readable without compression at the edges. The model is intentionally legible rather than statistically elaborate. Its purpose is literary reasoning with visible numbers.\n\nLimitations must be stated plainly. Invented readers cannot establish real reader behaviour. A famous source poem would bring uneven cultural memory. Translation would change pronoun effects across languages. Portuguese, for example, marks address differently from English. Performance voice could restore intimacy lost on the page. A skilled reader could make it sound tender. A flat reader could make you sound mechanical. The model fixes performance to isolate text cues. That isolation is useful for audit and revision. It is not a claim about all readings everywhere. The findings should be read as conditional statements. If readers respond as coded, then these trade-offs follow. Teachers can test the pattern with real classes later. Poets can test it by reading versions aloud. The composite model supplies hypotheses, not verdicts.\n\nCoding rules also guard against double counting the same response. A comment naming the refrain does not automatically count as recognition. Recognition requires explicit connection with the predecessor poem. Partner paraphrase requires relational language about the sea. Ecological mention requires waste, care, climate, or shoreline systems. Rereading request requires an explicit wish to hear the poem again. Ambiguity tolerance is coded from comfort with unresolved images. It is not coded from confusion or disengagement. Those distinctions keep the six scales conceptually separate. They also explain why counts and scales can diverge slightly. A reader may name the refrain yet miss the source. Another may recognise the source without wanting a rereading. The audit preserves those differences instead of flattening response."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear division of labour between devices. The full reply earns the highest composite mean, at 4.37. The refrain-deleted version earns 3.95 across the six scales. The pronoun-shifted version earns 3.98 across the same scales. Those totals hide opposite patterns underneath. Deletion and shifting cost almost the same overall. They do not cost the same things. Table one makes the contrast visible scale by scale. The full reply leads recognition at 4.6. It leads intimacy at 4.7 and recall at 4.5. It also leads rereading desire at 4.4. Its weakest scale is ambiguity tolerance, at 3.8. Strong guidance apparently leaves less room for unresolved play. The full reply is therefore coherent, memorable, and relational. It is not the most open version in the model.\n\nDeleting the tide refrain lowers source recognition from 4.6 to 3.9. That drop of 0.7 is the largest recognition effect. Image recall falls from 4.5 to 3.6, a drop of 0.9. Rereading desire falls from 4.4 to 3.8. Intimacy falls only from 4.7 to 4.3. The you address still sustains relation without repetition. Ecological attention falls from 4.2 to 3.7. Without return, refuse and repair lose their circulating logic. Ambiguity tolerance rises from 3.8 to 4.4. That gain of 0.6 is the deletion dividend. Readers enjoy connecting harbour images without a refrain ranking them. Discussion becomes more speculative and less source-focused. The version feels leaner, stranger, and less ceremonial. Some composite readers call it more modern. Others call it forgettable after one hearing. Both reactions follow from the same removal.\n\nShifting you to it produces a different profile. Address intimacy falls from 4.7 to 2.9. That drop of 1.8 dwarfs every other scale change. Source recognition falls only from 4.6 to 4.4. The refrain still summons the predecessor effectively. Image recall falls from 4.5 to 4.1. Repetition still anchors crates, ropes, gulls, and stone. Ambiguity tolerance rises from 3.8 to 4.1. Readers debate whether distance means respect or coldness. Ecological attention rises from 4.2 to 4.5. The sea as it invites observation of systems and waste. Rereading desire falls from 4.4 to 3.9. Readers admire the shifted version more than they love it. That distinction matters for lyric reply poems. Admiration without attachment may not sustain return. The refrain returns, but the speaker no longer asks anything.\n\nDiscussion counts confirm the scale patterns with concrete numbers. In the full reply, 138 of 160 readers recognise the source. That recognition rate is 86.25 percent. In the deleted version, 104 of 160 readers recognise it. That rate is exactly 65 percent. The difference is 34 readers, or 21.25 percentage points. In the shifted version, 129 of 160 readers recognise the source. That rate is 80.625 percent, close to the full reply. Refrain naming shows an even sharper contrast. Readers name the tide refrain 121 times in full-reply comments. They name it only 38 times after deletion, mostly as absence. They name it 117 times in the pronoun-shifted version. Repetition therefore remains salient even without direct address. Memory research on rhyme cues makes this pattern plausible [12]. A returning line reactivates earlier material during discussion.\n\nPartner paraphrase isolates the pronoun effect most starkly. In the full reply, 132 readers describe the sea as partner. In the deleted version, 118 readers still use partner language. In the shifted version, only 41 readers do so. The full-to-shifted difference is 91 readers. Divided by 160, that equals 56.875 percentage points. Grammar alone reorganises the imagined relationship. Culler and Johnson help explain why that reorganisation matters [4][5]. Apostrophe animates the addressee and stages a wish for reply. Removing you withdraws that animation almost completely. Readers instead call the sea a force, system, or backdrop. Those nouns are not neutral descriptions. They redistribute agency away from conversation toward process. The poem gains analytic clarity and loses dramatic exposure. Whether that trade is welcome depends on poetic aim.\n\nEcological attention complicates any simple preference for intimacy. Readers mention climate or shoreline care 96 times with the full reply. They mention it 71 times after refrain deletion. They mention it 108 times in the pronoun-shifted version. The shifted version leads this count despite low intimacy. Distance apparently helps readers notice diesel, plastic, and repair work. Mentz and Bloomfield warn against purely symbolic seas [9][10]. The it version resists turning water into a grief mirror. It lets waste remain waste instead of becoming metaphor too quickly. Yet the full reply still scores 4.2 on ecological attention. Address does not necessarily block material notice. The refrain about refused things keeps circulation visible. Deletion harms ecological attention more than address does. Without return, refuse becomes static harbour clutter. With return, refuse becomes a system of shore, tide, and responsibility.\n\nAmbiguity results also resist a single ranking. The deleted version earns the highest ambiguity tolerance, at 4.4. The shifted version earns 4.1 on that scale. The full reply earns only 3.8. Strong refrain guidance narrows interpretive wandering. That narrowing supports recognition and recall. It also reduces the pleasure of unresolved connection. Eco's model reader helps frame this trade-off [8]. A text can presuppose competence while leaving gaps open. Deletion widens gaps around image logic. Shifting widens gaps around speaker motive. Full reply narrows both gaps through refrain and address. Teachers should not treat ambiguity as automatically superior. Novice readers may need guidance before productive uncertainty. Expert readers may resent guidance they no longer need. The same version can therefore suit different reading stages. Audit results must be matched to audience and purpose.\n\nRereading desire follows intimacy and recall more than ambiguity. Readers request rereading 112 times after the full reply. They request it 84 times after deletion. They request it 91 times after pronoun shifting. Discussion turns follow a similar order. Full-reply sessions produce 214 discussion turns. Deleted sessions produce 176 turns. Shifted sessions produce 189 turns. Talk is richest when memory and relation both operate. Obermeier and colleagues link formal regularity with emotional intensity [11]. The refrain supplies regularity at stanza scale. The pronoun supplies emotional risk at sentence scale. Together they give discussion both anchor and provocation. Separately, each device leaves talk thinner in different ways. Deletion talk speculates without returning to the source. Shifting talk analyses without imagining an answer. Full-reply talk moves between predecessor, sea, and shoreline care.\n\nThe audit therefore rejects two common revision slogans. The first slogan says repetition is always redundant. Here repetition carries recognition, recall, and ecological circulation. Removing it gains ambiguity but loses intertextual memory. The second slogan says personification is always sentimental. Here direct address carries intimacy and rereading desire. Removing it gains ecological distance but loses relational drama. Neither slogan survives scale-by-scale inspection. A poet might still choose deletion or shifting deliberately. A reply aiming at estrangement should delete the refrain. A reply aiming at systems observation should shift the pronoun. A reply aiming at dialogue should keep both devices. The choice becomes rhetorical rather than habitual. That is the practical value of the audit framework. It converts taste claims into named trade-offs with numbers.\n\nFor classroom use, the three versions form a compact exercise. Students first identify which device changed in each version. They then predict effects before seeing composite results. Prediction exposes assumptions about repetition and personification. Discussion can compare predictions with table one and table two. Rosenblatt's transaction reminds teachers that responses will vary [7]. Real classes may reverse some composite patterns. That reversal would still be instructive if reasons are articulated. Students could then revise one line and defend the trade-off. Assessment should reward evidence, not agreement with the model. The exercise also teaches intertextuality without quotation hunting [1][2]. Echo can live in refrain, pronoun, and stance. A famous sea poem can be answered by grammar alone. It can also be answered by a returning tide line. Recognising those answers is literary literacy in action.\n\nSensitivity checks inside the model strengthen the interpretation. If refrain naming were mere politeness, deletion would not halve it. Instead, naming falls from 121 to 38 comments. If partner language were mere habit, shifting would not collapse it. Instead, partner paraphrase falls from 132 to 41 readers. Those collapses align with the largest scale drops. Recognition and recall track the refrain manipulation. Intimacy tracks the pronoun manipulation. Secondary effects move in opposite, smaller directions. Ambiguity rises after either alteration. Ecological attention rises after shifting but falls after deletion. That asymmetry is theoretically informative. Distance can aid observation, while absence can aid speculation. Neither gain compensates automatically for the primary loss. The audit therefore distinguishes primary carriers from secondary trade-offs.\n\nAesthetic emotion also deserves separate comment. Readers may value the full reply because it feels complete. Completeness can arise from return plus address together. The refrain promises that the poem will come back. The pronoun promises that someone is being spoken to. Together they create expectation and exposure. Deletion breaks the first promise. Shifting breaks the second promise. Rereading desire tracks those broken promises closely. It falls to 3.8 after deletion and 3.9 after shifting. Discussion turns fall in both altered versions as well. Form thus shapes not only interpretation but willingness to continue. A reply poem lives by continuing conversation across time. Devices that sustain return and address sustain that life."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that refrain and pronoun do different work. In this sea poem reply audit, the tide refrain carries memory. It supports source recognition, image recall, and rereading desire. Deleting the refrain lowers recognition and recall sharply. Deletion also raises ambiguity tolerance in the composite model. The addressee pronoun carries intimacy and relational stance. Changing you to it lowers address intimacy dramatically. That pronoun change also raises ecological attention slightly. The full reply therefore earns the highest composite mean. Its mean of 4.37 reflects combined memory and relation. Neither altered version is simply worse in every respect. Each altered version gains something the full reply lacks. Audit language keeps those gains and losses visible together.\n\nThe objective was to separate two small formal operations. The method used a declared invented composite model. Twenty-four sessions and four hundred eighty invented readers structured comparison. Six zero-to-five scales coded recognition, intimacy, recall, and ambiguity. Ecological attention and rereading desire completed the scale set. Discussion counts checked whether talk matched the scales. Results show deletion costing recognition more than intimacy. Results show pronoun shifting costing intimacy more than recognition. Those contrasting results answer the opening question directly. A refrain mainly summons the predecessor poem. A pronoun mainly stages relation with the sea. Both devices also affect ecological attention and ambiguity. Trade-offs, not slogans, should guide revision and teaching.\n\nIntertextual dialogue survives in more than quotation. Kristeva and Genette frame the reply as transformation of earlier writing [1][2]. Culler and Johnson frame address as animation of the absent [4][5]. The composite model joins those frames with visible numbers. A tide refrain can make an older sea poem audible. A you can make the present sea answerable. An it can make the same sea observable as system. Deletion can make harbour images productively unresolved. Each choice redistributes memory, intimacy, ambiguity, and care. Poets answering famous sea poems should choose knowingly. Readers should ask which device carries which effect. That question turns a reply poem into an auditable dialogue. The tide returns, but only form decides what returns with it.\n\nFor teachers, the practical lesson is diagnostic rather than prescriptive. Ask students to delete the tide refrain and read aloud. Ask them to change you to it and read again. Then ask what happened to recognition, intimacy, and ecological attention. Their answers will test the composite model in a real room. Disagreement with the model is welcome when evidence is named. The point is not to defend one version forever. The point is to hear form doing literary work. Refrain deletion and addressee pronoun change are small edits. In a sea poem reply, small edits redistribute memory and relation. That redistribution is exactly what an audit should reveal.\n\nThe sea poem reply finally teaches a modest critical habit. Notice the returning line before summarising the theme. Notice the pronoun before praising or blaming personification. Those notices protect both memory and relation from invisibility. They also protect ecological attention from becoming a slogan. A shore is a place where things return and accumulate. A poem is a place where words return and accumulate. Auditing that return is one way to read responsibly."
+    }
+  ],
+  "slug": "sea-poem-reply-tide-refrain-deletion-addressee-pronoun-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by reply version in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Full reply",
+          "Refrain deleted",
+          "Pronoun shifted"
+        ],
+        [
+          "Source recognition",
+          "4.6",
+          "3.9",
+          "4.4"
+        ],
+        [
+          "Address intimacy",
+          "4.7",
+          "4.3",
+          "2.9"
+        ],
+        [
+          "Image recall",
+          "4.5",
+          "3.6",
+          "4.1"
+        ],
+        [
+          "Ambiguity tolerance",
+          "3.8",
+          "4.4",
+          "4.1"
+        ],
+        [
+          "Ecological attention",
+          "4.2",
+          "3.7",
+          "4.5"
+        ],
+        [
+          "Rereading desire",
+          "4.4",
+          "3.8",
+          "3.9"
+        ],
+        [
+          "Composite mean",
+          "4.37",
+          "3.95",
+          "3.98"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Discussion counts by reply version in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Full reply",
+          "Refrain deleted",
+          "Pronoun shifted"
+        ],
+        [
+          "Recognised source poem (of 160)",
+          "138",
+          "104",
+          "129"
+        ],
+        [
+          "Named tide refrain in comments",
+          "121",
+          "38",
+          "117"
+        ],
+        [
+          "Paraphrased sea as partner (of 160)",
+          "132",
+          "118",
+          "41"
+        ],
+        [
+          "Mentioned climate or shoreline care",
+          "96",
+          "71",
+          "108"
+        ],
+        [
+          "Requested rereading (of 160)",
+          "112",
+          "84",
+          "91"
+        ],
+        [
+          "Discussion turns (8 sessions)",
+          "214",
+          "176",
+          "189"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "You, Tide, It: Refrain Deletion and Addressee Pronouns in a Sea Poem Reply"
+}
