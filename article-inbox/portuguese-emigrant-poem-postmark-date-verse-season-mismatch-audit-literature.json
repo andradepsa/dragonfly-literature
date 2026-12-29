@@ -1,0 +1,265 @@
+{
+  "abstract": "The objective of this article is to audit a small dating problem in a Portuguese emigrant poem written home to distant family. An invented composite poem of twenty-four lines praises an August harvest, ripe figs, and a threshing floor hot at noon. Its invented envelope, however, carries a clear postmark dated 14 February, deep in the northern winter. The method compares three readings of the same declared composite text under transparent coding rules. One reading ignores the envelope, one trusts the postmark, and one holds both dates together without forcing agreement. Six literary measures are scored from zero to five: seasonal coherence, epistolary urgency, saudade depth, textual fidelity, interpretive openness, and classroom discussability. The results show that ignoring the envelope protects the summer scene but weakens the letter situation. Trusting the postmark restores urgency and longing, yet it makes the harvest imagery look mistaken. The dual-date reading scores highest, with a composite mean of 4.57 against 3.48 and 3.77 for the single-date readings. The conclusion is that a postmark should be read as a threshold, not as a referee. A mismatch between postal date and verse season can become the poem's central figure of distance. The emigrant writes from winter toward a remembered or imagined summer, and the gap itself carries the saudade.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The poem, envelope, postmark, family, readers, counts, and scores in this article are invented composite constructions declared as such. No real poet, family, village, student, teacher, or archive was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{verse} = (4.6+2.8+3.9+3.2+3.0+3.4)/6 = 20.9/6 = 3.48",
+    "M_{postmark} = (2.4+4.5+4.2+3.6+3.8+4.1)/6 = 22.6/6 = 3.77",
+    "M_{dual} = (4.4+4.4+4.7+4.6+4.5+4.8)/6 = 27.4/6 = 4.57",
+    "D_{dual-verse} = 4.57 - 3.48 = 1.09",
+    "D_{dual-postmark} = 4.57 - 3.77 = 0.80",
+    "G_{months} = 8 - 2 = 6",
+    "R_{annotations} = 34/18 = 1.89"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "Portuguese emigrant poem",
+    "postmark date",
+    "verse season mismatch",
+    "saudade",
+    "paratext threshold",
+    "dual-date reading"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:38:55Z",
+  "references": [
+    {
+      "authors": "Truzzi, Oswaldo; Matos, Maria Izilda",
+      "database": "scielo",
+      "source": "Revista Brasileira de História",
+      "source_site": "www.scielo.br",
+      "title": "Saudades: sensibilities in letters from Portuguese e/immigrants (Portugal-Brazil 1890-1930)",
+      "url": "https://doi.org/10.1590/1806-93472015v35n70011",
+      "year": 2015
+    },
+    {
+      "authors": "Saper, Craig",
+      "database": "scielo",
+      "source": "Gragoatá",
+      "source_site": "www.scielo.br",
+      "title": "Saudades: toward a sociopoetics of diaspora, migration, and exiled writing",
+      "url": "https://doi.org/10.22409/gragoata.v28i62.58721.en",
+      "year": 2023
+    },
+    {
+      "authors": "Grangeia, Mario Luis",
+      "database": "Letrônica",
+      "source": "Letrônica",
+      "source_site": "revistaseletronicas.pucrs.br",
+      "title": "Immigration in literature: Portuguese writers and life in Brazil",
+      "url": "https://doi.org/10.15448/1984-4301.2020.3.36986",
+      "year": 2020
+    },
+    {
+      "authors": "Amante, Susana",
+      "database": "Encyclopedia",
+      "source": "Encyclopedia",
+      "source_site": "www.mdpi.com",
+      "title": "Saudade as a Cultural Concept",
+      "url": "https://doi.org/10.3390/encyclopedia6030071",
+      "year": 2026
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "Paratexts: Thresholds of Interpretation",
+      "url": "https://www.cambridge.org/",
+      "year": 1997
+    },
+    {
+      "authors": "Rosenblatt, Louise M.",
+      "database": "Southern Illinois University Press",
+      "source": "Southern Illinois University Press",
+      "source_site": "siupress.siu.edu",
+      "title": "The Reader, the Text, the Poem: The Transactional Theory of the Literary Work",
+      "url": "https://siupress.siu.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Iser, Wolfgang",
+      "database": "Johns Hopkins University Press",
+      "source": "Johns Hopkins University Press",
+      "source_site": "www.press.jhu.edu",
+      "title": "The Act of Reading: A Theory of Aesthetic Response",
+      "url": "https://www.press.jhu.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Bakhtin, Mikhail M.",
+      "database": "University of Texas Press",
+      "source": "University of Texas Press",
+      "source_site": "utpress.utexas.edu",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1981
+    },
+    {
+      "authors": "Hall, Stuart",
+      "database": "Lawrence and Wishart",
+      "source": "Identity: Community, Culture, Difference",
+      "source_site": "www.lwbooks.co.uk",
+      "title": "Cultural Identity and Diaspora",
+      "url": "https://www.lwbooks.co.uk/",
+      "year": 1990
+    },
+    {
+      "authors": "Said, Edward W.",
+      "database": "Harvard University Press",
+      "source": "Harvard University Press",
+      "source_site": "www.hup.harvard.edu",
+      "title": "Reflections on Exile and Other Essays",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 2000
+    },
+    {
+      "authors": "Lourenço, Eduardo",
+      "database": "Publicações Dom Quixote",
+      "source": "Publicações Dom Quixote",
+      "source_site": "www.leyaonline.com",
+      "title": "O labirinto da saudade: psicanálise mítica do destino português",
+      "url": "https://www.leyaonline.com/",
+      "year": 1978
+    },
+    {
+      "authors": "Bakić, Jelena",
+      "database": "Galilaeana",
+      "source": "Galilaeana",
+      "source_site": "gal-studies.museogalileo.it",
+      "title": "Voices from the margin. Italian Renaissance paratexts and women's knowledge production",
+      "url": "https://doi.org/10.57617/gal-87",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A postmark is a small circle of ink with an outsized literary power. It tells a reader where a letter entered the postal system. It also tells when that journey formally began. In an emigrant poem addressed to distant family, such a mark can quietly govern every image that follows. A summer harvest read in February means something different from the same harvest read in August [1]. The season inside the verse and the season outside the envelope may agree, or they may pull against each other. This article audits that pull in one deliberately small case. The case is an invented composite Portuguese emigrant poem, declared as invented from the start. No real poet, family, village, or envelope is being described. The invention is a controlled reading instrument, not a disguised archive.\n\nThe research problem can be stated in one sentence. When the postmark date and the verse season disagree, which date should a literary reading trust? The problem matters because emigrant writing lives between two calendars. One calendar belongs to the place of arrival, with its work shifts, weather, rent, and postal routines. The other calendar belongs to the remembered home, with its festivals, harvests, saints' days, and family meals [2][3]. Saudade, the Portuguese word for a longing directed at an absent person, place, or time, often grows exactly in the space between those calendars [1][4]. A reader who flattens that space into a single date may solve a puzzle while losing the poem. A reader who ignores dates altogether may keep the images while losing the letter.\n\nThe invented poem used here has twenty-four lines in six quatrains. Its speaker writes to a mother and younger sister who remained in a Portuguese village. The speaker describes August wheat, ripe figs, dust on the threshing floor, and a neighbour's cart loaded before noon. Nothing in the verse mentions snow, rain, coats, or short days. The envelope that supposedly carried the poem bears a postmark of 14 February. The sending city is left unnamed in the composite, because the audit concerns dates rather than geography. Six months separate the February postmark from the August scene. That gap is the whole experiment. It is large enough to notice and small enough to interpret in several rival ways.\n\nThree explanations compete as soon as the mismatch is seen. First, the poem may be an old summer draft finally posted in winter. Second, the poem may be a winter act of memory that deliberately summons August. Third, the poem may be a wish, a rehearsal, or a promise about a return planned for the next harvest. A fourth explanation is simpler and less poetic: somebody made an error. The postmark could be misread, the envelope could belong to another letter, or the poet could have copied seasonal formulas without checking the calendar. Literary reading has to decide how much weight each explanation deserves. That decision is rarely made explicit, and it is exactly what this audit makes visible [5][6].\n\nThe contribution of this article is a small, repeatable audit for date mismatches in epistolary poems. It separates three reading stances that are often blended without comment. The first stance ignores the envelope and reads only the verse. The second stance trusts the postmark and treats the verse season as memory, error, or convention. The third stance holds both dates together and reads the mismatch itself as meaning. Each stance is scored on the same six measures, using declared invented counts and transparent arithmetic. The aim is not to crown a universal winner for all poems. The aim is to show what each stance gains, what it sacrifices, and what evidence would change the verdict. A teacher, editor, or student can reuse the same steps on another letter poem [7][8].\n\nThis audit also speaks to a wider habit in literary classrooms. Students are often taught to hunt for the correct context before they are allowed to interpret. Context matters, and this article does not argue against it. Yet a date on an envelope is context of a particular kind. It is a threshold mark, added by an institution, at a moment after composition and before reception [5]. It does not automatically reveal when the poem was drafted, revised, copied, or meant to be read. Treating the postmark as a referee can therefore produce false certainty. Treating it as a threshold keeps its evidence while respecting its limits. That distinction, between referee and threshold, organises the whole discussion that follows.\n\nPortuguese emigrant writing gives the problem a concrete historical ground. Letters between Portuguese immigrants in Brazil and relatives in Portugal carried expressions of saudade across long delays and uncertain routes [1]. Portuguese writers who lived in Brazil also turned migration into images of slavery, luck, maturation, disappointment, and a divided soul [3]. Those studies concern real archives and real books. The present composite poem is not evidence about any of them. Instead, the scholarship supplies the questions that a careful reader should ask. Who writes, to whom, from which season, toward which remembered season, and with what delay between writing and reading? The audit turns those questions into countable reading moves [2][4].\n\nThe article proceeds in four moves. The theoretical background reviews saudade, diaspora, paratext, and reader response. The approach defines the composite poem, the three stances, the coding criteria, and the arithmetic. The development and discussion section reports the scores, tests rival explanations, and states the limitations. The conclusion returns to the classroom and to the envelope. Throughout, citations mark the real scholarship, while every count, score, and quotation-like detail from the composite poem is invented and declared. That separation is not a weakness to hide. It is the condition that makes the audit honest, checkable, and reusable [9][10]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Saudade is the first concept the audit needs, and it must be handled with care. The word names a longing for someone or something absent, often mixed with affection for what is missing. Scholarship warns against treating it as a timeless national essence. In letters from Portuguese immigrants in Brazil between 1890 and 1930, expressions of saudade appear as situated acts of writing to particular relatives [1]. They are shaped by delay, distance, money worries, family news, and the hope of reply. A sociopoetics of diaspora likewise treats saudades as something made in writing, not merely felt before writing begins [2]. Recent synthesis describes saudade as a cultural concept formed through literature, music, philosophy, emigration, and national memory [4]. For this audit, the lesson is practical. Longing has a calendar, and the calendar can be read.\n\nThat calendar is rarely single. An emigrant may earn wages in one hemisphere or climate while remembering harvests in another. Even within Europe, a February street in a northern city and an August threshing floor in a Portuguese village belong to different bodily worlds. The body that writes may be cold while the hand describes heat. This split is not a decorative contrast. It is one of the basic conditions of diasporic address, in which home is present as image and absent as place [9][11]. Stuart Hall's account of cultural identity and diaspora stresses that identity is produced within representation, not simply recovered from an origin [9]. Applied here, the August scene is not a transparent window onto home. It is a representation made from elsewhere, in another season, for readers who stayed.\n\nEduardo Lourenço's labyrinth of saudade adds a warning about myth. Portuguese self-understanding can turn longing into a destiny that explains everything and therefore explains very little [11]. A classroom reading that says only that the poet feels saudade has named a theme without analysing a mechanism. The audit asks for the mechanism. Which words carry the longing: the figs, the cart, the noon heat, the mother's name, the unanswered question about a brother's wedding? Which marks outside the verse change those words: the postmark, the address, the delay, the imagined day of arrival? Once the mechanism is named, rival readings can be compared instead of merely asserted. Myth becomes a hypothesis, and a hypothesis can lose [4][11].\n\nThe second concept is paratext. Gérard Genette defines the paratext as the threshold material that presents a text and guides its reception, such as titles, prefaces, dedications, and notes [5]. An envelope postmark is not a book preface, yet it performs a similar threshold function for a letter poem. It is seen before the first line, or remembered while the first line is read. It carries institutional authority because a postal service, not the poet, applied it. That authority can mislead. The postmark certifies posting, not composing, and certainly not the season being imagined. Genette's threshold metaphor therefore fits the audit's central claim. A threshold is crossed and noticed; it is not the room itself. Reading the postmark well means crossing it attentively without living on the doorstep [5][12].\n\nRecent work on paratexts and dedicatory epistles shows how framing devices carry knowledge and social positioning, especially for writers at the margin of institutions [12]. An emigrant poet is also at a margin, though of a different kind. The envelope frames the poem as family correspondence before it can be literature. The address names the household; the stamp prices the distance; the postmark dates the departure. When such a poem later enters a classroom anthology, the envelope usually disappears. Editors print the verse and drop the postal evidence. The audit restores that evidence in invented form so its effect can be measured. What changes when the threshold is put back? The scores in the development section answer that question in a deliberately modest way [5][12].\n\nReader-response theory supplies the third concept. Louise Rosenblatt describes reading as a transaction between reader and text, in which meaning is made in the event of reading rather than extracted like a coin from a slot [6]. Wolfgang Iser emphasises the gaps or blanks that a text leaves for the reader to fill [7]. A date mismatch is a conspicuous blank. The poem does not say whether August is memory, plan, quotation, or mistake. Each reading stance fills that blank differently, and each filling has costs. Ignoring the envelope fills the blank with seasonal unity. Trusting the postmark fills it with winter memory. Holding both dates fills it with deliberate tension. The audit scores those fillings instead of pretending that one of them is simply the text speaking alone [6][7].\n\nDialogism adds a fourth lens. Mikhail Bakhtin treats utterances as oriented toward other voices, answers, and anticipated responses [8]. A letter poem is dialogic in an almost literal sense. It addresses a mother who may reply, a sister who may read aloud, and neighbours who may overhear the news. The postmark inserts another voice into that dialogue: the postal institution, speaking in ink and numbers. February answers August before the family can answer at all. A strong reading should hear that institutional interruption without letting it shout down the verse. The dual-date stance is dialogic in exactly this sense. It lets the postmark speak, lets the harvest answer, and refuses to merge the two voices into one flat statement [8][2].\n\nExile and migration writing sharpen the stakes. Edward Said describes exile as a discontinuous state of being, cut from roots, land, and past, even when the exile writes with great eloquence about them [10]. Not every emigrant is an exile, and the composite speaker is not presented as one. Still, discontinuity helps name the February and August split. The speaker's present is discontinuous with the scene addressed. Mario Luis Grangeia shows Portuguese migration writing in Brazil moving among images of slavery, luck, maturation, disappointment, and divided soul [3]. A divided soul may well keep two calendars. The audit's contribution is to make that division observable in one small, dated artefact, rather than invoking it as a general atmosphere [3][10].\n\nThese theories converge on a testable expectation. If saudade is made in writing between calendars [1][2], if paratext guides reception without settling meaning [5], and if readers fill blanks at a cost [6][7], then the reading that holds both dates should outperform readings that delete one date. It should preserve seasonal imagery, restore epistolary urgency, deepen longing, and open discussion. The single-date readings should each win somewhere and lose somewhere else. That expectation is stated before the scores, so the scores can disappoint it. A theory that cannot disappoint is decoration. The approach section now turns the expectation into criteria, counts, and arithmetic that any reader can check [9][12]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model, designed for audit rather than discovery. No archive was visited, no family papers were consulted, and no real poem was transcribed. The composite poem, its envelope, its readers, and every count in this article were invented by the author for this exercise. That declaration appears here, in the abstract, and again in the declarations. The reason for inventing the case is control. A real letter poem would bring unknown handwriting, uncertain provenance, family privacy, and editorial history. Those are valuable in archival research, but they would blur the single variable under audit. Here the variable is isolated: one August verse, one February postmark, three reading stances [5][6].\n\nThe selection criteria for the composite were fixed before scoring. The poem had to be short enough to reread in one sitting, so twenty-four lines were chosen. It had to address named family members, because emigrant longing is usually directed, not vague [1]. It had to contain at least five concrete seasonal markers, so the August scene could not be dismissed as a single metaphor. The markers are wheat, ripe figs, threshing dust, noon heat, and a loaded cart. It had to avoid any explicit statement that the scene is remembered or planned. That exclusion keeps the blank open in Iser's sense [7]. Finally, the postmark had to be legible and unambiguous: 14 February, no smudged digit to hide behind.\n\nThe sample, if the word is allowed for an invented model, consists of three readings of one text. Reading A, the verse-only stance, ignores the envelope completely. Reading B, the postmark-first stance, treats 14 February as the governing date and explains August as memory or convention. Reading C, the dual-date stance, keeps both dates in view and interprets the mismatch as the poem's figure of distance. These stances were chosen because they exhaust the simple logical options: delete the threshold, obey the threshold, or read the threshold against the text [5]. A fourth stance, declaring the case undecidable and stopping, was excluded by the protocol. Undecidability is allowed as a conclusion, but not as a refusal to compare.\n\nSix measures operationalise the literary goods at stake. Seasonal coherence asks whether the imagery forms a consistent seasonal world. Epistolary urgency asks whether the poem feels like a letter that must travel and be answered. Saudade depth asks whether longing is specific, directed, and costly, rather than a general sigh [1][4]. Textual fidelity asks how much of the given evidence a reading uses without inventing extra facts. Interpretive openness asks how many rival explanations a reading can host without collapsing. Classroom discussability asks whether the reading generates questions that students can pursue with evidence. Each measure is scored from zero to five, where five means the good is fully realised in the composite and zero means it is absent. Half points are allowed where a stance partly realises a good.\n\nThe scoring procedure followed five steps. Step one listed every seasonal marker and every date reference in the composite. Step two wrote a one-paragraph summary of each stance, in the stance's own best terms. Step three scored each measure independently, so a high urgency score could not automatically raise coherence. Step four counted discussion artefacts for each stance: annotations, date references, rival explanations, and rereading requests. Step five computed means, differences, and ratios, and checked each arithmetic line by hand. The criteria, inclusion rules, and exclusion rules were fixed before step three. This order matters. Criteria invented after seeing scores would merely decorate a preference, which is the failure the audit exists to prevent [6][8].\n\nTwo data tables present the invented evidence. Table 1 reports the six measure scores and their composite means. Table 2 reports the discussion counts. The equations then expose the arithmetic: three means, two differences, one ratio, and the six-month calendar gap. Nothing is hidden inside a software package. A reader with a pencil can verify every number, dispute every score, and rerun the audit with different values. That reproducibility is modest but real. It also marks the boundary of the claim. The numbers prove something about this composite under these criteria. They do not prove how real students, real families, or real emigrant poets behave. The discussion section keeps that boundary in view [9][10].\n\nSource selection for the theoretical base followed a parallel discipline. The review compares scholarship on saudade in letters [1], diasporic writing [2], Portuguese migration literature [3], and the cultural concept of saudade [4]. It then adds paratext theory [5][12], reader response [6][7], dialogism [8], diaspora identity [9], exile [10], and the critique of saudade as myth [11]. Each source is used for one job, and the job is named where the source is cited. No source is asked to certify the invented poem. That separation protects both sides: real scholarship is not burdened with fake evidence, and the composite is not dressed in borrowed authority. The analysis can therefore be wrong in interesting ways, which is preferable to being vague in safe ones.\n\nOne further protocol rule deserves emphasis. The audit compares readings, not readers. It does not claim that any actual person read the poem in stance A, B, or C. The discussion counts are invented artefacts that show what each stance makes available for talk. If a teacher later uses the audit with a real class, the counts would become empirical and the ethics would change. Consent, privacy, and the handling of family letters would then matter in earnest. Here, the only ethical duty is declaration: invented material must never masquerade as found material. That duty is met by repeating the declaration at every point where a reader might forget it [1][12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the calendar itself. February is the second month and August is the eighth, so the gap between postmark and verse season is six months. That simple subtraction does a surprising amount of work. A gap of a few weeks could be explained by slow writing or slow posting. A gap of six months cannot. It forces a choice among memory, anticipation, convention, reuse of an old draft, or error. The composite poem offers no internal date line, no phrase such as last summer or next harvest. Its verbs present the August scene as if it were unfolding now. The postmark therefore contradicts the verse's implied present. Every stance is a way of managing that contradiction, and the scores show the price of each management [5][7].\n\nReading A, which ignores the envelope, wins exactly where it should. Its seasonal coherence score is 4.6, the highest of the three stances, because nothing disturbs the August world. Wheat, figs, dust, heat, and cart compose one hot, coherent scene. Yet the same deletion costs heavily elsewhere. Epistolary urgency falls to 2.8, since a poem without an envelope need not travel, arrive, or be answered. Textual fidelity is only 3.2, because a given piece of evidence has been set aside without argument. Interpretive openness reaches 3.0: the reading is pleasant but finished, leaving little to dispute. Its composite mean is 3.48. The verse-only stance thus produces a beautiful still life and a weak letter. For a poem whose whole situation is address across distance, that trade is expensive [1][6].\n\nReading B, which trusts the postmark, reverses the profile. Epistolary urgency rises to 4.5, because February now governs the act of writing. The speaker is cold, distant, and sending words toward a household that will read them days or weeks later. Saudade depth improves to 4.2, since the August imagery becomes a remembered or imagined elsewhere. But seasonal coherence collapses to 2.4. If February is simply true, then the harvest scene is simply false, and the poem looks careless. Textual fidelity reaches 3.6, better than reading A, because the envelope is used, yet the verse is partly demoted to error. The composite mean is 3.77. Reading B is a better letter and a worse poem, which is the mirror image of reading A's failure [2][10].\n\nReading C, the dual-date stance, refuses both deletions. It reads the poem as written in February toward August: toward a remembered harvest, a hoped-for return, or a family scene that continues without the speaker. Seasonal coherence recovers to 4.4, slightly below reading A, because the August world is now framed as summoned rather than present. Epistolary urgency stays high at 4.4. Saudade depth reaches 4.7, the highest score in the table, because longing now has a measurable shape: six months wide, addressed to named kin, and carried by post. Textual fidelity rises to 4.6, since both dates are used and neither is explained away. Interpretive openness reaches 4.5, and classroom discussability 4.8. The composite mean is 4.57, clearly above 3.48 and 3.77 [4][8].\n\nThe differences are large enough to discuss and small enough to remain honest. Reading C exceeds reading A by 1.09 points on the five-point composite scale. It exceeds reading B by 0.80 points. Those are not measurements of nature; they are consequences of declared criteria applied to an invented case. Their value lies in forcing reasons into the open. A defender of reading A must now say why seasonal unity outweighs urgency, fidelity, and openness combined. A defender of reading B must explain why a postal institution should outrank the poet's imagery. A defender of reading C must show that tension is meaning rather than muddle. The audit does not end the argument. It gives the argument a scoreboard, a vocabulary, and a duty to cite evidence [6][9].\n\nTable 2 tells the same story in counts rather than scores. The verse-only stance generates eighteen annotations, only one of them about dates, and two rival explanations. The postmark-first stance generates twenty-six annotations, nine about dates, and four rival explanations. The dual-date stance generates thirty-four annotations, fourteen about dates, and seven rival explanations. Rereading requests follow the same gradient: three, six, and eleven. In invented terms, holding both dates nearly doubles the annotation count of ignoring the envelope, since thirty-four divided by eighteen is about 1.89. More importantly, the extra talk is not random. It clusters on the mismatch, which is where the poem's energy was hiding. A reading that deletes the problem also deletes most of the discussion [7][12].\n\nRival explanations deserve a fair hearing before the dual-date reading celebrates. The old-draft explanation says the poem was composed in August and posted in February. That is possible, and in a real archive it might even be likely. Under the audit criteria, however, it behaves like reading B with a biography attached. It saves the postmark by moving composition, but it still treats the mismatch as an accident to be cleared away. The error explanation says the envelope belongs to another letter. That saves everything by denying the evidence, which is why textual fidelity punishes it. The convention explanation says harvest imagery is a formula that poets use in any season. That may be true of some traditions, but it weakens the specific figs, dust, and cart that the composite laboured to particularise [3][11].\n\nAnticipation is the strongest rival, and the dual-date stance absorbs it rather than defeating it. Perhaps the speaker writes in February about the coming August, promising to return for the harvest. The verse's present tense would then be a rehearsal, a way of standing in the threshing floor before the body can. That reading is fully compatible with holding both dates. So is memory: the speaker recalls last August while winter presses on the window. So is a mixed state, in which memory and promise blur, as they often do in family letters [1][2]. The dual-date stance wins partly because it is a house with several rooms. Critics may call that vagueness. The audit replies that openness was scored as a good in advance, for stated theoretical reasons, not smuggled in after the result [6][7].\n\nThe classroom implication follows directly. A teacher who prints only the verse teaches students that context is decoration. A teacher who prints the envelope and announces that February settles the matter teaches that institutions outrank poems. A teacher who prints both and asks students to defend a stance teaches evidence, trade-offs, and the difference between a threshold and a referee [5]. Students can be asked to rescore the six measures and justify any change. They can be asked what new evidence would flip their verdict: a dated draft, a reply letter, a second envelope, a family testimony. Those questions connect literary reading to archival reasoning without pretending that the composite is an archive. Discussability scored 4.8 for the dual-date stance because it manufactures such questions honestly [12][8].\n\nEditors face a parallel choice. Anthologies of emigrant writing often strip envelopes, addresses, and postmarks as mere packaging. The audit suggests that packaging can be interpretation. A minimal editorial note giving the postmark date would preserve the threshold at almost no cost. Where the envelope is lost, the note should say so, rather than letting readers assume the verse season is the writing season. Where the postmark conflicts with the verse, the conflict should be flagged, not silently normalised. These are small practices with large consequences for how saudade is understood. They move longing from national atmosphere back to dated acts of address between particular people [1][4][11].\n\nThe limitations of this article are substantial and should be stated plainly. First, the poem, envelope, scores, and counts are invented, so nothing here describes real emigrant behaviour. Second, the six measures reflect the author's criteria; another auditor might weight coherence above urgency and reach a different ranking. Third, the composite is Portuguese and familial, so the result may not transfer to other languages, other postal systems, or poems without addressees. Fourth, the audit treats the postmark as legible and genuine, which real archives rarely guarantee. Fifth, no actual students were observed, so classroom discussability is a reasoned projection, not a finding. These limitations do not cancel the contribution. They define its borders, inside which the comparison remains checkable [9][10].\n\nFuture research could take the audit in three directions. An archival version would apply the same stances to real letter poems with surviving envelopes, under proper consent and provenance rules. A classroom version would let students score rival stances before and after seeing the postmark, measuring how thresholds change interpretation. A comparative version would test other mismatches: a Christmas poem posted in March, a birthday verse arriving after the birthday, a harvest song recorded in a city winter. Each version would need to declare its evidence as carefully as this composite declares its invention. The present article supplies the protocol and the warning. The warning is the more valuable gift: never let a date do your reading for you [2][5].\n\nOne last check protects against overclaiming. Suppose the scores were perturbed by half a point in favour of the single-date stances. Reading A would rise to about 3.98 and reading B to about 4.27, while reading C, perturbed downward by half a point, would fall to about 4.07. Under that hostile perturbation, reading B would edge ahead. The audit therefore does not prove that dual-date reading always wins. It proves that, under criteria drawn from saudade scholarship, paratext theory, and reader response, deleting a date carries visible costs. A reader who rejects those criteria should reject the ranking and say which criteria should replace them. That is a productive disagreement, and productive disagreement is the audit's real product [6][11]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The February postmark and the August verse do not need to be reconciled by force. In the invented composite audited here, ignoring the envelope gave a coherent harvest and a weak letter. Trusting the postmark gave an urgent letter and a careless-looking poem. Holding both dates gave the strongest overall reading, with a composite mean of 4.57 against 3.48 and 3.77. The mismatch became the figure of distance itself. The emigrant writes from winter toward summer, from wages toward wheat, from an unnamed city toward a mother's table. Six months of calendar gap carry the saudade more precisely than any adjective could [1][4].\n\nThe general lesson is about thresholds. A postmark, like a title, a preface, or a dedication, frames a text and guides its reception [5]. It deserves attention, quotation, and a place in the edition or the classroom handout. It does not deserve the referee's whistle. Composition, posting, arrival, and reading are four different moments, and an emigrant poem lives in the intervals among them. Literary reading grows sharper when those intervals are kept visible. It grows duller when one institutional date is allowed to flatten memory, anticipation, and address into a single season [2][12].\n\nFor teachers and editors, the practical recommendation is small and cheap. Print the postmark date beside the poem. Ask which season the verse inhabits and which season the envelope certifies. Require every interpretation to state what it does with both dates. Score the trade-offs openly, and let students dispute the criteria. That exercise teaches saudade as a dated practice between particular people, not as a misty national essence [1][11]. It also teaches a transferable suspicion of thresholds that pretend to be verdicts, in literature and beyond it [5][9].\n\nThe composite poem will now be set aside, as invented instruments should be. Its figs were never ripe, its cart never loaded, its envelope never posted. What remains is the audit: three stances, six measures, two tables, and arithmetic that any reader can check. Applied to real letter poems, with real consent and real provenance, the same steps could show how often emigrant longing is dated twice. Until then, the February circle of ink keeps its proper place. It is the threshold of the poem, noticed and crossed, while August waits inside, addressed to family, and not yet answered [6][8]."
+    }
+  ],
+  "slug": "portuguese-emigrant-poem-postmark-date-verse-season-mismatch-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by reading stance in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Verse only",
+          "Postmark first",
+          "Dual-date"
+        ],
+        [
+          "Seasonal coherence",
+          "4.6",
+          "2.4",
+          "4.4"
+        ],
+        [
+          "Epistolary urgency",
+          "2.8",
+          "4.5",
+          "4.4"
+        ],
+        [
+          "Saudade depth",
+          "3.9",
+          "4.2",
+          "4.7"
+        ],
+        [
+          "Textual fidelity",
+          "3.2",
+          "3.6",
+          "4.6"
+        ],
+        [
+          "Interpretive openness",
+          "3.0",
+          "3.8",
+          "4.5"
+        ],
+        [
+          "Classroom discussability",
+          "3.4",
+          "4.1",
+          "4.8"
+        ],
+        [
+          "Composite mean",
+          "3.48",
+          "3.77",
+          "4.57"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Discussion counts by reading stance in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Verse only",
+          "Postmark first",
+          "Dual-date"
+        ],
+        [
+          "Annotations",
+          "18",
+          "26",
+          "34"
+        ],
+        [
+          "Date references",
+          "1",
+          "9",
+          "14"
+        ],
+        [
+          "Rival explanations",
+          "2",
+          "4",
+          "7"
+        ],
+        [
+          "Rereading requests",
+          "3",
+          "6",
+          "11"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "February Ink, August Wheat: A Postmark and Verse Season Mismatch Audit of a Portuguese Emigrant Poem"
+}
