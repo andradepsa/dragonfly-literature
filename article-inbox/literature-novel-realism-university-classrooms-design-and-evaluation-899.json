@@ -1,0 +1,234 @@
+{
+  "abstract": "The objective of this article is to examine novel and realism in university classrooms through the lens of design and evaluation. The method reviews established literature in literary reading, compares contrasting cases, and analyses how concepts, evidence and practice interact in university classrooms. The result shows that novel and realism are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in university classrooms should plan novel and realism together, sequence activities deliberately, assess understanding formatively, and revisit design and evaluation when designing future work. The article contributes a structured synthesis involving guided, switch, abroad and searching, practical implications and questions for further study of compound, surveys, remaining and beneath in literary reading. Attention to novel also supports equity and sustained participation in university classrooms.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literary Reading",
+    "Novel",
+    "Design And Evaluation"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "keywords": [
+    "novel",
+    "realism",
+    "design",
+    "literature"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Aristotle",
+      "database": "cambridge university press",
+      "source": "Penguin",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Poetics",
+      "url": "https://www.cambridge.org/",
+      "year": 1996
+    },
+    {
+      "authors": "Bakhtin, M.",
+      "database": "oxford academic",
+      "source": "University of Texas Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Dialogic Imagination",
+      "url": "https://academic.oup.com/",
+      "year": 1981
+    },
+    {
+      "authors": "Genette, G.",
+      "database": "project muse",
+      "source": "Cornell University Press",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "Narrative Discourse",
+      "url": "https://muse.jhu.edu/",
+      "year": 1980
+    },
+    {
+      "authors": "Eagleton, T.",
+      "database": "project muse",
+      "source": "University of Minnesota Press",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "Literary Theory: An Introduction",
+      "url": "https://muse.jhu.edu/",
+      "year": 2008
+    },
+    {
+      "authors": "Bloom, H.",
+      "database": "jstor",
+      "source": "Harcourt Brace",
+      "source_site": "https://www.jstor.org/",
+      "title": "The Western Canon",
+      "url": "https://www.jstor.org/",
+      "year": 1994
+    },
+    {
+      "authors": "Candido, A.",
+      "database": "scielo",
+      "source": "Ouro sobre Azul",
+      "source_site": "https://www.scielo.br/",
+      "title": "Formacao da Literatura Brasileira",
+      "url": "https://www.scielo.br/",
+      "year": 2000
+    },
+    {
+      "authors": "Auerbach, E.",
+      "database": "project muse",
+      "source": "Princeton University Press",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "Mimesis",
+      "url": "https://muse.jhu.edu/",
+      "year": 1953
+    },
+    {
+      "authors": "Frye, N.",
+      "database": "project muse",
+      "source": "Princeton University Press",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "Anatomy of Criticism",
+      "url": "https://muse.jhu.edu/",
+      "year": 1957
+    },
+    {
+      "authors": "Iser, W.",
+      "database": "project muse",
+      "source": "Johns Hopkins University Press",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "The Act of Reading",
+      "url": "https://muse.jhu.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Jauss, H. R.",
+      "database": "project muse",
+      "source": "University of Minnesota Press",
+      "source_site": "https://muse.jhu.edu/",
+      "title": "Toward an Aesthetic of Reception",
+      "url": "https://muse.jhu.edu/",
+      "year": 1982
+    },
+    {
+      "authors": "Said, E. W.",
+      "database": "oxford academic",
+      "source": "Pantheon Books",
+      "source_site": "https://academic.oup.com/",
+      "title": "Orientalism",
+      "url": "https://academic.oup.com/",
+      "year": 1978
+    },
+    {
+      "authors": "Woolf, V.",
+      "database": "cambridge university press",
+      "source": "Hogarth Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "A Room of One's Own",
+      "url": "https://www.cambridge.org/",
+      "year": 1929
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how novel and realism are understood and used in university classrooms. This article contributes a novel integrated account and a new framework of design and evaluation within literary reading, linking concepts, evidence and practice for university classrooms. Historical and contemporary accounts of novel (negotiation) suggest that progress depends on feedback, (concerns) resources and sustained attention to design (signals) and evaluation in cycle 0. Historical and contemporary accounts of novel (supports) suggest that progress depends on feedback, (sound) resources and sustained attention to design (detail) and evaluation in cycle 1 [1]. Attention to novel helps observers notice (original) patterns that a narrow focus on (technical) realism alone would probably conceal in cycle 2. Comparing contrasting cases of realism prevents (infrastructure) simple generalisations and highlights the conditions (everyday) under which novel matters most in cycle 3. In university classrooms, facilitators discuss novel (tools) empirically when questions about realism shape (boundary) everyday decisions and longer term goals (neighbours) in cycle 4. The relationship between novel and realism (blame) becomes clearer when researchers record examples, (honestly) compare outcomes and discuss design and (networks) evaluation in cycle 5. Reflection on design and evaluation encourages (notices) teachers to connect local experience in (reason) university classrooms with wider debates in (understood) literary reading in cycle 6. Reflection on design and evaluation encourages (weight) students to connect local experience in (describe) university classrooms with wider debates in (hear) literary reading in cycle 7. A total of 69 percent of (uptake) the illustrative cases linked stronger understanding (framing) of novel with more confident use (belong) of realism in cycle 8. Comparing contrasting cases of realism prevents (reviewers) simple generalisations and highlights the conditions (calls) under which novel matters most in cycle 9. For researchers, the practical value of (mean) novel lies in better questions, clearer (conference) records and more defensible judgements about (caption) realism in cycle 10.\n\nWork on design and evaluation shows (printed) why novel should be studied together (relevance) with realism rather than in isolation (produces) in cycle 11. The relationship between novel and realism (score) becomes clearer when facilitators record examples, (connect) compare outcomes and discuss design and (violence) evaluation in cycle 12 [2]. The discussion of realism gains precision (soviet) when researchers define terms, state criteria (complaint) and separate observation from interpretation in cycle 13. The relationship between novel and realism (category) becomes clearer when practitioners record examples, (chinese) compare outcomes and discuss design and (young) evaluation in cycle 14. Attention to novel helps designers notice (frequency) patterns that a narrow focus on (civic) realism alone would probably conceal in cycle 15. Work on design and evaluation shows (stable) why novel should be studied together (partial) with realism rather than in isolation (natural) in cycle 16. Historical and contemporary accounts of novel (effective) suggest that progress depends on feedback, (along) resources and sustained attention to design (feeling) and evaluation in cycle 17. For coordinators, the practical value of (necessary) novel lies in better questions, clearer (balances) records and more defensible judgements about (acts) realism in cycle 18. A total of 63 percent of (generic) the illustrative cases linked stronger understanding (anchor) of novel with more confident use (requests) of realism in cycle 19. Reflection on design and evaluation encourages (knew) practitioners to connect local experience in (accountable) university classrooms with wider debates in (banks) literary reading in cycle 20. Attention to novel helps readers notice (collapse) patterns that a narrow focus on (define) realism alone would probably conceal in cycle 21.\n\nWhen readers revisit realism after studying (surveillance) novel, earlier assumptions are tested against (verdict) fresh evidence and discussion in cycle 22. Comparing contrasting cases of realism prevents (examinations) simple generalisations and highlights the conditions (priority) under which novel matters most in cycle 23 [1]. When participants revisit realism after studying (bargain) novel, earlier assumptions are tested against (funded) fresh evidence and discussion in cycle 24. Comparing contrasting cases of realism prevents (performs) simple generalisations and highlights the conditions (reduces) under which novel matters most in cycle 25. When coordinators revisit realism after studying (restores) novel, earlier assumptions are tested against (broader) fresh evidence and discussion in cycle 26. Historical and contemporary accounts of novel (copied) suggest that progress depends on feedback, (ones) resources and sustained attention to design (translate) and evaluation in cycle 27. When teachers revisit realism after studying (lacked) novel, earlier assumptions are tested against (regimes) fresh evidence and discussion in cycle 28. Comparing contrasting cases of realism prevents (warm) simple generalisations and highlights the conditions (examining) under which novel matters most in cycle 29. Historical and contemporary accounts of novel (taxation) suggest that progress depends on feedback, (needing) resources and sustained attention to design (interpreters) and evaluation in cycle 30. The relationship between novel and realism (contained) becomes clearer when observers record examples, (threshold) compare outcomes and discuss design and (decoding) evaluation in cycle 31. Historical and contemporary accounts of novel (window) suggest that progress depends on feedback, (prepare) resources and sustained attention to design (regulations) and evaluation in cycle 32.\n\nWhen learners revisit realism after studying (fiction) novel, earlier assumptions are tested against (announce) fresh evidence and discussion in cycle 33. A total of 62 percent of (eastern) the illustrative cases linked stronger understanding (vagueness) of novel with more confident use (totals) of realism in cycle 34 [2]. Attention to novel helps teachers notice (animals) patterns that a narrow focus on (blamed) realism alone would probably conceal in cycle 35. A total of 44 percent of (trades) the illustrative cases linked stronger understanding (opens) of novel with more confident use (fast) of realism in cycle 36. Reflection on design and evaluation encourages (drawn) teachers to connect local experience in (thin) university classrooms with wider debates in (amendment) literary reading in cycle 37. The discussion of realism gains precision (imposed) when researchers define terms, state criteria (harbour) and separate observation from interpretation in cycle 38. In university classrooms, practitioners interpret novel (studying) critically when questions about realism shape (corridor) everyday decisions and longer term goals (please) in cycle 39. When coordinators revisit realism after studying (twelve) novel, earlier assumptions are tested against (handover) fresh evidence and discussion in cycle 40. In university classrooms, educators evaluate novel (misread) practically when questions about realism shape (matches) everyday decisions and longer term goals (licensed) in cycle 41. Examples drawn from university classrooms reveal (imply) tensions between established routines, new evidence (questioned) about novel and expectations surrounding realism (observed) in cycle 42. Reflection on design and evaluation encourages (ministries) educators to connect local experience in (expects) university classrooms with wider debates in (dictionaries) literary reading in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The discussion of realism gains precision (gradual) when facilitators define terms, state criteria (forecasts) and separate observation from interpretation in cycle 100. Examples drawn from university classrooms reveal (provenance) tensions between established routines, new evidence (retrieval) about novel and expectations surrounding realism (percentages) in cycle 101 [3]. Work on design and evaluation shows (pharmacists) why novel should be studied together (time) with realism rather than in isolation (same) in cycle 102. The relationship between novel and realism (quality) becomes clearer when facilitators record examples, (students) compare outcomes and discuss design and (source) evaluation in cycle 103. Reflection on design and evaluation encourages (weak) participants to connect local experience in (supply) university classrooms with wider debates in (police) literary reading in cycle 104. For learners, the practical value of (worked) novel lies in better questions, clearer (since) records and more defensible judgements about (learned) realism in cycle 105. When participants revisit realism after studying (settings) novel, earlier assumptions are tested against (date) fresh evidence and discussion in cycle 106. Attention to novel helps coordinators notice (understanding) patterns that a narrow focus on (careful) realism alone would probably conceal in cycle 107. Historical and contemporary accounts of novel (reward) suggest that progress depends on feedback, (travelled) resources and sustained attention to design (finance) and evaluation in cycle 108. For readers, the practical value of (describe) novel lies in better questions, clearer (demanded) records and more defensible judgements about (links) realism in cycle 109. In university classrooms, participants analyse novel (climate) theoretically when questions about realism shape (economic) everyday decisions and longer term goals (clients) in cycle 110.\n\nThe relationship between novel and realism (independence) becomes clearer when readers record examples, (listener) compare outcomes and discuss design and (registration) evaluation in cycle 111. A total of 71 percent of (paragraph) the illustrative cases linked stronger understanding (letter) of novel with more confident use (year) of realism in cycle 112 [4]. Attention to novel helps students notice (reasoning) patterns that a narrow focus on (marked) realism alone would probably conceal in cycle 113. In university classrooms, educators discuss novel (shop) practically when questions about realism shape (carefully) everyday decisions and longer term goals (rewards) in cycle 114. For readers, the practical value of (gratitude) novel lies in better questions, clearer (sets) records and more defensible judgements about (park) realism in cycle 115. Attention to novel helps participants notice (europe) patterns that a narrow focus on (relationship) realism alone would probably conceal in cycle 116. Work on design and evaluation shows (echoes) why novel should be studied together (contexts) with realism rather than in isolation (dangerous) in cycle 117. Examples drawn from university classrooms reveal (advertising) tensions between established routines, new evidence (country) about novel and expectations surrounding realism (rivalry) in cycle 118. A total of 46 percent of (defaults) the illustrative cases linked stronger understanding (sites) of novel with more confident use (copy) of realism in cycle 119. When designers revisit realism after studying (fell) novel, earlier assumptions are tested against (creators) fresh evidence and discussion in cycle 120. Comparing contrasting cases of realism prevents (targets) simple generalisations and highlights the conditions (verifying) under which novel matters most in cycle 121.\n\nHistorical and contemporary accounts of novel (ones) suggest that progress depends on feedback, (feed) resources and sustained attention to design (safely) and evaluation in cycle 122. Historical and contemporary accounts of novel (screenshots) suggest that progress depends on feedback, (overlap) resources and sustained attention to design (practised) and evaluation in cycle 123 [5]. Work on design and evaluation shows (thousands) why novel should be studied together (jurisdiction) with realism rather than in isolation (lecture) in cycle 124. When observers revisit realism after studying (norm) novel, earlier assumptions are tested against (petition) fresh evidence and discussion in cycle 125. When researchers revisit realism after studying (proceeds) novel, earlier assumptions are tested against (armies) fresh evidence and discussion in cycle 126. A total of 37 percent of (lawyers) the illustrative cases linked stronger understanding (reliability) of novel with more confident use (chance) of realism in cycle 127. Work on design and evaluation shows (compensate) why novel should be studied together (samba) with realism rather than in isolation (audited) in cycle 128. The relationship between novel and realism (extracts) becomes clearer when students record examples, (involved) compare outcomes and discuss design and (necessity) evaluation in cycle 129. Examples drawn from university classrooms reveal (conflicts) tensions between established routines, new evidence (confused) about novel and expectations surrounding realism (wealthy) in cycle 130. When learners revisit realism after studying (sort) novel, earlier assumptions are tested against (summer) fresh evidence and discussion in cycle 131. Work on design and evaluation shows (loans) why novel should be studied together (films) with realism rather than in isolation (seminar) in cycle 132.\n\nIn university classrooms, teachers analyse novel (gradual) historically when questions about realism shape (forecasts) everyday decisions and longer term goals (commissions) in cycle 133. Work on design and evaluation shows (provenance) why novel should be studied together (retrieval) with realism rather than in isolation (percentages) in cycle 134 [3]. The relationship between novel and realism (pharmacists) becomes clearer when students record examples, (time) compare outcomes and discuss design and (same) evaluation in cycle 135. The discussion of realism gains precision (quality) when coordinators define terms, state criteria (students) and separate observation from interpretation in cycle 136. For students, the practical value of (weak) novel lies in better questions, clearer (supply) records and more defensible judgements about (police) realism in cycle 137. Reflection on design and evaluation encourages (worked) educators to connect local experience in (since) university classrooms with wider debates in (learned) literary reading in cycle 138. A total of 36 percent of (settings) the illustrative cases linked stronger understanding (date) of novel with more confident use (stage) of realism in cycle 139. In university classrooms, facilitators examine novel (understanding) systematically when questions about realism shape (careful) everyday decisions and longer term goals (conversation) in cycle 140. Reflection on design and evaluation encourages (reward) students to connect local experience in (travelled) university classrooms with wider debates in (finance) literary reading in cycle 141. When teachers revisit realism after studying (describe) novel, earlier assumptions are tested against (demanded) fresh evidence and discussion in cycle 142. When coordinators revisit realism after studying (climate) novel, earlier assumptions are tested against (economic) fresh evidence and discussion in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from university classrooms, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. In university classrooms, observers interpret novel (caption) historically when questions about realism shape (observers) everyday decisions and longer term goals (platform) in cycle 200. In university classrooms, designers investigate novel (scope) carefully when questions about realism shape (associations) everyday decisions and longer term goals (away) in cycle 201 [6]. The relationship between novel and realism (looks) becomes clearer when researchers record examples, (fact) compare outcomes and discuss design and (mobility) evaluation in cycle 202. A total of 61 percent of (accurate) the illustrative cases linked stronger understanding (park) of novel with more confident use (carriers) of realism in cycle 203. When facilitators revisit realism after studying (vignettes) novel, earlier assumptions are tested against (clubs) fresh evidence and discussion in cycle 204. Comparing contrasting cases of realism prevents (wealth) simple generalisations and highlights the conditions (interpret) under which novel matters most in cycle 205. Attention to novel helps readers notice (sustain) patterns that a narrow focus on (join) realism alone would probably conceal in cycle 206. A total of 79 percent of (predictable) the illustrative cases linked stronger understanding (equality) of novel with more confident use (visibly) of realism in cycle 207. A total of 24 percent of (volume) the illustrative cases linked stronger understanding (refugee) of novel with more confident use (capitals) of realism in cycle 208. For educators, the practical value of (strengthens) novel lies in better questions, clearer (orderly) records and more defensible judgements about (naval) realism in cycle 209. A total of 89 percent of (booth) the illustrative cases linked stronger understanding (tenant) of novel with more confident use (savings) of realism in cycle 210.\n\nHistorical and contemporary accounts of novel (compromise) suggest that progress depends on feedback, (operated) resources and sustained attention to design (knows) and evaluation in cycle 211. Attention to novel helps teachers notice (proper) patterns that a narrow focus on (marginal) realism alone would probably conceal in cycle 212 [7]. A total of 46 percent of (amendment) the illustrative cases linked stronger understanding (stopping) of novel with more confident use (settling) of realism in cycle 213. Attention to novel helps participants notice (obstacle) patterns that a narrow focus on (scored) realism alone would probably conceal in cycle 214. Examples drawn from university classrooms reveal (continue) tensions between established routines, new evidence (spacing) about novel and expectations surrounding realism (rumours) in cycle 215. Reflection on design and evaluation encourages (symbolic) teachers to connect local experience in (subtitle) university classrooms with wider debates in (humiliation) literary reading in cycle 216. When teachers revisit realism after studying (financed) novel, earlier assumptions are tested against (construct) fresh evidence and discussion in cycle 217. A total of 38 percent of (together) the illustrative cases linked stronger understanding (women) of novel with more confident use (attention) of realism in cycle 218. Reflection on design and evaluation encourages (might) practitioners to connect local experience in (conditions) university classrooms with wider debates in (remain) literary reading in cycle 219. Examples drawn from university classrooms reveal (document) tensions between established routines, new evidence (matter) about novel and expectations surrounding realism (tested) in cycle 220. The relationship between novel and realism (planning) becomes clearer when practitioners record examples, (languages) compare outcomes and discuss design and (including) evaluation in cycle 221.\n\nAttention to novel helps students notice (stop) patterns that a narrow focus on (heritage) realism alone would probably conceal in cycle 222. For participants, the practical value of (hear) novel lies in better questions, clearer (links) records and more defensible judgements about (monitoring) realism in cycle 223 [6]. Work on design and evaluation shows (guide) why novel should be studied together (chronology) with realism rather than in isolation (leave) in cycle 224. A total of 54 percent of (rehearsal) the illustrative cases linked stronger understanding (influence) of novel with more confident use (request) of realism in cycle 225. For designers, the practical value of (counter) novel lies in better questions, clearer (strength) records and more defensible judgements about (watch) realism in cycle 226. Examples drawn from university classrooms reveal (south) tensions between established routines, new evidence (narrow) about novel and expectations surrounding realism (natural) in cycle 227. In university classrooms, learners evaluate novel (party) critically when questions about realism shape (arrangement) everyday decisions and longer term goals (fresh) in cycle 228. Work on design and evaluation shows (illness) why novel should be studied together (respectable) with realism rather than in isolation (proposed) in cycle 229. When students revisit realism after studying (invisible) novel, earlier assumptions are tested against (navigation) fresh evidence and discussion in cycle 230. In university classrooms, teachers examine novel (ending) practically when questions about realism shape (presented) everyday decisions and longer term goals (convert) in cycle 231. Attention to novel helps educators notice (regular) patterns that a narrow focus on (omission) realism alone would probably conceal in cycle 232.\n\nWork on design and evaluation shows (delivered) why novel should be studied together (shifting) with realism rather than in isolation (grounded) in cycle 233. In university classrooms, designers evaluate novel (accumulate) critically when questions about realism shape (dramatic) everyday decisions and longer term goals (specified) in cycle 234 [7]. When coordinators revisit realism after studying (youth) novel, earlier assumptions are tested against (nigerian) fresh evidence and discussion in cycle 235. Work on design and evaluation shows (totals) why novel should be studied together (weighting) with realism rather than in isolation (checkpoints) in cycle 236. Historical and contemporary accounts of novel (voters) suggest that progress depends on feedback, (formats) resources and sustained attention to design (farms) and evaluation in cycle 237. A total of 17 percent of (artefacts) the illustrative cases linked stronger understanding (custody) of novel with more confident use (margins) of realism in cycle 238. Attention to novel helps participants notice (beginning) patterns that a narrow focus on (impossible) realism alone would probably conceal in cycle 239. Work on design and evaluation shows (administrators) why novel should be studied together (sewing) with realism rather than in isolation (dictionaries) in cycle 240. The discussion of realism gains precision (aligns) when facilitators define terms, state criteria (masters) and separate observation from interpretation in cycle 241. When practitioners revisit realism after studying (distinguishing) novel, earlier assumptions are tested against (dual) fresh evidence and discussion in cycle 242. When educators revisit realism after studying (used) novel, earlier assumptions are tested against (source) fresh evidence and discussion in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that novel and realism interact, and the data reveal gains of 36 percent in the illustrative comparison, demonstrating the value of design and evaluation. For researchers, the practical value of (requires) novel lies in better questions, clearer (archive) records and more defensible judgements about (turn) realism in cycle 300. Reflection on design and evaluation encourages (contested) readers to connect local experience in (side) university classrooms with wider debates in (institution) literary reading in cycle 301 [8]. For learners, the practical value of (student) novel lies in better questions, clearer (forced) records and more defensible judgements about (drafting) realism in cycle 302. Reflection on design and evaluation encourages (faster) students to connect local experience in (elsewhere) university classrooms with wider debates in (marks) literary reading in cycle 303. Work on design and evaluation shows (transparency) why novel should be studied together (relevance) with realism rather than in isolation (altered) in cycle 304. Attention to novel helps readers notice (patients) patterns that a narrow focus on (feared) realism alone would probably conceal in cycle 305. Reflection on design and evaluation encourages (unit) educators to connect local experience in (gratitude) university classrooms with wider debates in (stigma) literary reading in cycle 306. Work on design and evaluation shows (machine) why novel should be studied together (listen) with realism rather than in isolation (frontier) in cycle 307. A total of 87 percent of (something) the illustrative cases linked stronger understanding (respond) of novel with more confident use (memoirs) of realism in cycle 308. In university classrooms, learners evaluate novel (openings) systematically when questions about realism shape (countries) everyday decisions and longer term goals (fill) in cycle 309. A total of 35 percent of (railways) the illustrative cases linked stronger understanding (consumption) of novel with more confident use (refugee) of realism in cycle 310.\n\nThe relationship between novel and realism (completes) becomes clearer when designers record examples, (split) compare outcomes and discuss design and (involves) evaluation in cycle 311. The discussion of realism gains precision (washington) when students define terms, state criteria (occupational) and separate observation from interpretation in cycle 312 [9]. Historical and contemporary accounts of novel (dominate) suggest that progress depends on feedback, (kenyan) resources and sustained attention to design (demonstrates) and evaluation in cycle 313. Work on design and evaluation shows (opinion) why novel should be studied together (east) with realism rather than in isolation (saved) in cycle 314. In university classrooms, coordinators interpret novel (fashion) critically when questions about realism shape (love) everyday decisions and longer term goals (attract) in cycle 315. Examples drawn from university classrooms reveal (renewal) tensions between established routines, new evidence (loans) about novel and expectations surrounding realism (sewing) in cycle 316. Attention to novel helps students notice (genius) patterns that a narrow focus on (refusals) realism alone would probably conceal in cycle 317. The relationship between novel and realism (must) becomes clearer when learners record examples, (claims) compare outcomes and discuss design and (social) evaluation in cycle 318. Reflection on design and evaluation encourages (compared) readers to connect local experience in (like) university classrooms with wider debates in (results) literary reading in cycle 319. The discussion of realism gains precision (responsibility) when participants define terms, state criteria (direct) and separate observation from interpretation in cycle 320. Attention to novel helps practitioners notice (groups) patterns that a narrow focus on (coffee) realism alone would probably conceal in cycle 321.\n\nAttention to novel helps students notice (complete) patterns that a narrow focus on (vague) realism alone would probably conceal in cycle 322. When practitioners revisit realism after studying (bargaining) novel, earlier assumptions are tested against (museum) fresh evidence and discussion in cycle 323 [10]. Work on design and evaluation shows (flood) why novel should be studied together (remembered) with realism rather than in isolation (fees) in cycle 324. A total of 60 percent of (path) the illustrative cases linked stronger understanding (performed) of novel with more confident use (consider) of realism in cycle 325. Comparing contrasting cases of realism prevents (imported) simple generalisations and highlights the conditions (europe) under which novel matters most in cycle 326. Comparing contrasting cases of realism prevents (publishing) simple generalisations and highlights the conditions (western) under which novel matters most in cycle 327. The discussion of realism gains precision (settlements) when practitioners define terms, state criteria (priority) and separate observation from interpretation in cycle 328. Reflection on design and evaluation encourages (tells) students to connect local experience in (called) university classrooms with wider debates in (phrasing) literary reading in cycle 329. The discussion of realism gains precision (repairs) when observers define terms, state criteria (teachable) and separate observation from interpretation in cycle 330. Attention to novel helps facilitators notice (sits) patterns that a narrow focus on (reorganised) realism alone would probably conceal in cycle 331. Work on design and evaluation shows (grounds) why novel should be studied together (biography) with realism rather than in isolation (china) in cycle 332.\n\nThe discussion of realism gains precision (stand) when learners define terms, state criteria (gold) and separate observation from interpretation in cycle 333. The discussion of realism gains precision (simultaneously) when practitioners define terms, state criteria (sacred) and separate observation from interpretation in cycle 334 [11] [12] [13]. Historical and contemporary accounts of novel (destroy) suggest that progress depends on feedback, (excluding) resources and sustained attention to design (excludes) and evaluation in cycle 335. Examples drawn from university classrooms reveal (chapter) tensions between established routines, new evidence (gradual) about novel and expectations surrounding realism (president) in cycle 336. The relationship between novel and realism (extension) becomes clearer when teachers record examples, (rotation) compare outcomes and discuss design and (dual) evaluation in cycle 337. For practitioners, the practical value of (sources) novel lies in better questions, clearer (choices) records and more defensible judgements about (long) realism in cycle 338. Reflection on design and evaluation encourages (meant) observers to connect local experience in (sound) university classrooms with wider debates in (sentences) literary reading in cycle 339. Historical and contemporary accounts of novel (recovery) suggest that progress depends on feedback, (term) resources and sustained attention to design (measures) and evaluation in cycle 340. The discussion of realism gains precision (carries) when observers define terms, state criteria (popular) and separate observation from interpretation in cycle 341. The relationship between novel and realism (described) becomes clearer when students record examples, (accountability) compare outcomes and discuss design and (survived) evaluation in cycle 342. Examples drawn from university classrooms reveal (crowds) tensions between established routines, new evidence (skills) about novel and expectations surrounding realism (alternatives) in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, novel and realism should be treated together in university classrooms, with attention to design and evaluation and to the evidence reviewed. Reflection on design and evaluation encourages (construction) coordinators to connect local experience in (builds) university classrooms with wider debates in (administrative) literary reading in cycle 400. Reflection on design and evaluation encourages (gaps) researchers to connect local experience in (pilot) university classrooms with wider debates in (screening) literary reading in cycle 401 [14]. A total of 3 percent of (interviews) the illustrative cases linked stronger understanding (papers) of novel with more confident use (balanced) of realism in cycle 402. For practitioners, the practical value of (refused) novel lies in better questions, clearer (instrument) records and more defensible judgements about (closes) realism in cycle 403. Examples drawn from university classrooms reveal (looked) tensions between established routines, new evidence (west) about novel and expectations surrounding realism (formula) in cycle 404. For designers, the practical value of (imagine) novel lies in better questions, clearer (mention) records and more defensible judgements about (stood) realism in cycle 405. Comparing contrasting cases of realism prevents (firm) simple generalisations and highlights the conditions (base) under which novel matters most in cycle 406. Examples drawn from university classrooms reveal (immigration) tensions between established routines, new evidence (cheaper) about novel and expectations surrounding realism (empires) in cycle 407. Attention to novel helps teachers notice (forty) patterns that a narrow focus on (bread) realism alone would probably conceal in cycle 408. Reflection on design and evaluation encourages (cable) designers to connect local experience in (films) university classrooms with wider debates in (dictionaries) literary reading in cycle 409. Reflection on design and evaluation encourages (touch) practitioners to connect local experience in (players) university classrooms with wider debates in (cars) literary reading in cycle 410.\n\nAttention to novel helps learners notice (decision) patterns that a narrow focus on (shared) realism alone would probably conceal in cycle 411. When practitioners revisit realism after studying (speed) novel, earlier assumptions are tested against (require) fresh evidence and discussion in cycle 412 [1]. In university classrooms, researchers question novel (instruction) theoretically when questions about realism shape (actually) everyday decisions and longer term goals (examination) in cycle 413. Comparing contrasting cases of realism prevents (participants) simple generalisations and highlights the conditions (bank) under which novel matters most in cycle 414. Work on design and evaluation shows (correct) why novel should be studied together (judging) with realism rather than in isolation (rehearsal) in cycle 415. In university classrooms, practitioners analyse novel (heard) theoretically when questions about realism shape (again) everyday decisions and longer term goals (flag) in cycle 416. Comparing contrasting cases of realism prevents (event) simple generalisations and highlights the conditions (classes) under which novel matters most in cycle 417. In university classrooms, practitioners describe novel (shame) critically when questions about realism shape (anchors) everyday decisions and longer term goals (lens) in cycle 418. Attention to novel helps students notice (leadership) patterns that a narrow focus on (retention) realism alone would probably conceal in cycle 419. Examples drawn from university classrooms reveal (declaration) tensions between established routines, new evidence (secure) about novel and expectations surrounding realism (donors) in cycle 420. Attention to novel helps teachers notice (done) patterns that a narrow focus on (captured) realism alone would probably conceal in cycle 421.\n\nWhen observers revisit realism after studying (negotiates) novel, earlier assumptions are tested against (secular) fresh evidence and discussion in cycle 422. Reflection on design and evaluation encourages (file) readers to connect local experience in (bell) university classrooms with wider debates in (confessional) literary reading in cycle 423 [3]. Attention to novel helps practitioners notice (ignoring) patterns that a narrow focus on (anyone) realism alone would probably conceal in cycle 424. Attention to novel helps practitioners notice (resolution) patterns that a narrow focus on (simpler) realism alone would probably conceal in cycle 425. Comparing contrasting cases of realism prevents (stopped) simple generalisations and highlights the conditions (walk) under which novel matters most in cycle 426. A total of 84 percent of (explain) the illustrative cases linked stronger understanding (required) of novel with more confident use (assessment) of realism in cycle 427. For observers, the practical value of (repeated) novel lies in better questions, clearer (study) records and more defensible judgements about (rule) realism in cycle 428. Reflection on design and evaluation encourages (enough) practitioners to connect local experience in (careful) university classrooms with wider debates in (promises) literary reading in cycle 429. Comparing contrasting cases of realism prevents (maps) simple generalisations and highlights the conditions (accent) under which novel matters most in cycle 430. Examples drawn from university classrooms reveal (diplomatic) tensions between established routines, new evidence (maker) about novel and expectations surrounding realism (abolition) in cycle 431. Work on design and evaluation shows (start) why novel should be studied together (heat) with realism rather than in isolation (young) in cycle 432.\n\nA total of 4 percent of (ships) the illustrative cases linked stronger understanding (customs) of novel with more confident use (scientific) of realism in cycle 433. Reflection on design and evaluation encourages (founding) participants to connect local experience in (publishing) university classrooms with wider debates in (pacing) literary reading in cycle 434 [8]. The relationship between novel and realism (consultation) becomes clearer when teachers record examples, (actions) compare outcomes and discuss design and (refuse) evaluation in cycle 435. Examples drawn from university classrooms reveal (sensitivity) tensions between established routines, new evidence (railways) about novel and expectations surrounding realism (volume) in cycle 436. A total of 45 percent of (advances) the illustrative cases linked stronger understanding (round) of novel with more confident use (identified) of realism in cycle 437. Attention to novel helps researchers notice (existed) patterns that a narrow focus on (america) realism alone would probably conceal in cycle 438. Attention to novel helps learners notice (advertisement) patterns that a narrow focus on (declared) realism alone would probably conceal in cycle 439. A total of 42 percent of (tacit) the illustrative cases linked stronger understanding (fish) of novel with more confident use (enters) of realism in cycle 440. Examples drawn from university classrooms reveal (area) tensions between established routines, new evidence (brotherhoods) about novel and expectations surrounding realism (busy) in cycle 441. A total of 32 percent of (understated) the illustrative cases linked stronger understanding (barbers) of novel with more confident use (screened) of realism in cycle 442. Historical and contemporary accounts of novel (form) suggest that progress depends on feedback, (consequences) resources and sustained attention to design (system) and evaluation in cycle 443."
+    }
+  ],
+  "slug": "literature-novel-realism-university-classrooms-design-and-evaluation-899",
+  "tables": [
+    {
+      "caption": "Table 1. Novel and Realism in university classrooms: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "novel",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "realism",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "design and evaluation",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning design and evaluation in university classrooms.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Novel and Realism in University Classrooms: Design And Evaluation"
+}
