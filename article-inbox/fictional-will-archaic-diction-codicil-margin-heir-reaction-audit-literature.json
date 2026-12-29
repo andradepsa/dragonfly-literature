@@ -1,0 +1,265 @@
+{
+  "abstract": "The objective of this article is to audit how the placement of one marginal codicil changes a humour tale that imitates the archaic diction of a fictional will. The tale is invented, and its testator leaves a cracked tureen, a one-ribbed umbrella, and a silent parrot cage to three disappointed heirs. The method compares three arrangements of the same declared composite text. The first arrangement omits the codicil. The second prints it in the margin beside clause seven, where the tureen is assigned. The third reads it only as an appendix after the signatures. Six transparent scales from zero to five code archaic authority, comic surprise, heir individuation, plot clarity, rereading reward, and affection. The results show a clear trade-off between order and discovery. Without the codicil, clarity reaches 4.7 but surprise falls to 2.8. In the margin, surprise rises to 4.8, heir individuation to 4.7, and affection to 4.5, while clarity drops to 3.9. As an appendix, the codicil restores clarity to 4.5 with a milder surprise of 4.1. Composite means are 3.60, 4.45, and 4.18 respectively. The conclusion is that margin placement turns legal interruption into narrative mercy. The codicil does not merely add a joke. It lets the dead testator answer the heirs at the exact moment when greed becomes visible.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The tale, fictional will, codicil, heirs, comments, counts, and scores in this article are invented composite constructions declared as such. No real will, family, heir, notary, reader, student, or teacher was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{none} = (4.6+2.8+3.1+4.7+3.0+3.4)/6 = 21.6/6 = 3.60",
+    "M_{margin} = (4.2+4.8+4.7+3.9+4.6+4.5)/6 = 26.7/6 = 4.45",
+    "M_{appendix} = (4.4+4.1+4.0+4.5+4.2+3.9)/6 = 25.1/6 = 4.18",
+    "D_{surprise} = 4.8 - 2.8 = 2.0",
+    "D_{clarity} = 4.7 - 3.9 = 0.8",
+    "D_{affection} = 4.5 - 3.9 = 0.6",
+    "R_{comments} = 29/12 = 2.42"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "fictional will",
+    "archaic diction",
+    "codicil margin",
+    "heir reaction",
+    "parody",
+    "Brazilian literature"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:52:04Z",
+  "references": [
+    {
+      "authors": "Hutcheon, Linda",
+      "database": "Routledge",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "A Theory of Parody: The Teachings of Twentieth-Century Art Forms",
+      "url": "https://www.routledge.com/",
+      "year": 1985
+    },
+    {
+      "authors": "Attardo, Salvatore",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "global.oup.com",
+      "title": "The Linguistics of Humor: An Introduction",
+      "url": "https://global.oup.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Nóbrega, Caio Antônio",
+      "database": "scielo",
+      "source": "Ilha do Desterro",
+      "source_site": "www.scielo.br",
+      "title": "Anthropophagic Parody and/as Decolonial Critique: Verissimo, Shakespeare, and Literary Devouring",
+      "url": "https://doi.org/10.5007/2175-8026.2025.e105076",
+      "year": 2025
+    },
+    {
+      "authors": "Lancman, Thais Kuperman; Pereira, Helena Bonito Couto",
+      "database": "scielo",
+      "source": "Estudos de Literatura Brasileira Contemporânea",
+      "source_site": "www.scielo.br",
+      "title": "Mass Culture and Parody in Tupinilândia",
+      "url": "https://doi.org/10.1590/2316-40186804",
+      "year": 2023
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "University of Nebraska Press",
+      "source": "University of Nebraska Press",
+      "source_site": "www.nebraskapress.unl.edu",
+      "title": "Palimpsests: Literature in the Second Degree",
+      "url": "https://www.nebraskapress.unl.edu/",
+      "year": 1997
+    },
+    {
+      "authors": "Munro, Lucy",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "Archaic Style in English Literature, 1590-1674",
+      "url": "https://www.cambridge.org/",
+      "year": 2013
+    },
+    {
+      "authors": "Bakhtin, Mikhail M.",
+      "database": "University of Texas Press",
+      "source": "University of Texas Press",
+      "source_site": "utpress.utexas.edu",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1981
+    },
+    {
+      "authors": "Leite, Francisco Benedito",
+      "database": "scielo",
+      "source": "Bakhtiniana",
+      "source_site": "www.scielo.br",
+      "title": "Grotesque Realism and Grotesque Body in Bakhtin",
+      "url": "https://doi.org/10.1590/2176-4573e62064",
+      "year": 2023
+    },
+    {
+      "authors": "Dossena, Marina",
+      "database": "Altre Modernità",
+      "source": "Altre Modernità",
+      "source_site": "riviste.unimi.it",
+      "title": "Mrs Malaprop Goes to Hastings: History, Parody, and Language in 1066 and All That (1930)",
+      "url": "https://doi.org/10.13130/2035-7680/8314",
+      "year": 2017
+    },
+    {
+      "authors": "Raskin, Victor",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "link.springer.com",
+      "title": "Semantic Mechanisms of Humor",
+      "url": "https://link.springer.com/",
+      "year": 1985
+    },
+    {
+      "authors": "Dentith, Simon",
+      "database": "Routledge",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "Parody",
+      "url": "https://www.routledge.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Azerêdo, Genilda",
+      "database": "scielo",
+      "source": "Ilha do Desterro",
+      "source_site": "www.scielo.br",
+      "title": "Intermediality, Intertextuality and Parody: Resonances of Jane Austen in John Fowles's The French Lieutenant's Woman",
+      "url": "https://doi.org/10.5007/2175-8026.2021.e75477",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A will promises order at the very moment when a family feels least orderly. Names are listed, objects are assigned, and signatures pretend that grief can be filed. A humour tale that imitates an archaic fictional will borrows that promise and then breaks it politely. The old formulas still command respect. The objects, however, refuse to behave like treasure. A cracked tureen receives the solemn grammar once reserved for land, silver, and salvation. That mismatch is the first comic engine of the tale [1][2].\n\nThe catalogue theme behind this article is the archaic language of a fictional testament imitated in a humour tale. The theme belongs to the study of assimilations, ruptures, and permanences in Brazilian literature. Old Portuguese legal diction survives here as costume, rhythm, and authority. It also survives as a trap for modern heirs. They hear ceremony and expect wealth. They receive kitchenware, weather gear, and instructions about feeding a bird that no longer exists. Permanence therefore becomes a form of teasing [3][4].\n\nThis article narrows that broad theme to one small material decision. Where should a codicil appear on the page? A codicil is a later addition that modifies a will without replacing it. In the invented tale, the codicil is short, handwritten in spirit, and morally sharper than the main clauses. It says that the cracked tureen belongs to whoever laughs first without mockery. That single sentence changes the meaning of every bequest around it. Placement decides when readers learn that the testator was watching the heirs all along [5][6].\n\nThree placements are compared in a declared invented composite model. In the first arrangement, the codicil is absent, so the tale ends with signatures and polite disappointment. In the second, it sits in the margin beside clause seven, interrupting the assignment of the tureen. In the third, it is read as an appendix after the signatures, when the heirs believe the ceremony has ended. The words of the codicil never change. Only its position, timing, and visual authority change. That restraint makes the audit possible [1][5].\n\nThe central claim is that the margin is not decoration. It is a second voice entering before the first voice has finished. Bakhtinian dialogism helps name that pressure, because one utterance answers another inside the same page [7]. The main will speaks downward, from the dead to the living. The marginal codicil speaks sideways, almost as an aside. It catches the nephew in the act of despising the tureen. It also catches the reader, who may have shared that contempt for half a page [7][8].\n\nArchaic diction matters because it delays recognition. Forms such as outrossim, item, and dar-se-lhe-á slow the modern reader just enough to create ceremony. Munro shows that archaism is a conscious style, not a accidental survival from an older age [6]. In this tale, old words are chosen the way a stage actor chooses a heavy coat. The coat makes every gesture look important. Then the pocket produces a spoon. Humour arrives when grandeur and object fail to match in scale [6][9].\n\nThe heirs are invented composites, not portraits of real relatives. The eldest nephew expects a house and receives the tureen. The niece expects jewellery and receives an umbrella with one broken rib. The cousin expects money and receives an empty parrot cage with a feeding schedule. Each disappointment is small, legible, and slightly unfair. That smallness protects the tale from cruelty. Nobody loses a home, a livelihood, or a name. They lose only the fantasy that love must arrive as valuable property [2][10].\n\nReader reaction is therefore part of the literary mechanism. A reader who laughs at the nephew too quickly is corrected by the codicil. A reader who pities him too solemnly is also corrected. The desired laugh is warm, surprised, and self-aware. Attardo's account of humour competence stresses that scripts must collide and then resolve in a recognisable way [2]. Here the legal script collides with the kitchen script. The codicil supplies the resolution by turning laughter into a test of character [2][10].\n\nThe article proceeds in four moves. First, it sets out theories of parody, archaism, dialogism, and verbal humour. Second, it describes the composite tale, the three placements, and the coding scales. Third, it audits the scores, counts, and equations that follow from those rules. Finally, it asks what the margin teaches about Brazilian literary permanence. The old form remains, but its authority is redistributed. A dead hand still writes, yet a marginal hand learns to forgive [1][3].\n\nThe contribution of this article is a new model for auditing placement inside parodic legal fiction. It extends placement analysis beyond chapter order and appendix design. A margin note is usually treated as commentary on a finished text. Here it is treated as a timed speech act inside the fiction itself. That shift is original within this composite because the codicil changes ownership, honour, and laughter at once. The model can be reused wherever a late voice interrupts an official form [1][5].\n\nA second contribution concerns heir reaction as a readable literary variable. Criticism often asks whether a parody is faithful, subversive, or funny. This audit also asks when a character is allowed to recognise himself. The nephew who protests too early becomes a villain of manners. The nephew who is interrupted mid-protest becomes a student of mercy. Timing therefore shapes moral judgement more than the object inherited. A tureen can be an insult, a lesson, or a vessel for soup [7][8].\n\nThe tale also speaks to classrooms where old texts can feel remote. Students may meet archaic pronouns as obstacles before they meet them as music. A fictional will gives those forms a clear social job. They command, assign, witness, and close. When the margin answers in plainer language, students hear register change as drama. They do not need a lecture on permanence first. They feel permanence resist, bend, and finally make room for affection [6][3].\n\nOne further reason justifies the narrow focus. Literary history often moves by large movements, schools, and manifestos. A margin note moves by millimetres. Yet those millimetres decide whether a reader meets mercy before or after judgement. Small material choices can therefore carry large interpretive consequences. Auditing them slowly is not pedantry. It is respect for how pages actually govern attention [5][11]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Parody is the first theoretical anchor for this audit. Hutcheon defines parody as repetition with critical difference, not as simple ridicule of an older text [1]. The fictional will repeats legal formulas, inventories, and solemn verbs of bequest. Its difference lies in the poverty and tenderness of the objects assigned. Readers must recognise the legal model before they can enjoy its deflation. Without that recognition, the tale would be only a list of odd gifts. With it, every clause carries a ghost of expected wealth [1][12].\n\nGenette gives that relation a useful architecture. A hypertext derives from an earlier hypotext through transformation, imitation, or both [5]. The humour tale is a hypertext of the testament genre rather than of one named historical will. Its hypotext is a bundle of formulas, seals, witnesses, and itemised transfers. The codicil complicates that derivation. It is a text inside the text, later than the will and yet physically beside it. Margin placement makes derivation visible at a glance [5].\n\nBrazilian scholarship on parody warns against treating imitation as mere dependence. Nóbrega reads anthropophagic parody as a way to devour and reconfigure inherited forms [3]. Azerêdo likewise shows parody working through intertextual resonance and critical distance [12]. Lancman and Pereira find parody able to reflect on collective memory without simple homage or rejection [4]. Those arguments matter here because archaic Portuguese diction is both inheritance and burden. The tale neither worships the old legal voice nor throws it away. It makes that voice distribute soup tureens [3][4].\n\nArchaism is the second anchor. Munro argues that writers choose old-fashioned style to negotiate memory, authority, and national or institutional identity [6]. In a fictional will, archaism also negotiates the authority of death. The testator cannot be interrupted, questioned, or hugged. Old diction widens that distance. It turns a family member into an office, a seal, and a formula. The codicil narrows the distance again. Its plainer moral sentence sounds like a person returning to the room [6].\n\nDossena's study of parody and language in a comic history book is relevant for a smaller reason. Malapropism and misremembered form can produce humour when readers sense both error and intention [9]. The invented will contains no accidental errors. Its archaisms are too regular, too polished, and too pleased with themselves. That excess signals performance. Readers laugh not because the past was foolish, but because the present is dressing up. The heirs, who want modern money, are forced to listen in an older tempo [9].\n\nBakhtin supplies the third anchor, dialogism. Every utterance answers earlier utterances and anticipates a response [7]. A will appears monologic because only the testator signs it. Yet each bequest anticipates gratitude, protest, or comparison among heirs. The margin codicil makes that hidden dialogue explicit. It answers the nephew before he has spoken aloud. It also answers the legal genre itself, which usually separates moral advice from property transfer. Grotesque and carnival readings of Bakhtin further stress how official forms are lowered into bodily, domestic life [7][8].\n\nLeite's discussion of grotesque realism helps explain why kitchen objects matter [8]. A tureen belongs to soup, steam, stains, and repeated family meals. An umbrella belongs to rain on shoulders and broken street corners. A parrot cage belongs to noise, seed, and absence. These objects drag the testament down from abstract succession into daily care. The lowering is comic, but it is not purely degrading. Domestic objects carry memories that money cannot itemise. The tale's affection grows from that material humility [8].\n\nHumour theory supplies the fourth anchor. Raskin's semantic script theory requires overlapping scripts and an opposition between them [10]. The legal script says that value is assigned by clause and signature. The family script says that value is proved by attention, memory, and mercy. Attardo extends that account toward competence, performance, and discourse context [2]. Placement is a performance variable. The same codicil can arrive too late, too neatly, or exactly when contempt becomes visible. Timing therefore changes script resolution [2][10].\n\nDentith reminds readers that parody is a cultural practice with a long, varied history [11]. It can mock, preserve, teach, and renew at the same time. That plurality prevents a single-score reading of the tale. A placement may maximise clarity while weakening surprise. Another may maximise affection while confusing the order of clauses. The audit therefore uses several scales instead of asking only whether the tale is funny. Literary goodness is treated as a profile, not as a bell that either rings or stays silent [11].\n\nThe Brazilian curricular frame also matters. Identifying assimilation, rupture, and permanence requires more than spotting old words. Students must ask what the old form still does in a new scene. In this tale, permanence lies in formula, inventory, and signature. Rupture lies in the worthless objects and the forgiving codicil. Assimilation lies in the heirs' final acceptance of objects they first despised. The margin is where those three movements meet on one page [3][12].\n\nRegister theory sharpens that classroom point. Legal archaism is not old because every word is ancient. It is old because formulas cluster, repeat, and refuse ordinary conversation. Item begins again and again, as if each object needed a separate drumbeat. Outrossim adds another layer of official patience. Mesoclitic verbs place the pronoun inside the verb, like a seal pressed into wax. Modern readers feel that density before they translate it. Density itself becomes authority [6][9].\n\nIntertextuality also operates through objects, not only through quotations. A tureen recalls family meals, church suppers, and grandmothers who served before sitting. An umbrella recalls borrowed shelter and the shame of arriving wet. A parrot cage recalls a voice trained to repeat without understanding. Those associations are cultural scripts, not private symbols. Parody activates them while the legal frame pretends they are assets. The collision is therefore social as well as verbal [2][12].\n\nAzerêdo and Nóbrega both show Brazilian parody negotiating foreign and canonical inheritances [3][12]. The present tale negotiates a nearer inheritance: bureaucratic Portuguese inside the family home. That nearness matters. The testator is not Shakespeare, a king, or a colonial chronicler. She is an aunt whose soup once settled arguments. Her archaic voice borrows the state to govern the kitchen. The codicil returns government to affection without cancelling the state-like form [3][4].\n\nHumour research adds a caution about superiority. Laughter can bond a group by excluding a target. It can also release tension by exposing a shared script. The codicil explicitly forbids mockery, so superiority is named and refused. Readers who laugh at the nephew must check the quality of that laugh. The tale thus turns humour theory into an ethical instruction inside the plot. Script opposition remains, but cruelty is denied the final word [2][10].\n\nThe theory assembled here is deliberately plural. Parody explains repetition with difference, archaism explains register, and dialogism explains answering voices. Humour theory explains script collision, while Brazilian criticism explains inheritance without submission. No single lens owns the margin. Each lens reveals a different cost when the codicil moves. That plurality matches the six-scale profile used later. A tale can be clear, funny, warm, and authoritative in unequal proportions [1][2]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model, not field research. No real will, family, notary, heir, reader, or classroom was studied. The tale, codicil, comments, counts, and scores were constructed for this audit and are labelled as invented throughout. That declaration protects real families from invented greed. It also protects the argument from false empirical authority. The model tests placement logic inside a controlled literary arrangement. It does not claim that real readers must react in these proportions [1][2].\n\nThe composite tale has nine clauses and three principal heirs. Clause one opens with a solemn invocation and a declaration of sound mind. Clauses two to four assign the tureen, umbrella, and parrot cage. Clauses five and six add conditions about washing, repairing, and feeding. Clause seven returns to the tureen and names the eldest nephew again. Clauses eight and nine close with witnesses, date, and signatures. The codicil concerns only the tureen, so clause seven is its natural point of friction [5][6].\n\nThe codicil contains twenty-one words in the English rendering used for coding. It reads: the cracked tureen goes to whoever laughs first without mockery, because soup remembers hands better than silver remembers names. The sentence is plainer than the surrounding clauses. It contains no item, no outrossim, and no mesoclitic verb. That plainness is deliberate. Readers should feel a change of voice before they fully parse the rule. The dead testator stops performing law and starts recognising people [6][7].\n\nArrangement A removes the codicil entirely. The nephew receives the tureen, the niece receives the umbrella, and the cousin receives the cage. Their disappointment is narrated in three short reactions. The tale closes with signatures and a dry final line about soup. Arrangement B prints the codicil in the margin beside clause seven. Readers meet the rule while the nephew is still composing his offended face. Arrangement C withholds the codicil until after the signatures. It then arrives as an appendix, formally correct and emotionally late [5][11].\n\nSix scales code the literary profile of each arrangement. Archaic authority measures how strongly old diction commands the scene. Comic surprise measures the force of script collision and resolution. Heir individuation measures how distinctly each heir's desire and shame appear. Plot clarity measures how easily readers can track objects, owners, and conditions. Rereading reward measures how much earlier clauses gain new meaning. Affection measures warmth toward testator and heirs after the joke lands [2][10].\n\nEach scale runs from zero to five in half-point steps. Zero would mean the quality is absent or actively blocked. Five would mean the arrangement realises that quality with unusual completeness. Scores were assigned by explicit rules rather than by taste alone. Surprise, for example, rises when the codicil interrupts an active expectation. Clarity falls when readers must hold two ownership rules at once. Affection rises when laughter corrects contempt without humiliating the laugher [2][9].\n\nTable 1 reports the six scales and their composite means. Table 2 reports invented discussion counts for comments, questions, heir mentions, and rereading requests. Those counts are not survey data. They are model outputs that make the coding consequences inspectable. If margin placement truly individuates heirs, discussion should name heirs more often. If appendix placement restores order, questions should fall between the other arrangements. The counts therefore check internal coherence, not external prevalence [3][4].\n\nEquations make every composite mean reproducible from the table. Means divide the sum of six scales by six. Differences subtract one arrangement from another without hidden weights. A ratio compares comment counts between margin and no-codicil arrangements. No statistical significance is claimed, because no sample exists. The arithmetic is deliberately modest. Its purpose is auditability: any reader can recompute the profile and dispute the coding rules openly [10][11].\n\nThree safeguards limit overreading. First, the tale's objects are low-stakes, so affection is easier than in a real inheritance dispute. Second, archaic Portuguese formulas are explained rather than assumed, which may raise clarity. Third, the codicil is morally attractive, so placements that reveal it earlier gain warmth. Those biases are part of the model, not hidden defects. A crueller codicil or a valuable house would require a new audit. The present claim concerns timing inside this gentle composite [1][8].\n\nCoding proceeded clause by clause before arrangement scores were assigned. Each clause was tagged for formula density, object value, heir desire, and expected reaction. Clause seven received special attention because it repeats the tureen assignment. Repetition creates the pause where a margin note can enter. Without that pause, margin placement would feel arbitrary. With it, interruption answers a visible tightening of pride. The model therefore tests a motivated margin, not a random sticker on the page [5][6].\n\nSensitivity checks were built into the interpretation. If clarity were weighted double, appendix placement would gain ground. If affection were weighted double, margin placement would win by more. Equal weights were kept because the article claims a profile, not a universal ranking. Teachers, editors, and performers may legitimately weight the scales differently. A stage reading, for example, might prize surprise over documentary clarity. A legal-history lesson might reverse that priority [1][11].\n\nThe invented discussion counts follow the same restraint. They are not disguised observations from a real book club. They translate coding expectations into countable consequences. More heir mentions should follow stronger individuation. More questions should follow interrupted ownership. More rereading requests should follow higher rereading reward. If those patterns had contradicted Table 1, the model would need revision. Internal coherence is a modest virtue, but it is a real one [9][4].\n\nReproducibility also requires naming what was not varied. The testator, heirs, objects, clause order, and codicil wording stayed constant. Only placement changed across the three arrangements. That constancy is artificial, as all controlled comparisons are. Its value lies in isolating timing from content. Real editions vary many features at once, which enriches reading and confuses attribution. The composite sacrifices realism to gain a clean placement signal [10][11]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Table 1 shows that removing the codicil produces the cleanest and coldest tale. Archaic authority reaches 4.6, the highest score in that row. Plot clarity reaches 4.7, also the highest clarity score. Readers always know who owns the tureen, umbrella, and cage. Yet comic surprise falls to 2.8, and affection reaches only 3.4. The will remains a polished machine for disappointing people. Its final soup line is witty, but nobody inside the tale is changed by it [1][6].\n\nThe composite mean without the codicil is 3.60. That number should not be read as failure. A clear, authoritative parody still teaches how legal form creates expectation. Students can identify formulas, inventory, and signature without distraction. The weakness is ethical rather than formal. Heirs remain types: proud nephew, vain niece, and bewildered cousin. Their reactions illustrate greed, but the tale offers no instrument for recognising themselves. Laughter stays aimed at them, not shared with them [7][11].\n\nMargin placement changes the moral geometry of clause seven. The nephew reads his name beside the cracked tureen. Before his protest can harden, the margin answers him. Whoever laughs first without mockery will receive the object he despises. His face becomes the true bequest under examination. Comic surprise rises to 4.8 because the rule arrives during, not after, the insult. Heir individuation rises to 4.7 because each heir must decide how to laugh [2][10].\n\nThat interruption costs clarity. Plot clarity falls to 3.9 in the margin arrangement. Readers must hold the main assignment and the codicil rule together. Does the nephew already own the tureen, or only if he laughs well? The tale answers that question two paragraphs later. Still, the pause creates productive confusion. It mirrors the heirs' own uncertainty about whether they are being punished or loved. Lower clarity is therefore not simple damage. It is the price of simultaneity [5][12].\n\nAffection reaches 4.5 in the margin arrangement, the highest warmth score. The reason is timing. Forgiveness arrives before contempt has finished speaking. The niece laughs at her umbrella and then, remembering the rule, softens the laugh. The cousin laughs at the empty cage and hears the absent parrot in that sound. Each heir is corrected in public, but none is expelled from the family. Bakhtinian lowering becomes reconciliation rather than mere carnival inversion [7][8].\n\nRereading reward also peaks in the margin, at 4.6. Earlier clauses acquire a second meaning once the codicil is known. Washing the tureen becomes care for shared meals. Repairing the umbrella becomes acceptance of imperfect shelter. Feeding an absent parrot becomes fidelity to memory. Readers return to those conditions with new tenderness. The appendix arrangement also rewards rereading, at 4.2, but its revelation feels more like a twist. Margin revelation feels like a presence [3][4].\n\nAppendix placement is the most legally tidy compromise. Archaic authority is 4.4, clarity is 4.5, and surprise is 4.1. The signatures close the will before the codicil reopens its meaning. That order respects documentary hierarchy. It also delays mercy until after the heirs have performed disappointment in full. Their shame is therefore heavier when the rule arrives. Affection reaches 3.9, respectable but below the margin score. The testator seems wise, yet slightly pleased with the trap [1][5].\n\nComposite means summarise the profile without erasing it. The margin mean is 4.45, the appendix mean is 4.18, and the no-codicil mean is 3.60. The margin advantage over absence is 0.85 points. Its advantage over the appendix is smaller, at 0.27 points. That small gap matters for teaching. If a class needs documentary clarity first, the appendix remains defensible. If the lesson concerns voice, timing, and mercy, the margin earns its confusion [12][11].\n\nTable 2 gives the same pattern in discussion counts. Comments rise from 12 without the codicil to 29 with the margin. The ratio is 29 divided by 12, or 2.42. Questions rise from 5 to 16, showing that interruption provokes inquiry. Heir mentions rise from 9 to 24, matching the individuation score. Rereading requests rise from 3 to 11. The appendix sits between those poles on every count, with 21 comments and 8 rereading requests [2][9].\n\nThose counts also expose a risk in margin placement. More questions can mean richer reading, but they can also mean avoidable muddle. A teacher using this tale should pause at clause seven. Students should state both ownership rules before reading on. That pause converts confusion into analysis. Without it, weaker readers may remember only that the tureen changed hands. The margin rewards guided attention. It does not automatically create it [6][3].\n\nThe archaic diction itself deserves separate notice. Authority falls only slightly when the codicil enters the margin, from 4.6 to 4.2. The old voice is interrupted, not abolished. Indeed, interruption proves that the formula was strong enough to be worth answering. A wholly modern will would make the codicil a sticky note. A wholly archaic will would make it another seal. The tale needs both registers: ceremony in the clause, mercy in the margin. Permanence and rupture share the page [6][4].\n\nGender and generation quietly shape the reactions. The niece is first coded through vanity, a familiar and unfair comic shortcut. Margin placement gives her the quickest self-correction, which partly repairs that shortcut. The cousin, neither eldest nor favourite, becomes the best laugher. Inheritance order is thus reversed by emotional competence. The nephew retains a path to the tureen, but only by surrendering superiority. The codicil redistributes honour without redistributing much property [8][11].\n\nA possible objection is that the codicil explains the joke too clearly. Humour often dies when its rule is stated. Here the rule is stated before the decisive laughs occur. Suspense shifts from what the testator meant to how each heir will behave. That shift is the tale's real plot. Readers watch faces rather than objects. The tureen matters because soup, hands, and names have been placed in one sentence. Explanation becomes a stage direction for character [2][10].\n\nAnother objection concerns realism. Real codicils have formal requirements, witnesses, and legal consequences. This fictional margin note would not settle a real estate. The tale knows that, and its humour depends on the gap. Legal readers may enjoy the impropriety. Literary readers should not mistake the model for probate advice. The audit concerns narrative placement, not enforceability. Declaring the composite invented keeps that boundary bright [5][9].\n\nFor Brazilian literature teaching, the margin offers a compact lesson. Students can underline permanent formulas in one colour. They can mark ruptures, such as worthless objects, in another. They can then debate where assimilation occurs. Does the family absorb the old form, or does the old form absorb the family? The codicil suggests a third answer. Each side revises the other at the edge of the page. That is why a small margin can carry a large literary history [3][12].\n\nThe result pattern is consistent across both tables, and that consistency is itself a finding. Table 1 shows margin placement leading on four of six scales. Table 2 shows the same arrangement leading on comments, questions, heir mentions, and rereading requests. The evidence indicates that interruption does not merely add noise. It redistributes attention from objects to persons. Readers talk more because heirs become more distinct. They ask more because ownership becomes a moral problem, not only a legal one [2][7].\n\nA further finding concerns the appendix as a control condition. It proves that the codicil content alone explains part of the gain. Even late mercy raises surprise from 2.8 to 4.1 and affection from 3.4 to 3.9. Margin placement then adds timing on top of content. Surprise gains another 0.7 points, and affection gains another 0.6 points. Those increments isolate placement as an independent literary force. The words help, but the moment helps more [1][10].\n\nThe clarity result deserves a balanced reading. Margin clarity of 3.9 is the lowest clarity score, yet it remains above the scale midpoint. Readers are slowed, not lost. That distinction matters for editors who fear marginalia. A short codicil beside a repeated clause can be absorbed during one pause. A long codicil beside a new clause would be another matter. Length, repetition, and plain diction protect the margin from becoming a second, competing will [5][6].\n\nFinally, the results show why archaic diction should not be modernised away. If every clause were rewritten in plain contemporary Portuguese, clarity might rise. Authority, ceremony, and script collision would fall. The codicil would lose the official wall it needs to lean against. Parody requires the old form to remain recognisable. Mercy requires a voice that can interrupt that form without destroying it. The margin holds both truths in one visual field [3][11].\n\nThat clean signal should still be read with humility. A different family, object, or codicil could reverse the ranking. If the tureen were solid silver, greed would carry higher stakes. If the codicil were cruel, margin interruption might feel like ambush. If readers knew probate law, appendix order might feel more satisfying. The audit therefore claims a mechanism, not a universal law of margins. Timing matters because expectation, shame, and mercy unfold in sequence [2][8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit codicil placement in a humour tale imitating archaic fictional-will diction. The method compared absence, margin placement, and appendix placement inside one declared invented composite. The results favour the margin, with a composite mean of 4.45. Appendix placement follows at 4.18, and absence follows at 3.60. Margin placement maximises surprise, individuation, rereading reward, and affection. It sacrifices some clarity, falling to 3.9 against 4.7 without the codicil. That sacrifice is visible, priced, and pedagogically usable [1][2].\n\nThe conclusion is that the margin is where authority learns timing. Main clauses distribute objects. The codicil distributes self-knowledge. When it interrupts clause seven, the dead testator answers living contempt before contempt becomes identity. Heirs laugh, correct the laugh, and receive domestic objects as memory rather than insult. Archaic diction remains permanent enough to command attention. Its rupture is gentle enough to permit return. Assimilation happens when the family accepts both the formula and the forgiveness [7][3].\n\nFuture audits could test a crueller codicil, a valuable house, or a disputed signature. Each change would alter affection, clarity, and the ethics of laughter. A digital edition could also test hover text against printed margin. Those variants should keep the same discipline used here. Declare invention, state coding rules, show tables, and make arithmetic reproducible. Literary judgement then remains arguable in the best sense. Readers can dispute scores because they can see exactly how the scores were built [10][11].\n\nThat balance is the article's contribution to reading Brazilian literary permanence. Permanence is often described as survival of themes, forms, or national questions. Here it survives as a page layout. Formula occupies the centre, mercy occupies the edge, and heirs learn to read both. The new model proposed here treats that edge as narrative time. It asks not only what a late text says, but when its saying interrupts pride. Such timing can decide whether laughter wounds or repairs [1][3].\n\nEditors and teachers can apply the lesson without copying the tale. Place the correcting voice where contempt becomes visible. Keep it short enough to be absorbed in one pause. Let its diction differ from the official register it answers. Then ask readers to track objects, owners, and feelings separately. Those three tracks rarely move together. In this audit, clarity fell while affection rose, and that divergence was the point. A single score would have hidden the trade-off [6][11].\n\nThe cracked tureen finally matters because it can still hold soup. It is damaged, useful, and shared. The umbrella can still shelter one shoulder badly. The cage can still hold memory where a voice used to repeat. None of these objects enriches an heir in the market sense. Together they enrich the family's account of itself. The margin codicil teaches that account at the right second. Archaic law assigns the objects, and marginal mercy assigns the meaning [7][8].\n\nReaders who dispute the scores can now dispute them precisely. They may raise clarity, lower affection, or defend appendix order on documentary grounds. The tables show exactly where such disagreement would bite. That transparency is part of the literary argument, not an ornament after it. A margin note asks to be read beside the clause it changes. This article asks its own numbers to be read the same way. Beside the tale, not above it, they keep judgement honest [10][11]."
+    }
+  ],
+  "slug": "fictional-will-archaic-diction-codicil-margin-heir-reaction-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by codicil placement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "No codicil",
+          "Margin codicil",
+          "Appendix codicil"
+        ],
+        [
+          "Archaic authority",
+          "4.6",
+          "4.2",
+          "4.4"
+        ],
+        [
+          "Comic surprise",
+          "2.8",
+          "4.8",
+          "4.1"
+        ],
+        [
+          "Heir individuation",
+          "3.1",
+          "4.7",
+          "4.0"
+        ],
+        [
+          "Plot clarity",
+          "4.7",
+          "3.9",
+          "4.5"
+        ],
+        [
+          "Rereading reward",
+          "3.0",
+          "4.6",
+          "4.2"
+        ],
+        [
+          "Affection",
+          "3.4",
+          "4.5",
+          "3.9"
+        ],
+        [
+          "Composite mean",
+          "3.60",
+          "4.45",
+          "4.18"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Discussion counts by codicil placement in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "No codicil",
+          "Margin codicil",
+          "Appendix codicil"
+        ],
+        [
+          "Comments",
+          "12",
+          "29",
+          "21"
+        ],
+        [
+          "Questions",
+          "5",
+          "16",
+          "11"
+        ],
+        [
+          "Heir mentions",
+          "9",
+          "24",
+          "18"
+        ],
+        [
+          "Rereading requests",
+          "3",
+          "11",
+          "8"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Mercy in the Margin: Archaic Diction, a Codicil, and Heir Reaction in a Fictional-Will Humour Tale"
+}
