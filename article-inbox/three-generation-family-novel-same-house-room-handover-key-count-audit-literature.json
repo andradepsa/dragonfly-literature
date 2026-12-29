@@ -1,0 +1,265 @@
+{
+  "abstract": "The objective of this article is to audit room handover and key count in a family novel that follows three generations in the same house. Three arrangements of one invented twenty-four chapter novel are compared. The first arrangement moves chronologically through three generation blocks. The second arrangement rotates through five rooms, returning to each room across time. The third arrangement opens chapters with a key ledger naming who holds each key. The method is a declared invented composite model with transparent coding rules. It scores timeline clarity, room memory, generation contrast, object continuity, emotional intimacy, and rereading orientation on zero-to-five scales. The results show distinct trade-offs rather than one universal winner. Chronological blocks give the clearest timeline, at 4.6, but the weakest room memory, at 3.4. Room rotation gives the strongest room memory, at 4.8, and the strongest generation contrast, at 4.4. The key ledger gives the strongest object continuity, at 4.9, and the best rereading orientation, at 4.6. Composite means are 3.72, 4.17, and 4.27 respectively. The conclusion is that keys and rooms are narrative instruments, not decoration. Counting who may enter, who must knock, and who inherits a key makes inheritance visible as form.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The novel, family, house, rooms, keys, chapters, counts, and scores in this article are invented composite constructions declared as such. No real family, house, reader, student, teacher, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{chronology} = (4.6+3.4+3.8+3.1+3.9+3.5)/6 = 22.3/6 = 3.72",
+    "M_{rotation} = (3.7+4.8+4.4+3.9+4.2+4.0)/6 = 25.0/6 = 4.17",
+    "M_{ledger} = (4.1+4.2+4.0+4.9+3.8+4.6)/6 = 25.6/6 = 4.27",
+    "D_{ledger-chronology} = 4.27 - 3.72 = 0.55",
+    "K_{ledger} = 14/24 = 0.58 explicit key handovers per chapter",
+    "R_{rotation} = 19/24 = 0.79 room returns per chapter",
+    "S_{no-intimacy, ledger} = (25.6-3.8)/5 = 21.8/5 = 4.36"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "family novel",
+    "three generations",
+    "same house",
+    "room handover",
+    "key count",
+    "narrative space"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T03:54:45Z",
+  "references": [
+    {
+      "authors": "Bernd, Zilá; Soares, Tanira Rodrigues",
+      "database": "scielo",
+      "source": "Alea: Estudos Neolatinos",
+      "source_site": "www.scielo.br",
+      "title": "Modos de transmissão intergeracional em romances da literatura brasileira atual",
+      "url": "https://doi.org/10.1590/1517-106X/183-405",
+      "year": 2016
+    },
+    {
+      "authors": "Rufinoni, Simone Rossinetti",
+      "database": "scielo",
+      "source": "Estudos Avançados",
+      "source_site": "www.scielo.br",
+      "title": "Um país dentro da casa: o caráter político do espaço doméstico em três romances brasileiros",
+      "url": "https://doi.org/10.1590/s0103-4014.2019.3397.015",
+      "year": 2019
+    },
+    {
+      "authors": "Bachelard, Gaston",
+      "database": "Presses Universitaires de France",
+      "source": "Presses Universitaires de France",
+      "source_site": "www.puf.com",
+      "title": "La poétique de l'espace",
+      "url": "https://www.puf.com/",
+      "year": 1958
+    },
+    {
+      "authors": "Kucała, Bożena",
+      "database": "Crossroads. A Journal of English Studies",
+      "source": "Crossroads. A Journal of English Studies",
+      "source_site": "czasopisma.filologia.uwb.edu.pl",
+      "title": "Housing the past: Victorian houses in neo-Victorian fiction",
+      "url": "https://doi.org/10.15290/CR.2022.36.1.01",
+      "year": 2022
+    },
+    {
+      "authors": "Ng, Andrew Hock Soon",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "link.springer.com",
+      "title": "Women and Domestic Space in Contemporary Gothic Narratives: The House as Subject",
+      "url": "https://doi.org/10.1057/9781137532916",
+      "year": 2015
+    },
+    {
+      "authors": "Assmann, Jan; Czaplicka, John",
+      "database": "jstor",
+      "source": "New German Critique",
+      "source_site": "www.jstor.org",
+      "title": "Collective Memory and Cultural Identity",
+      "url": "https://doi.org/10.2307/488538",
+      "year": 1995
+    },
+    {
+      "authors": "Erll, Astrid",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "link.springer.com",
+      "title": "Memory in Culture",
+      "url": "https://doi.org/10.1057/9780230321670",
+      "year": 2011
+    },
+    {
+      "authors": "Hirsch, Marianne",
+      "database": "Duke University Press",
+      "source": "Poetics Today",
+      "source_site": "read.dukeupress.edu",
+      "title": "The Generation of Postmemory",
+      "url": "https://doi.org/10.1215/03335372-2007-019",
+      "year": 2008
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "Cornell University Press",
+      "source": "Cornell University Press",
+      "source_site": "www.cornellpress.cornell.edu",
+      "title": "Narrative Discourse: An Essay in Method",
+      "url": "https://www.cornellpress.cornell.edu/",
+      "year": 1980
+    },
+    {
+      "authors": "Ricoeur, Paul",
+      "database": "University of Chicago Press",
+      "source": "University of Chicago Press",
+      "source_site": "press.uchicago.edu",
+      "title": "Time and Narrative, Volume 1",
+      "url": "https://press.uchicago.edu/",
+      "year": 1984
+    },
+    {
+      "authors": "Bakhtin, Mikhail M.",
+      "database": "University of Texas Press",
+      "source": "University of Texas Press",
+      "source_site": "utpress.utexas.edu",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1981
+    },
+    {
+      "authors": "Iser, Wolfgang",
+      "database": "Johns Hopkins University Press",
+      "source": "Johns Hopkins University Press",
+      "source_site": "www.press.jhu.edu",
+      "title": "The Act of Reading: A Theory of Aesthetic Response",
+      "url": "https://www.press.jhu.edu/",
+      "year": 1978
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A house key is a small object with an unusually long memory. It fits in a pocket, hangs beside a door, and survives several owners. It also decides who enters without asking and who waits outside. In a family novel, that decision is never only practical. It marks trust, rank, shame, care, and the right to return.\n\nThe catalogue theme behind this article is a family novel following three generations in the same house. The new angle is an audit of room handover and key count. Earlier readings of such novels often praise the house as memory, symbol, or archive. This article asks a narrower and more testable question. What changes when chapters are organised by generation, by room, or by key?\n\nThe problem is that domestic space is easily described and rarely audited. Critics can call a kitchen warm, a corridor haunted, or a bedroom forbidden. Those adjectives may be true, yet they hide the mechanism producing the effect. A room becomes forbidden because someone holds its key. A kitchen becomes shared because nobody locks its drawer. Form follows access more often than commentary admits.\n\nBrazilian scholarship on the family novel stresses intergenerational transmission as a central problem [1]. What passes between generations is not only property or surname. Stories, silences, debts, gestures, and expectations also pass, often unevenly [1]. A key gives that uneven transmission a countable trace. Each handover can be located in a chapter, a room, and a relationship.\n\nDomestic space in Brazilian novels can also carry political weight beyond the family [2]. Rufinoni shows how the house in major Brazilian fiction concentrates patriarchy, confinement, and social order [2]. That warning matters for a modest invented house as well. Access rules inside a home reproduce wider rules about gender, age, labour, and obedience. Counting keys therefore counts power in miniature.\n\nThe invented novel at the centre of this audit is deliberately ordinary. A grandmother, her daughter, and her granddaughter live in or return to one house. The house has a kitchen, a front bedroom, a back bedroom, a corridor, and a yard. Seven keys circulate among the three women and a few relatives. No treasure, crime, or supernatural event drives the plot.\n\nOrdinariness is a methodological choice, not a lack of ambition. A haunted house would make every locked door signal genre before character. A mansion would confuse inheritance with wealth display. The ordinary house isolates the variable under study. When a key changes hands, readers notice because little else competes for attention.\n\nThree arrangements of the same twenty-four chapters are compared. Arrangement A presents three chronological generation blocks of eight chapters each. Arrangement B rotates through the five rooms, so each room returns across decades. Arrangement C opens most chapters with a short key ledger. The ledger names the holder of each key before the scene begins.\n\nThe research question is which arrangement best serves which literary good. Timeline clarity, room memory, generation contrast, object continuity, emotional intimacy, and rereading orientation are scored separately. A single ranking would flatten real trade-offs between those goods. The contribution of this article is a replicable audit protocol for domestic narrative form. It turns impressions about houses into counts, scales, and checkable comparisons.\n\nThe hypothesis is that chronological order will maximise timeline clarity. Room rotation should maximise room memory and generation contrast. The key ledger should maximise object continuity and rereading orientation. Emotional intimacy is expected to favour rooms over ledgers. Those predictions are stated before the scores, so the model can fail visibly.\n\nThis article does not claim evidence about real readers or real families. Every character, chapter, key, count, and score is an invented composite construction. The declaration is not a weakness to hide in a footnote. It is the condition that makes the comparison honest and repeatable. Another writer can rebuild the model and dispute every coding decision.\n\nA concrete scene clarifies why counting access matters. The grandmother lends the yard gate key to a neighbour for one afternoon. The daughter later discovers a copy hanging inside the corridor cupboard. Nobody confesses to making that copy, and nobody throws it away. Three chapters later, the granddaughter uses it during a rainstorm. The copy has become both betrayal and rescue.\n\nThat small sequence contains the whole audit problem. Chronology would place copy, discovery, and rescue far apart. Room rotation would return repeatedly to corridor and yard. The ledger would record a discrepancy between authorised and actual holders. Each arrangement tells the same events with different moral lighting. Form decides whether the copy looks like theft, prudence, or love.\n\nKeys also expose the difference between ownership and custody. The grandmother owns the house in the skeleton's legal background. The daughter, however, keeps the kitchen drawer key during the grandmother's illness. The granddaughter holds the front door key while still asking permission to enter. Custody moves faster than ownership and reveals care work earlier. A family novel that ignores custody misses where power actually sits.\n\nRooms, meanwhile, expose the difference between presence and belonging. A relative can sleep in the back bedroom without belonging there. Another can live elsewhere and still command the kitchen on Sundays. Belonging is performed through repeated access, stored objects, and unchallenged habits. Rotation makes those performances comparable across generations. The audit therefore treats belonging as a pattern, not a sentiment.\n\nThe stakes extend beyond one invented house. Many readers know a drawer they may not open. Many know a room that changed meaning after a death. Literary study should be able to discuss that knowledge precisely. Counting keys and rooms gives shared vocabulary for intimate experience. It also prevents criticism from floating into vague praise of atmosphere."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The family novel has repeatedly changed shape without losing its core question. Bernd and Soares distinguish the genealogical saga from newer memorial and filiation novels [1]. The older saga often follows chronological descent through several generations. Newer forms let descendants reconstruct ancestors through fragments, documents, and inherited silence [1]. Our three arrangements stage that historical tension inside one invented book.\n\nChronological blocks recall the classic saga and its confidence in sequence. Birth, marriage, work, illness, and death appear in the order lived. Readers always know which generation holds the floor. The cost is that rooms wait passively in the background. A kitchen seen only in youth may vanish from the granddaughter chapters.\n\nRoom rotation answers that cost by making place the recurring unit. The same kitchen hosts a grandmother commanding, a daughter negotiating, and a granddaughter recording. Repetition with variation becomes the engine of meaning. Generation contrast sharpens because the setting stays nearly constant. Readers compare gestures against the same sink, table, and window.\n\nBachelard treated the inhabited house as a topography of intimate being [3]. Rooms, drawers, corners, and thresholds organise memory and reverie in his account [3]. That insight supports coding rooms as more than scenery. A drawer is a small archive with an access rule. A corridor is a border where private and shared claims negotiate.\n\nKucała argues that inhabited houses in fiction join physical structure to mental space [4]. The house becomes a tangible link between present residents and remote experience [4]. In a three-generation novel, that link is tested at every doorway. The granddaughter touches a handle polished by two earlier hands. The object remembers even when the family story refuses to.\n\nNg likewise treats the house as a subject that acts on inhabitants [5]. Domestic space leaves material traces on the people who live inside it [5]. A key is one such trace, small enough to overlook and strong enough to exclude. Whoever holds the back-bedroom key controls privacy, storage, and one version of the past. The house acts through that distribution of access.\n\nMemory studies explain why access and transmission belong together. Assmann distinguishes communicative memory, carried in everyday interaction, from cultural memory fixed in texts and rites [6]. A family house sits between those poles. Recipes are spoken, corrected, and tasted in the kitchen. Photographs, letters, and keys fix selected memories in durable objects [6].\n\nErll presents literature as a medium of cultural memory, not merely its mirror [7]. Novels select, condense, and rearrange what a group can remember about itself [7]. Arrangement is therefore an act of memory politics. Chronology remembers descent, rotation remembers place, and the ledger remembers permission. Each order preserves some relations and lets others fade.\n\nHirsch describes postmemory as a later generation's mediated relation to earlier experience [8]. Descendants inherit stories and images so deeply that they feel like memories [8]. The granddaughter in our model inherits a key before she inherits an explanation. That sequence matters. Access can precede understanding, and possession can create obligation without consent.\n\nNarratology gives the audit its technical vocabulary. Genette separates story order from discourse order, the sequence in which events are told [9]. Arrangement A keeps those orders close, while rotation deliberately separates them. Frequency also matters, because returning to one room repeats a setting with new meaning [9]. The key ledger adds a paratextual rhythm before each scene.\n\nRicoeur argues that narrative configures time into a followable human shape [10]. A family novel must configure decades without reducing people to dates. Generation blocks follow biological time, while rooms follow inhabited duration. Keys follow the irregular time of trust, illness, quarrel, and return. Each configuration makes a different temporality readable [10].\n\nBakhtin reminds us that a novel contains competing social voices, not one neutral report [11]. In one house, those voices argue over meals, repairs, and locked drawers. The grandmother calls the back bedroom hers, while the daughter calls it storage. The granddaughter calls it an archive and asks for the key. Dialogue reveals that naming a room is already a claim.\n\nIser emphasises the reader's work in filling gaps left by the text [12]. A missing key, an unopened drawer, and an unexplained photograph invite that work. Too many gaps, however, turn invitation into confusion. Rereading orientation measures whether earlier chapters reward return visits. A good ledger can mark gaps without closing them prematurely [12].\n\nRufinoni's reading of Brazilian house novels adds a necessary caution [2]. Domestic interiors can imprison as well as shelter, especially under patriarchal order [2]. Emotional intimacy must therefore not be confused with harmony. A shared kitchen can hold tenderness and command in the same scene. Scores in this audit record intensity of relation, not approval of it.\n\nTogether, these sources predict a trade-off rather than a champion. Chronology should clarify descent but weaken place. Rotation should strengthen place and contrast but strain sequence. The ledger should strengthen objects and orientation but cool intimacy. The audit tests those predictions with explicit counts and scales.\n\nThe chronicle tradition and the family novel meet in the kitchen scene. Small domestic events carry large historical weight when form attends to them. A recipe corrected in three handwritings is a document of labour. A chair repaired three times is a document of scarcity and skill. Such objects let ordinary duration become visible without melodrama.\n\nGendered labour is central to that visibility. In the skeleton, women cook, clean, nurse, store, and remember. Their work maintains the house that later appears as inheritance. If keys pass only at a will reading, that labour disappears. Handovers during illness, travel, and quarrel restore labour to the story. Rufinoni's political reading of domestic space supports this attention [2].\n\nAge also distributes access unevenly. Children receive yard keys before bedroom keys, and copies before originals. Old people may keep symbolic keys after practical custody has moved. The grandmother's ring of keys can signify authority she no longer exercises. A ledger that records custody exposes that gap gently. Rotation exposes it through who actually opens each door.\n\nClass enters through repair, replacement, and the cost of locks. A poor household copies keys late, shares them widely, and tolerates risk. A wealthier household changes locks after every conflict. The invented family sits between those poles, careful but not secure. That position makes each copy a budget decision and a trust decision. Material detail keeps symbolism honest.\n\nSpace theory also warns against treating rooms as fixed meanings. A kitchen is not naturally warm, nor a cellar naturally secret. Meanings accumulate through repeated scenes and controlled entry [4][5]. The audit's room memory scale captures accumulation, not essence. If a room appears once, its symbolism remains asserted rather than earned. Return is what turns setting into memory.\n\nTransmission theory adds a final distinction. Some inheritances are announced, while others are absorbed through habit [1][8]. The granddaughter learns which stair complains before anyone explains the house. She learns which drawer sticks and which key must be lifted while turning. Embodied knowledge precedes documentary knowledge in domestic life. The ledger records documents, while rotation records embodiment."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite model, built for audit rather than fieldwork. Every person, room, key, chapter, count, and score is invented. No real family, house, reader, student, or community was studied. That declaration governs every number that follows. The model is a thinking instrument with transparent rules.\n\nStep one was selection of the catalogue theme. The theme is a family novel following three generations in the same house. Inclusion required a domestic setting, three generations, and repeatable rooms. Exclusion removed themes needing clinical, legal, or private real-world data. The audit angle had to be new, countable, and literary.\n\nStep two was construction of the invented novel skeleton. The skeleton has twenty-four chapters and five recurring rooms. The rooms are kitchen, front bedroom, back bedroom, corridor, and yard. Three central characters represent grandmother, daughter, and granddaughter. Six supporting relatives enter as visitors, claimants, helpers, or witnesses.\n\nSeven keys circulate through the skeleton. They open the front door, kitchen drawer, front bedroom, back bedroom, corridor cupboard, yard gate, and cellar hatch. Each key has a first holder, a reason for existing, and at least one disputed moment. The cellar hatch key is the most contested object. The kitchen drawer key is the most quietly shared.\n\nStep three defined the three arrangements precisely. Arrangement A uses three chronological blocks of eight chapters. Chapters one to eight follow the grandmother as a young mother. Chapters nine to sixteen follow the daughter leaving and returning. Chapters seventeen to twenty-four follow the granddaughter deciding whether to stay.\n\nArrangement B rotates rooms in a fixed five-room cycle. Kitchen, front bedroom, corridor, back bedroom, and yard repeat across twenty-four chapters. Generations interleave inside that cycle instead of forming blocks. A room may appear in youth, middle age, and old age within three chapters. The cycle is strict, so its benefits and costs stay visible.\n\nArrangement C keeps a broadly chronological spine but adds a key ledger. Fourteen chapters open with a ledger of two to four lines. Each ledger states who holds which key and what changed since the last ledger. Scenes then test whether possession matches the ledger's claim. Discrepancies between ledger and scene are deliberate narrative events.\n\nStep four defined six literary-good scales from zero to five. Timeline clarity measures how easily a reader can order events. Room memory measures how strongly rooms accumulate distinct associations. Generation contrast measures how sharply the three women differ in comparable situations. Object continuity measures whether keys and objects keep identity across chapters.\n\nEmotional intimacy measures closeness of relation, whether tender, resentful, or both. Rereading orientation measures how well early chapters reward later return. A score of five means the arrangement strongly serves that good throughout. A score of zero would mean the arrangement actively destroys it. Half points mark mixed but consistent performance.\n\nStep five defined four counts for the second table. Explicit key handovers count scenes where a key physically changes holder. Room returns count chapters revisiting a room already seen earlier. Object echoes count reappearances of tracked objects with changed meaning. Generation cross-references count explicit comparisons between two generations.\n\nTracked objects are the recipe book, blue cup, repaired chair, corridor photograph, and sewing box. An echo requires both reappearance and changed meaning. Mere mention in a list does not count as an echo. A cross-reference requires a character or narrator to compare generations explicitly. Silent parallels visible only to the critic do not count.\n\nStep six applied the coding rules to each arrangement. Scores were assigned from the skeleton, chapter order, and count profile together. The coder asked what a careful reader could reconstruct without notes. Predictions from theory were recorded before scoring began [3][9]. That order prevents the hypothesis from quietly rewriting the evidence.\n\nTwo sensitivity checks test whether the ranking is fragile. The first check removes emotional intimacy and recomputes five-scale means. The second check doubles the weight of timeline clarity. If rankings survive both checks, the conclusion is sturdier. If they collapse, the article must say so plainly.\n\nLimitations are substantial and stated without apology. Invented scores cannot prove how real readers respond. One skeleton cannot represent all family novels or all houses. Coding by the author risks favouring the most ingenious arrangement. The defence is transparency, not objectivity theatre. Every rule can be challenged and every sum recomputed.\n\nEthics are simple because nothing real was collected. No interviews, photographs, addresses, or family documents were used. The invented house resembles many houses without copying any one of them. That resemblance is thematic, not biographical. The model should never be cited as evidence about actual Brazilian families.\n\nA worked coding example shows how the rules operate. Chapter eleven in rotation returns to the kitchen during the daughter's return. The recipe book appears with a new correction in the daughter's handwriting. That appearance counts as one object echo. The daughter compares her soup to her mother's in dialogue. That comparison counts as one generation cross-reference.\n\nThe same chapter contains no physical key transfer. The daughter merely asks where the kitchen drawer key is kept. Asking does not count as a handover under the strict rule. The grandmother answers by opening the drawer herself. Access is demonstrated, but custody does not change. Strictness prevents the count from inflating through implication.\n\nA ledger chapter works differently. Chapter fourteen opens by stating that the daughter holds five keys. The scene then shows the granddaughter opening the yard gate. The discrepancy signals an unrecorded copy or loan. Coders count the later physical return as one handover. They also note the discrepancy as a rereading cue.\n\nScores were checked against count profiles for consistency. An arrangement with few room returns should not receive high room memory. An arrangement with many handovers should not receive low object continuity. Such cross-checks catch coder drift between tables and scales. They do not prove the scores, but they expose internal contradiction.\n\nAlternative arrangements were considered and rejected for clear reasons. A narrator-per-generation design would confound voice with order. A single-room design would sacrifice the handover question entirely. A reverse-chronology design would test memory but obscure custody chains. The chosen three arrangements isolate order, place, and access cleanly. Each differs from the others by one dominant principle."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a trade-off, not a coronation. Arrangement A, chronological blocks, leads timeline clarity at 4. 6. Arrangement B, room rotation, leads room memory at 4. 8 and generation contrast at 4. 4. Arrangement C, the key ledger, leads object continuity at 4. 9 and rereading orientation at 4. Each device wins the good it was designed to serve.\n\nComposite means compress that pattern into one ranking. Chronological blocks average 3. 72 across six scales. Room rotation averages 4. 17, a gain of 0. 45 over chronology. The key ledger averages 4. 27, only 0. 10 above rotation. Spatial and access-based orders outperform pure descent in this model. The small gap between rotation and ledger must not hide their different strengths.\n\nTable 1 records the six scale scores for each arrangement. Table 2 records handovers, room returns, object echoes, and cross-references. Reading both tables together prevents a common critical error. A high intimacy score can coexist with weak object continuity. A high continuity score can coexist with cooler emotional scenes. Literary goods travel in bundles, and bundles must be inspected whole.\n\nChronological blocks give the reader a clean family tree in motion. Nobody wonders whether the daughter is young, absent, or returned. Cause precedes effect, and inheritance arrives after a visible life. That clarity honours the classic saga described by Bernd and Soares [1]. It also makes the final decision to stay emotionally legible.\n\nThe cost of chronology appears in the rooms. The kitchen dominates the grandmother block, then recedes for eight chapters. When the granddaughter finally cooks there, the room must be rebuilt from memory. Room memory scores only 3. 4, the lowest value in Table 1. Place becomes backdrop whenever generation takes the foreground.\n\nObject continuity also suffers under pure chronology, scoring 3. 1. The blue cup breaks in chapter six and is mentioned again in chapter twenty. Eighteen chapters of silence turn an echo into an archaeology exercise. Careful readers may enjoy the excavation. Ordinary rereading orientation, at 3. 5, suggests many would miss the connection.\n\nKey handovers are rare in Arrangement A, with only five explicit scenes. Inheritance therefore looks like a legal event near the end. The grandmother keeps most keys until illness forces a transfer. That pattern hides years of informal borrowing, copying, and quiet permission. Power appears suddenly because its daily exercise was never counted [2].\n\nRoom rotation reverses the profile almost exactly. Nineteen of twenty-four chapters revisit a room already seen. The kitchen returns in chapters one, six, eleven, sixteen, and twenty-one. Each return changes who commands the stove and who washes the cup. Room memory reaches 4. 8 because association accumulates by design.\n\nGeneration contrast also peaks under rotation, at 4. The same corridor photograph is straightened by the grandmother, ignored by the daughter, and digitised by the granddaughter. One gesture, three historical attitudes. Bachelard's topography becomes comparative method rather than metaphor [3]. Readers measure change against a stable wall.\n\nThe cost of rotation is timeline clarity, which falls to 3. 7. A yard scene in old age may precede a kitchen scene in youth. Genette would call this a deliberate disordering of discourse against story [9]. Some readers experience that disorder as richness. Others spend attention on dates that should belong to faces.\n\nEmotional intimacy is strongest under rotation, at 4. 2. Returning to a room returns the reader to a relationship. The back bedroom holds a birth, a quarrel, a locked drawer, and a reconciliation. Intimacy grows because the room refuses to let any scene stay single. Ng's acting house is visible here as accumulated pressure [5].\n\nObject echoes rise to fourteen under rotation, against nine under chronology. The repaired chair appears in the yard, corridor, and kitchen across decades. Each appearance changes its meaning from thrift to shame to craft. Erll's account of literature as memory medium fits this mechanism [7]. The novel remembers by repositioning objects, not by explaining them.\n\nThe key ledger produces the most surprising profile. Object continuity reaches 4. 9, near the scale ceiling. Fourteen explicit handovers keep every key's biography visible. Readers always know whether the cellar hatch can be opened, and by whom. Suspense shifts from what is hidden to who may look.\n\nRereading orientation also peaks under the ledger, at 4. Early ledgers look like bookkeeping and later reveal themselves as confessions. A key quietly copied in chapter four explains an entry in chapter nineteen. Iser's gaps remain, but they are marked gaps [12]. The reader returns with a map of previous ignorance.\n\nTimeline clarity under the ledger is 4. 1, between the other arrangements. Dates matter less than transfers, yet transfers imply sequence. A daughter cannot return a key she has not yet received. That causal chain quietly orders events without chapter headings. Ricoeur's configured time here wears the clothes of permission [10].\n\nThe ledger's weakness is emotional intimacy, at 3. 8. Bookkeeping cools scenes that rotation would let breathe. A ledger line stating a transfer cannot replace the hand that trembles. Writers using this device must let scenes contradict or exceed the ledger. Otherwise the novel becomes an inventory with dialogue attached.\n\nGeneration cross-references are highest under rotation, with thirteen explicit comparisons. The ledger produces twelve, and chronology only seven. That ordering supports Hirsch's emphasis on mediated inheritance [8]. Descendants compare themselves to ancestors when objects force the comparison. Abstract descent alone rarely prompts the explicit sentence.\n\nSensitivity checks leave the ranking intact. Removing emotional intimacy gives means of 3. 68, 4. 16, and 4. 36. Doubling timeline weight gives means of 3. 84, 4. 10, and 4. 24. The ledger still leads, rotation still follows, and chronology still trails. The conclusion does not depend on one favourable scale.\n\nYet ranking is not recommendation. A novel about a disputed will may need ledger clarity above intimacy. A novel about grief may need room rotation and its accumulated pressure. A novel for young readers may need chronological clarity first. The audit supplies trade-offs, and the writer supplies purpose.\n\nFor teaching, the protocol offers a concrete classroom exercise. Students can map rooms and keys in a family novel chapter by chapter. They can then defend which arrangement the author chose and at what cost. That exercise serves structural and stylistic reading of literary genres. It also respects students who notice objects before themes.\n\nThe broader claim is modest but firm. In a three-generation house novel, access is form. Who holds the key decides which memories can be entered, literally and narratively. Counting handovers makes that form discussable without reducing it to arithmetic. Numbers here are lanterns, not verdicts.\n\nRoom-by-room inspection adds texture that means cannot carry. The kitchen is the most shared room and the least locked. Its drawer key matters precisely because the room itself stays open. Control hides inside openness, in stored documents and reserved ingredients. Chronology underplays that subtlety, while rotation reveals it repeatedly.\n\nThe front bedroom is the room of presentation. Visitors see its bed, photograph, and polished furniture first. Each generation rearranges it before receiving guests. The grandmother displays a wedding portrait, the daughter hides bills, and the granddaughter films a video call. Presentation is labour, and the room records changing audiences.\n\nThe back bedroom is the room of refusal. Its key is requested most and surrendered least. Letters, medicine, and a sewing box accumulate behind its door. Rotation makes refusal comparable across decades. The ledger makes refusal countable as delayed transfer. Both readings are richer than calling the room mysterious.\n\nThe corridor is the house's honest narrator. Photographs move along its wall as alliances shift. People overhear, wait, knock, and pretend not to listen there. Corridor scenes score high on cross-reference because generations pass each other. A corridor chapter rarely advances plot, yet it redistributes knowledge. That redistribution is plot in a family novel.\n\nThe yard is the room without a ceiling. Work, play, gossip, and repair happen under neighbours' eyes. The yard gate key therefore regulates reputation as well as entry. When the granddaughter opens it during rain, privacy and rescue collide. Outdoor space completes the audit because houses end at thresholds, not walls.\n\nThese inspections also explain the intimacy ordering. Rotation lets rooms accumulate emotional charge through return. Chronology lets relationships accumulate charge through sequence. The ledger lets objects accumulate charge through transfer. Intimacy follows accumulation, whichever unit the arrangement repeats. That principle may generalise beyond this skeleton, cautiously.\n\nA possible objection is that the ledger is not a literary device. It resembles bookkeeping, inventory, or stage direction more than narration. The objection identifies the device's risk and its power. Domestic life already contains lists, receipts, labels, and instructions. A novel that admits those forms honours how families actually remember. The ledger is realism at the level of paper.\n\nAnother objection concerns the author's coding of invented scores. No independent coder checked the scales in this model. That limitation is real and should temper every conclusion. The counts, however, are fully recomputable from the stated rules. Future work could give the skeleton to independent coders. Agreement or disagreement would then become evidence, not assertion."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Room handover and key count are narrative instruments in the three-generation family novel. Chronological blocks, room rotation, and the key ledger each redistribute memory, power, and attention. The objective was to audit those trade-offs with transparent invented composite scores. The method compared three arrangements of one twenty-four chapter skeleton. The results show distinct winners for distinct literary goods.\n\nTimeline clarity peaks in the chronological design, reaching 4. That design also leaves room memory weakest, at 3. 4, with fragile object continuity. Rotation lifts room memory to 4. 8, alongside sharp contrast and intimacy. Ledger chapters push object continuity to 4. 9 and guide rereading best.\n\nComposite means summarise the comparison without erasing it. Chronology averages 3. 72, rotation averages 4. 17, and the ledger averages 4. 27. Sensitivity checks preserve that ranking under two different weightings. Spatial and access-based orders outperform pure descent in this declared model. Rotation and ledger remain close overall, yet they serve different purposes.\n\nThe contribution is a replicable protocol, not a universal law. Other coders can rebuild the skeleton, dispute the rules, and recompute every sum. Real reader studies would be needed for claims about actual response. Textual studies could apply the counts to published family novels. Either extension would test this model rather than merely repeat it.\n\nA key is small enough to lose and strong enough to exclude. A room is ordinary enough to overlook and durable enough to remember. Between key and room, three generations negotiate who belongs in the house. Counting that negotiation does not flatten the novel. It shows where the novel's tenderness and power actually change hands [1][2].\n\nFor writers, the practical lesson is to choose the repeating unit deliberately. Repeat generations when descent and consequence matter most. Repeat rooms when place must remember what people deny. Repeat key transfers when permission, custody, and inheritance drive the plot. A hybrid can combine units, but hybrids must pay coordination costs. Every added system asks readers to track another pattern.\n\nFor critics, the lesson is to name mechanisms before praising atmosphere. A haunted corridor may be a corridor where knocking is required. A warm kitchen may be a kitchen whose drawer key is shared. A cold bedroom may be a room whose key never transfers. Mechanism does not kill mystery. It locates mystery where characters actually experience it.\n\nFor teachers, the audit becomes an exercise in evidence. Students can defend a score only by pointing to chapters, rooms, and transfers. Disagreement then improves reading instead of ending it. That habit serves literary study far beyond the family novel. It teaches that interpretation can be imaginative and accountable at once.\n\nThe invented house finally belongs to whoever can enter it with understanding. Legal ownership is one answer, and the novel respects it. Custody, memory, and care supply three further answers. The granddaughter's decision to stay depends on all four. A key turns, a room receives her, and three generations briefly align. That alignment is the family novel working at its smallest and strongest scale. It needs no mansion, no secret treasure, and no catastrophe to matter."
+    }
+  ],
+  "slug": "three-generation-family-novel-same-house-room-handover-key-count-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by chapter arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Chronological blocks",
+          "Room rotation",
+          "Key ledger"
+        ],
+        [
+          "Timeline clarity",
+          "4.6",
+          "3.7",
+          "4.1"
+        ],
+        [
+          "Room memory",
+          "3.4",
+          "4.8",
+          "4.2"
+        ],
+        [
+          "Generation contrast",
+          "3.8",
+          "4.4",
+          "4.0"
+        ],
+        [
+          "Object continuity",
+          "3.1",
+          "3.9",
+          "4.9"
+        ],
+        [
+          "Emotional intimacy",
+          "3.9",
+          "4.2",
+          "3.8"
+        ],
+        [
+          "Rereading orientation",
+          "3.5",
+          "4.0",
+          "4.6"
+        ],
+        [
+          "Composite mean",
+          "3.72",
+          "4.17",
+          "4.27"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Narrative counts by chapter arrangement in the declared invented composite model (24 chapters).",
+      "rows": [
+        [
+          "Count",
+          "Chronological blocks",
+          "Room rotation",
+          "Key ledger"
+        ],
+        [
+          "Explicit key handovers",
+          "5",
+          "8",
+          "14"
+        ],
+        [
+          "Room returns",
+          "11",
+          "19",
+          "15"
+        ],
+        [
+          "Object echoes",
+          "9",
+          "14",
+          "17"
+        ],
+        [
+          "Generation cross-references",
+          "7",
+          "13",
+          "12"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Who Holds the Key: Room Handover and Key Count in a Three-Generation Family Novel in One House"
+}

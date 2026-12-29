@@ -1,0 +1,265 @@
+{
+  "abstract": "The objective of this article is to audit the order call in a Saturday bakery queue chronicle. Three arrangements of one invented chronicle are compared. Regulars are named while strangers are numbered in the first arrangement. Every customer is called by number alone in the second arrangement. Every customer receives both name and number in the third arrangement. The method is a declared invented composite model with eighteen customers. Six literary goods are coded on transparent zero-to-five scales. They cover identification, fairness legibility, stranger visibility, pace, belonging, and recall. The results show a clear trade-off among the arrangements. Mixed address is warm and swift but hides the stranger. Numbers alone are fair and legible but erase the person. Names with numbers keep every good above 3.9. Composite means are 3.80, 3.70, and 4.40 respectively. The conclusion is that an order call distributes belonging in prose. A fair number builds trust, and a spoken name builds membership. The strongest chronicle lets the reader hear both together.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The bakery, queue, customers, calls, counts, and scores in this article are invented composite constructions declared as such. No real bakery, customer, reader, student, teacher, or neighbourhood was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_A = (4.6+2.7+2.4+4.4+4.2+4.5)/6 = 22.8/6 = 3.80",
+    "M_B = (2.8+4.8+3.9+3.6+3.1+4.0)/6 = 22.2/6 = 3.70",
+    "M_C = (4.4+4.5+4.7+3.9+4.6+4.3)/6 = 26.4/6 = 4.40",
+    "D_fairness = 4.8 - 2.7 = 2.1",
+    "D_stranger = 4.7 - 2.4 = 2.3",
+    "D_belonging = 4.6 - 3.1 = 1.5",
+    "Named share in A = 12/18 = 0.67"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "bakery queue chronicle",
+    "order call naming",
+    "named regulars",
+    "numbered strangers",
+    "waiting line narrative",
+    "everyday literature"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T04:01:35Z",
+  "references": [
+    {
+      "authors": "Candido, Antonio",
+      "database": "Editora da Unicamp",
+      "source": "A crônica: o gênero, sua fixação e suas transformações no Brasil",
+      "source_site": "www.editoraunicamp.com.br",
+      "title": "A vida ao rés-do-chão",
+      "url": "https://www.editoraunicamp.com.br/",
+      "year": 1992
+    },
+    {
+      "authors": "Siebert, Silvânia",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "www.scielo.br",
+      "title": "A crônica brasileira tecida pela história, pelo jornalismo e pela literatura",
+      "url": "https://doi.org/10.1590/1982-4017-140313-4713",
+      "year": 2014
+    },
+    {
+      "authors": "Mann, Leon",
+      "database": "crossref",
+      "source": "American Journal of Sociology",
+      "source_site": "doi.org",
+      "title": "Queue Culture: The Waiting Line as a Social System",
+      "url": "https://doi.org/10.1086/224787",
+      "year": 1969
+    },
+    {
+      "authors": "Schwartz, Barry",
+      "database": "crossref",
+      "source": "American Journal of Sociology",
+      "source_site": "doi.org",
+      "title": "Waiting, Exchange, and Power: The Distribution of Time in Social Systems",
+      "url": "https://doi.org/10.1086/225629",
+      "year": 1974
+    },
+    {
+      "authors": "Larson, Richard C.",
+      "database": "crossref",
+      "source": "Operations Research",
+      "source_site": "doi.org",
+      "title": "Perspectives on Queues: Social Justice and the Psychology of Queueing",
+      "url": "https://doi.org/10.1287/opre.35.6.895",
+      "year": 1987
+    },
+    {
+      "authors": "de Certeau, Michel",
+      "database": "University of California Press",
+      "source": "University of California Press",
+      "source_site": "www.ucpress.edu",
+      "title": "The Practice of Everyday Life",
+      "url": "https://www.ucpress.edu/books/the-practice-of-everyday-life/paper",
+      "year": 1984
+    },
+    {
+      "authors": "Liang, Chih-Chin",
+      "database": "sage journals",
+      "source": "Time & Society",
+      "source_site": "journals.sagepub.com",
+      "title": "Enjoyable Queuing and Waiting Time",
+      "url": "https://doi.org/10.1177/0961463X17702164",
+      "year": 2019
+    },
+    {
+      "authors": "Buell, Ryan W.",
+      "database": "crossref",
+      "source": "Management Science",
+      "source_site": "doi.org",
+      "title": "Last-Place Aversion in Queues",
+      "url": "https://doi.org/10.1287/mnsc.2020.3619",
+      "year": 2021
+    },
+    {
+      "authors": "Ülkü, Sezer; Hydock, Chris; Cui, Shiliang",
+      "database": "crossref",
+      "source": "Management Science",
+      "source_site": "doi.org",
+      "title": "Social Queues (Cues): Impact of Others' Waiting in Line on One's Service Time",
+      "url": "https://doi.org/10.1287/mnsc.2021.4282",
+      "year": 2022
+    },
+    {
+      "authors": "Brown, Roger; Gilman, Albert",
+      "database": "crossref",
+      "source": "Readings in the Sociology of Language",
+      "source_site": "doi.org",
+      "title": "The Pronouns of Power and Solidarity",
+      "url": "https://doi.org/10.1515/9783110805376.252",
+      "year": 1968
+    },
+    {
+      "authors": "Labov, William; Waletzky, Joshua",
+      "database": "crossref",
+      "source": "Journal of Narrative and Life History",
+      "source_site": "doi.org",
+      "title": "Narrative Analysis: Oral Versions of Personal Experience",
+      "url": "https://doi.org/10.1075/jnlh.7.02nar",
+      "year": 1997
+    },
+    {
+      "authors": "Rosenblatt, Louise M.",
+      "database": "Southern Illinois University Press",
+      "source": "Southern Illinois University Press",
+      "source_site": "siupress.siu.edu",
+      "title": "The Reader, the Text, the Poem: The Transactional Theory of the Literary Work",
+      "url": "https://siupress.siu.edu/",
+      "year": 1978
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On Saturday morning, a neighbourhood bakery queue is a small parliament of appetite. People arrive with coins, bags, children, dogs, and half-finished conversations. The bread is still warm, and nobody wants the last tray to cool. A chronicle of that queue therefore begins before anyone reaches the counter. It begins with the order in which people are recognised. One customer is greeted by name and asked about a granddaughter. Another customer, new to the street, receives a paper number. The queue moves in the same direction for both of them. The story, however, does not treat them as equals. The named regular enters the chronicle with a past and a family. The numbered stranger enters as a position between two other positions. This article audits that difference as a literary device. The problem is precise and easily missed by a casual reader. Who gets a name when the order is called, and who gets only a number? The answer shapes character, fairness, pace, and belonging inside the chronicle. It also shapes what a reader remembers after the page is closed. The Brazilian chronicle is well suited to such a small question. Antonio Candido praised the genre for looking at life at ground level [1]. A bakery queue is ground level in its purest Saturday form.\n\nNothing heroic happens there, and yet everything social is visible. Hunger, habit, courtesy, impatience, and memory all stand in one line. Siebert shows how the Brazilian chronicle was woven from history, journalism, and literature [2]. That mixed weaving matters for a scene built from ordinary speech. The counter call is journalism in miniature, a public announcement of turn. It is also literature, because each call distributes narrative attention. A name summons a biography, however brief that biography may be. A number summons a place, however fair that place may be. The chronicle writer chooses between those summonses at every paragraph. Most writers make the choice without noticing its cumulative effect. This audit makes the choice visible, countable, and open to revision. Three arrangements of one invented Saturday chronicle are compared here. In the first arrangement, regulars are named and strangers are numbered. In the second arrangement, every customer is called by number alone. In the third arrangement, every customer receives both name and number. The stranger is asked for a name at the counter in that version. Nothing else changes between the three arrangements of the scene. The bread, the queue, the jokes, and the weather stay constant. Only the order call changes, and with it the distribution of personhood.\n\nThe contribution of this article is an audit method for that distribution. It treats naming as a measurable literary allocation rather than decoration. It also treats numbering as a fairness device rather than coldness. Queue research has long described the waiting line as a social system [3]. Schwartz likewise treated waiting as an exchange shaped by power [4]. Larson asked how queue design touches social justice and psychology [5]. A chronicle, though, is not a service counter with better metaphors. Its queue exists twice, once in the bakery and once in prose. Fairness in the bakery concerns who is served first. Fairness in the prose concerns who becomes a person first. Those two fairnesses can agree, and they can also pull apart. A perfectly ordered queue can still produce a badly ordered story. The regulars may shine while the strangers remain cardboard silhouettes. Conversely, a numbered queue can read as fair and still feel lonely. The audit therefore separates service order from narrative order throughout. Service order stays first-come, first-served in every arrangement tested here. Narrative order varies only through the words of the order call. That separation is the methodological heart of the present article. It prevents a common confusion in readings of everyday scenes. Readers often praise a chronicle for warmth without asking who is warmed.\n\nThey also praise fairness without asking who remains anonymous inside it. Warmth for insiders can coexist with invisibility for newcomers. Fairness for everyone can coexist with a loss of local flavour. The third arrangement tests whether both goods can be held together. It asks the stranger for a name instead of assuming anonymity. That small question changes the ethics of the counter call. It also changes the rhythm of the paragraph that contains it. A name plus a number takes longer to say than either alone. The chronicle must pay for inclusion with a few extra beats. Whether that price is worth paying is an aesthetic question. This article answers it with declared invented composite data and transparent scales. Every customer, call, score, and count in the model is invented. No real bakery, queue, reader, or neighbourhood was observed or studied. The invention is declared openly so that the audit stays honest. A composite model can still reveal the logic of a device. It shows what each arrangement rewards and what each arrangement taxes. It also gives teachers a concrete scene for discussing genre. The Saturday bakery queue is familiar to almost every Brazilian reader. Students can hear the counter call before they analyse it. That familiarity makes the naming difference audible in a classroom.\n\nThe article proceeds from genre theory to queue theory and naming. It then describes the composite model and its coding rules. Results follow, with tables and equations that readers can check. The conclusion returns to the counter and to the stranger. Its claim is modest but consequential for writers of chronicles. An order call is never only an order call in prose. It is a tiny ceremony deciding who belongs to the story. A further reason for choosing the bakery is its weekly rhythm. Saturday repeats the queue with small variations every single week. Regulars return, strangers pass through, and the counter learns both. Repetition turns address into habit, and habit into local history. The chronicle can therefore show belonging accumulating across many mornings. A name heard for the fiftieth time carries forty-nine earlier greetings. A number heard once carries nothing beyond the present turn. That asymmetry grows quietly, week after week, without any decision. Nobody votes to exclude the stranger from the neighbourhood story. The exclusion happens through courtesy toward insiders alone. Auditing the call interrupts that innocent accumulation of advantage. It asks whether courtesy can be extended without being diluted. Arrangement C answers yes, at the cost of a few beats. The answer matters beyond bakeries, wherever queues organise public life.\n\nClinics, markets, school gates, and bus stops all call people forward. Each setting balances recognition, privacy, speed, and fairness differently. The bakery is the friendliest case, and therefore the clearest test. If naming fails there, it will fail in colder settings too. If naming works there, its limits elsewhere still need separate thought. The audit keeps that scope explicit from the first page."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The chronicle occupies a deliberately modest place in Brazilian letters. Candido argued that its strength lies in attention to ordinary life [1]. The genre takes a small event and finds unsuspected weight inside it. A missed bus or a bakery queue can carry a whole neighbourhood. Siebert traces how that genre joined history, journalism, and literature [2]. The joining explains the chronicle's double loyalty to fact and voice. It reports a morning, and it also performs a way of seeing. The counter call sits exactly on that double loyalty. As report, it records who was served and in what order. As voice, it decides how each person enters the reader's imagination. Genre theory therefore gives the audit its first distinction. A chronicle is not a transcript of a queue with jokes added. It is a selection, and selection always has a politics of attention. The named regular is selected for memory, kinship, and anecdote. The numbered stranger is selected for position, patience, and anonymity. Both selections can be honest, and neither is neutral. Everyday-life theory sharpens that point from another direction. De Certeau described ordinary practices as tactics within imposed structures [6]. A queue is an imposed structure of waiting and turn-taking. Customers answer it with tactics of greeting, joking, and recognition.\n\nNaming a regular is one such tactic of making the queue habitable. Numbering a stranger is the structure answering back with procedure. The chronicle records the negotiation between tactic and structure. Its literary quality often depends on how that negotiation sounds. Too much procedure, and the scene turns into a service manual. Too much familiarity, and the scene turns into a closed club. The audit asks where each arrangement sits between those failures. Queue theory supplies the second distinction, between order and justice. Mann described the waiting line as a social system with norms [3]. People in a line watch each other and enforce fairness together. Schwartz connected waiting with power and the distribution of time [4]. Who waits, and who is made to wait, expresses social rank. Larson brought social justice into the psychology of queueing design [5]. His question was how a system feels to the person inside it. A chronicle reader stands inside the queue by imagination. The reader feels the call from the position of each customer. Being named feels like recognition, and being numbered feels like processing. Neither feeling is trivial, and neither settles the fairness question. Numbers can protect a shy stranger from unwanted familiarity. Names can protect a regular from being treated as interchangeable.\n\nThe literary problem is the asymmetry between the two treatments. When only insiders receive names, recognition becomes a membership badge. When nobody receives a name, recognition disappears from the scene entirely. When everybody receives both, recognition and procedure share the call. Recent queue research supports reading such details as consequential. Liang studied how queuing and waiting time can become enjoyable [7]. Buell showed that last place in a queue lowers satisfaction [8]. Ulku and colleagues showed that others waiting changes service behaviour [9]. Those findings concern real queues rather than invented chronicles. They still warn against treating queue details as background noise. Position, visibility, and the presence of others alter experience measurably. A chronicle compresses those alterations into a handful of sentences. The compression is why a single word, a name, can matter. Naming theory supplies the third distinction, between address and identity. Brown and Gilman linked forms of address to power and solidarity [10]. A name spoken warmly signals solidarity with the person addressed. A number spoken flatly signals the power of the institution. The counter call mixes both signals in one short utterance. \"Dona Marta, number twelve\" joins solidarity to procedure in four words. \"Number twelve\" alone keeps procedure and drops the solidarity. \"Dona Marta\" alone keeps solidarity and drops the visible procedure.\n\nEach version tells the reader how to feel about the queue. Each version also tells the stranger where the door of belonging stands. Narrative theory adds a fourth distinction, between event and evaluation. Labov and Waletzky showed how oral narratives organise personal experience [11]. A queue anecdote needs orientation, complication, and some point worth telling. The order call often supplies the orientation for each new character. A name orients the reader toward a life beyond the counter. A number orients the reader toward a slot inside the morning. Evaluation follows from that orientation almost automatically. Readers judge named people as characters and numbered people as functions. That judgement is a habit of reading, not a law of nature. A skilled chronicle can fight the habit with detail and dialogue. The audit measures how much fighting each arrangement requires. Reader-response theory completes the frame with the reader's own work. Rosenblatt treated reading as a transaction between reader and text [12]. The reader brings memories of bakeries, queues, and being a stranger. Those memories fill the gaps that the chronicle leaves open. A numbered stranger invites projection, because almost anyone can occupy a number. A named regular invites recognition, because somebody specific stands there. Projection and recognition are different literary goods, not rivals by nature.\n\nThe audit scores them separately instead of collapsing them into charm. That separation keeps the comparison honest across the three arrangements. It also prevents nostalgia from winning the argument by default. A warm scene is not automatically a just scene in prose. A just scene is not automatically a memorable one either. The theoretical frame therefore yields six distinct literary goods. They are identification, fairness legibility, stranger visibility, pace, belonging, and recall. Each good can rise while another falls under the same arrangement. The approach section defines how those goods were coded and compared. The frame also explains why small verbal details deserve theory. A chronicle has little room, so every repeated device carries weight. Eighteen order calls in one scene form a pattern, not an incident. Patterns teach readers whom the neighbourhood considers fully present. They also teach newcomers whether return visits will be welcomed. Siebert's account of the genre's mixed parentage supports that reading [2]. Journalism supplies the public record of who waited and who served. Literature supplies the inner record of who mattered while waiting. History supplies the slow record of who became a regular. The order call compresses all three records into one utterance. Queue theory adds that waiting is never only lost time [3]. It is time spent watching others receive recognition or procedure.\n\nSchwartz's power analysis applies to that watching as well [4]. The stranger watches regulars being greeted by name with envy or hope. Larson's justice lens asks whether the system can justify that difference [5]. Sometimes it can, when privacy or safety requires numbered anonymity. In a bakery, though, the justification is usually only habit. Habit is the weakest defence a literary device can offer."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite model built for audit. Every customer, call, comment, score, and count here is invented. The model combines features of ordinary Saturday bakery queues. It does not describe a real bakery or a real chronicle. Invention is a feature of the design, not a hidden weakness. A composite scene can hold everything constant except one device. That constancy is impossible to guarantee with observed Saturday mornings. Real queues differ in weather, staffing, hunger, and local custom. The invented queue removes those confounders by construction and declaration. What remains is the order call and its narrative consequences. The scene contains eighteen customers arriving across one Saturday morning. Twelve are regulars known to the counter staff by name. Six are strangers visiting the neighbourhood for the first time. Each customer receives one order call at the counter. Service order is strictly first-come, first-served in all arrangements. Nobody jumps the queue, and nobody is served out of turn. The bread, prices, jokes, and weather are identical across arrangements. Only the words of the eighteen order calls change between versions. Arrangement A reproduces the common chronicle habit of mixed address. Regulars are called by name, and strangers are called by number. Twelve calls therefore carry names, and six calls carry numbers.\n\nArrangement B removes names from every call without exception. All eighteen customers are called by number alone at the counter. Arrangement C gives every customer both a name and a number. Staff ask each stranger for a name before calling the order. Twelve known names and six newly asked names appear in that version. The chronicle text around the calls stays word-for-word identical otherwise. That identity isolates the call as the single varied device. Six literary goods were coded on transparent zero-to-five scales. Character identification measures how distinctly each customer can be remembered. Queue fairness legibility measures how clearly turn order can be followed. Stranger visibility measures how fully the six newcomers become persons. Narrative pace measures how swiftly the scene moves without confusion. Belonging measures how strongly the queue feels like a shared place. Order-call recall measures how accurately calls can be repeated afterwards. A score of zero means the good is absent from the arrangement. A score of five means the good is fully realised in it. Intermediate scores record partial realisation under the stated coding rules. The coding rules were fixed before the three arrangements were scored. Identification required a name, a distinguishing detail, or both together. Fairness legibility required a visible sequence that readers could audit.\n\nStranger visibility required speech, detail, or a name for newcomers. Pace penalised repeated explanations and rewarded clean scene transitions. Belonging required signs of shared place beyond mere co-presence. Recall required calls that a reader could reproduce without the page. Those rules turn impressions into checkable judgements about the model. They do not turn invention into fieldwork, and they claim no more. Discussion counts were also invented as part of the composite model. They record fairness objections, retold strangers, and call repetitions. Such counts imitate what a reading circle might argue about afterwards. They are illustrative tallies inside the model, not observed reader data. Their role is to show which arrangement provokes which argument. Composite means summarise the six scales for each arrangement. The mean gives every literary good equal weight by design. Equal weighting is itself a declared choice, open to challenge. A teacher might weight belonging above pace for a young class. A service designer might weight fairness legibility above identification instead. The tables keep the six scales separate so readers can reweight them. Equations in the discussion show every mean and key difference. Readers can recompute each number from the table without special software. That recomputability is the audit standard adopted for this article. Three limitations bound the claims that follow from the model.\n\nFirst, invented scores cannot prove how real readers will respond. They can only expose the trade-offs built into each arrangement. Second, one bakery scene cannot represent every chronicle or queue. A bank, a clinic, and a bus stop distribute names differently. Third, asking a stranger for a name carries cultural risks. Some newcomers may prefer anonymity to friendly interrogation at dawn. The model codes the friendly version of that question only. A hostile or careless version would score very differently on belonging. Those limits are stated here so the results stay proportionate. Within them, the comparison is exact, because the scene is controlled. The same eighteen people wait, buy, joke, and leave each time. Only the ceremony of the call changes around their identical actions. Results therefore describe arrangements, not neighbourhoods, bakeries, or real readers. That modesty is what makes the audit usable for writers. A writer can test a draft against the six scales directly. A teacher can ask students to rewrite one call three ways. The exercise needs no equipment beyond a page and a pencil. It also needs honesty about which goods the rewrite sacrifices. The development section now reports the coded results arrangement by arrangement. Coding was deliberately conservative wherever judgement could inflate a score. A good needed explicit textual evidence inside the arrangement itself.\n\nWarmth implied by the setting alone earned no belonging points. Fairness implied by good intentions earned no legibility points either. That conservatism keeps the three arrangements comparable on equal terms. It also prevents the preferred arrangement from winning by atmosphere. Arrangement C had to show names, numbers, and welcome in the calls. Arrangement A had to show its exclusion in the same place. Arrangement B had to show its equality without borrowing names back. The discussion counts followed the same conservative rule throughout. An objection counted only when it named fairness, turn, or favouritism. A retold stranger counted only when a name survived the retelling. Those rules are simple enough for a classroom to reproduce. Students can code a rival scene and compare profiles in minutes. Disagreement then becomes productive, because the rules are visible to all. A disputed score points to a disputed reading of one call. That is exactly where literary argument should happen in practice. The protocol followed a fixed selection and analysis procedure throughout. Sample, criteria, inclusion, and exclusion rules were set before scoring. That protocol echoes Mann's view of the line as a social system [3]. It also keeps the audit replicable by any reader with the tables."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear trade-off among the three arrangements. Arrangement A, the mixed habit, is warm, swift, and quietly unjust. Its character identification reaches 4.6 on the zero-to-five scale. Named regulars are easy to distinguish and easy to retell. Its narrative pace reaches 4.4, the fastest of the three versions. A name alone moves the scene forward without procedural pause. Its order-call recall reaches 4.5 for the same reason. Readers remember \"Dona Marta\" far better than a bare number. Belonging also scores 4.2, because the queue feels like home. That home, however, has a door that only insiders can see. Stranger visibility falls to 2.4, the lowest score recorded anywhere. Six newcomers remain numbers between named neighbours in the prose. Queue fairness legibility falls to 2.7 for a related reason. Readers cannot audit the turn sequence from names alone. They must trust the narrator that nobody was served early. Trust is pleasant, but it is not the same as evidence. Mann's social system of the line depends on visible mutual watching [3]. Arrangement A hides that watching behind familiarity and good humour. The discussion counts expose the cost of that hiding. Nine fairness objections arise in the invented reading-circle tally. Only one of the six strangers is named in later retelling.\n\nThe chronicle is remembered as a portrait of regulars only. Its warmth is real inside the model, and so is its exclusion. Candido's ground-level attention here stops at the edge of the known [1]. The stranger stands at ground level too, yet remains unlit. Arrangement B, number alone, reverses almost every one of those results. Queue fairness legibility rises to 4.8, the highest score recorded. Every turn can be audited from the sequence of numbers. Nobody appears favoured, because nobody appears at all as a person. Stranger visibility improves to 3.9 under equal treatment. The newcomer is no longer singled out for anonymity. Everyone shares the same procedural costume at the counter. That equality answers Larson's justice question in its narrowest form [5]. The system feels fair because its rule is perfectly visible. The literary price, though, is steep and immediately audible. Character identification collapses to 2.8 in the numbered version. Eighteen numbers blur into one another across a single morning. Belonging falls to 3.1, the lowest belonging score recorded. The queue becomes a corridor rather than a shared place. Narrative pace slows to 3.6 despite the shorter calls. Readers pause to reconstruct who number nine actually was. Order-call recall reaches only 4.0, below both rival arrangements. Numbers are repeatable in sequence and forgettable as persons.\n\nDiscussion counts confirm the emotional temperature of that version. Fairness objections drop to three, the fewest of any arrangement. Yet only two strangers are named in later retelling. Readers defend the system and forget the people inside it. Schwartz warned that waiting expresses power over other people's time [4]. Arrangement B removes favouritism and keeps the power of procedure. The counter still decides, and the customer still waits to be summoned. Equality of anonymity is not the same as recognition. A chronicle built only on numbers reads like a well-run office. Its justice is legible, and its Saturday has gone missing. Arrangement C, name and number together, changes the balance decisively. Stranger visibility rises to 4.7, the highest score in that row. Asking each newcomer for a name turns a slot into a person. Belonging rises to 4.6, above the mixed habit itself. The queue feels shared because its welcome is audible to everyone. Character identification stays high at 4.4, close to arrangement A. Regulars keep their biographies, and strangers gain the beginnings of theirs. Queue fairness legibility reaches 4.5, close to the numbered version. The number still shows the turn sequence to any watching reader. Order-call recall reaches 4.3, between the two rival arrangements. A name plus a number gives memory two hooks instead of one.\n\nNarrative pace, at 3.9, is the one clear sacrifice. Each call takes longer, and six small introductions interrupt the flow. The chronicle pays roughly one extra beat per customer served. That beat is the price of admission for the stranger. Discussion counts suggest readers in the model accept that price. Fairness objections fall to four, near the numbered version's three. Five of the six strangers are named in later retelling. The retold chronicle now includes newcomers as characters with names. Brown and Gilman's solidarity signal finally reaches every customer [10]. The procedure signal reaches them too, through the spoken number. Solidarity and procedure stop competing for the same short utterance. Composite means summarise the three arrangements without hiding their profiles. Arrangement A averages 3.80 across the six literary goods. Arrangement B averages 3.70, dragged down by identification and belonging. Arrangement C averages 4.40, leading on balance rather than everywhere. It does not win pace, identification, fairness, or recall outright. It wins by refusing to abandon any single good completely. That refusal is the audit's central finding about the device. A chronicle call can be judged by its weakest good, not its strongest. Arrangement A fails the stranger while delighting the regular. Arrangement B fails the person while satisfying the auditor.\n\nArrangement C keeps every good above 3.9 on the scale. Its minimum score is higher than either rival's minimum score. Writers often optimise for charm and discover exclusion afterwards. The six-scale profile makes that discovery happen before publication instead. Teachers can use the same profile as a revision checklist. Students rewrite one call and predict which scales will move. The prediction exercise teaches genre as choice rather than decoration. Siebert's woven chronicle gains a practical thread from that exercise [2]. History, journalism, and literature meet in four spoken words. \"Dona Marta, number twelve\" reports, narrates, and welcomes at once. Recent queue findings help explain why that welcome matters. Liang showed that waiting can be experienced as enjoyable time [7]. Buell showed that visible last place corrodes satisfaction with waiting [8]. Ulku and colleagues showed that waiting others change behaviour at the counter [9]. A named stranger is no longer only a waiting other. That person becomes a neighbour in the making, at least in prose. Labov and Waletzky's orientation function is fulfilled by the name [11]. The reader knows who entered the story and why it matters. Rosenblatt's transaction then has a person to transact with [12]. Projection gives way to recognition without losing fairness legibility. De Certeau's tactic of recognition is extended to the newcomer [6].\n\nThe imposed structure of the queue remains, but its manners change. Three cautions keep this finding inside its declared limits. First, the scores are invented and cannot prove reader response. They expose trade-offs inside a controlled scene, nothing more. Second, asking for a name can misfire outside the model. A shy, hurried, or wary stranger may experience it as intrusion. The chronicle must earn the question with tone and timing. Third, some settings rightly protect anonymity over recognition. Clinics, shelters, and benefit offices are not Saturday bakeries. Numbering there can be mercy rather than coldness or exclusion. The audit therefore recommends a question, not a universal rule. Writers should ask who is named, who is numbered, and why. If the answer is mere habit, the chronicle can do better. If the answer is protection, the number may be the kind choice. Either way, the choice should be conscious and defensible in prose. The Saturday bakery, though, is a place built on recognition. Its chronicle should let the stranger hear a name called kindly. That small sound is where belonging begins for the newcomer. The profile view also clarifies what each arrangement teaches readers. Arrangement A teaches that belonging is inherited from previous Saturdays. Newcomers learn to wait quietly until the counter learns them.\n\nThat lesson may describe many neighbourhoods with uncomfortable accuracy. Description, though, is not the same as endorsement in prose. A chronicle can depict exclusion while quietly ratifying its comforts. The audit separates depiction from ratification by scoring stranger visibility. Low visibility beside high belonging signals ratified exclusion in the model. Arrangement B teaches the opposite lesson about public life. It says fairness requires everyone to surrender local identity. That lesson protects strangers and impoverishes regulars at the same time. Its low belonging beside high fairness signals procedural coldness instead. Arrangement C teaches a third lesson, about learnable welcome. Belonging there is neither inherited nor surrendered at the counter. It is offered, by name, to whoever arrived that morning. The offer costs pace, and the cost is honestly recorded. Readers can therefore judge the bargain rather than merely feel it. That judgement is the difference between sentimentality and literary ethics. Sentimentality enjoys the warm queue and forgets the numbered stranger. Literary ethics enjoys the warmth and asks who paid for it. In arrangement A, the stranger paid with invisibility every Saturday. In arrangement C, everyone paid a few seconds of pace instead. Sharing a small cost beats concentrating a large one silently. That principle travels well beyond the bakery door on Saturday.\n\nIt applies wherever a text distributes names among unequal characters. Novelists, memoirists, and journalists all face the same allocation problem. Who is named, who is described, and who is merely counted? The six scales give that old question a checkable modern form. They also give editors a language for querying a draft kindly. An editor can ask for stranger visibility without demanding sentimentality. A writer can answer with one asked name at the counter. Few revisions are cheaper, and few change the ethics more."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to test the order call. Three arrangements of one invented Saturday bakery chronicle were compared. Regulars named and strangers numbered gave warmth without fairness legibility. Numbers alone gave fairness legibility without identification or belonging. Names and numbers together kept every literary good in play. The method was a declared invented composite model with transparent scales. Its results are trade-offs, not measurements of real readers or bakeries. Arrangement A averaged 3.80 and failed the stranger most clearly. Arrangement B averaged 3.70 and failed the person most clearly. Arrangement C averaged 4.40 by abandoning no good completely. Its only clear sacrifice was narrative pace at the counter. One extra beat per call bought visibility, belonging, and recall. The conclusion follows directly from those coded results. An order call in a chronicle is a ceremony of belonging. It decides who enters the story as a person with a name. It also decides who remains a number between two neighbours. Writers should make that decision consciously, arrangement by arrangement. Teachers can make it audible by rewriting a single call. The stranger at the bakery door is listening for both sounds. A fair number tells that stranger the queue can be trusted. A spoken name tells that stranger the neighbourhood can be joined.\n\nThe best Saturday chronicle lets its reader hear both together. The audit leaves one practical habit for every chronicle writer. Read the calls aloud and listen for who sounds like a person. Then read them again and listen for who sounds like a slot. If the two lists differ by familiarity alone, revise the call. The revision may be as small as asking one name kindly. Saturday bread will still be warm when the stranger answers. A final word concerns the regulars, who lose nothing here. Their names still ring across the counter every Saturday morning. Their granddaughters are still asked about, and their orders remembered. Arrangement C does not tax familiarity to pay for fairness. It taxes only pace, by one small beat per call. That distinction should reassure writers who love warm scenes. Warmth was never the enemy of justice in this audit. Unexamined warmth was, because it stopped at the known faces. Examined warmth can learn new names without cooling at all. The bakery queue then becomes a school of neighbourhood membership. Every Saturday, somebody new hears a name called with kindness. Every Saturday, the chronicle of the street gains one more person. Over months, strangers become regulars through exactly that sound. The story and the street grow by the same small ceremony.\n\nWriters who audit their calls help that growth along in prose. They also leave readers a fairer, warmer, more memorable Saturday. The bread is warm, the queue is just, and everyone is named. That is the chronicle this audit recommends writing next time.\n\nThe next Saturday is already forming outside the bakery door. Somebody unknown will join the queue with coins and hope. The counter can call a number, or it can ask a name. This audit has shown what each choice costs and gives. Choose the call that lets the stranger become a neighbour. Then write the chronicle so the reader hears that becoming."
+    }
+  ],
+  "slug": "saturday-bakery-queue-chronicle-order-call-named-regular-numbered-stranger-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by order-call arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "A: named regulars, numbered strangers",
+          "B: number alone",
+          "C: name and number"
+        ],
+        [
+          "Character identification",
+          "4.6",
+          "2.8",
+          "4.4"
+        ],
+        [
+          "Queue fairness legibility",
+          "2.7",
+          "4.8",
+          "4.5"
+        ],
+        [
+          "Stranger visibility",
+          "2.4",
+          "3.9",
+          "4.7"
+        ],
+        [
+          "Narrative pace",
+          "4.4",
+          "3.6",
+          "3.9"
+        ],
+        [
+          "Belonging",
+          "4.2",
+          "3.1",
+          "4.6"
+        ],
+        [
+          "Order-call recall",
+          "4.5",
+          "4.0",
+          "4.3"
+        ],
+        [
+          "Composite mean",
+          "3.80",
+          "3.70",
+          "4.40"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Order-call and discussion counts by arrangement in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "A: named regulars, numbered strangers",
+          "B: number alone",
+          "C: name and number"
+        ],
+        [
+          "Named order calls",
+          "12",
+          "0",
+          "18"
+        ],
+        [
+          "Numbered order calls",
+          "6",
+          "18",
+          "18"
+        ],
+        [
+          "Fairness objections",
+          "9",
+          "3",
+          "4"
+        ],
+        [
+          "Strangers named in retelling (of 6)",
+          "1",
+          "2",
+          "5"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Named Regulars, Numbered Strangers: The Order Call in a Saturday Bakery Queue Chronicle"
+}
