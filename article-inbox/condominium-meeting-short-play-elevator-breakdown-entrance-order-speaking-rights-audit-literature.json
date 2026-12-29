@@ -1,0 +1,272 @@
+{
+  "abstract": "The objective of this article is to audit who enters first, who speaks first, and who keeps speaking rights when an elevator breakdown rearranges entrance order in a condominium meeting short play. Three entrance arrangements stage the same invented dispute over a leaking garage roof. Officers enter first and occupy the head table in the first arrangement. Residents arrive by stairwell speed after the elevator stops in the second. A shuffled door lottery assigns speaking tokens, and the chair enters last, in the third. The method is a declared invented composite model with twelve residents. It codes agenda clarity, character differentiation, conflict sharpness, turn equity, latecomer dignity, and comic timing on zero-to-five scales. The results show a trade-off between order and voice. Officer-first entry gives the clearest conflict, at 4.6, but the weakest turn equity, at 1.9. Stairwell arrival gives the strongest comic timing, at 4.6. The door lottery gives the fairest turns, at 4.8, and the highest composite mean, at 4.05. The conclusion is that entrance order is a quiet constitution for speaking rights. A short play can expose that constitution by changing only the door.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The play, residents, meeting, elevator breakdown, scores, and counts in this article are invented composite constructions declared as such. No real building, resident, meeting, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{officer} = (4.4+3.1+4.6+1.9+2.2+3.0)/6 = 19.2/6 = 3.20",
+    "M_{stairwell} = (3.2+4.5+3.8+3.4+2.8+4.6)/6 = 22.3/6 = 3.72",
+    "M_{lottery} = (3.9+4.2+4.1+4.8+4.6+3.7)/6 = 24.3/6 = 4.05",
+    "D_{equity} = 4.8 - 1.9 = 2.9",
+    "D_{dignity} = 4.6 - 2.2 = 2.4",
+    "S_{lottery} = 10/12 = 0.833 = 83.3\\%",
+    "S_{officer} = 3/12 = 0.250 = 25.0\\%",
+    "R_{interruptions} = (17-6)/17 = 11/17 = 0.647 = 64.7\\%"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "condominium meeting play",
+    "entrance order",
+    "elevator breakdown",
+    "speaking rights",
+    "stage directions",
+    "theatre of the oppressed"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:29:31Z",
+  "references": [
+    {
+      "authors": "Halleran, Michael R.",
+      "database": "taylor francis",
+      "source": "Croom Helm",
+      "source_site": "www.routledge.com",
+      "title": "Stagecraft in Euripides",
+      "url": "https://www.routledge.com/link/link/p/book/9780415744430",
+      "year": 1985
+    },
+    {
+      "authors": "Gómez-Lara, Manuel J.; Rosso, Antonio",
+      "database": "crossref",
+      "source": "Restoration and Eighteenth-Century Theatre Research",
+      "source_site": "doi.org",
+      "title": "From Margaret Cavendish to Aphra Behn: A Quantitative Analysis of Stage Directions in Restoration Comedy",
+      "url": "https://doi.org/10.5325/rectr.33.1-2.0083",
+      "year": 2021
+    },
+    {
+      "authors": "Elam, Keir",
+      "database": "Methuen",
+      "source": "Methuen",
+      "source_site": "books.google.com",
+      "title": "The Semiotics of Theatre and Drama",
+      "url": "https://www.google.co.uk/books/edition/_/xi_v83UVZjQC",
+      "year": 1980
+    },
+    {
+      "authors": "Pfister, Manfred",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "The Theory and Analysis of Drama",
+      "url": "https://doi.org/10.1017/CBO9780511553998",
+      "year": 1988
+    },
+    {
+      "authors": "Pavis, Patrice",
+      "database": "project muse",
+      "source": "University of Toronto Press",
+      "source_site": "muse.jhu.edu",
+      "title": "Dictionary of the Theatre: Terms, Concepts, and Analysis",
+      "url": "https://muse.jhu.edu/book/110058",
+      "year": 1998
+    },
+    {
+      "authors": "Boal, Augusto",
+      "database": "Pluto Press",
+      "source": "Pluto Press",
+      "source_site": "books.google.com",
+      "title": "Theatre of the Oppressed",
+      "url": "https://books.google.com/books/about/Theater_of_the_Oppressed.html?id=RUiRzwEACAAJ",
+      "year": 1979
+    },
+    {
+      "authors": "Brecht, Bertolt",
+      "database": "Hill and Wang",
+      "source": "Hill and Wang",
+      "source_site": "books.google.com",
+      "title": "Brecht on Theatre: The Development of an Aesthetic",
+      "url": "https://www.google.com.pa/books/edition/_/HyDuAAAAMAAJ",
+      "year": 1964
+    },
+    {
+      "authors": "Sacks, Harvey; Schegloff, Emanuel A.; Jefferson, Gail",
+      "database": "jstor",
+      "source": "Language",
+      "source_site": "www.jstor.org",
+      "title": "A Simplest Systematics for the Organization of Turn-Taking for Conversation",
+      "url": "https://doi.org/10.2307/412243",
+      "year": 1974
+    },
+    {
+      "authors": "Goffman, Erving",
+      "database": "University of Pennsylvania Press",
+      "source": "University of Pennsylvania Press",
+      "source_site": "bookshop.org",
+      "title": "Forms of Talk",
+      "url": "https://bookshop.org/p/books/forms-of-talk-erving-goffman/9969bbb9eec010ad?ean=9780812211122",
+      "year": 1981
+    },
+    {
+      "authors": "Carlson, Marvin",
+      "database": "Cornell University Press",
+      "source": "Cornell University Press",
+      "source_site": "books.google.com",
+      "title": "Places of Performance: The Semiotics of Theatre Architecture",
+      "url": "https://books.google.com.bo/books?id=mCyo46l-zrUC",
+      "year": 1989
+    },
+    {
+      "authors": "Kazemi, Elham; Hanif, Mohsen",
+      "database": "scielo",
+      "source": "Ilha do Desterro",
+      "source_site": "www.scielo.br",
+      "title": "Spatial Politics in Tom Stoppard's Rosencrantz and Guildenstern Are Dead",
+      "url": "https://doi.org/10.5007/2175-8026.2017v70n1p287",
+      "year": 2017
+    },
+    {
+      "authors": "Reily, Lucia; Sofiato, Cássia Geciauskas",
+      "database": "scielo",
+      "source": "Revista Brasileira de Estudos da Presença",
+      "source_site": "www.scielo.br",
+      "title": "When Theater is at the Vanguard: Ludovina Soares da Costa and The Deaf and Dumb or the Abbé de l'Épée: an Historical Drama",
+      "url": "https://doi.org/10.1590/2237-2660132026vs02",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A condominium meeting begins before anyone calls it to order. It begins at the door, with coats, keys, shopping bags, and apologies. Whoever crosses the threshold first chooses a chair without appearing to choose power. Whoever arrives later must ask, silently, where a body may still fit. This article treats that small choreography as the real first scene. Its problem is simple to state and hard to see. Does entrance order quietly decide speaking rights before the agenda is even read?\n\nThe invented short play examined here concerns twelve residents and one leaking garage roof. Rain has stained three parking bays and ruined a cardboard archive. The chair wants a repair vote before the next storm. The treasurer guards a thin reserve fund. A night-shift nurse wants the meeting kept short. An elderly resident from the ninth floor fears another special assessment. Nobody doubts that the roof matters. The dispute concerns who may define urgency, cost, fairness, and delay.\n\nThen the elevator stops between the fourth and fifth floors. Nobody is trapped, but the building loses its usual vertical shortcut. Residents descend by stairs, arrive breathless, or wait for a neighbour's arm. A mechanical failure becomes a dramaturgical instrument. It shuffles bodies that habit had sorted by office, floor, and confidence. The question is whether that shuffle merely adds comedy. Or does it redistribute the right to interrupt, propose, object, and conclude?\n\nEntrances have long carried structural weight in drama. Halleran shows how entrances and announcements rearrange attention at major junctures of a play [1]. An entrance can prepare a revelation, delay recognition, or transfer focus. In a meeting play, the same transfer happens with folding chairs. The first bodies frame the room for every later body. They decide which side looks like authority and which side looks like audience.\n\nStage directions record such transfers, yet readers often skim them. A quantitative study of Restoration comedy examined nearly nineteen thousand stage directions [2]. That scale warns against treating directions as decorative leftovers. Even a brief direction such as 'she enters last' can govern sympathy. It can also govern who receives the first explanatory speech. The present audit therefore reads entrances as allocations, not as traffic.\n\nThree arrangements stage the identical roof dispute. In the first, the chair, treasurer, and secretary enter together. They place folders, water glasses, and a printed agenda on the head table. Other residents enter singly and find the remaining chairs. In the second, the broken elevator governs arrival. Low-floor residents arrive early, while high-floor residents climb down slowly. In the third, each resident draws a numbered token at the door. Speaking order follows the token, and the chair deliberately enters last.\n\nThe dialogue stays broadly constant across the three arrangements. The same leak, estimates, objections, and vote recur each time. Only entrance order, seating, first speech, and token rights change. That restraint makes comparison possible without pretending to be fieldwork. Every resident, score, interruption, and proposal here is invented and declared. The model is a composite built for literary analysis. It does not report a real building, meeting, or neighbourhood.\n\nThis contribution is novel in a modest, usable sense. It joins entrance analysis to the politics of ordinary talk. It also gives playwrights a test they can repeat on paper. Change only the door sequence, then recount who speaks. If the hierarchy survives every shuffle, dialogue is carrying the power. If the hierarchy moves with the chairs, staging is carrying it. Either result teaches something precise about the scene.\n\nThe stakes extend beyond one roof. Meetings allocate voice in schools, unions, parishes, clubs, and housing blocks. A short play can make that allocation visible without a lecture. Comedy helps, because breathless entrances expose what minutes conceal. A resident who arrives panting may lose an argument before speaking. Another who arrives early may sound reasonable merely by sounding rested. The audit asks whether fairness can be staged, not just announced.\n\nSix literary goods guide the comparison. Agenda clarity measures whether the roof problem stays intelligible. Character differentiation measures whether residents remain distinct persons. Conflict sharpness measures whether opposing interests meet cleanly. Turn equity measures how widely speaking chances spread. Latecomer dignity measures whether delayed bodies keep authority. Comic timing measures whether entrances produce laughter with, not at, residents. No single score can settle the value of a scene. Together, they show what each door sequence buys and what it costs.\n\nConsider the physical details that a script can specify cheaply. A folder placed squarely signals preparation. A chair left askew signals that its occupant may be moved. A glass of water before three seats and none before nine others draws a map. Spectators absorb that map while pretending to listen only to words. The audit counts such signals as part of literary structure. They are the punctuation marks of a meeting scene [3].\n\nThe roof dispute was chosen because it resists heroic simplification. Water damage is urgent, yet money is finite. Delay has costs, and haste has costs. Every resident can be partly right. That balance prevents entrance order from hiding behind a villain. If the chair were corrupt, procedure would matter less. Here, decent people reproduce unequal voice through ordinary habits. The play's tension comes from that uncomfortable ordinariness.\n\nReaders may ask why a condominium, rather than a parliament or courtroom. Grand institutions announce their hierarchies openly. Robes, benches, and microphones declare who may speak. A housing meeting claims neighbourly equality while practising quiet rank. That gap between claim and practice suits short drama. The stage needs only a door, twelve chairs, and one broken machine. Within minutes, equality becomes a testable staging problem.\n\nThe building in the model has nine floors and one unreliable lift. That vertical geography gives every entrance a backstory. A second-floor resident arrives with dry shoes and steady breath. A ninth-floor resident arrives carrying weather, stairs, and delay. The audience reads those differences before any policy is mentioned. Dramatic irony begins there, in the gap between equal votes and unequal arrivals. The audit follows that gap through the whole meeting.\n\nThat is why the first minute deserves the closest reading. Before estimates, motions, or votes, the room has already sorted itself. Some residents look like hosts, and others look like guests in their own building. The distinction is quiet, visual, and easily denied. Naming it gives the short play its critical edge."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Drama theory has always known that bodies mean before speeches begin. Elam treats theatre as a system of signs rather than illustrated dialogue [3]. A chair placed behind a table is one such sign. A resident standing with a wet umbrella is another. Spectators read height, distance, facing, and stillness almost instantly. Entrance order strings those signs into a sentence. The first entrant becomes its subject, whether the script admits it or not.\n\nPfister offers a framework for analysing plays in dramatic and theatrical dimensions [4]. That double view matters for a meeting scene. Dramatically, residents argue about money, water, and responsibility. Theatrically, they compete for sightlines, pauses, and the floor. A line spoken from the head table sounds like a ruling. The same line spoken from a doorway sounds like a plea. Position changes illocutionary force without changing vocabulary.\n\nPavis gathers the technical vocabulary through which such effects can be named [5]. Terms for space, gesture, rhythm, and enunciation prevent vague praise. They let an analyst say exactly where power moved. Did the chair gain authority by entering first? Did the nurse lose it by entering during laughter? Did the secretary's notebook turn listening into surveillance? Precise terms keep those questions answerable from the text.\n\nBoal pushes the argument from interpretation toward intervention [6]. In forum theatre, spectators may replace a protagonist and test another action. The door lottery borrows that spirit without claiming Boal's full method. It asks what changes when procedure itself becomes playable. A token drawn in public makes allocation visible and contestable. Hidden allocation, by contrast, masquerades as personality or merit. The shy resident may simply have entered after every good chair vanished.\n\nBrecht likewise distrusted arrangements that present social order as natural [7]. His theatre sought to show conditions as historical and therefore changeable. An elevator breakdown performs that estrangement in miniature. For one evening, the building's vertical hierarchy stops working smoothly. High floors, usually privileged by view, become a burden. Low floors, usually passed through, become an advantage. The audience notices a structure it normally inhabits without seeing.\n\nConversation analysis supplies the mechanism linking doors to voices. Sacks, Schegloff, and Jefferson describe turn-taking as locally managed by participants [8]. A current speaker may select the next speaker. Otherwise, another participant may self-select, and the first starter gains the turn. Meetings formalise that system with chairs, lists, and agendas. Yet formal rules sit atop informal cues. Eye contact, proximity, breath, and seating still invite or discourage self-selection.\n\nGoffman's account of footing deepens that mechanism [9]. A speaker can animate words, author them, or stand as their principal. A chair reading a contractor's estimate animates another voice. A treasurer defending the reserve speaks as principal. A latecomer quoting a neighbour shifts footing mid-sentence. Entrance order affects which footing looks credible. The rested officer sounds like a principal. The breathless resident risks sounding like an interruption.\n\nCarlson reminds us that performance places carry social meanings before actors arrive [10]. A condominium hall is not a neutral container. Its noticeboard, stacked chairs, and locked cupboard already narrate ownership. The head table imports courtroom and classroom memories. Rows facing it turn neighbours into an audience. A circle would tell a different story before a word was spoken. The audit therefore treats furniture as part of the cast.\n\nSpatial politics also operates inside apparently marginal positions. Kazemi and Hanif examine how displaced courtiers inhabit a world without stable power [11]. Their reading helps here by contrast. In the meeting play, power looks stable until the elevator fails. Marginal residents suddenly discover that centrality was partly logistical. The doorway, usually a margin, becomes the place where order is remade. Whoever controls the threshold briefly controls the constitution.\n\nBrazilian theatre history adds a warning about whose presence counts as central. Reily and Sofiato trace a nineteenth-century staging that preceded an institution for deaf education [12]. Their case shows performance rearranging public attention around a marginalised figure. A condominium play works at a humbler scale. Still, the principle survives translation. Staging can move a person from background to protagonist. It can also keep that person decorative while praising inclusion.\n\nThese sources converge on one theoretical claim. Entrance order is a pre-dialogue distribution of attention, credibility, and turn rights. It does not determine every later speech. A forceful latecomer can seize the floor. A timid chair can lose it despite the head table. But distributions create defaults, and defaults are expensive to fight. The audit measures those defaults instead of celebrating exceptions.\n\nThe claim also clarifies what fairness would require on stage. Equal minutes alone would not suffice. A resident may speak often yet never set the agenda. Another may speak once and frame every later choice. Fair staging must distribute first words, questions, interruptions, and proposals. It must also protect the dignity of bodies that arrive slowly. The six scales in this article follow from that richer definition.\n\nGenre matters because a short play has no time for gradual correction. A novel can redistribute sympathy across three hundred pages. A twenty-minute scene must allocate attention almost immediately. First entrances therefore carry unusual weight. They establish whose problem the audience thinks it is watching. Later entrances must either confirm that ownership or fight it. The audit's focus follows from the form itself, not from novelty seeking [4].\n\nComedy adds a further theoretical complication. Laughter can equalise a room by puncturing pomposity. It can also ratify cruelty toward the slowest body. Timing decides which effect dominates. A pause before a breathless entrance invites affection. A laugh track of neighbours can turn breath into stigma. The comic timing scale therefore rewards release without humiliation. It refuses to treat every laugh as democratic evidence.\n\nPower in this article means something narrower than domination. It means the practical capacity to frame, question, propose, and be recorded. A resident may possess legal voting rights yet lack that capacity. Another may lack office yet command every pause. Entrance order influences capacity through visibility and entitlement. That definition keeps the analysis literary and observable. It avoids grand claims about society while still naming real inequality [11].\n\nMinutes and memory complete the theoretical picture. What gets recorded becomes what the building later believes happened. Early speakers therefore enjoy a second advantage after the meeting. Their framing enters the archive, while late objections become footnotes. Reily and Sofiato show how performance can redirect institutional memory [12]. A meeting play shows the same process at table scale. The notebook is never merely a notebook."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model, built for comparison. Twelve fictional residents meet to decide on garage roof repairs. Their floors, offices, ages, and interests stay fixed across arrangements. The chair lives on the second floor and favours immediate repair. The treasurer lives on the seventh and fears depleting reserves. The secretary lives on the third and records every promise. The nurse works nights and sleeps through daytime drilling. The ninth-floor pensioner opposes another assessment. Seven further residents hold mixed, shifting positions.\n\nStep one fixed the dramatic material before any scoring began. The agenda contains the leak report, two repair estimates, and a vote. Each arrangement uses the same twelve speaking residents. Each keeps the same roof, rain damage, and reserve fund. Each ends with a conditional repair approval. Holding those elements constant isolates the door sequence. It also prevents a livelier plot from disguising a weaker procedure.\n\nStep two defined the three entrance arrangements precisely. Officer-first entry sends chair, treasurer, and secretary in together. They arrange the head table before anyone else appears. Stairwell arrival follows the elevator breakdown without correction. Arrival order depends on floor, mobility, and who helps whom. Door-lottery entry shuffles speaking tokens at the threshold. The chair enters last and draws no privileged token. Seating in the lottery follows token order around a shallow arc.\n\nStep three set the coding criteria before assigning any scores. Agenda clarity rewards a problem that stays visible through dispute. Character differentiation rewards distinct motives, speech habits, and silences. Conflict sharpness rewards direct opposition without muddle. Turn equity rewards a wide spread of first and later turns. Latecomer dignity rewards delayed residents who retain credibility. Comic timing rewards entrances that release tension without humiliation. Each scale runs from zero to five.\n\nScores were assigned by analytic coding of the invented scene. They are not measurements of real people or performances. Their purpose is transparency, not false precision. A reader can dispute any score and recompute every mean. The arithmetic is deliberately simple enough to check by hand. Composite means average the six scales with equal weights. Equal weighting is itself a stated choice, not a discovery.\n\nCounts supplement the scales in a second table. Speaking turns count each recognised contribution to discussion. Distinct early speakers count voices heard in the first third. Interruptions count successful seizures of the floor. Proposals heard count suggestions that receive discussion. Chair interventions count rulings, summaries, and redirections. These counts describe the same invented model. They should not be read as survey data.\n\nInclusion and exclusion rules kept the model honest. Greetings, laughter, and chair-scraping do not count as speaking turns. A question counts when another resident answers it. An interruption counts only when the first speaker yields. A proposal counts only when costs or timing are discussed. Those rules favour audible influence over mere noise. They also mirror the turn-allocation logic described earlier [8].\n\nThe analysis compares arrangements rather than ranking residents. No resident is treated as naturally dominant or naturally silent. The same nurse can be marginal in one staging and central in another. That movement is the evidence the audit seeks. If scores changed only with personality, procedure would matter little. If they move with entrances, the door deserves theoretical attention. The comparison also guards against blaming quiet people for structural placement.\n\nLimitations are plain and should stay attached to every result. One invented play cannot represent all meetings or all cultures. Scores compress timing, gesture, and vocal quality into numbers. Equal weights may undervalue dignity or overvalue comedy. A live production could overturn several codings through acting alone. The model therefore offers a rehearsal tool, not a law. Its value lies in making assumptions visible enough to argue with.\n\nA final procedural safeguard concerns the elevator itself. The breakdown must never become a joke about disability or age. Slow arrival signals a building failure, not a personal defect. That distinction shapes the dignity scale directly. Arrangements lose points when laughter targets a breathless body. They gain points when neighbours make room, literally and conversationally. Comedy remains welcome, but its target matters.\n\nA sensitivity check accompanied the main coding. Each scale was mentally shifted by half a point in turn. The lottery retained the highest composite under every single shift. Officer-first entry retained the lowest composite under every shift. Stairwell arrival stayed in the middle. That stability does not prove the scores true. It shows that the ranking does not depend on one fragile judgement. Readers may still dispute the values themselves.\n\nWeights received a similar check. Doubling turn equity widened the lottery's advantage. Doubling agenda clarity narrowed it without reversing the ranking. Doubling comic timing lifted stairwell arrival close to the lottery. Those movements are informative rather than embarrassing. They reveal which values a producer must choose between. A festival seeking laughter might stage the stairwell version. A tenants' association seeking voice might choose tokens.\n\nThe coding also separated first speech from first proposal. First speech often belongs to whoever welcomes the room. First proposal sets the range of imaginable solutions. Officer-first entry gave both to the same small group. The lottery separated welcome, framing, and proposal across residents. That separation explains much of the equity gain. It also suggests a minimal reform for real meetings. Rotate the welcome, and invite proposals before presenting official options.\n\nOne further rule governed the invented dialogue. No resident received a speech longer than ninety seconds. That ceiling prevented a single monologue from swamping procedure. It also matched the short-play form under examination. Long speeches can be magnificent, but they hide allocation effects. Short turns expose who may start, stop, and redirect talk. The counts consequently reflect access rather than eloquence alone."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show three different meetings hiding inside one agenda. Officer-first entry produces the sharpest conflict, scoring 4.6. The head table gives opposition a clear address. Residents know whom to challenge and where to look. Agenda clarity also peaks here, at 4.4. Folders, estimates, and a printed order make the roof legible. Yet turn equity collapses to 1.9, the lowest score recorded. Order arrives early and then refuses to share itself.\n\nThat collapse has a visible mechanism. The chair opens, the treasurer explains, and the secretary confirms. By the time other residents speak, the problem already has a frame. Repair means urgency, caution means delay, and delay means another leak. A resident who questions the estimate sounds obstructive. The first three entrances have supplied the meeting's grammar. Later speakers must argue inside sentences they did not help compose. Halleran's account of entrance and focus predicts exactly this transfer [1].\n\nCounts sharpen the same finding. Only three distinct speakers appear in the first third. Seventeen interruptions succeed across the meeting. Four proposals receive real discussion. Fourteen chair interventions are needed to restore order. The paradox is instructive. The most controlled entrance produces the most corrective control later. Suppressed turns return as interruptions rather than contributions. A tidy door can manufacture an untidy floor.\n\nStairwell arrival reverses several values. Comic timing rises to 4.6, the highest score in that row. Breathless entrances punctuate speeches with physical counterpoint. A resident descends nine floors and arrives during the cost debate. Another brings a torch, a mop, and an opinion. Character differentiation reaches 4.5. Bodies announce histories before mouths explain positions. The building itself becomes a cast member with faulty machinery.\n\nYet stairwell fairness is only partial. Turn equity improves to 3.4, well above officer-first entry. Seven distinct speakers appear in the first third. Interruptions fall to eleven, and seven proposals are heard. Still, arrival speed becomes a new hierarchy. Low-floor residents claim chairs near the table. High-floor residents enter apologising for existing at altitude. Latecomer dignity reaches only 2.8. Chance has replaced office, but chance still favours the nearby and able.\n\nAgenda clarity falls to 3.2 in the stairwell arrangement. Each new entrance restarts greetings, seating, and partial summaries. The roof leak competes with knees, keys, and wet shoes. Conflict sharpness also softens to 3.8. Opposition remains, but it arrives in fragments. That softness is not simply a defect. Fragments let neighbours help one another into the room. Care becomes visible, even while decision-making slows. The scene gains warmth and loses procedural edge.\n\nThe door lottery produces the strongest overall profile. Its composite mean reaches 4.05, above 3.72 and 3.20. Turn equity rises to 4.8. Latecomer dignity rises to 4.6. Ten of twelve residents speak in the first third. Interruptions fall to six, while nine proposals are heard. Chair interventions drop to five. Randomised entry, paradoxically, creates the most deliberate equality.\n\nThe mechanism is not randomness alone. Tokens make allocation public before anyone can capture it. Each entrant carries a visible right to a future turn. Waiting therefore feels different from exclusion. A quiet resident holds a numbered promise. A confident resident cannot convert early arrival into extra authority. The chair entering last completes the signal. Authority accepts the same threshold discipline as everyone else. Boal's participatory impulse finds a procedural cousin here [6].\n\nAgenda clarity in the lottery scores 3.9, below officer-first entry. The opening takes longer because tokens must be drawn and explained. Character differentiation scores 4.2, slightly below stairwell arrival. Conflict sharpness scores 4.1, below the head-table confrontation. Comic timing scores 3.7, respectable but not exuberant. The lottery trades some polish for a fairer distribution. That trade is the article's central evidence. Fairness costs minutes, and the cost should be budgeted openly.\n\nSpeaking rights also change in quality, not only quantity. In officer-first entry, late speakers mostly react. They ask for clarification or plead for exceptions. In the lottery, early token holders frame questions themselves. The nurse raises drilling hours before the vote hardens. The pensioner proposes phased payments while estimates remain open. Proposals heard rise from four to nine. That increase matters more than raw turn totals. A right to react is weaker than a right to propose.\n\nGoffman's footing helps explain the dignity gap [9]. A breathless latecomer often begins with apology. Apology casts the speaker as a debtor before the argument starts. Token holders begin with a number, not an apology. Their footing is that of entitled participants awaiting a turn. The chair-last rule strengthens that entitlement. Nobody must beg the table for recognition. Recognition was distributed at the door, in public.\n\nCarlson's spatial warning also survives the numbers [10]. The lottery uses a shallow arc rather than rows. That seating choice is part of the arrangement, not a neutral backdrop. A token system with a head table might perform worse. Likewise, officer-first entry in a circle might soften hierarchy. Future variants should separate door order from furniture. The present model bundles them as staging packages. Playwrights usually bundle them too, which makes the package worth auditing.\n\nBrechtian estrangement appears most clearly in the stairwell version [7]. The broken elevator denaturalises vertical privilege for one evening. Spectators notice that convenience had been masquerading as competence. The lottery then converts noticing into redesign. That sequence matters for political theatre. Exposure alone can become another entertainment. A changed procedure gives exposure somewhere to go. The audience leaves with a token, not only a laugh.\n\nSeveral objections deserve direct answers. First, a lottery may feel artificial in a realist play. The objection has force, but meetings already use artificial devices. Agendas, minutes, proxies, and speaking lists are inventions too. Second, equal turns may waste expertise. The treasurer should explain reserves at length when needed. Equity here means access to framing, not identical minutes. Third, comedy may suffer when procedure improves. Scores suggest a modest loss, not a collapse.\n\nThe audit also reveals a hidden character: the secretary's notebook. In officer-first entry, minutes ratify the officers' frame. In stairwell arrival, minutes chase a moving room. In the lottery, minutes record proposals from ten early speakers. The written record therefore inherits the door sequence. Future disputes will cite those minutes as neutral history. They are not neutral. They preserve whoever managed to become audible first. Stage directions, again, are evidence rather than decoration [2].\n\nFor playwrights, the practical lesson is concrete. Draft the entrance sequence before polishing the argument. List who enters, who waits, who sits where, and who speaks first. Then shuffle that list and read the scene again. Mark every line whose authority changes with position. Those lines reveal the play's hidden constitution. Revising them may matter more than adding another speech. A door can do the work of a paragraph.\n\nFor meeting organisers, the lesson is equally practical. Publish the speaking rule before the meeting begins. Protect latecomers from apology rituals. Invite proposals before officers frame every option. Count distinct early speakers, not only total attendance. Those steps cost little and change much. They also respect bodies that buildings serve badly. A broken elevator should not become a broken franchise.\n\nOne scene within the model deserves closer reading. The pensioner enters ninth in the stairwell arrangement, carrying a folded umbrella. She apologises twice before reaching a chair. Her phased-payment proposal then arrives as a request for mercy. In the lottery, she enters fourth with token four visible. The same proposal arrives as financial design. Nothing in her character changed. Her footing changed, and the room heard a different woman [9].\n\nThe nurse shows the opposite movement. Officer-first entry seats her near the door, half outside the circle of attention. Her warning about daytime drilling sounds like a private complaint. Stairwell arrival brings her in early from the first floor. She suddenly sounds like the building's practical conscience. The lottery gives her token two and a central seat. Expertise, it turns out, had been waiting for placement. The play exposes how easily competence is confused with position.\n\nThese movements caution against casting by temperament alone. Directors often give the floor to naturally commanding performers. That choice can conceal a script's procedural unfairness. A quieter actor with an early token may reveal more. Conversely, a commanding latecomer may rescue a weak arrangement. Performance can compensate for structure, but compensation is not redesign. The audit asks what the text distributes before charisma intervenes [5].\n\nThe vote itself changed less than the discussion before it. All three arrangements approved conditional repairs. That sameness is precisely why procedure matters. A fairer door did not guarantee a different outcome. It changed who could shape conditions, timing, and payment terms. Democratic quality often lives in those conditions. Counting only the final vote would erase the article's main finding."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the door. Entrance order allocated speaking rights in every arrangement tested. Officer-first entry maximised agenda clarity and conflict sharpness. It also minimised turn equity and latecomer dignity. Stairwell arrival maximised comic timing and character differentiation. It replaced office hierarchy with the hierarchy of proximity. The door lottery maximised equity, dignity, and composite quality. Its mean of 4.05 exceeded 3.72 and 3.20.\n\nThe objective was to audit that allocation, not to crown a universal procedure. The method compared three stagings of one invented condominium dispute. The results show that first entrances frame later speech. They also show that public tokens can redistribute that framing power. Speaking rights therefore begin before the first agenda item. They begin when a body crosses a threshold and finds, or fails to find, a chair.\n\nTheory and model agree on the mechanism. Entrances rearrange attention [1], and stage directions preserve that rearrangement [2]. Turn-taking rules then operate inside the arranged room [8]. Footing shifts with breath, apology, and entitlement [9]. Space itself argues before dialogue begins [10]. A playwright who ignores those layers writes only half the scene. The other half is choreography wearing ordinary clothes.\n\nThe contribution is a repeatable audit for short plays and real meetings. Change the entrance order, keep the dispute, and recount the voices. Watch distinct early speakers, interruptions, proposals, and chair interventions. Ask whether latecomers must apologise before they may argue. Ask who frames the problem and who merely reacts. Those questions expose power without requiring villains. Most hierarchies in the model were procedural, not personal.\n\nLimitations remain part of the finding. The residents, scores, and counts are invented composites. Acting, culture, disability access, and building design could alter every coding. Equal weights are a transparent choice, not a moral proof. Even so, transparency is the point. A reader can challenge a score, change a weight, and recompute. The argument survives disagreement because its machinery is visible.\n\nA condominium meeting may seem too small for dramatic theory. That smallness is its virtue. Everyone has waited at a door while others settled into authority. Everyone has arrived breathless and felt an argument shrink. The short play turns that familiar humiliation into form. Then it offers a fairer form, token by token. Who enters first need not speak first. Who speaks first need not rule the room.\n\nThe elevator will eventually be repaired. That repair should not restore the old invisibility. Once residents have seen arrival order become speaking order, habit loses innocence. They can keep the token bowl beside the attendance sheet. They can rotate the chair's entrance and protect slow arrivals. Small rituals can preserve what the breakdown accidentally taught. The play ends, but its procedure can remain in the hall.\n\nFor literature, the lesson is formal as much as civic. A stage direction is a tiny law governing bodies in space. Repeated laws become a constitution for the scene. Writers revise dialogue endlessly and entrances hardly at all. This audit suggests reversing that habit for one draft. Move the door sequence first, then listen to every speech again. Some lines will gain authority, and others will lose their disguise.\n\nThe final image is therefore not the repaired roof. It is twelve residents entering without apology. Each carries a token, a chair, and a right to propose. The chair enters last and smiles at the unfamiliar view. From the doorway, the room looks less like an audience. It looks like a public that has learned how it assembles. That learning is the short play's real repair.\n\nA last caution belongs beside the token bowl. Procedure can become its own theatre of fairness. Tokens mean little if officers ignore the proposals they protect. The audit therefore values proposals heard, not tokens displayed. Any real adoption should recount voices after several meetings. If the same three residents still frame every issue, redesign has failed. The door must keep answering for the room.\n\nSo the audit ends where the play begins, at the threshold. Watch the door, count the early voices, and protect the late arrival. A fairer entrance will not repair a roof by itself. It will decide whose knowledge counts while the repair is chosen. That decision is literature, procedure, and neighbourliness at once."
+    }
+  ],
+  "slug": "condominium-meeting-short-play-elevator-breakdown-entrance-order-speaking-rights-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by entrance arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Officer-first",
+          "Stairwell arrival",
+          "Door lottery"
+        ],
+        [
+          "Agenda clarity",
+          "4.4",
+          "3.2",
+          "3.9"
+        ],
+        [
+          "Character differentiation",
+          "3.1",
+          "4.5",
+          "4.2"
+        ],
+        [
+          "Conflict sharpness",
+          "4.6",
+          "3.8",
+          "4.1"
+        ],
+        [
+          "Turn equity",
+          "1.9",
+          "3.4",
+          "4.8"
+        ],
+        [
+          "Latecomer dignity",
+          "2.2",
+          "2.8",
+          "4.6"
+        ],
+        [
+          "Comic timing",
+          "3.0",
+          "4.6",
+          "3.7"
+        ],
+        [
+          "Composite mean",
+          "3.20",
+          "3.72",
+          "4.05"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Discussion counts by entrance arrangement in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Officer-first",
+          "Stairwell arrival",
+          "Door lottery"
+        ],
+        [
+          "Speaking turns",
+          "48",
+          "52",
+          "55"
+        ],
+        [
+          "Distinct speakers in first third",
+          "3",
+          "7",
+          "10"
+        ],
+        [
+          "Successful interruptions",
+          "17",
+          "11",
+          "6"
+        ],
+        [
+          "Proposals heard",
+          "4",
+          "7",
+          "9"
+        ],
+        [
+          "Chair interventions",
+          "14",
+          "9",
+          "5"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Who Enters First Speaks First: Elevator Breakdown, Entrance Order and Speaking Rights in a Condominium Meeting Short Play"
+}
