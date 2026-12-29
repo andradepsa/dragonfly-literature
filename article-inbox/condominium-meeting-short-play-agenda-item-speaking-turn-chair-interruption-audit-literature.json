@@ -1,0 +1,304 @@
+{
+  "abstract": "The objective of this article is to audit how agenda order, speaking turns, and chair interruptions turn a condominium meeting into a short play about power. The method compares three invented composite versions of the same twelve minute scene, each with ninety six coded speaking turns and four agenda items. In the first version one resident chairs every item and interrupts freely. In the second version a visible timer limits each intervention to forty seconds. In the third version the chair rotates at every agenda item. The results show that rotation raises the composite literary score from 3.43 to 4.38 on a zero to five scale. Minority voice rises from 2.2 to 4.6, while interruptions fall from twenty seven to nine. Timed turns improve agenda clarity most, yet they flatten dramatic tension more than rotation does. The conclusion is that procedure itself can serve as plot machinery in miniature drama. The contribution of this study is a new approach for reading meeting scenes through turn ledgers. That ledger links genre structure, dialogue ethics, and the small humiliations of shared buildings.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The play, building, residents, meeting, counts, and scores in this article are invented composite constructions declared as such. No real condominium, resident, caretaker, student, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{monopoly} = (3.9+3.1+4.6+3.8+2.2+3.0)/6 = 20.6/6 = 3.43",
+    "M_{timed} = (4.6+3.7+3.4+3.5+4.3+4.1)/6 = 23.6/6 = 3.93",
+    "M_{rotating} = (4.2+4.5+4.4+4.2+4.6+4.4)/6 = 26.3/6 = 4.38",
+    "S_{Marta,monopoly} = 38/96 \\times 100 = 39.6\\%",
+    "S_{Marta,rotating} = 19/96 \\times 100 = 19.8\\%",
+    "D_{minority} = 4.6 - 2.2 = 2.4",
+    "R_{interruptions} = (27-9)/27 \\times 100 = 66.7\\%"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "condominium meeting",
+    "short play dialogue",
+    "speaking turns and interruptions",
+    "theatre semiotics",
+    "conversation and politeness",
+    "speech, talk and minority voice"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:57:53Z",
+  "references": [
+    {
+      "authors": "Pfister, Manfred",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "The Theory and Analysis of Drama",
+      "url": "https://doi.org/10.1017/CBO9780511553998",
+      "year": 1988
+    },
+    {
+      "authors": "Boal, Augusto",
+      "database": "Pluto Press",
+      "source": "Pluto Press",
+      "source_site": "www.plutobooks.com",
+      "title": "Theatre of the Oppressed",
+      "url": "https://www.plutobooks.com/product/theatre-of-the-oppressed/",
+      "year": 1979
+    },
+    {
+      "authors": "Elam, Keir",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.tandfonline.com",
+      "title": "The Semiotics of Theatre and Drama",
+      "url": "https://doi.org/10.4324/9780203993309",
+      "year": 2002
+    },
+    {
+      "authors": "Aston, Elaine; Savona, George",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.tandfonline.com",
+      "title": "Theatre as Sign-System: A Semiotics of Text and Performance",
+      "url": "https://doi.org/10.4324/9781315002576",
+      "year": 1991
+    },
+    {
+      "authors": "Bakhtin, Mikhail M.",
+      "database": "University of Texas Press",
+      "source": "University of Texas Press",
+      "source_site": "utpress.utexas.edu",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1981
+    },
+    {
+      "authors": "Austin, John L.",
+      "database": "Harvard University Press",
+      "source": "Harvard University Press",
+      "source_site": "www.hup.harvard.edu",
+      "title": "How to Do Things with Words",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 1962
+    },
+    {
+      "authors": "Sacks, Harvey; Schegloff, Emanuel A.; Jefferson, Gail",
+      "database": "jstor",
+      "source": "Language",
+      "source_site": "www.jstor.org",
+      "title": "A Simplest Systematics for the Organization of Turn-Taking for Conversation",
+      "url": "https://doi.org/10.2307/412243",
+      "year": 1974
+    },
+    {
+      "authors": "Schegloff, Emanuel A.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "Sequence Organization in Interaction: A Primer in Conversation Analysis",
+      "url": "https://doi.org/10.1017/CBO9780511791208",
+      "year": 2007
+    },
+    {
+      "authors": "Goffman, Erving",
+      "database": "University of Pennsylvania Press",
+      "source": "University of Pennsylvania Press",
+      "source_site": "www.upenn.edu",
+      "title": "Forms of Talk",
+      "url": "https://www.upenn.edu/pennpress/",
+      "year": 1981
+    },
+    {
+      "authors": "Brown, Penelope; Levinson, Stephen C.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "Politeness: Some Universals in Language Usage",
+      "url": "https://doi.org/10.1017/CBO9780511813085",
+      "year": 1987
+    },
+    {
+      "authors": "Levinson, Stephen C.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "Pragmatics",
+      "url": "https://doi.org/10.1017/CBO9780511813313",
+      "year": 1983
+    },
+    {
+      "authors": "Svendsen, Zoë",
+      "database": "Bloomsbury",
+      "source": "Methuen Drama",
+      "source_site": "www.bloomsbury.com",
+      "title": "Theatre & Dramaturgy",
+      "url": "https://www.bloomsbury.com/",
+      "year": 2023
+    },
+    {
+      "authors": "Hall, Christopher; Dall, Tanja",
+      "database": "jstor",
+      "source": "Policy Press",
+      "source_site": "www.jstor.org",
+      "title": "Examining Talk and Interaction in Meetings of Professionals and Service Users",
+      "url": "https://doi.org/10.2307/j.ctv1gbrw72.8",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A condominium meeting looks like poor material for drama. Nobody crosses an ocean, inherits a kingdom, or discovers a buried letter. The stakes are a leaking garage roof, a noisy lift, a courtyard gate, and the monthly fee. Yet anyone who has sat through such a meeting knows its theatrical charge. A neighbour arrives with printed photographs. Another neighbour guards the minutes like a family archive. The chair smiles while quietly deciding whose complaint counts as an agenda item. Small rooms concentrate power because exit is expensive and memory is long.\n\nThe catalogue theme behind this article is a short play about a condominium meeting that becomes a dispute over power. That theme belongs to the study of structural and stylistic peculiarities of literary genres. A short play cannot sprawl across generations or continents. It must compress conflict into entrances, exits, pauses, and the order in which people are allowed to speak. Genre analysis therefore asks how formal limits produce meaning rather than merely containing it [1]. In miniature drama, a rule about speaking time can do the work that a sword does in tragedy.\n\nBrazilian theatre offers a strong reason to take such a room seriously. Augusto Boal treated the stage as a rehearsal space where spectators could test other arrangements of authority [2]. A condominium meeting is already a rehearsal of that kind, although nobody calls it theatre. Residents practise obedience, evasion, alliance, and revenge through procedure. The person who controls the agenda controls which version of the building becomes official. The person who writes the minutes controls what the evening will have meant.\n\nThis article audits that control with a simple ledger. The scene, the building, the residents, and every count reported here are invented composite constructions. They are declared as invented from the start, so no real meeting is being described or judged. Three versions of one scene are compared. Each version keeps the same six characters, the same four agenda items, and the same ninety six speaking turns. Only the rule for allocating the floor changes between versions. That single change lets the analysis separate character from procedure.\n\nIn the first version, Marta chairs the whole meeting and interrupts whenever she judges an intervention repetitive. She is competent, funny, and sincerely convinced that order is kindness. In the second version, a kitchen timer limits every intervention to forty seconds. The timer sits on the table where everyone can see it. In the third version, the chair rotates whenever the agenda moves to a new item. Marta still opens the meeting, but she must later speak as an ordinary resident.\n\nThe four agenda items stay constant across the three versions. Item one concerns water stains spreading across the garage ceiling. Item two concerns a proposal to replace the courtyard gate motor. Item three concerns noise from a rented flat after ten at night. Item four concerns raising the monthly fee to build a repair reserve. Each item mixes money, blame, and belonging in different proportions. Together they give the short play a beginning, a middle, and a vote that can fail.\n\nSix characters carry the dispute. Marta, the long serving chair, believes a meeting without her hand would dissolve into gossip. Tomas, the treasurer, trusts spreadsheets more than speeches and fears any reserve fund without a ceiling. Lucia lives on the ground floor and hears every gate failure through her bedroom wall. Pedro rents a small flat and suspects owners treat tenants as temporary people. Irene, the oldest owner, remembers when the building had a doorman and a garden. Jorge, the caretaker, knows where every pipe runs but is rarely invited to sit down.\n\nThe research problem is precise. Does fairer procedure make the scene better drama, or does it merely make it nicer? A meeting can become just and dull at the same time. A chair can dominate a room and still give a play its sharpest lines. The audit therefore refuses to equate virtue with literary quality. It scores agenda clarity, character distinctness, power tension, comic timing, minority voice, and ending credibility separately. A version may win on fairness while losing on tension, and that trade off is the interesting result.\n\nThe contribution claimed here is modest but usable. Meeting scenes are usually read through theme, symbol, or social satire. This article adds a turn ledger that counts who speaks, who interrupts, and which agenda item survives to a vote. The new approach treats procedure as a dramatic character with entrances and habits. It also gives students a repeatable way to compare drafts of the same scene. Changing one rule and recounting the turns shows exactly where power moved.\n\nThree questions organise the analysis. First, how does the allocation of turns change the visibility of each character? Second, what happens to tension and comedy when interruption becomes harder? Third, can an ending feel credible when the loudest resident no longer controls the final summary? The answers matter beyond one invented building. Classrooms, unions, parishes, and family councils all stage the same miniature struggle. Literature notices that struggle whenever an agenda, a gavel, or a timer enters the room.\n\nThe building itself deserves a sentence of introduction. It has forty two flats, one lift that sighs between floors, and a courtyard where bicycles compete with plant pots. The garage ceiling stains map the plumbing of the flats above like a slow atlas. Every resident can read that map, and every reading assigns blame differently. Such shared infrastructure makes neighbours into unwilling relatives. They did not choose each other, yet they must finance the roof together. That forced kinship is the social soil of the play.\n\nA short play about this soil must resist two temptations. The first temptation is pure satire, where every resident becomes a type and nobody can change. The second temptation is a civics lesson, where fair procedure arrives like a teacher with a ruler. The composite scene tries to keep both dangers visible. Marta is funny enough to love and controlling enough to fear. Rotation helps, but it does not canonise anybody. The dispute remains a dispute, only better distributed."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Drama theory begins with a distinction between what characters say and what their saying does. Manfred Pfister describes dramatic dialogue as both communication inside the fiction and information for an audience outside it [1]. A resident who asks about the gate motor is also revealing fear, status, and an old quarrel. The audience reads two messages at once. That double address explains why meeting scenes reward close attention to apparently dull lines. A request for the minutes can be a threat wearing polite clothes.\n\nTheatre semiotics widens that point from speech to the whole stage picture. Keir Elam treats performance as a system of signs in which objects, spaces, and gestures carry coded meanings [3]. A timer on the table is never only a timer. It promises equality, threatens the long winded, and gives the audience a visible clock for suspense. Likewise, a chair placed slightly higher than the others announces hierarchy before a word is spoken. In the composite scene, the table, the printed agenda, and the caretaker standing by the door all speak.\n\nElaine Aston and George Savona connect that sign system to the relation between dramatic text and performance [4]. A script may give Jorge only ten turns, yet staging can make his silence eloquent. He holds the keys, knows the pipes, and waits to be asked. If he remains standing while owners sit, the room states his rank without dialogue. If rotation later invites him to chair the noise item, the same body in the same room tells another story. Genre peculiarity here is compression: one chair moved, one status reversed.\n\nDialogism adds a further layer. Mikhail Bakhtin argues that utterances answer earlier utterances and anticipate replies [5]. In a meeting, every intervention answers the agenda, the previous speaker, and years of corridor history. Lucia does not simply report gate noise. She answers Marta, who last spring called the noise a minor inconvenience. Pedro answers an insult nobody uttered tonight but everybody remembers. The short play gains depth because each line carries this invisible correspondence. Counting turns without hearing echoes would miss half the drama.\n\nSpeech act theory names the force inside those echoes. John Austin showed that saying can itself perform an action, as in promising, ruling, or adjourning [6]. A chair who declares an item closed has changed the world of the meeting. A treasurer who seconds a proposal has altered what may happen next. Even a joke can demote a rival by making the room laugh at the wrong moment. Procedure is therefore not a frame around the action. Procedure is one of the actions.\n\nConversation analysis supplies the mechanics of that action. Harvey Sacks, Emanuel Schegloff, and Gail Jefferson described how turns are allocated, selected, and seized in ordinary talk [7]. Their model explains why an interruption feels like a small coup. The interrupter claims that the current speaker has finished, or that finishing no longer matters. In a chaired meeting, allocation is supposed to be explicit rather than competitive. When Marta interrupts freely, she converts an institutional system back into a contest she is trained to win.\n\nSequence organisation matters as much as turn size. Emanuel Schegloff showed how one action makes a next action relevant, so questions project answers and complaints project denials or remedies [8]. Agenda items work the same way at a larger scale. Opening the fee item projects a vote, while postponing it projects suspicion. If the chair repeatedly parks the complaint from Pedro about tenants, the sequence itself becomes the insult. The audience learns to watch not only speeches but also what each speech makes possible next.\n\nErving Goffman helps explain the embarrassment that fuels the comedy. His work on forms of talk examines footing, the shifting alignment between speaker, hearer, and the person spoken about [9]. Marta speaks sometimes as neighbour, sometimes as office holder, and sometimes as the building itself. That sliding footing lets her scold without seeming personal. When rotation forces her to speak only as a resident, the same sentences lose their protective costume. Comedy appears when a character keeps using an authority the room has just withdrawn.\n\nPoliteness theory clarifies why directness lands unevenly. Penelope Brown and Stephen Levinson analyse how speakers soften threats to face through indirectness, deference, and humour [10]. Irene can criticise the gate proposal safely because age and memory protect her. Pedro must wrap the same criticism in jokes or be labelled difficult. Jorge often begins with an apology even when reporting a fact about a pipe. A turn ledger that ignores face work would call these differences personality. The theory insists they are also costs charged by rank.\n\nPragmatics completes the toolkit by separating literal content from implied meaning. Stephen Levinson systematised implicature, presupposition, and speech acts as parts of meaning in use [11]. When Tomas says the reserve fund is interesting, everyone hears alarm. When Marta thanks Lucia for her passion, everyone hears a warning. The short play depends on such implications because its characters must keep living together after the vote. Open war is expensive in a building with one lift. Indirection is the local currency of conflict.\n\nBoal returns the discussion to transformation. Forum theatre invites spectators to interrupt a scene and rehearse alternatives [2]. The three versions in this article borrow that rehearsal logic without claiming any therapeutic effect. Changing the chairing rule is a dramaturgical experiment, not a policy recommendation. It asks what the scene knows about power once procedure stops protecting one voice. That question suits the genre. A short play can test a whole constitution in twelve minutes and one borrowed table.\n\nGenre theory also explains why the vote matters so much. A novel could follow the fee dispute into kitchens and bank statements for months. A short play must let one evening carry the weight of those months. The vote becomes a compressed future, a small door through which consequences enter. The Pfister account of dramatic concentration helps name that pressure [1]. Each agenda item is therefore both a topic and a test of who may define reality. When an item dies without a vote, a possible future dies with it.\n\nThe Brazilian context sharpens the stakes without needing local colour for its own sake. Boal wrote from a country where assemblies, unions, and neighbourhood associations taught people the grammar of collective decision [2]. A condominium meeting inherits that grammar in miniature and often in parody. Motions, seconds, points of order, and minutes borrow dignity from larger democratic rituals. The comedy comes from the gap between ritual dignity and a leaking garage. The seriousness comes from the same gap, because money and home are never small to those who pay."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite audit. No building, resident, meeting, minute book, or recording was studied. The scene was constructed so that every count can be checked from the rules stated here. Each version contains ninety six speaking turns, where a turn means one continuous intervention by one character. Interruptions count as turns only when the interrupter holds the floor for a full sentence. Brief overlaps, laughter, and murmurs are coded separately as interruptions when they cut a sentence short.\n\nThe cast and agenda remain fixed across versions. Marta, Tomas, Lucia, Pedro, Irene, and Jorge appear in all three. The garage stains, gate motor, night noise, and monthly fee appear in the same order. Total dialogue length is held near three thousand eight hundred words in each version. That control matters because a longer scene could fake richness through sheer quantity. Here, redistribution rather than expansion must explain any difference in score.\n\nVersion one gives Marta the chair for all four items. She opens each item, recognises speakers, summarises positions, and calls each vote. She may interrupt to correct facts, shorten stories, or return the room to the agenda. Other residents may interrupt each other, but Marta decides whether the interruption stands. This version represents benevolent monopoly: efficient, witty, and quietly suffocating. Its dramatic engine is the gap between Marta fairness story and her actual grip on the floor.\n\nVersion two keeps Marta as chair but adds a visible forty second timer. When the timer rings, the speaker must finish the current sentence and stop. Marta is bound by the same limit when she speaks as a resident, though not when she gives procedural rulings. That exemption is deliberate and becomes a source of conflict. Tomas loves the timer, Irene hates being hurried, and Pedro learns to speak in dense bursts. The device tests whether equal seconds produce equal presence.\n\nVersion three rotates the chair at each agenda item. Marta chairs the garage item, Tomas chairs the gate item, Lucia chairs the noise item, and Irene chairs the fee item. Pedro and Jorge do not chair, which keeps the experiment honest about incomplete reform. Rotation changes who summarises, who recognises speakers, and who may declare an item closed. Marta must experience interruption from the receiving side. Her discomfort is not punishment; it is information the first version never gave her.\n\nCoding follows the turn taking model of Sacks, Schegloff, and Jefferson, adapted for chaired talk [7]. Each turn is assigned to one character and one agenda item. Each interruption is coded by interrupter, target, and success, where success means the interrupter keeps the floor. Digressions are coded when talk leaves the current item for more than two turns. Votes reached are counted out of the four agenda items. These plain categories keep the audit reproducible by a student with a pencil.\n\nSix literary measures are scored from zero to five. Agenda clarity asks whether an audience can state what is being decided. Character distinctness asks whether voices remain separable without name tags. Power tension asks whether authority can plausibly change hands. Comic timing asks whether interruptions and pauses land as humour rather than noise. Minority voice asks whether Pedro and Jorge influence outcomes, not merely speak. Ending credibility asks whether the final vote grows from the preceding struggle.\n\nScores are judgement calls, and the article treats them as such. Their value lies in comparison under stated rules, not in pretending to measure beauty with a ruler. The Pfister framework for dramatic analysis supports separating communication, characterisation, and plot function before recombining them [1]. The composite mean is therefore reported beside the six separate scores, never instead of them. A reader who values tension over fairness can reweight the table and reach a different verdict. That openness is part of the method.\n\nTwo safeguards limit self deception. First, turn totals are identical across versions, so no version wins by giving everyone more lines. Second, the same jokes, facts, and revelations appear in each version, moved rather than multiplied. The gate photograph, the caretaker knowledge of the pipes, and Irene memory of the garden all recur. What changes is who may introduce them and whether the room must listen. If rotation scores higher, procedure rather than new material deserves the credit.\n\nThe audit also records what counting cannot see. A pause before Irene speaks may outweigh three brisk interventions. Jorge silence while standing may accuse the room more sharply than a speech. Elam semiotic account warns that such signs belong to performance, not to a turn ledger [3]. The discussion therefore pairs every numerical claim with a staging observation. Numbers locate the pressure points; interpretation explains why they hurt or delight.\n\nA note on names and labels protects the composite from false recognition. Marta, Tomas, Lucia, Pedro, Irene, and Jorge are invented figures assembled from common meeting roles. No line in the scene quotes a real resident or a real minute book. The building has no address, no city, and no legal identity. That anonymity is methodological, not evasive. It keeps attention on procedure, which travels across buildings, rather than on gossip about one address. Readers may recognise their own meetings, and that recognition is the intended test.\n\nScoring was done version by version before the composite means were calculated. That order prevents a liked ending from inflating every earlier measure. Agenda clarity was scored from the agenda alone, as an audience member might reconstruct it. Minority voice was scored from outcomes changed, not from sympathy felt. Comic timing was scored from interruption placement, since the same joke appears in each version. These separations follow the spirit of Aston and Savona, who keep text, performance, and reception analytically distinct before relating them [4].\n\nThe protocol can be stated as a short sequence of steps. First, the selection criteria fix cast, agenda, and turn total before any version is scored. Second, the sample of turns is coded by speaker, item, interruption, and outcome. Third, the same data source, the composite scene, is compared across the three chairing rules. Recent dramaturgy scholarship likewise treats such choices as power relations made visible in form [12]. Recent meeting research also treats the chair, turn selection, and topic progression as analysable structure [13]. The audit borrows that discipline while keeping its object literary rather than organisational."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The turn ledger shows the monopoly first. In version one, Marta takes thirty eight of ninety six turns, a share of 39.6 percent. Tomas follows with eighteen turns, Lucia with fourteen, and Jorge with ten. Pedro receives nine turns and Irene only seven, despite her long memory of the building. The distribution already tells the plot before any line is quoted. Authority speaks most, money speaks second, and experience waits near the door with the caretaker.\n\nInterruptions sharpen that picture. Version one contains twenty seven interruptions, and Marta performs fourteen of them. Only five interruptions by non chairs succeed in holding the floor. Lucia is cut short four times, always when her gate story approaches the spring meeting. Pedro is interrupted three times, twice by laughter that Marta allows to continue. The room learns the real constitution quickly: anyone may start speaking, but Marta decides who finishes. That lesson is the first act of the scene, whatever the agenda claims.\n\nAgenda survival follows the same pattern. Three of four items reach a vote in version one. The noise item, which matters most to Lucia and Pedro, is postponed after fourteen digressive turns. Marta calls the postponement responsible because tempers are high. The audience sees another motive: the noise item threatens her alliance with the flat owner who rents to Pedro. Procedure gives that motive a clean uniform. The sequence logic of Schegloff shows the cost, since a postponed complaint projects distrust into every later item [8].\n\nYet version one is not weak theatre. Its power tension scores 4.6, the highest of any single measure in that version. Marta competence creates a worthy opponent, and her interruptions generate crisp comic timing at 3.8. The problem is minority voice, scored at only 2.2. Pedro and Jorge supply information and jokes, but neither changes an outcome. Ending credibility suffers at 3.0 because the final fee vote feels arranged before the meeting began. The composite mean of 3.43 describes a lively scene with a rigged centre.\n\nVersion two redistributes turns through the timer. Marta falls to twenty two turns, or 22.9 percent of the total. Tomas takes seventeen, Lucia sixteen, Pedro fifteen, Irene thirteen, and Jorge thirteen. Interruptions drop from twenty seven to eleven. All four agenda items reach a vote, and digressions fall from fourteen to six. Agenda clarity rises to 4.6, the best score in the whole audit. Equal seconds really do help an audience follow what is being decided.\n\nThe timer nevertheless creates a new inequality of style. Tomas prepares dense, numbered interventions that fit forty seconds perfectly. Irene speaks in stories whose point arrives after the bell, so her distinctness paradoxically falls. Pedro becomes funnier and less persuasive, because jokes fit the limit better than evidence. The face analysis of Brown and Levinson predicts this result: speakers with secure status can compress, while vulnerable speakers need softening prefaces that consume their seconds [10]. Formal equality charges different prices to different voices.\n\nDramatically, version two trades heat for order. Power tension falls to 3.4, a full 1.2 points below version one. Comic timing also slips to 3.5 because the bell interrupts punch lines as reliably as speeches. Character distinctness improves to 3.7 and minority voice to 4.3. Ending credibility reaches 4.1 since every item survives to a vote. The composite mean rises to 3.93. The scene becomes fairer and clearer, but the audience may admire it more than feel it.\n\nVersion three changes the hand on the gavel instead of the clock. Marta takes nineteen turns, a share of 19.8 percent. Tomas and Lucia take seventeen and sixteen turns, Pedro sixteen, Irene fourteen, and Jorge fourteen. Interruptions fall further to nine, and six of those nine now succeed. Digressions total five turns across the scene. All four items reach a vote, including the noise item that version one buried. Rotation does not merely add voices; it changes which sequences are allowed to complete.\n\nThe decisive moment comes when Lucia chairs the noise item. She recognises Jorge early, before owners have framed the problem. Jorge explains that the rented flat door closer slams because its hinge is bent. A fact that sounded like a complaint about tenants becomes a repair costing little money. Pedro, expecting blame, instead hears the room discuss a hinge. Minority voice rises to 4.6 because a low status character alters the definition of the problem. That is influence, not decorative inclusion.\n\nMarta education supplies the emotional arc. Chairing only the first item, she later tries to summarise Tomas gate discussion from her seat. Tomas rules her summary out of order with her own favourite phrase. The laugh lands because footing has changed, exactly as the alignment analysis of Goffman would predict [9]. Marta must then argue as a neighbour who fears the fee rise. Her fear, previously hidden inside procedure, becomes character. Character distinctness reaches 4.5, the highest score for that measure.\n\nRotation also preserves tension better than the timer. Power tension scores 4.4, close to the 4.6 of version one, because authority visibly moves and can be misused by new hands. Tomas nearly strangles the gate item with figures. Lucia must discipline a friend. Irene, chairing the fee item, lets silence do work that Marta would have filled. Comic timing rises to 4.2 as familiar phrases return in unfamiliar mouths. The composite mean reaches 4.38, clearly above both alternatives.\n\nAgenda clarity in version three is 4.2, below the timer version 4.6. Rotation costs a little efficiency because each chair summarises in a different style. That cost is worth naming rather than hiding. A real building might reasonably choose the timer for a budget meeting. A playwright, however, may prefer the small confusion that reveals character. The distinction drawn by Aston and Savona between text and performance helps here: the script gains meaning when bodies exchange the chair [4]. Clarity is one good among six, not the whole of drama.\n\nThe ending shows why credibility matters. In version three, the fee rise passes narrowly after Irene separates the repair reserve from the gate motor cost. Marta votes in favour, although she loses the argument about timing. Her consent feels earned because she has been heard as a resident and overruled as a chair. Ending credibility scores 4.4. In version one, the same vote felt like ratification of a private decision. Identical outcomes can carry opposite meanings depending on the road the turns have travelled.\n\nThree cautions keep the result honest. First, Pedro and Jorge never chair, so rotation remains partial reform. A fourth version giving Jorge the fee item might score higher still, or might collapse into sentimentality. Second, the scores are the judgement of one reader under stated rules, not audience data. Third, a longer play would need consequences beyond one evening, including corridor revenge and the next month minutes. Bakhtinian dialogism suggests those later utterances would answer this meeting for years [5]. The short form freezes the struggle at its most legible moment.\n\nFor teaching, the ledger offers a practical exercise. Students can stage version one, count turns, then rotate the chair and recount. The numbers make an abstract claim about power visible on one page. Speech acts in the Austin sense become concrete when a student must declare an item closed and feel the room obey or resist [6]. Implicature in the Levinson sense becomes audible when thanks means warning [11]. Genre study stops being a list of features and becomes a set of choices with costs. That pedagogical use may outlast the invented building itself.\n\nItem by item, the ledger reveals where rotation earns its advantage. On the garage stains, all three versions perform similarly because Marta knowledge is genuinely useful. She knows which flat renovated a bathroom in spring and which pipe was replaced years ago. Rotation does not waste that knowledge; it only removes her monopoly over its meaning. Tomas, chairing the gate item, turns Lucia daily suffering into a cost per month figure. The figure persuades two owners whom stories had left unmoved. Different chairs bring different rhetorics, and the play grows richer because persuasion itself changes costume.\n\nThe noise item remains the moral centre. In version one it dies by postponement, the politest form of burial. In version two it reaches a vote, but Pedro spends his forty seconds apologising for existing as a tenant. The timer gives him time without giving him standing. In version three Lucia chairs, Jorge speaks early, and the bent hinge reframes the problem. Standing, it turns out, is the resource that seconds cannot buy. Brown and Levinson would call this a change in face cost [10]. The ledger calls it minority voice rising to 4.6.\n\nIrene chairing the fee item supplies the quietest and strongest scene. She begins by remembering the garden that the courtyard replaced. Marta, impatient, starts a correction and then stops herself. That stopped sentence is the emotional climax of the whole audit. No interruption succeeds because the interrupter has learned restraint in public. Goffman footing analysis explains the charge: Marta speaks, falters, and chooses the neighbour role over the office role [9]. A turn count records one unfinished turn. The audience records a conversion.\n\nThe result also warns playwrights against worshipping efficiency. Version two is the meeting a manager would choose and the scene a teacher might praise. Yet its bell repeatedly rescues characters from the discomfort that reveals them. Irene never finishes her garden story under the timer, so her fee vote lacks its motive. Under rotation she finishes, and the reserve fund becomes protection for a shared home rather than a tax. Levinson implicature is at work again: the garden story argues without naming its conclusion [11]. Efficiency that cuts such arguments saves minutes and loses meaning."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A condominium meeting becomes a short play when procedure starts deciding whose reality counts. The audit compared three chairing rules across the same ninety six turns and four agenda items. Benevolent monopoly produced tension and comedy but scored only 3.43 overall. Timed turns produced the clearest agenda and a composite score of 3.93. Rotating the chair produced the strongest scene, with a composite score of 4.38. Interruptions fell from twenty seven to nine across that progression.\n\nThe central finding is not that fairness automatically improves drama. Timed equality improved clarity while flattening tension and charging vulnerable speakers for their softening prefaces. Rotation worked better because it moved real authority, including summary, recognition, and closure. Minority voice rose from 2.2 to 4.6 when Jorge could redefine the noise problem. Marta became more distinct once procedure stopped protecting her from reply. Power shared on stage generated more character, not less.\n\nThe contribution of this article is a turn ledger for miniature drama. The new approach counts turns, interruptions, digressions, and votes beside six literary measures. It extends genre analysis by treating the agenda as plot machinery rather than background detail. Teachers and writers can apply the same ledger to classrooms, councils, and family scenes. Future work could test a version where the caretaker chairs the final item. Another version could follow the minutes into the next month, where tonight winners become tomorrow defendants.\n\nSmall rooms deserve serious reading. A gate motor, a bent hinge, and a borrowed timer can stage the oldest dramatic question: who may speak, and who must listen? The short play answers that question every time a chair recognises a neighbour. Counting those recognitions does not reduce the mystery of character. It shows where the mystery was allowed to enter the room.\n\nOne final image summarises the audit. At the end of version three, Jorge finally sits down at the table to sign the repair note. Nobody announces the moment, and the script gives it no speech. The chair he takes was empty all evening, waiting beside the printed agendas. Elam semiotics would read that seated body as the final sign of the scene [3]. A man who held the keys now holds a pen. The building has not become just, but its constitution has visibly moved. That movement is what the turn ledger was built to catch.\n\nThe wider lesson concerns how readers judge scenes of ordinary governance. A chair who interrupts may be efficient, frightened, generous, or hungry for control. The ledger cannot choose among those motives by itself. It can show how often each motive would need to explain the same pattern of silenced neighbours. That pattern is where interpretation begins, not where it ends. By separating agenda clarity from minority voice, the audit also prevents a tidy meeting from passing as a just one. By separating tension from cruelty, it prevents a lively scene from excusing domination. Those separations are the practical value of counting turns in a literary text. They give students, writers, and readers a shared object to argue about. The argument itself, conducted fairly, is the meeting the play finally imagines. A reader who counts those turns will hear the building differently afterwards, and will notice the next empty chair beside the agenda."
+    }
+  ],
+  "slug": "condominium-meeting-short-play-agenda-item-speaking-turn-chair-interruption-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary measures by chairing rule in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Chair monopoly",
+          "Timed turns",
+          "Rotating chair"
+        ],
+        [
+          "Agenda clarity",
+          "3.9",
+          "4.6",
+          "4.2"
+        ],
+        [
+          "Character distinctness",
+          "3.1",
+          "3.7",
+          "4.5"
+        ],
+        [
+          "Power tension",
+          "4.6",
+          "3.4",
+          "4.4"
+        ],
+        [
+          "Comic timing",
+          "3.8",
+          "3.5",
+          "4.2"
+        ],
+        [
+          "Minority voice",
+          "2.2",
+          "4.3",
+          "4.6"
+        ],
+        [
+          "Ending credibility",
+          "3.0",
+          "4.1",
+          "4.4"
+        ],
+        [
+          "Composite mean",
+          "3.43",
+          "3.93",
+          "4.38"
+        ]
+      ],
+      "source": "Author coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Speaking turns per character and interruptions by chairing rule (96 turns each version).",
+      "rows": [
+        [
+          "Character or count",
+          "Chair monopoly",
+          "Timed turns",
+          "Rotating chair"
+        ],
+        [
+          "Marta, long serving chair",
+          "38",
+          "22",
+          "19"
+        ],
+        [
+          "Tomas, treasurer",
+          "18",
+          "17",
+          "17"
+        ],
+        [
+          "Lucia, ground floor owner",
+          "14",
+          "16",
+          "16"
+        ],
+        [
+          "Pedro, tenant",
+          "9",
+          "15",
+          "16"
+        ],
+        [
+          "Irene, oldest owner",
+          "7",
+          "13",
+          "14"
+        ],
+        [
+          "Jorge, caretaker",
+          "10",
+          "13",
+          "14"
+        ],
+        [
+          "Total turns",
+          "96",
+          "96",
+          "96"
+        ],
+        [
+          "Interruptions",
+          "27",
+          "11",
+          "9"
+        ],
+        [
+          "Agenda items reaching a vote",
+          "3 of 4",
+          "4 of 4",
+          "4 of 4"
+        ]
+      ],
+      "source": "Author coding of the declared invented composite model."
+    }
+  ],
+  "title": "Who Holds the Floor: Agenda Items, Speaking Turns, and Chair Interruptions in a Condominium Meeting Short Play"
+}
