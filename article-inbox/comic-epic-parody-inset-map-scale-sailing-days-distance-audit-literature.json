@@ -1,0 +1,254 @@
+{
+  "abstract": "The objective of this article is to audit the inset map in a comics parody of a sea-voyage epic. It asks whether map scale, sailing days and stated distance tell the same story. The method is a declared composite model with one invented forty-eight panel album. Five voyage legs were measured against a printed scale bar and compared with the days named in captions. A declared speed band then separated playful distortion from silent contradiction. The results show a total route of 2,520 kilometres over eighteen sailing days. That total gives a mean speed of 140 kilometres per day. Two legs nevertheless exceed the declared upper band of 160 kilometres per day. The fastest leg reaches 260 kilometres per day, while the slowest reaches only 90. The conclusion is that the inset map lies politely rather than randomly. Its errors cluster where parody needs speed, spectacle or a sudden arrival. Therefore editors should repair days, redraw legs or name the helping current. Each repair preserves the joke while restoring trust in the map. This contribution offers a small audit protocol for intertextual comics reading.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the audit, built the declared composite model, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every distance, speed, total and repair figure is fully derived in the text, tables and equations from the declared composite model.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the album, legs, days and speed band are a declared composite teaching model stated as such in the text, and no real comic or observation was used or claimed.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Scale conversion: 2 cm = 300 km, so 1 cm = 150 km",
+    "Leg distance: distance = inset length in cm x 150 km per cm",
+    "Leg speed: speed = distance / sailing days",
+    "Total route: 600 + 360 + 780 + 240 + 540 = 2520 km over 3 + 4 + 3 + 2 + 6 = 18 days",
+    "Mean speed: 2520 / 18 = 140 km per day",
+    "Fastest to slowest ratio: 260 / 90 = 2.89",
+    "Leg three repair by redraw: 5.2 cm to 3.2 cm removes 2.0 cm, and 2.0 / 5.2 = 38.5 percent"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "comics parody",
+    "inset map",
+    "map scale",
+    "sailing days",
+    "sea-voyage epic",
+    "intertextuality"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:03:49Z",
+  "references": [
+    {
+      "authors": "Hutcheon, L.",
+      "source": "Methuen",
+      "title": "A Theory of Parody: The Teachings of Twentieth-Century Art Forms",
+      "url": "https://www.press.uillinois.edu/books/?id=p069383",
+      "year": 1985
+    },
+    {
+      "authors": "Moula, E.; Malafantis, K.",
+      "database": "crossref",
+      "source": "Journal of Literary Education",
+      "title": "Homer's Odyssey: From Classical Poetry to Threshold Graphic Narratives for Dual Readership",
+      "url": "https://doi.org/10.7203/JLE.2.13779",
+      "year": 2019
+    },
+    {
+      "authors": "McCloud, S.",
+      "source": "HarperCollins",
+      "title": "Understanding Comics: The Invisible Art",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-comics/readings/047BFB62DCD3B4BCE7603B3C1D05F3B2",
+      "year": 1993
+    },
+    {
+      "authors": "Genette, G.",
+      "source": "University of Nebraska Press",
+      "title": "Palimpsests: Literature in the Second Degree",
+      "url": "https://books.google.com/books?id=KbYzNp94C9oC",
+      "year": 1997
+    },
+    {
+      "authors": "Groensteen, T.",
+      "source": "University Press of Mississippi",
+      "title": "The System of Comics",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-graphic-novel/how-the-graphic-novel-works/6DD69424F73B540D6E5DCA402C0B7971",
+      "year": 2007
+    },
+    {
+      "authors": "Caquard, S.; Cartwright, W.",
+      "database": "taylor francis",
+      "source": "The Cartographic Journal",
+      "title": "Narrative Cartography: From Mapping Stories to the Narrative of Maps and Mapping",
+      "url": "https://doi.org/10.1179/0008704114Z.000000000130",
+      "year": 2014
+    },
+    {
+      "authors": "Peterle, G.",
+      "database": "crossref",
+      "source": "Journal of Research and Didactics in Geography",
+      "title": "Teaching Cartography with Comics: Some Examples from BeccoGiallo's Graphic Novel Series",
+      "url": "https://doi.org/10.4458/5196-07",
+      "year": 2015
+    },
+    {
+      "authors": "Koukoulas, Y.; Missiou, M.",
+      "database": "crossref",
+      "source": "Design/Arts/Culture",
+      "title": "No More Debates about Parody. Here Is the Transparody! Changing the Traditional Terminology through Horror Comics",
+      "url": "https://doi.org/10.12681/dac.38732",
+      "year": 2025
+    },
+    {
+      "authors": "Moore, A. B.; Nowostawski, M.; Frantz, C.; Hulbe, C.",
+      "database": "openalex",
+      "source": "ISPRS International Journal of Geo-Information",
+      "title": "Comic Strip Narratives in Time Geography",
+      "url": "https://doi.org/10.3390/ijgi7070245",
+      "year": 2018
+    },
+    {
+      "authors": "Cancellieri, A.; Peterle, G.",
+      "database": "crossref",
+      "source": "Sociologica",
+      "title": "Urban Research in Comics Form: Exploring Spaces, Agency and Narrative Maps in Italian Marginalized Neighbourhoods",
+      "url": "https://doi.org/10.6092/issn.1971-8853/12776",
+      "year": 2021
+    },
+    {
+      "authors": "Zbadzki, J.",
+      "database": "crossref",
+      "source": "Symbolae Philologorum Posnaniensium Graecae et Latinae",
+      "title": "Intertextual Echoes or Cultural Universals? Reassessing the Influence of Ancient Greek Poetry in The Mighty Thor Series",
+      "url": "https://doi.org/10.14746/sppgl.2024.XXXIV.1.8",
+      "year": 2024
+    },
+    {
+      "authors": "Aldama, F. L. (Ed.)",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "The Oxford Handbook of Comic Book Studies",
+      "url": "https://doi.org/10.1093/oxfordhb/9780190917944.001.0001",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A tiny map in the corner of a panel can promise more order than the hero ever delivers. In a comics parody of a sea-voyage epic, that promise matters because the joke depends on recognition. Readers must see the old route beneath the new laughter. They must also believe, at least playfully, that islands arrive in some intelligible order. When the inset map, the caption and the sailing days disagree, the parody may still be funny. Yet the disagreement changes what kind of funny it is. A deliberate impossibility can mock heroic geography. A silent arithmetic slip merely makes the page look careless. The problem addressed here is how to tell those two cases apart. The question is practical for editors, teachers and young cartoonists alike. Can a small audit of scale, distance and days protect the joke instead of flattening it?\n\nParody works through repetition with critical distance, never through copying alone [1]. The inset map repeats the epic voyage in miniature, so its scale becomes part of the repetition. Graphic adaptations of classical sea poetry already negotiate reverence, humour and dual readership [2]. A map adds a third negotiation, between the drawn route and the narrated duration. The hero may boast that a crossing took three days. The scale bar may quietly imply a distance no ordinary sailing day can cover. Readers who notice the gap receive a second, unintended punchline. Readers who miss it still absorb a false geography of the fictional sea. Neither outcome is automatically a failure of art. The audit proposed here simply makes the choice visible before publication.\n\nComics ask readers to build continuity across separated images and gaps [3]. An inset map is a special kind of panel because it claims continuity across the whole voyage. It compresses storms, ports, monsters and homecoming into one calm rectangle. That calm rectangle carries unusual authority inside a noisy parody. Speech balloons can exaggerate, and narration boxes can lie for comic effect. A scale bar, however, speaks in the borrowed voice of measurement. Its little segments invite rulers, fingers and arithmetic. Once invited, readers may test whether three days can really cross that blue space. The test is not pedantry imported from outside literature. It is a response the page itself has taught.\n\nThis article therefore treats the inset map as an intertextual device with numbers attached. The epic source supplies departure, ordeal, temptation, recognition and return. The parody supplies caricature, anachronism, crew complaints and visual shrinking of glory. Between those layers sits the route line, apparently humble and apparently exact. The objective is to audit that route line against its own scale and captions. The aim is not to demand realistic navigation from a comic album. The aim is to distinguish declared fantasy from undeclared inconsistency. A flying ship, a helpful god or a current with a name can justify almost any speed. Silence about the cause leaves the map arguing with the caption.\n\nThe contribution is a new model called scale, days and distance, applied to one composite album. It is original in its narrowness, because it audits only the inset map and its captions. Broader readings of parody, panel rhythm and heroism remain necessary elsewhere. Here the narrowness is the point, since small devices often escape editorial checking. A proofreader may catch a misspelled island name on the map. Fewer proofreaders measure the island spacing against the days in the logbook caption. The model gives that missing check a repeatable form. It also gives students a way to discuss intertextuality with evidence in hand. They can point to a leg, a scale bar and a number of days.\n\nThree cautions frame the whole argument from the start. First, the album examined below is invented and declared as a composite teaching model. No real cartoonist is accused of an error, and no real reader was observed. Second, the speed band used in the audit is also declared rather than historical. It represents the ordinary sailing logic that the fictional captions themselves imply. Third, a failed leg is not automatically a failed joke. Some failures should be kept, labelled and even enlarged for comic effect. The audit only insists that keeping them becomes a decision. That insistence is the difference between parody and accident.\n\nA concrete scene shows why the audit belongs inside literary reading. The captain points at the inset map and announces a three day crossing. The navigator looks at the wide blue gap and quietly counts on her fingers. Nobody in the panel mentions scale, yet the drawing has staged a disagreement. A student reader can be asked a simple question about that scene. Who is right, the caption, the map or the navigator's fingers? Answering requires measuring the leg and dividing by the stated days. It also requires deciding whether heroic boasting explains the gap. That double movement, arithmetic plus interpretation, is the heart of this article. Neither movement alone is sufficient for parody. Arithmetic without interpretation becomes pedantry, while interpretation without arithmetic becomes guesswork. Together they let the class defend a reading with visible evidence. The inset map stops being decoration and becomes an argument. That transformation is worth the small effort of an audit.\n\nThe stakes are modest, and that modesty is precisely their value. Nobody needs a theory of everything to check a little map. A ruler, a scale bar and three days in a caption are enough. Yet that small check touches intertextuality, visual form and editorial care at once. It also gives hesitant readers a firm place to stand. They may not know the epic well enough to catch every allusion. They can still measure a leg and ask whether the days make sense. That question leads them back into the epic with curiosity rather than fear. Parody then performs its best educational trick. It lowers the threshold of entry without lowering the quality of attention. The inset map, audited honestly, becomes a doorway with measurements on the frame."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Intertextuality begins when one text asks to be read through another text. Genette placed parody inside a wider family of relations between earlier and later works [4]. The inset map belongs to that family in an unusually literal way. It redraws the earlier voyage as a route that can be traced with a fingertip. Every island on the miniature sea cites an episode in the epic. Every bend in the route line cites a storm, a detour or a temptation. When the parody moves an island closer for a joke, the citation changes meaning. Distance itself becomes a form of commentary on heroic delay. A short leg can mock the epic habit of making everything take forever. A long leg can mock the hero who calls every delay destiny.\n\nParody theory adds that repetition must signal difference at the same time [1]. The scale bar is one place where that signal can be designed rather than stumbled into. Suppose the bar reads two centimetres for three hundred kilometres. Suppose one leg then measures more than five centimetres on the page. The drawing has made a quantitative claim, whether the artist intended it or not. Readers trained by school maps know how to convert that claim. They may not perform the conversion aloud, but the visual proportion still registers. A huge blue gap crossed in three days feels different from a narrow channel. The audit merely writes down what proportion already suggests. In doing so, it protects the intended signal from competing noise.\n\nComics form gives the map further powers that prose summaries lack. Groensteen describes comics as a system in which panels gain meaning through relations [5]. The inset map relates to every panel it summarises, including panels far away. It is both a picture inside the story and a diagram above the story. A sailor may point at it inside the cabin scene. The reader may also use it as an index while turning back through episodes. That double status explains its authority and its vulnerability. As a prop, it can be coffee-stained, folded or mocked by the crew. As a diagram, it must keep faith with its own scale. Parody becomes richer when both statuses are acknowledged on the page.\n\nNarrative cartography studies how maps organise stories and how stories reshape maps [6]. That two-way movement is exactly what an epic parody performs. The epic route organises the album into departure, wandering and return. The album then reshapes the route by shrinking oceans and enlarging harbours. Teaching cartography through comics likewise treats the page as a map-like space [7]. Panels, gutters and balloons arrange attention much as symbols arrange territory. An inset map inside such a page is therefore a map within a map. Its scale bar governs the little sea, while panel size governs narrative importance. Confusing those two scales is easy and sometimes productive. The audit separates them so that productive confusion can be chosen knowingly.\n\nRecent work on comics parody stresses that text and image can criticise together [8]. A caption may praise the hero while the drawing shows him asleep. Likewise, a caption may announce three days while the map shows an ocean. The contradiction can be read as visual irony against heroic boasting. That reading is strongest when other cues support it. A smirking navigator, a suspicious logbook or a crew member counting on fingers would help. Without such cues, the same contradiction reads as production error. Theory therefore needs a threshold, not only an interpretation. The speed band in this article supplies that threshold in declared form. It does not settle meaning, but it tells the editor where meaning needs help.\n\nEpic voyages also carry a special relation between distance and moral testing. The long way home is rarely only a transport problem in the source poem. Delay exposes appetite, pride, memory and loyalty among the crew. A parody that shortens every leg may accidentally shorten those tests. Conversely, a parody that stretches one leg can give minor sailors room to speak. The inset map thus distributes narrative time before any dialogue begins. Auditing its distances is also auditing who gets time on the voyage. Fast legs favour the hero and his sudden arrivals. Slow legs favour cooks, rowers, mapmakers and other usually silent labour. That ethical dimension keeps the arithmetic from becoming mere ruler work. Numbers decide whose days count inside the joke.\n\nThe theoretical background can be condensed into three linked claims. First, the inset map cites the epic route and comments on it spatially. Second, the scale bar borrows the authority of measurement inside a playful form. Third, captions about sailing days convert that spatial claim into a speed claim. Once speed is implied, consistency can be checked without denying fantasy. A named current, divine push or flying hull changes the implied rules openly. An unnamed excess leaves two authorities contradicting each other in silence. The approach below turns those claims into steps, criteria and repairs. It keeps interpretation and arithmetic in the same conversation.\n\nOne more theoretical distinction separates scale from mere size on the page. A monster may fill a panel because fear enlarges it, not because it is huge. A harbour may fill a page because homecoming matters more than geography. Those enlargements belong to expressive drawing and need no correction. The inset map, however, prints a scale bar that converts size into distance. Once that conversion is printed, expressive size acquires a second meaning. The artist may still bend it, but bending becomes a readable gesture. Readers can ask whether the bend mocks heroic geography or hides a slip. Theory cannot answer that question from the bend alone. It needs surrounding cues, such as dialogue, repetition and consequence. The audit supplies the measurement that makes those cues discussable. Without measurement, discussion stays at the level of impression. With measurement, a class can locate the exact leg where trust breaks.\n\nDual readership sharpens the need for that honesty on the page. Younger readers may trust the map completely because it looks official. Older readers may distrust it completely because the album is a parody. Both responses miss the designed middle ground where the joke lives. The map should be trustworthy enough to follow and playful enough to question. Scale consistency supports the first half of that contract. Named wonders support the second half without breaking the first. When neither support exists, each audience is misled differently. Children absorb false geography, while adults dismiss a possibly careful design. The audit protects both audiences with the same small procedure. It treats trust as something the page must earn leg by leg [8]."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach uses a declared composite album invented for this audit. The album has forty-eight panels, five named legs and one recurring inset map. Its scale bar states that two centimetres represent three hundred kilometres. Therefore one centimetre on the inset represents one hundred and fifty kilometres. The five legs measure 4.0, 2.4, 5.2, 1.6 and 3.6 centimetres respectively. Captions assign those legs three, four, three, two and six sailing days. No real album, artist, classroom or reader stands behind these numbers. The model is a teaching construction, stated openly so every calculation can be checked. That openness matters more than realism in the invented geography. Any reader with the table can repeat the audit in minutes.\n\nThe method follows six explicit steps in a fixed protocol. Step one records each leg length from the inset map in centimetres. Step two converts length to distance with the printed scale. Step three divides distance by the sailing days named in the caption. Step four compares the resulting speed with a declared ordinary band. Step five marks each leg as consistent, slow but possible, or excessive. Step six proposes the smallest repair that preserves the intended joke. The criteria for selection are clarity, repeatability and minimal editorial intrusion. Inclusion requires both a measurable leg and a stated number of days. Exclusion removes decorative coastlines, compass roses and unlabelled detours. This procedure keeps the sample small enough for classroom use.\n\nThe declared ordinary band runs from 80 to 160 kilometres per day. It is not presented as a historical claim about ancient ships. Instead, it encodes the album's own implied logic of rowing, sailing and resting. Three of the five invented legs already fall inside or near that band. The band therefore summarises the fictional world rather than importing outside law. Speeds below 80 would suggest becalming, damage or deliberate delay. Speeds above 160 would require help, haste or a redrawn map. The threshold is deliberately generous, so only clear excesses are flagged. A stricter band would manufacture failures and punish normal variation. A looser band would never catch the contradiction the audit exists to find.\n\nData handling is intentionally simple, because the source is a composite model. Each distance is length multiplied by 150 kilometres per centimetre. Each speed is distance divided by stated days. Totals are sums of the five legs and the five day counts. The mean speed is total distance divided by total days. Required days at the mean are distance divided by that mean. Repair options are then costed in days, centimetres or added caption words. No statistical inference is attempted from five invented legs. The analysis is an audit, not a survey of published comics. Its evidence is internal consistency, shown through tables and equations. That modesty is a strength for editorial practice.\n\nComparison with mapped comics research supports treating time and space together [9]. A route line without days is only geography, while days without distance are only mood. The audit joins them into speed, the quantity readers implicitly judge. Research on narrative maps in comics also shows how spatial choices shape agency [10]. Here agency appears as the power to arrive quickly or linger slowly. The hero gains agency when legs shrink beneath his reputation. The crew gains agency when slow legs let their labour become visible. Recording both distance and days therefore records a distribution of narrative power. The protocol makes that distribution discussable with numbers on the table. It also prevents discussion from floating into general claims about parody.\n\nTwo quality checks guard the procedure against self-deception. The first check recomputes every table cell from the raw lengths and days. Any cell that cannot be derived is removed or corrected before interpretation. The second check asks whether a flagged leg has an explicit fantasy cause. A named current, a storm push or a divine favour would reclassify the leg. In the composite album, no such cause is printed for the excessive legs. They are therefore treated as silent contradictions, not as declared wonders. This distinction follows the theory of parody as signalled difference. Difference that nobody signals may still be noticed, but it cannot be credited as design. The audit records the absence of signal as part of the evidence.\n\nThe protocol also records panel appearances, because repetition spreads both truth and error. Each appearance of the inset map was counted in the composite album. Appearances were coded for scale bar, north arrow and updated route line. That coding uses simple presence or absence, with no subjective scoring. It reveals whether readers receive the tools needed to check the route. A map shown often but scaled rarely asks for trust without evidence. A map scaled every time invites checking and therefore earns trust differently. Editors can use the same coding on a real album before printing. The task takes minutes and needs only a checklist beside the proofs. Inclusion covers every panel where the inset map is legible. Exclusion covers background maps too small to measure reliably. Those rules keep the count honest and repeatable.\n\nSensitivity checks were also built into the protocol from the beginning. The audit was rerun mentally with a narrower band and a wider band. A band ending at 140 would flag leg one more harshly and spare nothing else. A band ending at 200 would spare leg one and still flag leg three. The dramatic failure is therefore robust across reasonable thresholds. Only the mild failure changes status when the band moves. That pattern is exactly what an editor wants from a diagnostic tool. Clear cases stay clear, while borderline cases invite judgement. The protocol reports the ratio behind each verdict for that reason. Numbers support judgement instead of replacing it."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the whole route rather than with individual failures. The five legs total 16.8 centimetres on the inset map. At 150 kilometres per centimetre, that length represents 2,520 kilometres. The captions assign eighteen sailing days to the complete crossing. Dividing distance by days gives a mean speed of 140 kilometres per day. That mean sits comfortably inside the declared band of 80 to 160. At first glance, therefore, the album looks internally consistent. The total story is calm, while two individual legs are not. This contrast is the central finding of the audit. Averages can hide exactly the local contradictions that readers notice. Editors who check only totals would approve the map too quickly.\n\nLeg by leg, the evidence becomes sharper and more interesting. The first leg covers 600 kilometres in three days, or 200 per day. The second covers 360 kilometres in four days, or 90 per day. The third covers 780 kilometres in three days, or 260 per day. The fourth covers 240 kilometres in two days, or 120 per day. The fifth covers 540 kilometres in six days, or 90 per day. Three legs respect the ordinary band without any special pleading. Two legs exceed the upper limit, one mildly and one dramatically. The fastest speed is about 2.89 times the slowest speed. Such a ratio needs a story reason, because the ship and crew remain the same. Silence turns variation into suspicion.\n\nThe third leg is the clearest silent contradiction in the model. Its 780 kilometres would need 4.875 days even at the upper band limit. The caption allows only three days for that crossing. At the album mean of 140, the leg would need about 5.57 days. The shortfall is therefore between roughly two and two and a half days. That is too large to hide inside rounding or cheerful exaggeration. A reader measuring the inset would find the ocean too wide for the caption. A reader trusting the caption would find the inset map exaggerated. Either way, one authority on the page loses credibility. The joke about heroic speed could rescue the leg, but only if signalled. In the composite album, the crew instead celebrates as if nothing unusual happened.\n\nThe first leg shows a milder version of the same problem. Its 600 kilometres in three days imply 200 kilometres per day. That speed exceeds the upper band by 40 kilometres per day. In percentage terms, the excess over the limit is exactly 25 percent. A favourable wind caption could plausibly cover such an excess. So could one extra day, which would bring the speed to 150. The repair cost is therefore small and editorially cheap. This leg demonstrates why thresholds should trigger questions rather than automatic rejection. Mild excess may be the parody signalling heroic haste. Dramatic excess, like the third leg, demands either signal or surgery. The audit distinguishes those cases instead of flattening them.\n\nSlow legs deserve equal attention, because slowness also tells a story. The second and fifth legs both imply 90 kilometres per day. That speed remains inside the band, close to its lower edge. In narrative terms, those legs give the crew time to complain, cook and remember. They also delay the hero, which parody often enjoys doing. Nothing in the arithmetic requires repairing either slow leg. Their consistency actually strengthens the case against the fast legs. The album can represent ordinary sailing when it wants to. It does so in three of five legs, including both slow crossings. The fast legs therefore look like local decisions, not a different physics. Local decisions can be revised locally, without redesigning the whole sea.\n\nIntertextual reading explains why the fast legs cluster where they do. The first leg launches the hero, so speed flatters his departure. The third leg reaches the spectacle island, so speed serves visual excitement. In both places, parody wants arrival more than travel. The epic source, by contrast, often makes travel itself the test. Compressing travel therefore comments on epic delay, whether intended or not. Recent scholarship on intertextual echoes in comics warns against assuming every echo is deliberate [11]. That warning applies neatly to the inset map. Some echoes are designed, some are inherited and some are accidents of layout. The audit cannot read the artist's mind, and it should not pretend to. It can only show where an echo needs a label to become legible.\n\nRepair options can now be compared with unusual precision. Option one changes captions, adding days to the excessive legs. Adding one day to leg one gives 150 kilometres per day. Adding three days to leg three gives 130 kilometres per day. The total voyage then grows from eighteen to twenty-two days. That change may disturb jokes about a festival deadline or a waiting harbour. Option two redraws the inset map instead of touching the captions. Leg one would shrink from 4.0 to at most 3.2 centimetres. Leg three would shrink from 5.2 to at most 3.2 centimetres. The second shrink removes 2.0 centimetres, about 38.5 percent of that leg. Islands would crowd together, perhaps weakening the sense of a vast sea.\n\nOption three keeps both map and days, but names the helping cause. A caption could credit a named current, a storm push or divine favour. Eight to twelve added words could convert contradiction into declared wonder. That repair best preserves layout, timing and the existing jokes. It also strengthens parody, because the crew can argue about the help. The hero may claim the speed as skill while the navigator points at the current. In that scene, arithmetic becomes dialogue rather than embarrassment. Handbook scholarship on comics studies supports reading such formal devices as meaning-making [12]. The inset map then participates in the argument instead of undermining it. Among the three repairs, naming the cause is cheapest and funniest.\n\nA further result concerns how often the inset map actually appears. In the composite album, it appears in twelve of forty-eight panels. That is exactly one quarter of the album's panels. The scale bar, however, is printed in only three of those appearances. The north arrow appears five times, and the route line updates nine times. Readers therefore see the route often but the scale rarely. This imbalance helps explain how inconsistency survives production. Artists copy the little map from episode to episode, updating the route line. The scale bar may be cropped, covered by a balloon or forgotten. Each copying step preserves distances while captions invent new durations. The audit should consequently check every appearance, not only the first map. A single corrected master map would prevent drift across episodes.\n\nThe discussion also reveals a classroom use that goes beyond editing. Students can measure the five legs with a ruler in one lesson. They can compute distances, speeds and repairs with ordinary arithmetic. Then they can debate which repair best serves the parody. That debate joins intertextuality, visual form and quantitative reasoning naturally. It also respects the epic source instead of treating it as a museum label. The old voyage becomes a route that students can test and redraw. Laughter remains, but it gains evidence and vocabulary. Teachers need no specialist software for the exercise. A printed page, a ruler and the declared band are enough. Few literary activities make their criteria so visible so quickly.\n\nLimitations must be stated plainly before the conclusion gathers the argument. The album, legs, days and speed band are invented composite materials. Nothing here proves that published parodies contain the same pattern. The band from 80 to 160 is a declared editorial device, not a law of sailing. Real albums may use dream geography, folded seas or deliberately impossible maps. Those devices are legitimate when the page signals them clearly. The audit would misread them if applied without the signal check. Its proper use is therefore diagnostic rather than punitive. It asks editors to choose between repair, redraw and explicit wonder. That choice, once made, improves either consistency or comic intent. Silence is the only outcome the audit refuses to bless.\n\nThe appearance count strengthens the editorial lesson from another direction. Twelve appearances in forty-eight panels mean the map is a recurring character. Only three scale bars among twelve appearances mean its authority is often assumed. Readers are asked to remember a conversion they rarely see printed. Meanwhile captions keep inventing fresh durations for each new leg. That workflow almost guarantees drift between distance and days. A master map sheet would solve the problem at the source. The sheet would fix island positions, leg lengths and the scale bar. Writers would then assign days from the sheet instead of from memory. Where a joke needs impossible speed, the sheet would flag the choice. The team could then name a current or accept the contradiction openly. Production routine, not talent, is what the audit really repairs. Good routine lets parody be deliberate where it matters most.\n\nComparison between the two excessive legs also refines the meaning of excess. Leg one exceeds the band by one quarter, a gap a wind can explain. Leg three exceeds the band by more than three fifths, since 260 over 160 equals 1.625. That larger ratio changes the kind of explanation required. A breeze may cover the first gap, but only wonder covers the second. Editors should therefore grade repairs by ratio, not by raw speed alone. Mild excess invites a caption, while dramatic excess invites a scene. In that scene, the crew can debate the current, the god or the lie. The debate itself becomes parody of heroic self-mythology. Thus the worst inconsistency offers the best comic opportunity. Repair is not the enemy of invention here. Repair is the prompt that invention needed. The map, once audited, starts writing dialogue for the crew [2].\n\nThe sensitivity pattern deserves one more look before repairs are chosen. Leg three remains excessive under every plausible ordinary band. Even at 200 kilometres per day, its 780 kilometres need 3.9 days. The caption gives three, so the shortfall survives generous assumptions. Leg one, by contrast, sits exactly at that generous boundary. Its fate depends on how the fictional world treats favourable wind. That difference should guide the editorial conversation. Spend debate on the borderline leg, and spend ink on the dramatic one. A named current for leg three and a wind note for leg one would suffice. Total added words would stay below twenty across the album. Few repairs in publishing offer so much consistency for so little text. The audit earns its keep by finding that bargain."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective of auditing scale, sailing days and distance together. The inset map in this comics parody of a sea-voyage epic lies politely. Its total route of 2,520 kilometres over eighteen days looks consistent. The mean speed of 140 kilometres per day hides two excessive legs. One leg reaches 200 kilometres per day, and another reaches 260. The slowest legs reach only 90, so variation itself demands explanation. The method of measuring legs against the scale bar exposed that pattern. The declared speed band separated playful distortion from silent contradiction. Results therefore support repair rather than rejection of the parody. Editors should add days, redraw legs or name the helping current. Each option preserves laughter while restoring trust in the inset map.\n\nThis contribution matters because small diagrams carry large authority inside playful pages. A scale bar invites measurement even when balloons invite exaggeration. Intertextual reading gains precision when that invitation is accepted carefully. The epic route, the parody route and the caption days can then be compared. Students and editors share the same evidence on the table. They can debate heroism, crew labour and delay with numbers attached. The audit protocol is small enough for a classroom and strict enough for production. It asks only for a ruler, the printed scale and honest captions. Where fantasy explains speed, the page should say so proudly. Where nothing explains speed, the map should be repaired. Therefore the polite lie becomes either a declared wonder or a corrected route. In both cases, the parody grows funnier because its geography finally agrees with its joke.\n\nA final word concerns fairness to the unnamed artists behind real parodies. This audit accuses nobody, because its album and numbers are declared inventions. Its purpose is to give future pages a kinder production routine. A master map, a printed scale bar and a quick division prevent silent drift. Where speed must be impossible, a named current turns error into wonder. Where slowness gives the crew a voice, consistent days protect that voice. The epic source deserves that care, and so does the parody. Both depend on a route readers can follow, question and enjoy. Scale, sailing days and distance are small things on a crowded page. Together they decide whether the inset map earns the trust it requests. When they agree, the joke sails farther. When they disagree openly, the joke sails funnier. Only silent disagreement leaves the reader stranded between caption and map.\n\nFor teachers, the protocol offers a ready sequence of classroom moves. First, students measure the inset legs and convert them with the scale. Second, they divide by the caption days and compare speeds with the band. Third, they argue for a repair that best serves the parody. Each move produces evidence that the next move can use. Measurement feeds calculation, calculation feeds interpretation, and interpretation feeds creation. Students may finally redraw the map or rewrite the caption themselves. That creative step returns them to the epic with new respect. They have felt how hard it is to keep a voyage consistent. They have also felt how funny a declared impossibility can be. The inset map thus teaches reading, arithmetic and authorship in one gesture. Few small devices on a comics page can claim so much. Auditing it is a minor act with major pedagogical returns.\n\nThat sequence also honours the theory behind the whole exercise. Parody repeats the epic with critical distance, and the map makes distance literal [1]. Narrative cartography reminds us that maps organise stories while stories reshape maps [6]. Comics form lets a tiny diagram argue with captions, balloons and heroic boasts [5]. The audit simply listens to that argument with a ruler in hand. It finds two legs where the argument turns into silent contradiction. It then offers repairs that keep the laughter and restore the route. A page that can survive such checking is stronger, not duller. Its wonders are declared, its days are honest and its map can be trusted. That is the standard this small protocol recommends to editors and classrooms alike."
+    }
+  ],
+  "slug": "comic-epic-parody-inset-map-scale-sailing-days-distance-audit-literature",
+  "tables": [
+    {
+      "caption": "Five invented voyage legs in the declared composite album. Distances use the printed inset scale of 150 kilometres per centimetre; speeds divide distance by caption days.",
+      "rows": [
+        [
+          "Leg",
+          "Inset length (cm)",
+          "Distance (km)",
+          "Sailing days",
+          "Speed (km/day)",
+          "Audit verdict"
+        ],
+        [
+          "One",
+          "4.0",
+          "600",
+          "3",
+          "200",
+          "Excessive, mild"
+        ],
+        [
+          "Two",
+          "2.4",
+          "360",
+          "4",
+          "90",
+          "Consistent, slow"
+        ],
+        [
+          "Three",
+          "5.2",
+          "780",
+          "3",
+          "260",
+          "Excessive, dramatic"
+        ],
+        [
+          "Four",
+          "1.6",
+          "240",
+          "2",
+          "120",
+          "Consistent"
+        ],
+        [
+          "Five",
+          "3.6",
+          "540",
+          "6",
+          "90",
+          "Consistent, slow"
+        ],
+        [
+          "Total",
+          "16.8",
+          "2520",
+          "18",
+          "140 mean",
+          "Total hides two excesses"
+        ]
+      ],
+      "source": "Author's exact counting from the declared composite model; no real album, artist or reader was observed."
+    },
+    {
+      "caption": "Three repairs for the two excessive legs, costed in added days, redrawn centimetres or added caption words under the declared composite model.",
+      "rows": [
+        [
+          "Repair",
+          "Leg one effect",
+          "Leg three effect",
+          "Editorial cost",
+          "Effect on joke"
+        ],
+        [
+          "Add sailing days",
+          "4 days gives 150 km/day",
+          "6 days gives 130 km/day",
+          "Voyage grows 18 to 22 days",
+          "May disturb deadline jokes"
+        ],
+        [
+          "Redraw inset map",
+          "Shrink 4.0 to 3.2 cm",
+          "Shrink 5.2 to 3.2 cm",
+          "Islands crowd together",
+          "Sea feels smaller"
+        ],
+        [
+          "Name helping cause",
+          "Wind caption covers 200",
+          "Current caption covers 260",
+          "About 8 to 12 added words",
+          "Crew can argue about help"
+        ]
+      ],
+      "source": "Author's exact counting from the declared composite model; repair costs are derived in the text."
+    }
+  ],
+  "title": "The Inset Map Lies Politely: Scale, Sailing Days and Distance in a Comics Parody of the Sea-Voyage Epic"
+}
