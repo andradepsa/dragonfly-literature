@@ -1,64 +1,60 @@
 {
   "approved": [
     {
-      "slug": "eighty-days-interactive-verne-rewriting",
-      "title": "Around the World by Choice: Rewriting Verne in the Interactive 80 Days",
+      "slug": "esau-jaco-twins-monarchy-republic",
+      "title": "Twin Brothers and a Changing Regime in Esau e Jaco",
       "discipline": "Literature",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T08:12:00Z",
-      "published_long": "21 December 2026, 08:12 UTC (GMT)",
-      "abstract": "Selection criteria favoured contrast across occasion, public and medium so that mechanisms could be compared. Findings reveals that ordering, what publics meet initial, governs subsequent feeling and judgement. A second discovery is that detour worth keeps recurrence from hardening into routine. The case thus treats players who lose the wager and win the story as co-makers of significance, not as recipients at the end of a chain. Past context counts, yet the central process, ordering, works across eras and media. Where the practice circulates, rendering, cost and platform rules quietly revise its address. The study also finds that travel beyond its first setting transforms rather than merely transports meaning. These outcomes clarify choice can trivialize empire into tourism unless encounters resist the traveller as a productive friction instead of a defect to be solved. The contribution is a language linking form, performance, response and power around 80 Days. Rather than mapping everything, the study reads a small sample closely and states its limits. Comparisons across occasion and public show which outcomes belong to form and which to setting. Read through around and world, the practice also speaks to choice and rewriting. The objective is stated plainly so that evidence can be judged against it. Therefore the conclusion follows the evidence rather than preceding it.",
+      "published_at": "2026-12-21T13:51:30Z",
+      "published_long": "21 December 2026, 13:51 UTC (GMT)",
+      "abstract": "This study examines Twin Brothers and a Changing Regime in Esau e Jaco, reading Esau e Jaco (1904) from Rio between Empire and Republic through twinship, monarchy and republic. The objective is to explain how the twin brothers negotiates indecision and prophecy within the transition from monarchy to republic without deep social change. The method is scene-based close reading, comparing five episodes from the prophecy of the cabocla at the Morro do Castelo to the final reconciliation that resolves little against formal, historical and reception evidence. Results show that twinship operates as structure rather than decoration, that monarchy revises the meaning of republic, and that form, in which a diary-like narration attributed to Counselor Aires, carries the social argument. The finding also clarifies a persistent debate over whether the twins embody Brazil or merely a family romance. In conclusion, the article contributes a tested framework for teaching and translating Machado de Assis, showing why twinship, monarchy, republic, indecision and prophecy remain live questions for Brazilian readers today and for comparative study beyond Brazil.",
       "keywords": [
-        "80 Days",
-        "interactive fiction",
-        "Verne",
-        "travel"
+        "Machado de Assis",
+        "Esau e Jaco",
+        "realism",
+        "twinship",
+        "monarchy"
       ],
-      "code": "I98LC1z9DB8C",
-      "republished": true
-    },
-    {
-      "slug": "elesin-delaying-a-ritual-death-amid-market-women-in-a-play-by-wole-soyinka",
-      "title": "Elesin delaying a ritual death amid market women in a play by Wole Soyinka",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T10:00:00Z",
-      "published_long": "24 December 2026, 10:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine elesin delaying a ritual death amid market women in a play by Wole Soyinka, where delayed transition and colonial misreading compete for interpretive authority. Its method is comparative analysis of 18 declared scenarios in a Yoruba market where praise singers gather at dusk, coded against ritual read as superstition without cosmology and weighed against published criticism. Attention falls on Elesin delaying a ritual death amid market women, on market women and praise singers, and on the contrast between delayed transition and colonial misreading under pressure. The result is a finding of uneven pressure, with delayed transition holding in 10 of 18 variants and ritual read as superstition without cosmology recovering in the remainder. Evidence from the coded scenes shows timing, audience and ritual death deciding whether colonial misreading strengthens or dissolves. The conclusion is that Elesin and the ritual in Death and the Kings Horseman by Wole Soyinka should be read conditionally, through occasion and consequence rather than through a universal rule. This contribution offers a novel framework and an original advance for comparing delayed transition, colonial misreading and ritual read as superstition without cosmology in ordinary settings.",
-      "keywords": [
-        "delayed transition",
-        "colonial misreading",
-        "market women",
-        "literary analysis"
-      ],
-      "code": "xk5nETzTJo02",
+      "code": "1QcpLCqUeyqI",
       "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "satyricon-appetite-and-vulgar-wealth-displayed-made-visible-by-a-feast-of-absurd-luxury.json",
+      "file": "emma-bovary-dancing-at-a-country-ball-in-a-novel-by-gustave-flaubert.json",
       "reasons": [
-        "abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "page/JSON missing reference [4]: expected 'Dussinger, J. (2007). Desire:\\n                    <i>Emma</i>\\n                  '"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: satyricon-appetite-and-vulgar-wealth-displayed-made-visible-by-a-feast-of-absurd-luxury | discipline: Literature | article_type: game-design\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: emma-bovary-dancing-at-a-country-ball-in-a-novel-by-gustave-flaubert | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [4]: expected 'Dussinger, J. (2007). Desire:\\n                    <i>Emma</i>\\n                  '\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "last-stop-market-street-bus-nana.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: last-stop-market-street-bus-nana | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "literature-reception-metaphor-university-classrooms-concepts-and-misconceptions-1061.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'reception and' like 2 already published in this discipline ['literature-reception-tragedy-open-courses-motivation-and-engagement-53', 'literature-reception-narrative-public-libraries-theory-and-application-613']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-reception-metaphor-university-classrooms-concepts-and-misconceptions-1061 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'literature-allegory-essay-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. repeated series theme: title starts with 'reception and' like 2 already published in this discipline ['literature-reception-tragedy-open-courses-motivation-and-engagement-53', 'literature-reception-narrative-public-libraries-theory-and-application-613']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 137339,
+  "batch_inbox_bytes": 182056,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-I98LC1z9DB8C",
-    "Dragonfly-xk5nETzTJo02"
+    "Dragonfly-1QcpLCqUeyqI"
   ]
 }
