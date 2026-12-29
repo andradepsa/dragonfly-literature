@@ -1,0 +1,271 @@
+{
+  "abstract": "The objective of this article is to audit how a book club reads an epistolary novel when discussion tracks reply lag, unanswered letters, and changing salutations instead of retelling the plot alone. The method compares three discussion protocols applied to one declared invented composite novel of forty-eight letters and one invented twelve-member club. Chronology retelling, a reply-lag ledger, and a salutation-and-silence audit are coded on six literary scales, with counts for comments, questions, speakers, rereadings, and noticed silences. The results show that chronology best preserves event order, scoring 4.4 for sequence recall, but reaches only 3.23 overall. The lag ledger raises the composite mean to 4.15 and makes waiting visible as narrative pressure. The salutation-and-silence audit reaches 4.35, notices all eleven unanswered letters, and best supports interpretation diversity and rereading. The conclusion is that epistolary discussion should count delay and address before judging character, because silence and forms of greeting carry plot information that summary easily erases.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The epistolary novel, correspondents, book club, comments, counts, and scores in this article are invented composite constructions declared as such. No real reader, club, author, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{chronology} = (4.4+3.1+2.8+3.0+2.6+3.5)/6 = 19.4/6 = 3.23",
+    "M_{ledger} = (4.0+4.5+4.2+4.1+3.8+4.3)/6 = 24.9/6 = 4.15",
+    "M_{audit} = (3.7+4.7+4.6+4.4+4.5+4.2)/6 = 26.1/6 = 4.35",
+    "L_{mean} = 288/32 = 9 days",
+    "U_{rate} = 11/48 = 0.229 = 22.9 percent",
+    "D_{gain} = 4.35 - 3.23 = 1.12",
+    "D_{speakers} = 10 - 5 = 5"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "epistolary novel",
+    "book club reading",
+    "reply lag",
+    "unanswered letters",
+    "salutation change",
+    "reading groups"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:54:15Z",
+  "references": [
+    {
+      "authors": "Hartley, Jenny",
+      "database": "oxford university press",
+      "source": "The Reading Groups Book",
+      "source_site": "academic.oup.com",
+      "title": "What is a Reading Group?",
+      "url": "https://doi.org/10.1093/oso/9780199255962.003.0001",
+      "year": 2002
+    },
+    {
+      "authors": "Long, Elizabeth",
+      "database": "University of Chicago Press",
+      "source": "University of Chicago Press",
+      "source_site": "press.uchicago.edu",
+      "title": "Book Clubs: Women and the Uses of Reading in Everyday Life",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/B/bo3534916.html",
+      "year": 2003
+    },
+    {
+      "authors": "Altman, Janet Gurkin",
+      "database": "Ohio State University Press",
+      "source": "Ohio State University Press",
+      "source_site": "ohiostatepress.org",
+      "title": "Epistolarity: Approaches to a Form",
+      "url": "https://ohiostatepress.org/books/titles/9780814203286.html",
+      "year": 1982
+    },
+    {
+      "authors": "Cook, Elizabeth Heckendorn",
+      "database": "Stanford University Press",
+      "source": "Stanford University Press",
+      "source_site": "www.sup.org",
+      "title": "Epistolary Bodies: Gender and Genre in the Eighteenth-Century Republic of Letters",
+      "url": "https://www.sup.org/books/literature/epistolary-bodies",
+      "year": 1996
+    },
+    {
+      "authors": "Peplow, David; Swann, Joan; Trimarco, Paola; Whiteley, Sara",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.tandfonline.com",
+      "title": "The Discourse of Reading Groups: Integrating Cognitive and Sociocultural Perspectives",
+      "url": "https://www.routledge.com/The-Discourse-of-Reading-Groups-Integrating-Cognitive-and-Sociocultural-Perspectives/Peplow-Swann-Trimarco-Whiteley/p/book/9781138086067",
+      "year": 2016
+    },
+    {
+      "authors": "Whiteley, Sara; Peplow, David",
+      "database": "crossref",
+      "source": "Text & Talk",
+      "source_site": "crossref.org",
+      "title": "Interpreting real and fictional worlds in interaction: A socio-cognitive approach to reading group talk",
+      "url": "https://doi.org/10.1515/text-2020-2072",
+      "year": 2021
+    },
+    {
+      "authors": "Rosenblatt, Louise M.",
+      "database": "Southern Illinois University Press",
+      "source": "Southern Illinois University Press",
+      "source_site": "siupress.siu.edu",
+      "title": "The Reader, the Text, the Poem: The Transactional Theory of the Literary Work",
+      "url": "https://siupress.siu.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Iser, Wolfgang",
+      "database": "Johns Hopkins University Press",
+      "source": "Johns Hopkins University Press",
+      "source_site": "www.press.jhu.edu",
+      "title": "The Act of Reading: A Theory of Aesthetic Response",
+      "url": "https://www.press.jhu.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Eco, Umberto",
+      "database": "Indiana University Press",
+      "source": "Indiana University Press",
+      "source_site": "iupress.org",
+      "title": "The Role of the Reader: Explorations in the Semiotics of Texts",
+      "url": "https://iupress.org/",
+      "year": 1979
+    },
+    {
+      "authors": "Franzetti, Sindija",
+      "database": "crossref",
+      "source": "On_Culture: The Open Journal for the Study of Culture",
+      "source_site": "crossref.org",
+      "title": "This Notebook, Your Letter: The Future Reader and the Pivotal Present in Louise Erdrich's Future Home of the Living God",
+      "url": "https://doi.org/10.22029/oc.2023.1357",
+      "year": 2023
+    },
+    {
+      "authors": "den Toonder, Jeanette; van Voorst, Sandra; Visser, Saskia",
+      "database": "crossref",
+      "source": "Research for All",
+      "source_site": "crossref.org",
+      "title": "Cultural transfer in reading groups: from theory to practice and back",
+      "url": "https://doi.org/10.18546/RFA.01.1.05",
+      "year": 2017
+    },
+    {
+      "authors": "Bakhtin, Mikhail M.",
+      "database": "University of Texas Press",
+      "source": "University of Texas Press",
+      "source_site": "utpress.utexas.edu",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1981
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A book club can finish an epistolary novel and still miss its engine. Members remember who travelled, who confessed, and who finally married or vanished. They may forget how long each answer took to arrive. They may also forget which letters received no answer at all. Yet delay and silence often decide what a confession can do. A tender letter answered after three weeks is not the same event as one answered overnight. A formal greeting restored after months of first names can announce a rupture before any accusation appears. This article treats those small formal facts as literary evidence rather than decoration.\n\nThe catalogue theme is a book club discussing a novel made of exchanged letters. The new angle is an audit of reply lag, unanswered letters, and salutation change during club discussion. Instead of asking only what happened, the audit asks when an answer came, whether it came, and how the writer named the recipient. Those questions turn reading into a disciplined reconstruction of distance. They also give quieter club members a concrete object to inspect. A date, a greeting, and an empty space in a ledger can start an argument that general impressions rarely sustain [1][2].\n\nThe problem is that plot summary flattens epistolary time. Summary moves from letter to letter as if each page touched the next. Inside the fiction, however, days or months may separate writing, sending, receiving, and replying. Janet Gurkin Altman showed that letter fiction creates meaning through address, distance, and the expectation of response [3]. When readers ignore that structure, they can blame a character for coldness that the postal gap produced. They can also praise spontaneity where the novel carefully staged delay. Misreading then looks like taste, although it began as missing chronology.\n\nA second problem concerns silence. An unanswered letter is easy to treat as a loose end. In a correspondence, however, non-reply can refuse, punish, protect, or confess incapacity. Elizabeth Heckendorn Cook linked letters to bodies, reputations, and the boundary between private feeling and public circulation [4]. A letter that enters that circulation without an answer leaves its writer exposed. The club therefore needs a way to notice absence without inventing motives too quickly. Counting unanswered letters does not settle interpretation. It prevents interpretation from pretending that every voice received equal uptake.\n\nSalutations pose a third problem because they look like etiquette. Dear Madam, Dear Clara, My dear Clara, and Clara alone do different relational work. Each form claims a degree of permission. A retreat to surname or title can withdraw permission while keeping the letter polite. A sudden first name can claim intimacy that the recipient never granted. Reading groups often discuss such shifts only when a member happens to remember them [5][6]. The audit makes greeting forms a tracked series, so change can be compared across the whole novel.\n\nThis article makes an original contribution by joining three usually separate attentions. Epistolary theory explains address and delay [3][4]. Reading-group research explains how talk builds interpretation socially [1][2][5]. Reader-response theory explains why gaps invite completion [7][8]. The contribution here is a practical audit protocol that a club, class, or seminar can run with paper and pencil. It records lag in days, marks direct and indirect answers, and codes salutation distance. It then asks what those records change in judgements about motive, power, and sympathy.\n\nThe invented composite model is declared from the start. The novel, correspondents, club, comments, and scores are constructed for theoretical comparison. No real book club was observed and no real novel was measured. That declaration matters because the numbers below are coding devices, not field data. Their value lies in making comparisons explicit and checkable. A reader can recalculate every mean, percentage, and difference from the tables. The argument would survive different invented values if the same formal relations held.\n\nThree protocols organise the comparison. Chronology retelling asks members to reconstruct events in order. The reply-lag ledger asks them to date each letter and count days until a direct answer. The salutation-and-silence audit adds greeting forms and unanswered letters to that ledger. Each protocol uses the same invented novel and the same twelve invented readers. Only the discussion task changes. That design isolates attention: what a group is asked to track shapes what it can later claim.\n\nThe central claim is modest but consequential. Counting does not replace literary judgement, and a ledger is not an interpretation. Counting disciplines judgement by showing where evidence sits and where it stops. A nine-day average reply lag, for example, means little alone. It gains force when one correspondent waits twenty-six days after a confession while another answers business letters in two. Likewise, eleven unanswered letters among forty-eight form a pattern only when their senders and topics are compared. The audit therefore moves between number and scene, never resting in either.\n\nThe article also speaks to teaching. BNCC skill EM13LP46 concerns sharing meanings from reading literary texts. Sharing is stronger when readers can point to the exact formal feature behind a claim. A student who says that a heroine feels abandoned should show the unanswered sequence. A student who calls a hero distant should compare his greetings before and after the crisis. Such moves respect both feeling and proof. They also echo research showing that talk around texts can transform private response into public reasoning [5][6].\n\nWhat follows first grounds the audit in epistolary and reading-group theory. It then defines the invented novel, the coding rules, and the three protocols. The discussion compares scores, counts, and worked letter sequences. It also tests counter-readings, because delay can signal care rather than neglect. The conclusion states when the audit helps, when it misleads, and how a real club could adapt it without turning literature into bookkeeping. The aim throughout is simple: let the envelope, the date line, and the greeting speak before summary silences them [3][9].\n\nA familiar club scene shows why the audit is needed. One member calls Rafael heartless because his reply seems to dodge Clara's confession. Another defends him because his final greeting sounds tender. A third remembers Marta only as a minor relative. Each claim captures a fragment, yet none can be checked against the correspondence as a whole. The ledger changes the room's habits. Members stop competing through memory alone and begin pointing to letter numbers, intervals, and openings. Disagreement remains, but it becomes inspectable disagreement [1][6]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Epistolarity names the use of a letter's formal properties to create meaning [3]. Those properties include address to a specific recipient, separation in place, delay in time, and the possibility of interception or loss. A letter is therefore never only a container for information. It stages a relationship under conditions of absence. The writer imagines a reader who is not present. The eventual reader receives words composed for an earlier moment. That double displacement generates irony, suspense, and misunderstanding even when every sentence is sincere.\n\nAltman's account also stresses the reader inside the fiction. The addressee is an agent, not a passive mailbox [3]. A reply can accept the writer's framing, redirect it, or refuse it by silence. Even a prompt answer may evade the question that mattered most. For that reason, the present audit separates direct answers from indirect ones. A direct answer addresses the previous letter's central request or revelation. An indirect answer continues the correspondence while bypassing that centre. The distinction keeps politeness from masquerading as responsiveness.\n\nCook adds a material and gendered dimension. Letters carry reputations because they can be shown, copied, withheld, or produced as evidence [4]. The body that wrote in private may be judged in public through a page. In many epistolary plots, women's letters face special scrutiny, although the composite model here avoids copying any single historical pattern. The theoretical point is broader. Who may write freely, who must explain, and whose silence is punished are questions of power. A salutation audit can reveal that power in miniature.\n\nRecent work keeps epistolarity alive after the decline of handwritten post. Sindija Franzetti shows how letter form can organise present and future through an imagined later reader [10]. That insight matters for a book club. Club members are later readers of letters addressed to someone else. They judge with knowledge the original recipient lacked. The audit slows that advantage down. By reconstructing what each correspondent knew on a given date, members separate dramatic irony from character fault. Hindsight becomes a named position rather than an invisible privilege.\n\nReading-group research supplies the social half of the framework. Jenny Hartley documented reading groups as places where private reading becomes shared talk [1]. Elizabeth Long argued that book clubs produce cultural meanings through conversation, not merely consume books [2]. Those findings warn against treating discussion as a transparent report of individual response. Talk selects some details, repeats them, and lets others fall away. A protocol is therefore an intervention in memory. It decides which details gain the social repetition that makes them feel central.\n\nWork on reading-group discourse sharpens that warning. David Peplow and colleagues show that group talk builds reader identities while it interprets texts [5]. Members present themselves as careful, witty, moral, or experienced through the observations they offer. A lag ledger can redistribute that prestige. The member who notices dates may gain authority usually reserved for the member with broad literary references. Jeanette den Toonder and colleagues likewise treat reading groups as sites of cultural transfer between text, library, and community [11]. What transfers depends on what the group learns to value.\n\nSara Whiteley and David Peplow examine how reading groups move between real and fictional worlds [6]. That movement is exactly where epistolary delay can be mishandled. Members import modern expectations of instant messaging into a fictional postal world. A three-day silence then feels like rejection, although the novel's geography makes three days prompt. Conversely, members may excuse a month of silence as old-fashioned slowness when the text marks it as exceptional. The ledger supplies the novel's internal baseline. Judgement compares a lag with other lags in the same correspondence, not with a phone notification.\n\nReader-response theory explains why such baselines matter. Louise Rosenblatt described reading as a transaction between reader and text [7]. Wolfgang Iser emphasised gaps that readers complete during reading [8]. An unanswered letter is a conspicuous gap, but not every completion is equally supported. One reader fills silence with contempt, another with illness, another with a lost envelope. The audit asks each completion to face the surrounding pattern. If the silent character answers others promptly, contempt gains support. If all replies slow during a flood or war, circumstance gains support.\n\nUmberto Eco's model reader adds a related caution [9]. Texts anticipate kinds of cooperation, and epistolary texts anticipate a reader who tracks senders, dates, and addressees. A club that only retells plot cooperates with the story but not fully with the form. Mikhail Bakhtin's dialogism helps name the alternative [12]. Each letter answers earlier words and anticipates later ones, even when the expected answer never arrives. Silence is then part of dialogue, not outside it. The audit records that dialogic pressure in a form the whole group can inspect.\n\nSalutation theory can be stated without importing a separate technical apparatus. Greetings perform address before content begins. They rank the recipient as stranger, acquaintance, intimate, subordinate, or beloved. Closings perform a matching leave-taking, from formal respect to claimed devotion. When greeting and closing move in opposite directions, the letter may be negotiating a change it cannot state. A warm opening with a cold signature, for instance, can soften a refusal. A cold opening with an intimate signature can hide attachment under ceremony. Coding only openings, as this model does, is a simplification declared in the approach.\n\nThe framework therefore predicts three effects. First, chronology retelling should excel at event order but understate waiting. Second, a lag ledger should improve motive judgement by separating intention from transmission time. Third, adding salutations and silence should widen interpretation, because members must explain both address and absence. These are theoretical expectations for the invented comparison, not empirical hypotheses tested on people. Their function is to make the model's logic visible before numbers appear.\n\nA final theoretical distinction separates delay, lag, and silence. Delay is any interval built into sending or receiving. Lag, in this article, is the counted days between a letter's date and the date of its direct answer. Silence is the absence of a direct answer by the novel's end or by a later letter that closes the topic. The three can overlap without being identical. A long lag may end in a generous answer. A short lag may deliver a brutal refusal. An unanswered letter may still change conduct. Precision about terms keeps the club from treating every pause as rejection [3][10].\n\nThe framework also distinguishes the fictional addressee from the club reader. Clara writes for Rafael, not for twelve neighbours with notebooks. That mismatch is productive rather than improper. Club readers overhear a relationship and must decide how much overhearing licenses judgement. Altman keeps the addressee central [3], while Hartley and Long show how groups convert overhearing into shared meaning [1][2]. The audit mediates between those positions. It asks members to reconstruct the intended recipient's knowledge before using their own later knowledge. Empathy then has a chronology, and blame must wait its turn."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical comparison using a declared invented composite model. The composite novel contains forty-eight letters exchanged over fourteen fictional months. Clara writes twenty-six letters, Rafael writes eighteen, and Clara's aunt Marta writes four. The sum is twenty-six plus eighteen plus four, which equals forty-eight. Clara and Rafael are former school friends separated by work in different towns. Marta intervenes as a family intermediary who sometimes forwards news and sometimes withholds it. No real novel, author, or correspondent is represented.\n\nEach invented letter has a date, sender, recipient, salutation, central request or revelation, and answer status. Thirty-two letters receive a direct answer. Five receive only an indirect answer that continues contact while avoiding the central point. Eleven receive no answer that addresses them before the correspondence ends. The categories sum to thirty-two plus five plus eleven, which equals forty-eight. For discussion, indirect answers count as noticed contact but not as resolution. That rule follows the theoretical distinction between continuing dialogue and answering its pressure [3][12].\n\nReply lag is counted only for the thirty-two direct answers. The invented lags fall into four bins. Nine answers arrive within zero to two days. Eleven arrive within three to seven days. Eight arrive within eight to twenty-one days. Four arrive after more than twenty-one days. The bins sum to nine plus eleven plus eight plus four, which equals thirty-two. Their total is set at two hundred eighty-eight days. The mean lag is therefore two hundred eighty-eight divided by thirty-two, which equals nine days exactly.\n\nThe unanswered rate is eleven divided by forty-eight. That quotient is approximately zero point two two nine, or twenty-two point nine percent. Clara sends seven of the eleven unanswered letters. Rafael sends three, and Marta sends one. Those counts sum to eleven and already suggest an asymmetry. Clara writes more often and is left unanswered more often. Whether that asymmetry means neglect, overload, or narrative design is a question for discussion, not for arithmetic alone [4][7].\n\nSalutations are coded on a simple distance scale. Formal title forms, such as Dear Madam or Dear Sir, score as distant. Surname forms score as guarded. First-name forms score as familiar. Affectionate forms, such as My dear Clara, score as intimate. Bare-name openings score as abrupt, because they drop courtesy without adding warmth. Clara begins with formal address in her first eight letters to Rafael. She moves to his first name in letters nine to seventeen. She uses affectionate address in letters eighteen to twenty-two. After his longest silence, she returns to surname address for her final four letters.\n\nRafael's salutation path moves differently. He uses Clara's first name from his second letter onward. He adopts affectionate address only twice, each time before requesting money or forgiveness. After Clara refuses the second request, he writes three letters with bare-name openings. His final letter restores Dear Clara, but it answers none of her three outstanding questions. That pattern lets the club test whether warmth of address tracks warmth of conduct. In this composite, it often does the opposite. Affectionate greeting can be a tool of persuasion rather than a sign of care [4][9].\n\nThe invented club has twelve members with varied reading habits. Three are habitual plot retellers, three are character judges, three are detail hunters, and three rarely speak first. The same membership is imagined under each protocol. Discussion lasts ninety minutes in each version. Members receive the same letter list, but only the ledger protocols receive blank date and salutation grids. The facilitator asks the same closing question each time: who owes whom an answer, and what evidence supports that debt? Holding membership, time, and closing question constant keeps the comparison focused on attention.\n\nProtocol one is chronology retelling. Members reconstruct the story in event order and correct one another's sequence. Protocol two is the reply-lag ledger. Members date every letter, mark direct answers, and calculate lags before judging motives. Protocol three is the salutation-and-silence audit. Members complete the lag ledger, then add greeting forms and a separate list of unanswered letters. In protocol three, no motive claim is accepted until the speaker cites a date, greeting, or missing answer. That rule is strict by design, because it tests the value of formal evidence.\n\nSix literary scales score each protocol from zero to five. Sequence recall measures accurate event order. Motive judgement measures separation of intention, circumstance, and transmission time. Interpretation diversity measures the range of supported readings. Turn equity measures how widely speaking turns spread across the twelve members. Silence detection measures notice of unanswered and indirectly answered letters. Rereading impulse measures desire to revisit specific letters after discussion. Scores are author-coded values inside the invented model. They are not measurements of real readers and must not be quoted as such.\n\nCounts supplement the scales. Comments, questions, distinct speakers, rereading requests, and noticed unanswered letters are tallied for each protocol. Counts prevent a high average from hiding a narrow conversation. A protocol could score well on interpretation while only three members speak. Turn equity and distinct speakers guard against that distortion. Likewise, silence detection is checked against the eleven unanswered letters in the model. Noticing two, nine, or all eleven gives the scale a concrete denominator [5][6].\n\nThree checks protect the arithmetic. First, every table row uses the same six scales and the same zero-to-five range. Second, composite means divide by six, never by the number of comments or members. Third, percentages use forty-eight letters or thirty-two direct answers as denominators, stated each time. These rules make the model replicable as a coding exercise. Another reader can invent a different novel, apply the same rules, and compare patterns without borrowing these values [1][11].\n\nThe approach has clear limits. Invented scores cannot prove that real clubs will behave this way. Salutation coding simplifies cultures where formality signals respect rather than distance. Lag counting assumes letter dates are reliable, although fictional editors can falsify dates. The model also treats directness as codable, while real letters often answer partly, late, and through another person. Those limits are not hidden defects. They define what the audit can claim: a disciplined way to see form, awaiting real-world trial [2][8]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a trade-off between story order and relational evidence. Chronology retelling earns the highest sequence recall score, 4.4 out of five. Members can rebuild journeys, meetings, and revelations with confidence. Its other scores are weaker: motive judgement 3.1, interpretation diversity 2.8, turn equity 3.0, silence detection 2.6, and rereading impulse 3.5. The sum is 19.4, and 19.4 divided by six equals approximately 3.23. The protocol knows what happened, but it repeatedly treats adjacent pages as adjacent moments.\n\nThat weakness appears in the first worked sequence. Clara confesses in letter twenty-three that she has refused a marriage proposal. Rafael's next letter, printed immediately after hers, discusses a business debt. Under chronology retelling, members call him evasive and self-absorbed. The ledger shows that his business letter was dated two days before her confession reached his town. He could not answer news he had not received. Altman would call this a basic epistolary displacement [3]. The club's moral judgement changes once writing time and reading time are separated. Rafael may still be selfish, but this scene no longer proves it.\n\nThe reply-lag ledger raises the composite mean to 4.15. Its scores are sequence recall 4.0, motive judgement 4.5, interpretation diversity 4.2, turn equity 4.1, silence detection 3.8, and rereading impulse 4.3. The sum is 24.9, and 24.9 divided by six equals 4.15. Sequence recall falls slightly because dating interrupts storytelling. Every other scale rises. Members argue from intervals rather than impressions, and detail hunters gain a recognised role. The discussion also slows at the right places: before blame, not after it.\n\nMean lag gives that discussion a baseline. Thirty-two direct answers total two hundred eighty-eight days, so the mean is nine days. A two-day answer is therefore prompt inside this fictional world. A twenty-six-day answer is almost three times the mean. When Rafael waits twenty-six days after Clara's second confession, members can no longer excuse the pause as ordinary post. They must ask what else he answered during those weeks. The ledger shows two prompt business replies in the same interval. Selective speed becomes evidence of priority [4][10].\n\nThe salutation-and-silence audit reaches the highest composite mean, 4.35. Its scores are sequence recall 3.7, motive judgement 4.7, interpretation diversity 4.6, turn equity 4.4, silence detection 4.5, and rereading impulse 4.2. The sum is 26.1, and 26.1 divided by six equals 4.35. The gain over chronology is 4.35 minus 3.23, which equals 1.12 points. The gain over the lag ledger alone is 4.35 minus 4.15, which equals 0.20 points. Address and absence add less than dating did, but they add where interpretation was still thin.\n\nCounts tell the same story in social terms. Chronology retelling produces eighteen comments, seven questions, five distinct speakers, and three rereading requests. The lag ledger produces thirty-four comments, nineteen questions, nine distinct speakers, and fourteen rereading requests. The salutation-and-silence audit produces thirty-nine comments, twenty-three questions, ten distinct speakers, and seventeen rereading requests. More members speak because more kinds of evidence count as contributions. A date calculation, a greeting comparison, and a missing-answer notice are all portable observations [1][5].\n\nSilence detection shows the sharpest contrast. Chronology members notice two of the eleven unanswered letters. Ledger members notice nine, because empty answer cells become visible. Audit members notice all eleven, because unanswered letters receive their own list. The unanswered rate is eleven divided by forty-eight, or about twenty-two point nine percent. Nearly one letter in four receives no direct answer. A discussion that notices only two of those eleven is not discussing the same novel as one that notices all eleven. It is discussing a smoother correspondence than the text contains.\n\nDistribution deepens the point. Clara sends seven unanswered letters, Rafael sends three, and Marta sends one. Clara also writes twenty-six of the forty-eight letters. Her unanswered share is seven divided by twenty-six, about twenty-six point nine percent. Rafael's is three divided by eighteen, about sixteen point seven percent. The difference is about ten point two percentage points. That gap supports a reading of unequal uptake, although it does not prove intention. Cook's attention to reputation helps here: the person who writes more exposes more [4]. Exposure without answer is a narrative cost.\n\nSalutation tracking prevents a sentimental misreading of Rafael. His two affectionate greetings precede requests for money and forgiveness. His three bare-name openings follow Clara's refusal. His final Dear Clara looks like repair until members check its content. It answers none of her three outstanding questions. Warmth of address and responsiveness therefore diverge. Under chronology retelling, the final greeting dominates memory and softens judgement. Under the audit, greeting, lag, and unanswered questions must be read together. The letter becomes courteous evasion rather than reconciliation [9][12].\n\nClara's greeting path tells a different story. Formal address in her first eight letters marks social caution. First-name address in letters nine to seventeen marks earned familiarity. Affectionate address in letters eighteen to twenty-two marks claimed intimacy. Surname address in her final four letters marks withdrawal after silence. The retreat is legible because the earlier advance was tracked. Without the series, a surname greeting looks like ordinary politeness. With the series, it is a demotion. Form records a relationship changing its terms before either character announces a break.\n\nCounter-readings remain necessary. A long lag can signal care, as when a recipient waits to answer until anger cools. An unanswered letter can protect a third person named inside it. A formal greeting can honour age or office rather than withdraw affection. The audit does not forbid those readings. It forces them to compete with pattern evidence. If Rafael answers business letters promptly while Clara waits, cooling anger must explain selective speed. If Marta withholds one letter to prevent a family quarrel, her single silence differs from Rafael's repeated pattern. Iser's gaps stay open, but not every filling fits the frame [8].\n\nThe aunt Marta sequence tests that discipline. Marta writes only four letters, and one receives no answer. Chronology members barely mention her, because she changes few events. Audit members notice that her unanswered letter warned Clara about Rafael's debt. Clara never replies to the warning, yet her next letter to Rafael asks about money for the first time. The warning worked without being acknowledged. Silence here means absorption, not rejection. That distinction improves interpretation diversity, because absence gains more than one possible function. Rosenblatt's transaction is visible: the same silence means differently inside different relationships [7].\n\nTurn equity deserves separate attention. Reading groups can reproduce the hierarchies they hope to escape [2][5]. Confident retellers dominate when memory of plot is the only currency. The ledger creates smaller, checkable contributions. A quiet member can report that letter thirty-one waited nineteen days. Another can note that a greeting changed after letter twenty-two. Such observations are brief, factual, and hard to dismiss. In the model, distinct speakers rise from five to ten across protocols. The audit thus serves literary attention and social inclusion through the same mechanism.\n\nRereading impulse follows a similar path. Chronology discussion sends members back to dramatic scenes. Ledger discussion sends them back to date lines, postscripts, and crossings between letters. Audit discussion sends them back to openings they had skimmed as etiquette. Seventeen rereading requests in the audit protocol do not mean the novel became longer. They mean more of its surface became significant. Franzetti's future reader is relevant here, because rereading after discussion creates another later reader with new questions [10]. The club becomes part of the letter's delayed reception.\n\nThere are costs. Sequence recall drops from 4.4 under chronology to 3.7 under the full audit. Members who love narrative sweep may feel the ledger fragments the story. Facilitators must therefore restore sequence at the end, after formal evidence is gathered. A closing five-minute retelling can reintegrate events without erasing lag and silence. The model also risks false precision. A lag of nine days is exact only inside the invented dates. In a real novel, editors, missing letters, and unreliable datelines may blur every count. Precision should be reported with its denominator and its doubts.\n\nCultural transfer cuts both ways [11]. A club importing modern messaging norms may over-punish delay. A club importing historical politeness norms may over-excuse formal coldness. The internal baseline is the safeguard. Compare Rafael with Rafael, Clara with Clara, and each greeting with that writer's earlier greetings. External norms enter only after internal pattern is clear. Whiteley and Peplow show that groups constantly negotiate real and fictional worlds [6]. The audit gives that negotiation an explicit order: text pattern first, life analogy second.\n\nThe strongest result is therefore not the highest mean alone. It is the change in what counts as a reason. Under chronology, reasons sound like character labels: selfish, proud, romantic, cold. Under the audit, reasons cite intervals, missing answers, and forms of address. Labels may still be used, but they must survive evidence. That shift aligns epistolary theory with reading-group practice [3][1][5]. It also gives teachers an assessable move: claim, letter number, date or greeting, rival explanation. Literary discussion becomes more exact without becoming less humane.\n\nOne further comparison protects the audit from becoming a blame machine. Clara's own longest lag is seventeen days, after Rafael asks her to keep his debt secret. She answers eventually, but her greeting retreats from affectionate to first-name form. The pattern therefore cuts against both correspondents at different moments. Rafael delays confession and answers business. Clara delays secrecy and cools her address. Symmetry is imperfect, yet the ledger prevents a single villain from absorbing every pause. Members must distribute responsibility across timing, topic, and tone [3][7]. That distribution is the discussion's mature outcome. It replaces a verdict about one heart with a map of reciprocal pressure, unequal exposure, and choices made inside delay."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that a book club reads an epistolary novel better when it audits time and address before judging character. Chronology retelling preserves event order, with sequence recall of 4.4, but its composite mean is only 3.23. The reply-lag ledger raises the mean to 4.15 by separating writing, receiving, and answering. The salutation-and-silence audit raises it further to 4.35 and notices all eleven unanswered letters. Those invented-model results support a practical recommendation, not an empirical law. Real clubs should test the protocol and report where it fails.\n\nThree habits carry the recommendation. First, date every letter and count direct-answer lag against the correspondence's own baseline. In the model, that baseline is two hundred eighty-eight days divided by thirty-two answers, or nine days. Second, list unanswered and indirectly answered letters separately. Eleven unanswered letters among forty-eight, about twenty-two point nine percent, form a pattern that summary hides. Third, track salutations as a series for each writer. A greeting means most when compared with the same writer's earlier and later forms [3][4].\n\nThe audit also changes who can contribute. Comments rise from eighteen to thirty-nine across the three protocols in the model. Distinct speakers rise from five to ten among twelve members. Questions rise from seven to twenty-three. Those counts suggest that formal evidence widens participation, because small observations become legitimate openings. Reading-group research predicts such social effects when talk reorganises authority [1][2][5]. A facilitator should still guard against ledger experts becoming a new elite. Rotating the dating and greeting roles keeps the tool shared.\n\nLimits must stay attached to the claim. The novel, club, scores, and counts are invented composites declared as such. Salutation distance varies across cultures, periods, and relationships. Letter dates inside fiction can be edited, forged, or missing. Directness is a judgement, especially when an answer arrives through a third person. Delay can mean care, illness, censorship, or a lost envelope. Silence can mean absorption rather than refusal, as Marta's warning shows. The audit narrows speculation; it does not abolish it [7][8].\n\nFuture work should trial the protocol with real reading groups and real epistolary novels. Researchers could compare discussion transcripts before and after ledger training. Teachers could test whether students cite dates and greetings more accurately in essays. Digital editions could display lag and salutation series beside each letter, provided the display does not replace reading. Each extension should preserve the order defended here: internal pattern first, external analogy second, character label last [6][11].\n\nAn epistolary novel is a story told by people who cannot hear one another in real time. Its drama lives in that separation. A club that counts waiting, notices silence, and watches greetings change honours the form it came to discuss. The envelope is not packaging around literature. In letter fiction, the envelope is part of the literature [3][10][12].\n\nA club can begin with one meeting and no special software. Members bring the novel, a blank ledger, and a rule that every motive claim names a letter. The facilitator records lags, unanswered letters, and greeting changes on one shared page. Discussion closes by restoring event order, so sequence is not sacrificed to form. That modest routine respects both story and structure. It also leaves an artefact the group can revisit when memory later simplifies the book [1][5]."
+    }
+  ],
+  "slug": "book-club-epistolary-novel-reply-lag-unanswered-letter-salutation-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by discussion protocol in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Chronology retelling",
+          "Reply-lag ledger",
+          "Salutation-and-silence audit"
+        ],
+        [
+          "Sequence recall",
+          "4.4",
+          "4.0",
+          "3.7"
+        ],
+        [
+          "Motive judgement",
+          "3.1",
+          "4.5",
+          "4.7"
+        ],
+        [
+          "Interpretation diversity",
+          "2.8",
+          "4.2",
+          "4.6"
+        ],
+        [
+          "Turn equity",
+          "3.0",
+          "4.1",
+          "4.4"
+        ],
+        [
+          "Silence detection",
+          "2.6",
+          "3.8",
+          "4.5"
+        ],
+        [
+          "Rereading impulse",
+          "3.5",
+          "4.3",
+          "4.2"
+        ],
+        [
+          "Composite mean",
+          "3.23",
+          "4.15",
+          "4.35"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Discussion counts by protocol in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Chronology retelling",
+          "Reply-lag ledger",
+          "Salutation-and-silence audit"
+        ],
+        [
+          "Comments",
+          "18",
+          "34",
+          "39"
+        ],
+        [
+          "Questions",
+          "7",
+          "19",
+          "23"
+        ],
+        [
+          "Distinct speakers",
+          "5",
+          "9",
+          "10"
+        ],
+        [
+          "Rereading requests",
+          "3",
+          "14",
+          "17"
+        ],
+        [
+          "Unanswered letters noticed",
+          "2",
+          "9",
+          "11"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Waiting for an Answer: Reply Lag, Unanswered Letters, and Salutation Change in Book Club Reading of an Epistolary Novel"
+}

@@ -1,0 +1,272 @@
+{
+  "abstract": "The objective of this article is to audit how staple-spread story pairing shapes the reading path of a neighbourhood fanzine. A fanzine here is a small stapled booklet of short stories written by residents of one neighbourhood. Eight invented stories fill sixteen pages, so every open spread places two story pages face to face. The method is a declared invented composite model comparing three arrangements of the same eight stories. Arrival order keeps the sequence in which stories reached the editors. Thematic pairing places stories sharing a place or motif on facing pages. Contrast pairing deliberately faces day against night, elder against youth, and arrival against departure. The model codes spread dialogue, story autonomy, reading path clarity, voice equity, place memory, and rereading invitation on zero-to-five scales. The results show a clear trade-off between safety and spark. Arrival order protects story autonomy, at 4.4, but gives weak spread dialogue, at 2.6. Thematic pairing gives the strongest dialogue, at 4.6, and the strongest place memory, at 4.5. Contrast pairing gives the fairest voice equity, at 4.4, and the strongest rereading invitation, at 4.7. Composite means are 3.20, 4.15, and 4.20 respectively. The conclusion is that the staple is an editorial instrument, not a fastener. Which stories face each other across the fold decides whether a neighbourhood fanzine reads as a pile of pages or as a conversation.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The fanzine, stories, editors, readers, counts, and scores in this article are invented composite constructions declared as such. No real neighbourhood, resident, student, teacher, or reading circle was studied, and no human participants were involved.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{arrival} = (2.6+4.4+3.1+3.3+3.0+2.8)/6 = 19.2/6 = 3.20",
+    "M_{thematic} = (4.6+3.6+4.2+3.9+4.5+4.1)/6 = 24.9/6 = 4.15",
+    "M_{contrast} = (4.4+4.1+3.7+4.4+3.9+4.7)/6 = 25.2/6 = 4.20",
+    "D_{dialogue} = 4.6 - 2.6 = 2.0",
+    "D_{equity} = 4.4 - 3.3 = 1.1",
+    "R_{arrival} = 141/192 = 0.734 = 73.4%",
+    "R_{thematic} = 168/192 = 0.875 = 87.5%",
+    "R_{contrast} = 174/192 = 0.906 = 90.6%"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "neighbourhood fanzine",
+    "staple spread pairing",
+    "reading path",
+    "alternative culture",
+    "paratext thresholds",
+    "dialogic voice"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:44:30Z",
+  "references": [
+    {
+      "authors": "Duncombe, Stephen",
+      "database": "Verso",
+      "source": "Verso",
+      "source_site": "www.versobooks.com",
+      "title": "Notes from Underground: Zines and the Politics of Alternative Culture",
+      "url": "https://www.versobooks.com/",
+      "year": 1997
+    },
+    {
+      "authors": "Atton, Chris",
+      "database": "sage",
+      "source": "SAGE Publications",
+      "source_site": "sagepub.com",
+      "title": "Alternative Media",
+      "url": "https://doi.org/10.4135/9781446220153",
+      "year": 2002
+    },
+    {
+      "authors": "Santos, Jonatha Vasconcelos; Oliveira, Wilson José Ferreira de",
+      "database": "scielo",
+      "source": "Estudos Históricos",
+      "source_site": "www.scielo.br",
+      "title": "A cidade foi repartida e nós não fomos convidados: ação coletiva e a construção de uma noção de cidade no Coletivo Debaixo",
+      "url": "https://doi.org/10.1590/S2178-14942018000300008",
+      "year": 2018
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "Paratexts: Thresholds of Interpretation",
+      "url": "https://www.cambridge.org/",
+      "year": 1997
+    },
+    {
+      "authors": "Chartier, Roger",
+      "database": "Stanford University Press",
+      "source": "Stanford University Press",
+      "source_site": "www.sup.org",
+      "title": "The Order of Books: Readers, Authors, and Libraries in Europe Between the Fourteenth and Eighteenth Centuries",
+      "url": "https://www.sup.org/",
+      "year": 1994
+    },
+    {
+      "authors": "McCloud, Scott",
+      "database": "Tundra Publishing",
+      "source": "Tundra Publishing",
+      "source_site": "www.scottmccloud.com",
+      "title": "Understanding Comics: The Invisible Art",
+      "url": "https://www.scottmccloud.com/",
+      "year": 1993
+    },
+    {
+      "authors": "Iser, Wolfgang",
+      "database": "Johns Hopkins University Press",
+      "source": "Johns Hopkins University Press",
+      "source_site": "www.press.jhu.edu",
+      "title": "The Act of Reading: A Theory of Aesthetic Response",
+      "url": "https://www.press.jhu.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Bakhtin, Mikhail M.",
+      "database": "University of Texas Press",
+      "source": "University of Texas Press",
+      "source_site": "utpress.utexas.edu",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1981
+    },
+    {
+      "authors": "Piepmeier, Alison",
+      "database": "New York University Press",
+      "source": "New York University Press",
+      "source_site": "nyupress.org",
+      "title": "Girl Zines: Making Media, Doing Feminism",
+      "url": "https://nyupress.org/",
+      "year": 2009
+    },
+    {
+      "authors": "Guerra, Paula; Quintela, Pedro (eds.)",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "link.springer.com",
+      "title": "Punk, Fanzines and DIY Cultures in a Global World: Fast, Furious and Xerox",
+      "url": "https://doi.org/10.1007/978-3-030-28876-1",
+      "year": 2020
+    },
+    {
+      "authors": "Castro, Sílvia Regina Lorenso",
+      "database": "scielo",
+      "source": "Estudos de literatura brasileira contemporânea",
+      "source_site": "www.scielo.br",
+      "title": "Elizandra Souza: escrita periférica em diálogo transatlântico",
+      "url": "https://doi.org/10.1590/2316-4018494",
+      "year": 2016
+    },
+    {
+      "authors": "Triggs, Teal",
+      "database": "Thames & Hudson",
+      "source": "Thames & Hudson",
+      "source_site": "thamesandhudson.com",
+      "title": "Fanzines",
+      "url": "https://thamesandhudson.com/",
+      "year": 2010
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A neighbourhood fanzine begins long before the first story is read. It begins when a resident decides that a street, a queue, a grandmother, or a flooded corner deserves print. It continues when neighbours write short stories without asking a publishing house for permission. It becomes physical when folded sheets are stapled along a centre fold. That staple looks like the humblest part of the object. This article argues that the staple is also an editorial decision. Where the fold falls, two pages face each other. Which stories meet across that fold is never neutral.\n\nThe problem is easy to miss because editors usually discuss order, not facing. Order asks which story comes first, second, and last. Facing asks a different question. It asks which two story pages a reader sees at the same moment. In a sixteen-page stapled booklet, the reader never sees one page alone. Every opening shows a left page and a right page together. The eye crosses the gutter before the hand turns the leaf. A story therefore begins, visually, beside another story. Its neighbour colours its first paragraph before a word is judged.\n\nZine scholarship has long treated the handmade booklet as a serious cultural form. Duncombe described zines as a low-cost publishing network built outside mainstream media gatekeeping [1]. Atton likewise argued that alternative media matter through their modes of production and distribution, not only through their messages [2]. A neighbourhood fanzine fits both descriptions exactly. Residents write, edit, photocopy, fold, staple, and hand the booklet to other residents. No warehouse, distributor, or marketing department stands between writer and reader. The whole literary system fits on a kitchen table.\n\nBrazilian research gives this small object a local literary neighbourhood. Santos and Oliveira showed how fanzines made by a collective in Aracaju built a public notion of the city and a claim to the right to the city [3]. Their fanzines were small magazines created and circulated outside the hegemonic editorial market. A residents' story fanzine does comparable work at a smaller scale. It says that the neighbourhood is worth narrating by the people who live there. It also says that those people are authors, not merely characters in somebody else's report.\n\nYet the material decisions inside such a booklet remain understudied. Editors debate titles, covers, page counts, and printing costs. They rarely debate which stories should face each other across the staple. The gap matters because facing is unavoidable. Even an editor who never thinks about spreads still produces spreads. Arrival order is also a pairing rule, only an unexamined one. The question is therefore not whether pairing happens. The question is whether pairing happens by accident, by theme, or by contrast.\n\nThis article audits those three possibilities with a declared invented composite model. The fanzine, its eight stories, its editors, and its readers are invented. They are declared as invented here and in every table. No real neighbourhood, resident, or reading circle is described. The invention is deliberate and transparent. It lets the audit hold the stories constant while changing only their facing arrangement. Real fieldwork could rarely isolate that single variable so cleanly.\n\nThe contribution is a new audit angle on a familiar school and community genre. Creating authorial works and derived productions is a recognised literary competence for secondary students. A fanzine of short stories written by neighbourhood residents is one concrete form of that creation. This article extends the discussion from writing the stories to arranging their encounter. It offers editors a small, checkable vocabulary for spread decisions. Spread dialogue, story autonomy, and voice equity name effects that editors already feel. The audit turns those feelings into transparent scores and counts.\n\nThree research questions organise the argument. First, how much does facing change the reading of identical stories? Second, which pairing rule best serves dialogue between stories without swallowing each story's autonomy? Third, what does pairing do to equity among resident voices? A fanzine promises that many neighbours speak. A bad spread can quietly demote some voices to background. A good spread can make a shy first-time writer impossible to skip.\n\nThe stakes are literary before they are technical. Two facing stories can rhyme, argue, echo, or ignore each other. A story about a dawn bakery queue facing a story about a night bus stop creates a neighbourhood day. The same bakery story facing a similar bakery story creates a chorus, or a duplication. Facing is thus a form of silent co-authorship. The editor writes no sentence, yet shapes every reading. Auditing that silent writing is the objective of this article.\n\nReaders of this audit should keep one limit in view from the start. Composite scores are arguments made countable, not measurements of real readers. Their value lies in forcing reasons into the open. Every score below can be challenged, recalculated, or replaced. That challengeability is the point. An editor who disagrees with a score must say which literary good was misjudged. The argument then improves, even if the number changes.\n\nConsider the physical moment of opening such a booklet at a bus stop. The left page shows a title, a name, and a first paragraph. The right page shows another title, another name, and another beginning. Before either story is read, the reader has already compared them. Length, handwriting or typeface, and the confidence of the opening line all register at once. That first comparison is part of the literary experience. It can invite the reader into both stories. It can also make one story look like the other's footnote. Editors who ignore the opening moment abandon their readers at the threshold.\n\nThis is why the audit treats the spread, not the single page, as the unit of analysis. A page in a stapled booklet is never encountered alone. Even the first and last pages face the inside of a cover. Every act of reading is therefore an act of comparison. The comparison may be gentle or harsh, planned or accidental. It cannot be switched off. A serious editorial practice for fanzines must learn to see spreads. Seeing spreads is a trainable skill, and the scores below are training tools."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Literary theory already supplies the tools for reading a spread. Genette called titles, prefaces, and similar thresholds the paratext that mediates between book, author, publisher, and reader [4]. A facing page is not a classic paratext, but it performs threshold work. It stands at the entrance of a story and frames how the story is entered. The left page whispers context into the right page. The right page answers before its own first line is finished. Framing, in a fanzine, is literally face to face.\n\nChartier's history of reading adds the material half of the argument. He showed that the order of books, their classification, and their physical forms shape how readers appropriate texts [5]. A stapled booklet is a modest order of pages, but it is an order. Folded sheets impose a fixed sequence of openings. The reader cannot reshuffle a stapled fanzine without destroying it. Whoever imposes the pages therefore governs every possible encounter. Imposition, the printer's word for arranging pages on a sheet, becomes literary composition.\n\nComics theory names the reader's work inside the gutter. McCloud argued that closure lets readers connect separate images into a single idea across the blank space between panels [6]. A fanzine spread invites a prose version of that closure. The gutter here is the staple fold itself. On one side, a grandmother waters plants at dawn. On the other side, a teenager waits for the last bus. The reader supplies the neighbourhood that contains both scenes. No sentence states that connection. The fold proposes it, and the reader completes it.\n\nReader-response theory explains why the same pairing can delight one reader and irritate another. Iser described reading as an interaction in which the text offers gaps that the reader fills from experience [7]. Facing stories multiply those gaps. Is the night story answering the dawn story, or merely sharing paper with it? A resident who knows both streets fills the gap with memory. A visitor fills it with curiosity or confusion. The spread is therefore a gap-generating machine. Good pairing makes the gaps inviting rather than accidental.\n\nBakhtin's dialogism gives the audit its central literary good. For Bakhtin, utterances live by answering earlier utterances and anticipating replies [8]. A neighbourhood fanzine is dialogic by construction. Residents write about shared places from different doorsteps. Facing pages stage that dialogue visually. Two voices literally look at each other across the fold. Spread dialogue scores how strongly that staged encounter speaks. A silent spread wastes the fanzine's defining promise of many voices.\n\nFeminist zine scholarship warns against treating arrangement as innocent. Piepmeier showed that girl zines construct identity and community through personal, handmade pages [9]. Who appears beside whom can affirm or marginalise a writer. A young writer's story faced against a respected elder's story gains borrowed authority. The same story faced against a comic piece may read as comic relief. Voice equity therefore belongs in the audit beside aesthetic goods. Arrangement distributes dignity, not only attention.\n\nRecent global research confirms that fanzines thrive across many local scenes. Guerra and Quintela gathered studies of punk, fanzines, and do-it-yourself cultures in varied national contexts [10]. Their volume stresses mediation, resistance, and the polyhedral vitality of the form. A residents' story fanzine is gentler than a punk fanzine, but the mechanism is shared. Cheap reproduction lets a community address itself. The spread is where that self-address becomes visible two pages at a time.\n\nBrazilian peripheral literature research deepens the equity point. Castro read Elizandra Souza's writing as a Black feminist claim to authorship from the periphery of Brazil's largest city [11]. In that tradition, appearing in print at all is already a literary act. Arrangement then decides how that act is received. A fanzine that buries new voices between dominant ones repeats old hierarchies. A fanzine that faces new voices with strong partners can redistribute attention. The staple, again, is never only a fastener.\n\nVisual histories of the fanzine complete the theoretical frame. Triggs documented fanzines as designed objects whose layouts, typography, and page juxtapositions carry meaning [12]. Even a plain photocopied story booklet has a layout. Page size, margins, titles, and facing neighbours compose its visual rhetoric. Editors who claim to have no design have simply accepted a default design. The audit compares three defaults and strategies openly. It asks which one a neighbourhood deserves.\n\nTogether, these sources justify six literary goods. Spread dialogue comes from Bakhtin and McCloud. Story autonomy protects each resident's voice from being swallowed by its neighbour. Reading path clarity reflects Genette's thresholds and Chartier's material order. Voice equity follows Piepmeier and Castro. Place memory captures what Santos and Oliveira found in collective fanzines. Rereading invitation measures whether the spread rewards a second visit. No single good should rule alone. The audit's trade-offs begin exactly there.\n\nOne more theoretical distinction sharpens the audit. Sequence effects and simultaneity effects are different literary forces. Sequence governs what the reader remembers when a new story begins. Simultaneity governs what the reader sees while a story is being read. Most editorial advice addresses sequence alone. It asks about openings, climaxes, and final impressions. The spread adds simultaneity to that familiar list. Two beginnings compete for the same glance. Two endings, when stories close on facing pages, resonate or clash. A complete editorial theory needs both forces, and this audit isolates the second.\n\nThe distinction also explains why digital scrolling feels different from a booklet. A feed replaces one item with the next, so sequence dominates. A spread holds two items in one visual field, so simultaneity dominates. Neither form is naturally superior. Each creates its own kind of meaning. The fanzine's gift is simultaneity at almost no cost. Two resident voices share one opening, one fold, and one moment of attention. Wasting that gift through accidental pairing is a literary loss, however small the booklet.\n\nThese theories converge on one modest claim. Form is never a transparent container for content. In a fanzine, form is folded paper, a staple, and two facing pages. That material minimum still shapes interpretation at every opening. Theory does not inflate the booklet by saying so. It simply refuses to call the shaping invisible."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite model, built for audit rather than fieldwork. Every story, editor, reader, score, and count in this section is invented. The model combines features of ordinary neighbourhood and school fanzines. It does not describe a real booklet or real residents. Its purpose is comparison under controlled sameness, in the spirit of treating the fanzine as a designed object [12]. Only the facing arrangement changes between the three cases. Everything else is held constant by construction.\n\nThe invented fanzine has sixteen pages and eight short stories. Each story occupies exactly two pages. The stories are a dawn bakery queue, a grandmother's balcony plants, a flooded corner, a night bus stop, a rooftop kite, a closed corner shop, a football game on a vacant lot, and a letter never sent. Their writers vary in age and experience. Two are first-time writers. Two are respected elders. The rest write regularly for community occasions. This mixture makes equity effects visible in the model.\n\nA stapled sixteen-page booklet yields eight openings. The cover faces nothing, and neither does the back cover. Inside, pages two and three form the first spread. Pages four and five form the second, and so on. Because each story takes two pages, each spread can hold one whole story. It can also hold the second half of one story beside the first half of the next. The audit uses the cleaner case. Each story begins on a left page and ends on the facing right page. Facing therefore pairs whole stories, not fragments.\n\nArrangement A is arrival order. Stories appear in the sequence they reached the editors. Pairings are accidental. The flooded corner faces the rooftop kite because both arrived on Tuesday. Nobody chose that encounter. Arrangement A is the honest baseline of unexamined editing. Many real fanzines are made exactly this way, under time pressure.\n\nArrangement B is thematic pairing. Editors face stories that share a place, motif, or hour. The bakery queue faces the closed corner shop, two economies of the same street. The balcony plants face the rooftop kite, two ways of claiming the sky. The flooded corner faces the vacant-lot football game, two uses of open ground. The night bus stop faces the unsent letter, two kinds of waiting. Each spread becomes a small themed room.\n\nArrangement C is contrast pairing. Editors face stories that differ in hour, age, or direction. Dawn faces night. The grandmother's balcony faces the teenager's bus stop. Arrival at the bakery faces departure in the unsent letter. The flooded corner, where water stops movement, faces the kite, where wind enables it. Each spread becomes a small argument. The neighbourhood appears as a set of tensions rather than themes.\n\nThe selection criteria for scores were fixed before scoring. Six scales run from zero to five. Spread dialogue asks whether facing stories visibly answer each other. Story autonomy asks whether each story still reads as its author's own. Reading path clarity asks whether readers always know where they are. Voice equity asks whether attention and dignity are fairly shared. Place memory asks whether the spread strengthens the neighbourhood as a remembered place. Rereading invitation asks whether the opening rewards returning.\n\nThe procedure has four steps. First, each arrangement is described spread by spread. Second, each scale is scored with a stated reason. Third, composite means are calculated and shown as equations. Fourth, invented reader counts test whether the scores tell a consistent story. Twenty-four invented readers read each arrangement. Each reader could finish at most eight stories. The maximum finished total is therefore one hundred and ninety-two. Counts of comments, notes, and rereads follow the same declared invention.\n\nInclusion and exclusion rules keep the model honest. Only facing effects are scored. Writing quality is identical across arrangements, so it cannot explain differences. Cover design, paper, and print quality are excluded. Real sales, real literacy outcomes, and real neighbourhood politics are excluded. The model claims nothing about them. Its analysis compares arrangements, not communities.\n\nTwo checks guard the arithmetic. Every composite mean is recomputed from its six scale scores. Every completion rate is recomputed from its count and the maximum of one hundred and ninety-two. Readers can verify each equation with a pocket calculator. That verifiability matters more than the particular numbers. Another editor may score differently and still use the same audit frame. The method travels even when the verdict changes.\n\nThe approach also states its main weakness plainly. Invented readers cannot surprise the auditor. Real readers skip, gossip, misread, and fall in love with minor stories. A composite model smooths those behaviours into averages. The discussion therefore treats counts as consistency checks, not evidence. Where scores and counts disagree, the disagreement is reported. Where they agree, agreement shows internal coherence only. Fieldwork with a real fanzine would be the next step, not a hidden assumption here.\n\nA worked example shows how scoring was applied. Take the spread facing the dawn bakery queue against the night bus stop. Under contrast pairing, spread dialogue scores high for that opening. Both stories watch the neighbourhood at an hour of waiting. One waits for bread, the other for transport. The shared verb of waiting links unlike scenes. Story autonomy also stays high, because the scenes never merge. Voice equity rises when the younger bus-stop writer faces the elder bakery writer. Each score names a reason that another editor can dispute.\n\nThe same example shows the audit's discipline. If an editor finds that spread confusing, reading path clarity should fall. The composite mean would then change by a calculable amount. Nothing in the method forbids that correction. On the contrary, the method exists to make such corrections precise. A disagreement about one spread becomes a disagreement about one scale. That is a far better argument than a vague feeling that a booklet works or fails."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a trade-off, not a coronation. Arrangement A, arrival order, leads story autonomy at 4.4. Arrangement B, thematic pairing, leads spread dialogue at 4.6 and place memory at 4.5. Arrangement C, contrast pairing, leads voice equity at 4.4 and rereading invitation at 4.7. Each rule wins something real. Each rule also pays for its victory. The editor's task is choosing which price the neighbourhood should pay.\n\nArrival order protects each story by ignoring its neighbours. A story that faces an unrelated story stands alone. Its tone is not borrowed, and its ending is not answered. First-time writers may even prefer that privacy. Yet the same indifference wastes the spread. Spread dialogue falls to 2.6, the lowest score in the audit. Readers meet eight separate rooms with no corridor between them. The fanzine reads as a stapled pile rather than a conversation.\n\nThe invented reader counts confirm that reading. Readers finished 141 of 192 possible stories under arrival order. That is a completion rate of 73.4 percent. Cross-story comments numbered only 18. Readers rarely mentioned two stories in one breath. Spread rereads numbered 11, also the lowest count. Nothing invited them back across the fold. Autonomy was preserved, but curiosity was not recruited.\n\nThematic pairing turns each spread into a themed room. The bakery queue and the closed corner shop illuminate each other. One shows the street's morning economy still alive. The other mourns a shuttered doorway on the same street. Place memory rises to 4.5 because places accumulate meaning. Reading path clarity reaches 4.2, the audit's highest. Readers always know which corner of the neighbourhood they inhabit. The booklet gains a map-like coherence.\n\nThe cost of thematic pairing is a gentle swallowing. Story autonomy falls to 3.6, the lowest of the three arrangements. Similar stories blur at their edges. A reader may attribute the shopkeeper's line to the baker. Elders' stories can absorb younger neighbours writing on the same theme. Voice equity reaches only 3.9 despite good intentions. Sameness comforts, but it also ranks. The stronger treatment of a theme can demote the weaker one.\n\nCounts again tell a consistent story. Readers finished 168 of 192 stories under thematic pairing. The completion rate is 87.5 percent. Cross-story comments rose to 47. Readers compared the paired stories constantly. Marginal notes reached 39, against 23 under arrival order. The spread clearly recruited attention. It recruited comparison more than return, however. Spread rereads numbered 29, below the contrast arrangement.\n\nContrast pairing produces the liveliest openings. Dawn against night makes the neighbourhood feel inhabited around the clock. The grandmother's balcony against the teenager's bus stop stages a generational dialogue. Neither story explains the other, yet each reframes the other. Spread dialogue reaches 4.4, close to the thematic score. Story autonomy stays high at 4.1. Difference protects boundaries while still creating encounter. That combination is the audit's central finding.\n\nEquity is where contrast pairing earns its lead. Voice equity reaches 4.4, the highest score recorded. A first-time writer facing a respected elder gains visibility without imitation. The elder's authority lends attention, not a template. Readers recognised authors by name in 134 of 192 possible cases. The comparable counts were 96 under arrival order and 121 under thematic pairing. Facing unlike voices made each voice more, not less, identifiable. Editors worried about protecting beginners should note that result.\n\nRereading invitation also peaks under contrast, at 4.7. Readers finished 174 of 192 stories, a completion rate of 90.6 percent. Cross-story comments reached 52, the highest count. Spread rereads reached 36, again the highest. An unresolved tension across the fold pulls readers back. The second visit rarely settles the argument. It deepens the reader's sense of a neighbourhood containing both sides. Bakhtin's dialogue becomes a physical habit of turning back [8].\n\nContrast pairing is not free of risk. Reading path clarity falls to 3.7. Some readers may feel bounced between hours and generations. Place memory reaches 3.9, below the thematic score. A neighbourhood defined by tensions may feel less mapped. Editors serving new residents might prefer thematic clarity first. A welcome booklet and a debate booklet are different literary instruments. The audit supports choosing by purpose, not by fashion.\n\nComposite means summarise the trade-off without erasing it. Arrival order averages 3.20 across the six scales. Thematic pairing averages 4.15. Contrast pairing averages 4.20. The gap between the two deliberate rules is tiny. Their profiles differ more than their averages. Thematic pairing is the better map. Contrast pairing is the better conversation. Arrival order is the better privacy screen. A single mean should never hide those distinct excellences.\n\nSeveral practical rules follow for real editors. First, decide the pairing rule before imposing pages. Second, check every spread as a reader sees it, two pages at once. Third, protect first-time writers by facing them with strong but unlike partners. Fourth, avoid facing two stories that compete for the same memory. Fifth, reserve one spread for deliberate contrast near the centre. The centre spread is where the staple shows most. It is the booklet's literal and symbolic middle.\n\nSchools can use the audit as a classroom exercise. Students create authorial stories, then arrange them three ways. Each group scores the arrangements and defends its scores. Disagreement becomes literary argument with evidence attached. The exercise teaches editing as interpretation. It also teaches that material form carries meaning. A staple, a fold, and a facing page become discussable choices. That lesson transfers to anthologies, magazines, and digital feeds.\n\nDigital publication does not abolish the problem. Feeds also face items against each other, one screen at a time. Algorithms perform pairing without declaring their rule. The fanzine audit offers a contrasting ethic. Declare the rule, show the spreads, and let readers judge. Genette's thresholds and Chartier's material order both survive the move to screens [4][5]. Only the fold changes shape. The editorial responsibility remains exactly where it was.\n\nThe limits of the model must stay visible. Scores are invented and could be contested line by line. Counts are invented and prove coherence, not behaviour. One booklet size and one story length were tested. Longer stories spanning several spreads would complicate facing. Illustrated fanzines would add visual dialogue across the gutter. McCloud's closure would then operate literally, not by analogy [6]. Each extension is a new audit, not a footnote to this one.\n\nA further result deserves emphasis because it surprised the initial expectation. The audit began by assuming that thematic pairing would win overall. Similarity seemed the obvious way to make stories speak. The scores instead rewarded productive difference. Contrast pairing matched thematic dialogue while protecting autonomy and equity. The lesson generalises beyond this invented booklet. Neighbours do not need to resemble each other to converse. In a real neighbourhood, they rarely do. An editorial rule built on resemblance misrepresents the place it celebrates. A rule built on encounter represents it better.\n\nThat finding also reframes the editor's craft. Thematic pairing is curatorial, like hanging similar paintings in one room. Contrast pairing is dramaturgical, like casting two actors in one scene. Both crafts are honourable, but they produce different publics. The curatorial booklet teaches readers to classify their neighbourhood. The dramaturgical booklet teaches readers to listen across difference. A community deciding between them is deciding what kind of attention it wants to practise. Few editorial choices are more consequential, or more discussable.\n\nRisk management differs between the rules as well. Thematic pairing risks monotony when every spread repeats one mood. Contrast pairing risks whiplash when every spread reverses hour and generation. A mature booklet can mix rules with intent. Most spreads might follow contrast, with one thematic spread as a resting place. The centre spread, where the staple is most visible, can carry the strongest contrast. Such mixing is not indecision. It is composition, provided the editor can state the reason for each opening.\n\nFinally, the audit speaks to how success should be judged. A fanzine is often praised for existing at all, and rightly so. Existence, however, is the floor rather than the ceiling. Once residents have written, arrangement decides how their writing meets. Judging arrangement is not ingratitude toward volunteers. It is respect for their work. Every resident story deserves a facing page that helps it be read. The staple can provide that help, if editors learn to aim it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit staple-spread story pairing in a neighbourhood fanzine. The method compared arrival order, thematic pairing, and contrast pairing in a declared invented composite model. The results show that facing is a literary force. Arrival order protects story autonomy but weakens spread dialogue. Thematic pairing strengthens dialogue, place memory, and reading path clarity. Contrast pairing strengthens voice equity and rereading invitation. Composite means of 3.20, 4.15, and 4.20 summarise that trade-off.\n\nThe conclusion follows directly from those results. Editors should choose a pairing rule deliberately and declare it. Thematic pairing suits a fanzine that maps a neighbourhood for newcomers. Contrast pairing suits a fanzine that stages a neighbourhood conversation. Arrival order suits only haste, or a principled wish for privacy. None of the three rules is neutral. The staple always edits, whether the editor admits it or not.\n\nFor residents who write short stories, the stakes are dignity and attention. A facing page can bury a new voice or lend it an audience. Duncombe's underground network and Atton's alternative media both promise self-representation [1][2]. Spread pairing is where that promise is kept or broken in miniature. Genette's threshold stands open on every spread [4]. What the reader meets first is never only one story.\n\nFuture work should test these rules with a real booklet and real readers. It should also test illustrated stories, longer stories, and digital page pairs. Until then, the audit offers a checkable vocabulary and a warning. Do not ask only which story comes next. Ask which stories face each other across the fold. A neighbourhood fanzine becomes a conversation at exactly that seam.\n\nThe practical recommendation can be stated in one sentence. Before stapling, lay the booklet open spread by spread and ask what each pair of stories does to each other. That single habit converts accident into choice. It costs nothing but attention. It requires no software, no budget, and no permission. A school class, a residents' association, or a single editor at a kitchen table can practise it tonight. The audit's scales simply give that habit a shared language.\n\nWhat is at stake is the kind of neighbourhood a booklet performs. Arrival order performs a queue, where voices wait their turn in silence. Thematic pairing performs a map, where places explain themselves by resemblance. Contrast pairing performs a conversation, where unlike voices answer across a fold. All three performances are available in the same sixteen pages. Choosing among them is literary work of a high order. The humble staple, aimed with care, is where that work becomes visible.\n\nA last word belongs to the resident writers themselves. They supplied the stories, the streets, and the voices. Arrangement can honour that gift or waste it, but it cannot replace it. The best spread is still only a meeting place. What meets there is a neighbourhood telling itself who it is. Editors hold the staple. Residents hold the meaning. Keeping that order straight is the ethics of the whole enterprise. One practical consequence follows for any neighbourhood group that staples its own fanzine. Before printing, the editors can lay the eight spreads on a table and read each facing pair aloud. That simple rehearsal exposes pairings that repeat the same mood, the same street, or the same closing image. Swapping one story across spreads costs nothing at that stage. After stapling, the same correction costs a whole print run. The audit therefore recommends treating spread pairing as an editorial decision recorded on the dummy copy itself. A pencil note beside each spread, naming the intended contrast, lets later editors repeat the method without guessing. Readers then meet a sequence that feels deliberate rather than accidental. That deliberateness is the quiet craft this study set out to measure, and it remains available to any group with paper, staples, and an afternoon."
+    }
+  ],
+  "slug": "neighbourhood-fanzine-staple-spread-story-pairing-reading-path-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by staple-spread pairing rule in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Arrival order",
+          "Thematic pairing",
+          "Contrast pairing"
+        ],
+        [
+          "Spread dialogue",
+          "2.6",
+          "4.6",
+          "4.4"
+        ],
+        [
+          "Story autonomy",
+          "4.4",
+          "3.6",
+          "4.1"
+        ],
+        [
+          "Reading path clarity",
+          "3.1",
+          "4.2",
+          "3.7"
+        ],
+        [
+          "Voice equity",
+          "3.3",
+          "3.9",
+          "4.4"
+        ],
+        [
+          "Place memory",
+          "3.0",
+          "4.5",
+          "3.9"
+        ],
+        [
+          "Rereading invitation",
+          "2.8",
+          "4.1",
+          "4.7"
+        ],
+        [
+          "Composite mean",
+          "3.20",
+          "4.15",
+          "4.20"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Invented reader counts by staple-spread pairing rule in the declared invented composite model (24 invented readers, 8 stories).",
+      "rows": [
+        [
+          "Count",
+          "Arrival order",
+          "Thematic pairing",
+          "Contrast pairing"
+        ],
+        [
+          "Stories finished (of 192)",
+          "141",
+          "168",
+          "174"
+        ],
+        [
+          "Cross-story comments",
+          "18",
+          "47",
+          "52"
+        ],
+        [
+          "Marginal notes",
+          "23",
+          "39",
+          "44"
+        ],
+        [
+          "Spread rereads",
+          "11",
+          "29",
+          "36"
+        ],
+        [
+          "Authors recognised by name (of 192)",
+          "96",
+          "121",
+          "134"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Across the Staple: Spread Pairing and the Reading Path of a Neighbourhood Fanzine"
+}
