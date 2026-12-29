@@ -1,0 +1,283 @@
+{
+  "abstract": "The objective of this article is to audit quotation in performance through the second shout when a crowd repeats a classic verse in a rap battle. The method compares three arrangements inside a declared invented composite model: solo repetition, unnamed crowd echo, and credited crowd echo. Each arrangement keeps the same eleven-word borrowed verse, opponent, square, and sixteen-bar round. Six literary-good scales code source credit clarity, crowd participation, rhyme momentum, semantic transformation, memory retention cue, and battle fairness perception. Results show credited crowd echo reaching a composite mean of 4.50, above unnamed crowd echo at 3.77 and solo repetition at 3.33. Unnamed echo gathers the most voices, yet weakens source credit by absorbing the verse into local ownership. Solo repetition preserves exact wording and momentum, but limits participation and retention. The conclusion is that naming the source before inviting repetition turns crowd echo into public citation. That sequence protects lineage, fairness, memory, and transformation while retaining collective joy. The article contributes an audit for performers, teachers, judges, and archivists who must judge borrowed verse in public.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model, coding rules, tables, and equations are fully described in the article itself.",
+    "ethics": "The square, performers, crowd, classic-style verse, counts, timings, and scores in this article are invented composite constructions declared as such. No real poet, performer, listener, battle, or recording was studied, and no human participants or personal data were involved.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{solo} = (3.2+2.1+4.6+3.8+2.9+3.4)/6 = 20.0/6 = 3.33",
+    "M_{unnamed} = (1.8+4.9+4.2+4.4+4.7+2.6)/6 = 22.6/6 = 3.77",
+    "M_{credited} = (4.8+4.6+3.9+4.5+4.8+4.4)/6 = 27.0/6 = 4.50",
+    "D_{credit} = 4.8 - 1.8 = 3.0",
+    "D_{participation} = 4.9 - 4.6 = 0.3",
+    "T_{credited} = 11 + 10 = 21",
+    "D_{retention} = 4.8 - 2.9 = 1.9"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "rap battle quotation",
+    "crowd echo participation",
+    "classic verse credit",
+    "intertextuality and revoicing",
+    "call and response audience",
+    "poetry sampling voice"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:31:32Z",
+  "references": [
+    {
+      "authors": "Williams, Justin A.",
+      "database": "taylor francis",
+      "source": "Contemporary Music Review",
+      "source_site": "www.tandfonline.com",
+      "title": "Theoretical Approaches to Quotation in Hip-Hop Recordings",
+      "url": "https://doi.org/10.1080/07494467.2014.959276",
+      "year": 2014
+    },
+    {
+      "authors": "Diallo, David",
+      "database": "cairn",
+      "source": "Revue française d'études américaines",
+      "source_site": "shs.cairn.info",
+      "title": "Intertextuality in Rap Lyrics",
+      "url": "https://doi.org/10.3917/rfea.142.0040",
+      "year": 2015
+    },
+    {
+      "authors": "Teperman, Ricardo Indig",
+      "database": "scielo",
+      "source": "Revista do Instituto de Estudos Brasileiros",
+      "source_site": "www.scielo.br",
+      "title": "Improviso decorado",
+      "url": "https://doi.org/10.11606/issn.2316-901X.v0i56p127-150",
+      "year": 2013
+    },
+    {
+      "authors": "Allen, Graham",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.tandfonline.com",
+      "title": "Intertextuality",
+      "url": "https://doi.org/10.4324/9780203829455",
+      "year": 2011
+    },
+    {
+      "authors": "Bauman, Richard",
+      "database": "wiley",
+      "source": "American Anthropologist",
+      "source_site": "anthrosource.onlinelibrary.wiley.com",
+      "title": "Verbal Art as Performance",
+      "url": "https://doi.org/10.1525/aa.1975.77.2.02a00030",
+      "year": 1975
+    },
+    {
+      "authors": "Diallo, David",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "link.springer.com",
+      "title": "Collective Participation and Audience Engagement in Rap Music",
+      "url": "https://doi.org/10.1007/978-3-030-25377-6",
+      "year": 2019
+    },
+    {
+      "authors": "Nzinga, Kalonji",
+      "database": "Intellect",
+      "source": "Global Hip Hop Studies",
+      "source_site": "www.intellectbooks.com",
+      "title": "Lyrical (re)citation: Remembering, recycling and revoicing bars from the rap canon",
+      "url": "https://doi.org/10.1386/ghhs_00061_1",
+      "year": 2023
+    },
+    {
+      "authors": "Zabel, Blaž",
+      "database": "De Gruyter",
+      "source": "Dialogues between Media",
+      "source_site": "www.degruyterbrill.com",
+      "title": "Archaic Greek Poetry and Hip-Hop: A Comparison",
+      "url": "https://doi.org/10.1515/9783110642056-040",
+      "year": 2021
+    },
+    {
+      "authors": "Williams, Quentin",
+      "database": "Stellenbosch Papers in Linguistics",
+      "source": "Stellenbosch Papers in Linguistics",
+      "source_site": "spil.journals.ac.za",
+      "title": "Multilingualism remixed: Sampling, braggadocio and the stylisation of local voice",
+      "url": "https://doi.org/10.5774/42-0-145",
+      "year": 2013
+    },
+    {
+      "authors": "Pardue, Derek",
+      "database": "wiley",
+      "source": "American Ethnologist",
+      "source_site": "anthrosource.onlinelibrary.wiley.com",
+      "title": "Place Markers: Tracking Spatiality in Brazilian Hip-Hop and Community Radio",
+      "url": "https://doi.org/10.1111/j.1548-1425.2010.01295.x",
+      "year": 2011
+    },
+    {
+      "authors": "Aznabaeva, Alfiya; Novikova, Olga; Kalugina, Yuliya",
+      "database": "Música Hodie",
+      "source": "Música Hodie",
+      "source_site": "revistas.ufg.br",
+      "title": "Onyms in Russian-language rap discourse as a means of intertextuality",
+      "url": "https://doi.org/10.5216/mh.v22.70237",
+      "year": 2022
+    },
+    {
+      "authors": "Pardue, Derek",
+      "database": "Intellect",
+      "source": "Global Hip Hop Studies",
+      "source_site": "intellectdiscover.com",
+      "title": "Brazil",
+      "url": "https://doi.org/10.1386/ghhs_00065_1",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A classic verse enters a rap battle twice in this audit. First, one performer speaks the borrowed line inside a sixteen-bar round. Then the crowd repeats most of that line back toward the circle. That second shout changes the literary object under discussion. The verse is no longer only quotation, allusion, or display of memory. It becomes a public act of voicing, judgment, and possible misattribution. Scholarship on hip-hop quotation already warns against reducing borrowing to digital sampling alone [1]. Rap lyrics also build parallels between a present text and an earlier hypotext [2]. Brazilian freestyle research adds another pressure, because memorized material must still seem alive in performance [3].\n\nThe problem examined here is narrower than borrowing in general. Who receives credit when many voices repeat a classic verse together? A crowd echo can honor the source poet through collective recognition. It can also absorb the borrowed line into the performer's local legend. Between those outcomes lies a small set of observable choices. The performer may name the poet before inviting repetition. The crowd may keep, drop, or alter particular words. A gesture may point backward toward a book, a teacher, or an elder. Silence after the echo may either protect attribution or erase it. This article asks which arrangement keeps participation high without sacrificing source credit. It also asks whether naming the source necessarily slows rhyme momentum. A further question concerns fairness, because rivals compete under unequal stores of cultural memory.\n\nThe scene is a declared invented composite, not a field recording. Names, counts, timings, scores, and the square itself are constructed for analysis. The borrowed verse is likewise invented in a classical manner. It reads, in the model, as an eleven-word line about a river remembering bridges. No real poet is quoted, impersonated, or credited inside the scene. That invention is deliberate and ethically important for the audit. It lets the argument test attribution mechanics without fabricating evidence about living performers. It also prevents a false claim that any actual crowd behaved in these ways. Readers should therefore treat every number as a coding device. The numbers make trade-offs visible; they do not measure a real audience.\n\nThree arrangements structure the comparison throughout the article. In solo repetition, the performer delivers the classic verse twice alone. In unnamed crowd echo, listeners repeat the line without hearing its source named. In credited crowd echo, the performer names the source and then invites repetition. Each version keeps the same round length and opponent. Each version also keeps the same preceding images of river, debt, and return. Only the second delivery and its attribution frame are allowed to vary. This controlled fiction resembles a thought experiment with explicit variables. Its value lies in separating effects that real performances usually bundle together. Applause, recognition, ownership, and transformation can then be discussed distinctly.\n\nThe central claim is modest but consequential for literary reading. Repetition is not a neutral amplifier placed after meaning. A second voicing redistributes authorship among poet, performer, and crowd. When credit is spoken before the echo, participation becomes a form of citation. When credit is absent, participation can become cheerful appropriation. The difference is audible in who is thanked by the noise. It is also visible in which words survive collective breath. A crowd rarely repeats a line with archival exactness. It shortens difficult syntax, stresses rhyme words, and drops quiet connectives. Those losses are not simply errors against an original text. They show how oral circulation edits literature for shared use.\n\nThis contribution is novel in its focus on the second repetition. Earlier debates often ask whether quotation is homage, theft, credential, or weapon. Those categories remain useful, yet they can freeze a moving event. The audit instead follows one verse across two deliveries. It treats the interval between deliveries as an interpretive space. During that interval, listeners decide whether they recognize the line. They also decide whether recognition should become participation. The performer's next breath can welcome, correct, or exploit that decision. Literary analysis should attend to that breath as carefully as to wording. A pause can function like a footnote spoken by timing. A raised hand can function like quotation marks made from gesture.\n\nThe article proceeds from theory to a transparent coding approach. It then discusses credit, momentum, transformation, memory, and fairness in sequence. Tables summarize six literary-good scales and several countable features. Equations show every mean and difference used in the argument. The conclusion returns to teaching, judging, and archiving battle performances. Its recommendation is practical rather than purist. Invite the echo, but name the source before the crowd takes the line. That sequence preserves collective joy while keeping the borrowed verse visibly borrowed.\n\nA useful audit must also separate recognition from applause volume. Loud response may reward surprise, loyalty, rhythm, or local pride. Quiet response may hide deep recognition among a few listeners. The second shout is therefore read through sequence and wording. Who starts it, who joins it, and which words survive? Those details reveal more than decibels alone ever could. They show whether the crowd is citing, claiming, or merely celebrating. That distinction guides every scale used later in the article."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Intertextuality begins with the refusal of textual isolation. A line means partly through earlier lines that listeners may recall [4]. That relational view suits rap battle especially well. Performers quote rivals, elders, songs, proverbs, scripture, cinema, and school poetry. Some references are announced with names and deliberate pauses. Others hide inside rhyme, cadence, slang, or a familiar image. Recognition therefore varies across the circle at any moment. One listener hears a classic poet immediately. Another hears only a strong metaphor about a river. A third recognizes the wording later, after a friend reacts. The text has not changed during those seconds. Its public meaning has changed because relations have become audible.\n\nPerformance theory prevents a purely page-based account of that change. Verbal art is framed, evaluated, and answered within a social event [5]. The crowd is not decorative background around a finished poem. Its laughter, silence, movement, and repetition help constitute the performance. In a battle, audience response also carries competitive consequence. Noise can reward one performer and unsettle the next. A repeated line thus becomes both interpretation and vote. It says that the verse deserves another hearing. It may also say that the performer deserves the round. Those two judgments are related but not identical. Confusing them is precisely how source credit can disappear.\n\nCall-and-response scholarship clarifies why repetition feels participatory rather than derivative. Collective response has long structured rap performance and recorded lyric address [6]. A performer opens a slot that listeners are invited to fill. Filling that slot displays belonging, timing, and shared knowledge. The crowd proves that it knows when to enter. It also proves that the line can live in many mouths. Yet belonging can create a false sense of ownership. Shared voicing may make a borrowed verse sound locally authored. The warmer the participation, the easier attribution is to forget. This tension sits at the heart of the present audit.\n\nRevoicing research further complicates any simple originality standard. Rappers memorize, recycle, and revoice bars from an admired canon [7]. Such practices can signal study, lineage, and respect. They can also test whether listeners recognize the source. Faithful repetition is therefore not automatically creative failure. Nor is transformation automatically ethical improvement. A changed word may localize a verse with wit. The same change may sever the clue that identifies its author. Evaluation needs at least two axes at once. One axis tracks inventive recontextualization. The other tracks whether lineage remains recoverable for listeners.\n\nComparisons between hip-hop and archaic Greek poetry reinforce that dual need. Both traditions join formulaic memory with situated performance and audience recognition [8]. A repeated phrase can carry traditional authority into a present contest. Its force depends on hearers sensing both familiarity and renewal. If nobody recognizes the formula, authority may still register as gravity. If everybody recognizes it, applause may reward memory more than invention. Neither response settles the question of credit. A community can recognize a source without naming it aloud. Conversely, a name can be spoken while nobody understands the reference. Credit clarity and recognition depth must therefore be coded separately.\n\nSampling and stylised voice show how borrowed material can stage identity. Emcees sample registers and texts to position themselves before listeners [9]. In the present model, the borrowed register is classical diction. Its elevated syntax contrasts with the square's everyday speech. That contrast can dignify the performer and the neighborhood. It can also imply that local speech needs classical rescue. The audit must watch for that hierarchy. A classic verse should enter as a guest, not as a certificate. Crowd echo helps resist hierarchy when local voices reshape the line. Naming the source helps resist theft when reshaping becomes possession. Both safeguards matter, and neither replaces the other.\n\nQuotation theory supplies distinctions for the first delivery. Borrowed material may be signalled or unsignalled, exact or transformed [1]. The second delivery adds distinctions that quotation theory alone may miss. Echo can be invited or spontaneous, complete or partial, credited or unnamed. It can begin on the beat or spill across the next bar. It can be led by friends of the performer or by neutral listeners. Each feature affects how authorship is perceived. A spontaneous echo suggests recognition already present in the crowd. An invited echo suggests pedagogy, control, or showmanship. A partial echo reveals which phrase the crowd values most. A credited echo turns applause toward a lineage beyond the circle.\n\nBrazilian battle studies keep the discussion grounded in competitive sociability. Improvised appearance can depend on updating memorized formulas for the present context [3]. That insight warns against treating repetition as the opposite of improvisation. The performer may plan the classic verse and still improvise around response. If the crowd echoes early, the next bar must adapt. If the echo drops a word, the performer may restore or accept it. If a rival smiles in recognition, that smile becomes material. The literary event is therefore neither fully scripted nor fully spontaneous. It is a negotiation among memory, timing, and public judgment.\n\nThe theoretical frame can now be stated compactly. Intertextuality names the relation between present and earlier texts [4]. Performance theory names the social framing of that relation [5]. Call-and-response names the participatory mechanism that repeats it [6]. Revoicing names the lineage practice that repetition may honor [7]. Together, these lenses predict a trade-off rather than a single winner. Unnamed echo should maximize belonging while weakening attribution. Solo repetition should protect wording while limiting collective ownership. Credited echo should balance participation with visible lineage. The approach section turns those predictions into explicit coding rules.\n\nThese lenses also prevent a romantic account of collectivity. A crowd can welcome newcomers or police belonging through recognition tests. It can protect a vulnerable performer or amplify a dominant faction. Echo is thus never innocent simply because many voices join. Its ethics depend on invitation, attribution, and who feels able to enter. The credited arrangement is judged partly by that accessibility. Naming the source gives late recognizers a way into the moment. It converts private cultural capital into shared orientation."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite audit with three controlled arrangements. It does not report fieldwork, interviews, recordings, or audience measurement. Every performer, listener, count, score, and timing is constructed. The construction is disclosed here and again in the declarations. This transparency follows a simple ethical rule for theoretical modeling. Invented material may test concepts, but it must never impersonate evidence. The article therefore avoids claims about real crowds or real poets. Its conclusions concern how an audit should read such a scene. They also concern which features deserve attention in future empirical work.\n\nThe model battle occurs in a paved square at dusk. Two invented performers trade sixteen-bar rounds over a spare beat. The focal performer prepares images of river, debt, and return. At bar nine, the eleven-word classic-style verse enters the round. Its wording is fixed across all three arrangements. The opponent, crowd size, weather, and preceding bars remain unchanged. Only the second delivery differs among the versions. This sameness is impossible in live performance, which is the point. Fiction can isolate variables that ethnography must disentangle more slowly. The isolation is analytical, not a claim about social reality.\n\nIn solo repetition, the performer repeats all eleven words alone. No source name is spoken before or after the line. The crowd applauds but does not join the wording. In unnamed crowd echo, thirty-eight invented voices repeat nine words. They drop two quiet connectives and stress the final rhyme. No source name is spoken in that version either. In credited crowd echo, the performer first speaks a three-word source cue. Thirty-four invented voices then repeat ten of the eleven words. One connective disappears, while the image and rhyme remain intact. The echo begins after a two-beat delay in both crowd versions. That delay lets recognition gather before collective entry.\n\nSix literary-good scales organize the coding, each from zero to five. Source credit clarity asks whether listeners can identify the borrowing as borrowing. Crowd participation asks how fully listeners enter the verse. Rhyme momentum asks whether the round keeps competitive forward motion. Semantic transformation asks whether the old line gains present meaning. Memory retention cue asks whether repetition helps the line endure. Battle fairness perception asks whether advantage appears earned rather than smuggled. Scores are authorial judgments inside the declared model. They are not survey results and carry no statistical significance. Their purpose is comparative clarity under stated rules.\n\nCoding rules were fixed before scores were assigned. A spoken source cue raises credit clarity only if it precedes repetition. A gesture alone cannot raise that scale above the midpoint. Participation counts voices, completeness, and timing together. Momentum falls when explanation interrupts the beat for more than two counts. Transformation rises when local images change the verse's implication. Retention rises when the crowd repeats the image-bearing words. Fairness rises when rivals and listeners can see the borrowing. These rules prevent the preferred arrangement from winning by definition. Credited echo still loses some momentum to the source cue. Unnamed echo still wins participation despite weak attribution.\n\nPlace and exchange matter in Brazilian hip-hop research traditions. Spatial markers and public exchange shape how performance claims belonging [10]. The model therefore keeps the square, circle, and opponent constant. Changing venue would introduce another explanation for response. Proper names can also carry dense cultural memory in rap discourse [11]. That finding supports treating a source name as more than metadata. A name can summon a schoolroom, a grandmother, a library, or a nation. It can also sound like showing off if delivered coldly. The audit codes the cue by placement and brevity, not by prestige. Three words before the echo are enough in the model. A lecture after the echo would arrive too late.\n\nBrazilian hip-hop overviews emphasize long local histories behind present scenes [12]. That context cautions against importing a generic crowd into the square. Listeners bring neighborhood loyalties, generational tastes, and school memories. Some may know the classic verse from a textbook. Others may know it through a parent or a song. Still others may meet it first through the battle. The invented crowd contains all three kinds of listener. This mixture makes credit a pedagogical act, not only an ethical one. Naming the source gives newcomers a path to follow later. Leaving it unnamed reserves recognition for insiders. Fairness and access therefore rise together in the coding.\n\nSelection, exclusion, and comparison rules complete the protocol. The audit includes only the focal verse and its second delivery. It excludes later rounds, social media clips, and judges' scores. It compares arrangements by scale means and by countable features. Table 1 reports the six scales and composite means. Table 2 reports words, voices, delay, gestures, and applause timing. Equations reproduce the arithmetic so readers can check it. No hidden weighting favors credit over participation. Each scale contributes equally to the composite mean. Readers who value momentum more can reweight the table themselves. The argument should survive reasonable disagreement about weights.\n\nLimitations are substantial and should remain visible. Invented scores cannot prove how actual listeners behave. A real study would need consent, recordings, transcription, and interviews. It would also need attention to race, gender, age, and territory. Those factors shape whose borrowing is praised or punished. The model brackets them to isolate attribution mechanics. Bracketing is useful only if the bracket is remembered. For that reason, the discussion repeatedly returns to context. The audit is a lens for reading, not a substitute for listening.\n\nA second coder could reasonably dispute several individual scores. The protocol therefore values explicit rules over false precision. Disagreement should identify which rule or weight is being challenged. That discipline is more useful than pretending the model measured reality. It also makes the audit portable to classrooms and judging panels. Readers can substitute their own scores and rerun the arithmetic. If the ordering changes, the reason for change becomes visible."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ordering under the stated coding rules. Credited crowd echo reaches a composite mean of 4.50. Unnamed crowd echo reaches 3.77, while solo repetition reaches 3.33. The gap is not produced by participation alone. Unnamed echo actually wins participation with a score of 4.9. Credited echo scores 4.6 on that same scale. The difference of 0.3 is the visible cost of instruction. A source cue briefly turns listeners into students. Some voices hesitate, and four fewer people join. Yet the credited version gains far more elsewhere. Credit clarity rises from 1.8 to 4.8. Fairness perception rises from 2.6 to 4.4. Those gains outweigh the small participation loss in the composite.\n\nSolo repetition protects the wording best and still finishes last. Its rhyme momentum score is 4.6, the highest of the three. The performer controls breath, stress, and return to the argument. No crowd entry threatens the next bar. But participation falls to 2.1 because listeners remain witnesses. Memory retention cue is only 2.9 despite exact repetition. Hearing a line twice from one mouth aids recall less here. Saying most of it with others binds words to bodily timing. This finding aligns with performance accounts of collective response [6]. It also cautions teachers against equating exactness with learning. A line can be perfectly preserved and socially inert.\n\nSource credit clarity is the sharpest contrast in the model. Solo repetition scores 3.2 because elevated diction hints at borrowing. Listeners may sense that the verse came from elsewhere. They still receive no name, title, or path for checking. Unnamed echo drops to 1.8, below solo repetition. That drop is the audit's most important surprise. More voices make the verse feel more locally owned. Collective warmth launders attribution unless credit is spoken. The crowd is not stealing in any legal sense here. It is doing what crowds do: absorbing a successful phrase. Absorption becomes an ethical problem only when lineage matters. In literary circulation, lineage almost always matters.\n\nCredited echo solves that problem by sequencing, not by scolding. The performer names the source before inviting repetition. Credit therefore arrives as part of the performance design. It does not interrupt applause with a corrective footnote. The three-word cue also frames the crowd as co-citers. Listeners know they are repeating a borrowed verse. Their participation becomes homage rather than accidental possession. This sequence matters for classroom and stage alike. Attribution after the fact often sounds defensive. Attribution before participation sounds generous. It shares both the line and the knowledge needed to trace it. Generosity, in this model, is a timing decision.\n\nRhyme momentum tells a more balanced story. Solo repetition leads at 4.6 because nothing interrupts flow. Unnamed echo follows at 4.2, since entry is spontaneous. Credited echo scores 3.9, lowest but not collapsed. The source cue costs breath and delays collective entry. It also creates a small suspense before the shout. That suspense partly compensates for lost speed. Battle judging often rewards control under interruption. A performer who can cue credit and still land the next rhyme displays command. Momentum should therefore not be measured as uninterrupted speed alone. Recovery after a deliberate pause is also momentum. The coding penalizes the pause but credits the recovery.\n\nSemantic transformation rises when the crowd edits the verse. Solo repetition scores 3.8 because context changes around exact words. Unnamed echo reaches 4.4 through dropped connectives and stressed rhyme. Credited echo reaches 4.5 with one dropped connective. The crowd turns a reflective line into a chantable claim. River and bridges become emblems of neighborhood endurance. Debt and return become promises between generations. This is intertextual work, not mere copying [2]. The earlier text is paralleled, bent, and answered by place. Transformation is strongest when listeners can feel both layers. Credit helps them feel the older layer while making the new one.\n\nWord counts make that editing concrete. The first delivery always contains eleven quoted words. Solo repetition adds eleven more, for twenty-two quoted-word tokens. Unnamed echo adds nine, for twenty tokens in total. Credited echo adds ten, for twenty-one tokens in total. Exactness therefore belongs to the solo version. Yet exactness does not produce the highest retention cue. Credited echo scores 4.8 on retention, against 2.9 for solo. The missing connective matters less than collective voicing. Listeners remember what their own breath has carried. They also remember the source cue attached to that breath. Memory and attribution reinforce each other when sequenced well.\n\nVoice counts complicate any romance of the crowd. Unnamed echo gathers thirty-eight voices, the largest number. Credited echo gathers thirty-four, still a strong collective entry. Solo repetition has one voice by definition. The four-voice difference should not be dismissed. Those hesitant listeners may dislike being instructed. They may not know the source and fear exposure. They may simply miss the entry after the cue. A skilled performer can reduce that loss with gesture. Pointing to the crowd after naming the source invites without commanding. Smiling through the cue keeps pedagogy inside play. The model includes four attribution gestures in the credited version. Gesture helps convert information into invitation.\n\nFairness perception may be the most socially important scale. Battles depend on rivals accepting that advantage was earned. A hidden classic verse can feel like imported ammunition. It may suggest school privilege, private coaching, or memorized prestige. Naming the source does not erase unequal cultural capital. It does make the borrowing visible to opponent and crowd. Visibility lets the rival answer the lineage directly. The opponent can mock, honor, or out-quote the source. Hidden borrowing denies that chance until recognition spreads. Fairness rises because the contest becomes more legible. Legibility is a literary good in competitive performance.\n\nThis point connects with Brazilian freestyle contexts. Memorized formulas gain force when updated for the immediate duel [3]. Updating is fairer when listeners can see what is being updated. Otherwise, apparent improvisation may conceal prepared prestige. The issue is not preparation itself, which every serious performer uses. The issue is whether preparation masquerades as spontaneous invention. Credited echo separates preparation from deception. It admits the archive while still risking live response. That admission can increase, rather than decrease, admiration. The crowd hears both study and courage in one sequence.\n\nProper names intensify this effect because they carry cultural memory [11]. A poet's name can summon curriculum, family, region, and language history. It can also trigger resistance if school poetry felt imposed. The performer must therefore name without lecturing. Brevity protects the battle from becoming a classroom recitation. Placement protects the source from becoming an afterthought. Tone protects listeners from feeling tested. These are performance skills, not bureaucratic compliance. Attribution succeeds when it sounds like part of the art. It fails when it sounds like fear of accusation.\n\nThe opponent's possible reply deserves more attention. After credited echo, the rival knows exactly what to answer. A witty response can turn the classic verse against its borrower. That possibility keeps quotation from becoming untouchable authority. After unnamed echo, the rival may sense borrowed weight without proof. Accusing the performer could look envious or ignorant. Silence could look like defeat by an invisible ally. Credited echo thus improves the duel as dialogue. It gives both performers a shared object to contest. Dialogic contest is healthier than aura against aura.\n\nArchiving changes the stakes again after the event. A phone clip may capture the echo but miss the source cue. Captions may credit the performer and omit the poet. Comments may repeat the line as a local slogan. Each step can strip attribution while preserving excitement. The audit therefore recommends archiving the cue with the clip. Titles, captions, and transcripts should name the borrowed source. This is not legal advice about copyright or licensing. It is a literary ethics of traceability. Future listeners deserve the same path that the live crowd received. Without that path, circulation becomes gradual anonymization.\n\nTeaching can use the three arrangements as a listening exercise. Students first identify what changes across second deliveries. They then code credit, participation, momentum, and fairness themselves. Disagreement becomes useful because rules must be stated. One student may prize exact wording over collective entry. Another may prize access for newcomers over speed. The exercise teaches that evaluation follows explicit criteria. It also teaches that repetition is an interpretive act. Students who shout a line together understand embodiment quickly. Students who name a source before shouting understand citation differently. Citation stops looking like paperwork after creation. It becomes part of creation's public choreography.\n\nSeveral counterarguments should be tested against the model. First, naming a source may intimidate listeners who lack school access. The participation drop from 4.9 to 4.6 acknowledges that risk. Better cueing could reduce the drop without hiding credit. Second, some traditions treat communal absorption as honor. In those settings, naming may feel individualistic or foreign. The audit does not universalize one attribution norm. It asks whether lineage remains recoverable by some means. A refrain, gesture, costume, or known formula may carry credit. Third, a performer may quote a rival rather than a classic poet. Credit then becomes challenge, parody, or exposure. The same sequencing question still applies. Who is named, when, and before which repetition?\n\nEvidence from revoicing studies supports that broader question [7]. Remembering another's bars can express lineage and study. The ethical difference lies in whether lineage is acknowledged. Evidence from quotation studies supports separating signalled from unsignalled borrowing [1]. The audit extends that separation to the crowd's second voicing. Evidence from call-and-response research supports valuing participation [6]. The audit refuses to let participation excuse erasure. Evidence from archaic comparison supports formulaic renewal [8]. The audit adds that renewal should keep its source traceable. These convergences strengthen the framework without turning fiction into data.\n\nSensitivity checks show where the conclusion could change. If momentum were weighted three times as heavily, solo repetition would rise. It would still trail on participation and retention. If participation dominated every other value, unnamed echo would win. That weighting would openly sacrifice credit and fairness. If credit were treated as a threshold rather than a scale, unnamed echo would fail. Many literary settings do treat attribution as a threshold. A classroom anthology, for example, cannot omit source names. A battle may be more flexible, but flexibility needs reasons. The table lets readers apply those reasons transparently.\n\nThe model also reveals a subtle role for delay. Both crowd echoes begin after two beats. That pause lets recognition spread through listeners. It also lets the performer decide whether to cue credit. In unnamed echo, delay builds anticipation without information. In credited echo, delay carries the source cue. Same duration, different literary function. Timing is therefore never empty in performance. It is filled with recognition, instruction, suspense, or doubt. Analysts who transcribe only words will miss that filling. Transcripts should mark pauses, gestures, entries, and dropped words. Those marks are part of the poem's public life.\n\nA final discussion point concerns beauty. Credited echo is not merely the most ethical arrangement. In the model, it is also the most moving. The crowd knows it is joining a lineage older than the square. That knowledge deepens the shout rather than cooling it. Listeners lend breath to a verse and receive ancestry in return. The performer appears neither thief nor schoolmaster. The poet appears neither monument nor raw material. All three parties remain distinct while sounding together. That distinctness inside unity is the aesthetic achievement. Repetition becomes harmony rather than absorption."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit the second shout in a rap battle. A classic verse is first spoken by one performer. Then solo repetition, unnamed crowd echo, or credited crowd echo follows. The method used a declared invented composite with fixed wording. It compared credit, participation, momentum, transformation, retention, and fairness. Results show credited crowd echo with the highest composite mean. Its mean is 4.50, above unnamed echo at 3.77. Solo repetition trails at 3.33 despite exact wording. The conclusion is that source credit should precede collective repetition. Naming the source turns crowd echo into public citation. Leaving it unnamed lets participation absorb the borrowed verse.\n\nThis conclusion preserves the value of crowd participation. Unnamed echo gathers the most voices in the model. Credited echo gathers slightly fewer voices but keeps lineage visible. That small participation cost buys large gains in credit and fairness. It also strengthens memory retention and semantic transformation. Rhyme momentum dips, yet recovery after the cue displays control. The audit therefore rejects a choice between joy and attribution. Sequence makes both goods compatible in performance. Credit first, echo second, argument third: that order matters.\n\nFor teachers, the model offers a concrete listening exercise. Students can code the three arrangements and defend their weights. For judges, it offers criteria beyond noise and speed. For archivists, it warns that clips must preserve the source cue. For performers, it frames attribution as generosity rather than fear. For rivals, it makes borrowed authority answerable in dialogue. Each use follows from the same literary insight. Repetition redistributes authorship among poet, performer, and crowd.\n\nLimits remain clear because the composite is invented. No real audience was measured, recorded, or interviewed. Future research should test the framework with consenting performers. It should examine territory, generation, race, gender, and schooling. It should also compare classic poetry with rival quotation and proverb. Those studies may revise the scores and even the ordering. They should not revise away the central question. When many voices repeat a borrowed verse, who is being credited? The second shout deserves analysis because it answers that question aloud.\n\nThe practical sequence can be remembered without technical language. Borrow openly, name briefly, invite warmly, and then continue competing. That order respects the source poet and the present crowd. It also respects the rival, who receives a visible object to answer. A battle gains drama when its materials are legible. Hidden prestige may win a round while weakening trust. Visible lineage can win attention while strengthening the shared archive. The difference is small in seconds and large in consequence.\n\nArchivists should preserve that sequence whenever a clip circulates. Captions should carry the source name beside the performer's name. Transcripts should mark the echo, its delay, and its dropped words. Teachers should ask students who is credited at each repetition. Judges should reward recovery and attribution alongside speed and wit. Performers should treat the cue as part of flow, not apology. Each practice keeps quotation in performance traceable after applause fades.\n\nThe classic verse survives by being changed in public. It also survives by remaining attached to a name and history. Crowd echo joins those two forms of survival in one breath. When credit comes first, transformation need not become erasure. When participation follows, preservation need not become museum silence. That balance is the article's final claim about literary circulation. A borrowed line can belong to the moment without belonging to the borrower. The second shout, properly credited, proves that distinction aloud.\n\nThat proof is modest, repeatable, and open to correction. Another performer may cue credit with a title instead of a name. Another crowd may answer with a refrain that already carries lineage. Another rival may transform the verse so sharply that ownership shifts again. The audit can follow those variations without losing its question. It asks for sequence, wording, voices, and credit every time. Those four observations keep admiration honest and participation visible."
+    }
+  ],
+  "slug": "rap-battle-classic-verse-crowd-echo-second-repetition-credit-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by second-delivery arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Solo repetition",
+          "Unnamed crowd echo",
+          "Credited crowd echo"
+        ],
+        [
+          "Source credit clarity",
+          "3.2",
+          "1.8",
+          "4.8"
+        ],
+        [
+          "Crowd participation",
+          "2.1",
+          "4.9",
+          "4.6"
+        ],
+        [
+          "Rhyme momentum",
+          "4.6",
+          "4.2",
+          "3.9"
+        ],
+        [
+          "Semantic transformation",
+          "3.8",
+          "4.4",
+          "4.5"
+        ],
+        [
+          "Memory retention cue",
+          "2.9",
+          "4.7",
+          "4.8"
+        ],
+        [
+          "Battle fairness perception",
+          "3.4",
+          "2.6",
+          "4.4"
+        ],
+        [
+          "Composite mean",
+          "3.33",
+          "3.77",
+          "4.50"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Countable features of the second delivery in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Solo repetition",
+          "Unnamed crowd echo",
+          "Credited crowd echo"
+        ],
+        [
+          "Quoted words in first delivery",
+          "11",
+          "11",
+          "11"
+        ],
+        [
+          "Quoted words in second delivery",
+          "11",
+          "9",
+          "10"
+        ],
+        [
+          "Total quoted-word tokens",
+          "22",
+          "20",
+          "21"
+        ],
+        [
+          "Source-cue words before repetition",
+          "0",
+          "0",
+          "3"
+        ],
+        [
+          "Voices in second delivery",
+          "1",
+          "38",
+          "34"
+        ],
+        [
+          "Echo delay in beats",
+          "0",
+          "2",
+          "2"
+        ],
+        [
+          "Attribution gestures",
+          "0",
+          "1",
+          "4"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Quotation in Performance: Crowd Echo, Source Credit, and a Classic Verse in Rap Battle"
+}

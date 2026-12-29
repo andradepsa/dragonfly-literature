@@ -1,0 +1,265 @@
+{
+  "abstract": "The objective of this article is to audit how the order of a contents page shapes browsing in a neighbourhood fanzine of short stories written by residents. Three arrangements of one declared invented composite issue are compared: stories grouped by street, stories listed by author surname, and stories sorted from shortest to longest. The method codes eighteen invented stories from six invented streets on six literary goods scored from zero to five. Those goods are place recognition, author findability, browsing ease, neighbour encounter, opening equity, and whole-issue coherence. The results give street order the highest mean score, 4.02, ahead of length order at 3.82 and surname order at 3.78. Street order wins on place recognition and neighbour encounter, while surname order wins on author findability and length order wins on browsing ease. The conclusion is that a contents page is never a neutral list in community publishing. Editors should choose its order openly, name the value it serves, and add a small secondary index for the readers whom that order serves least.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The fanzine, streets, authors, stories, counts, and scores in this article are invented composite constructions declared as such. No real neighbourhood, resident, reader, student, teacher, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{street} = (4.8+3.2+3.4+4.5+3.6+4.6)/6 = 24.1/6 = 4.02",
+    "M_{surname} = (3.1+4.8+3.6+3.3+4.4+3.5)/6 = 22.7/6 = 3.78",
+    "M_{length} = (3.4+3.0+4.9+3.8+3.9+3.9)/6 = 22.9/6 = 3.82",
+    "D_{street-surname} = 4.02 - 3.78 = 0.24",
+    "P_{pages} = 6(1)+6(2)+4(3)+2(4) = 6+12+12+8 = 38",
+    "D_{place} = 4.8 - 3.1 = 1.7",
+    "D_{findability} = 4.8 - 3.2 = 1.6"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "neighbourhood fanzine zines",
+    "contents order browsing",
+    "paratext peritextual literacy",
+    "resident short stories collections",
+    "community participatory culture publishing",
+    "cidade escrita periférica libraries"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:39:18Z",
+  "references": [
+    {
+      "authors": "Guerra, Paula",
+      "database": "MDPI",
+      "source": "Genealogy",
+      "source_site": "www.mdpi.com",
+      "title": "Thina Curtis Amid Creative Disorders: Fanzines, Punk, Improvisation, and Critical Pedagogy",
+      "url": "https://doi.org/10.3390/genealogy9010003",
+      "year": 2025
+    },
+    {
+      "authors": "Santos, Jonatha Vasconcelos; Oliveira, Wilson José Ferreira de",
+      "database": "scielo",
+      "source": "Estudos Históricos",
+      "source_site": "www.scielo.br",
+      "title": "A cidade foi repartida e nós não fomos convidados: ação coletiva e a construção de uma noção de cidade no Coletivo Debaixo",
+      "url": "https://doi.org/10.1590/S2178-14942018000300008",
+      "year": 2018
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "Paratexts: Thresholds of Interpretation",
+      "url": "https://www.cambridge.org/",
+      "year": 1997
+    },
+    {
+      "authors": "Gross, Melissa; Latham, Don",
+      "database": "elsevier",
+      "source": "Library and Information Science Research",
+      "source_site": "www.sciencedirect.com",
+      "title": "The peritextual literacy framework: Using the functions of peritext to support critical thinking",
+      "url": "https://doi.org/10.1016/j.lisr.2017.03.006",
+      "year": 2017
+    },
+    {
+      "authors": "Latham, Don; Gross, Melissa",
+      "database": "American Library Association",
+      "source": "The Journal of Research on Libraries and Young Adults",
+      "source_site": "yalsa.ala.org",
+      "title": "Pausing at the Threshold: Peritextual Images in Young Adult Nonfiction Award Winners",
+      "url": "https://yalsa.ala.org/jrlya/wp-content/uploads/2019/01/Pausing-at-the-Threshold-Peritextual-Images_Latham_Gross.pdf",
+      "year": 2019
+    },
+    {
+      "authors": "Duncombe, Stephen",
+      "database": "Verso",
+      "source": "Verso",
+      "source_site": "books.google.com",
+      "title": "Notes from Underground: Zines and the Politics of Alternative Culture",
+      "url": "https://books.google.com/books?vid=ISBN9781859841587",
+      "year": 1997
+    },
+    {
+      "authors": "Piepmeier, Alison",
+      "database": "New York University Press",
+      "source": "New York University Press",
+      "source_site": "nyupress.org",
+      "title": "Girl Zines: Making Media, Doing Feminism",
+      "url": "https://nyupress.org/",
+      "year": 2009
+    },
+    {
+      "authors": "Jenkins, Henry",
+      "database": "New York University Press",
+      "source": "New York University Press",
+      "source_site": "nyupress.org",
+      "title": "Convergence Culture: Where Old and New Media Collide",
+      "url": "https://nyupress.org/",
+      "year": 2006
+    },
+    {
+      "authors": "Castro, Sílvia Regina Lorenso",
+      "database": "scielo",
+      "source": "Estudos de literatura brasileira contemporânea",
+      "source_site": "www.scielo.br",
+      "title": "Elizandra Souza: escrita periférica em diálogo transatlântico",
+      "url": "https://doi.org/10.1590/2316-4018494",
+      "year": 2016
+    },
+    {
+      "authors": "Fox, Heather A.",
+      "database": "University Press of Mississippi",
+      "source": "University Press of Mississippi",
+      "source_site": "www.upress.state.ms.us",
+      "title": "Arranging Stories: Framing Social Commentary in Short Story Collections by Southern Women Writers",
+      "url": "https://www.upress.state.ms.us/Books/A/Arranging-Stories",
+      "year": 2022
+    },
+    {
+      "authors": "García-Marín, David",
+      "database": "Universidad San Pablo CEU",
+      "source": "Doxa Comunicación",
+      "source_site": "doxacomunicacion.es",
+      "title": "From zine to podcast. Rethinking participatory culture from a comparative analysis of alternative media",
+      "url": "https://doi.org/10.31921/doxacom.n30a5",
+      "year": 2020
+    },
+    {
+      "authors": "Silva, Bruna Daniele de Oliveira; Sabbag, Deise Maria Antonio",
+      "database": "scielo",
+      "source": "RDBCI: Revista Digital de Biblioteconomia e Ciência da Informação",
+      "source_site": "www.scielo.br",
+      "title": "Fandom in public libraries: mapping of initiatives and their applicability",
+      "url": "https://doi.org/10.20396/rdbci.v01i0.8655370/e019027",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A neighbourhood fanzine begins long before the first story opens. It begins when a resident sees a familiar street name printed beside a neighbour's surname. That small recognition can turn a photocopied booklet into a public mirror. The mirror is fragile, because many contributors write in public for the first time. A contents page decides whose name appears near the front. It also decides which places a casual browser meets first. This article treats that page as a literary decision, not as office work.\n\nThe catalogue theme behind this article is a fanzine with short stories written by residents of one neighbourhood. The theme belongs to the creation of authorial works and derived productions in school literary education. Students who make such an issue must select texts, name authors, and arrange a sequence. Those tasks look practical, yet each one distributes attention and prestige. Attention is the scarcest resource in a small community publication. Prestige follows attention, even when nobody intends to rank neighbours. An audit of contents order therefore asks a fair and concrete question. Which ordering rule serves readers, authors, and place most defensibly?\n\nRecent scholarship shows that Brazilian fanzines can work as critical pedagogy. Guerra reads the practice of Thina Curtis as participatory education against curricular rigidity [1]. In that account, marginalised participants become co-creators of knowledge rather than an audience. A contents page is one place where co-creation becomes visible or invisible. Santos and Oliveira likewise study fanzines as alternative media made outside hegemonic circulation [2]. Their collective used small magazines to build a notion of the city. Order inside such a magazine can either map that city or flatten it. A list sorted only by surname quietly imports the logic of a catalogue. A list grouped by street instead draws a walkable map of belonging. A list sorted by length imports the logic of the busy reader's clock. Each rule tells a different story about what the neighbourhood is.\n\nGenette gives the theoretical name for this threshold work [3]. Paratexts mediate between book, author, publisher, and reader before reading begins. Titles, covers, prefaces, and contents lists prepare a reception for the text. In a commercial book, that mediation often hides behind professional routine. In a fanzine, the mediation is handmade and therefore easier to inspect. The editor may be a teacher, a librarian, or the oldest contributor. The printer may allow only one contents page, in one colour. Scarcity makes every ordering choice more consequential, not less. A resident who cannot find her own story may not submit again. A reader who meets only long stories first may close the issue. A street placed last may read its position as a judgement.\n\nThe problem addressed here is the invisibility of that judgement. Editors often defend an order by calling it natural or merely alphabetical. Alphabetical order is a convention, not a law of nature. Length order feels helpful, yet it can bury the longest and most ambitious story. Street order feels warm, yet it can trap authors inside a postal identity. None of the three rules is innocent, and none is simply wrong. The contribution of this article is a transparent audit that separates their goods. It refuses to crown one rule for every fanzine and every purpose. Instead, it shows which value each rule buys and which value it spends. That separation lets a school class or residents' group argue with evidence. Argument with evidence is better than habit dressed as fairness.\n\nThe model used here is a declared invented composite, not fieldwork. It contains eighteen invented short stories by eighteen invented residents. The stories come from six invented streets, with three stories from each street. Their lengths range from one page to four pages in the model. No real neighbourhood, author, reader, or school was studied for this article. Inventing the case is a deliberate methodological choice, explained later. It keeps the comparison clean while the ordering rule alone changes. It also avoids exposing real first-time authors to public ranking. The numbers that follow are coding judgements inside that declared model. They are not measurements of actual readers and must not be quoted as such. Their value lies in making trade-offs explicit and checkable.\n\nThree questions guide the audit from this point onward. First, which order helps a browser recognise the neighbourhood as a place? Second, which order helps a reader find a known author quickly? Third, which order treats contributors most equitably at the opening of the issue? Two further questions concern encounter and coherence across the whole booklet. Encounter means meeting neighbours from streets other than one's own. Coherence means feeling that the issue adds up to more than a bundle. Browsing ease completes the set, because many readers sample before committing. A fanzine that nobody opens cannot honour anybody inside it. The six goods together resist a single-metric idea of quality. They also mirror the mixed motives of real community editors. Editors want beauty, fairness, local pride, and a booklet that gets finished. Those motives can conflict on a single page. Naming the conflict is the first act of editorial honesty.\n\nThe article proceeds in four movements after this introduction. The theoretical background joins paratext theory with zine studies and anthology arrangement. The approach defines the invented issue, the three orders, and the scoring rules. The development and discussion section reports the audit and tests its limits. The conclusion offers a practical rule for editors and teachers. That rule combines a chosen main order with a compensating secondary index. It also asks editors to print their ordering principle on the contents page. A printed principle turns a silent hierarchy into an accountable choice. Readers may disagree with the principle, but they can see it. Visibility is a modest reform with unusually large democratic effects. In a neighbourhood fanzine, even the list of stories should belong to the neighbourhood.\n\nA concrete scene clarifies why this small page matters so much. A grandmother opens the booklet at a community lunch table. She searches first for the street where she raised her children. Her grandson searches first for his own surname in large letters. A tired nurse searches for the shortest story before her shift. All three readers hold the same eighteen stories in their hands. Yet each contents order greets a different one of them first. The other two must work harder to enter the same booklet. Editorial fairness begins with noticing that unequal first greeting. This article offers a new framework for noticing it systematically [3]. The framework is novel only in applying audit habits to a humble list. Its modesty is deliberate, because fanzine editors need usable tools. A tool that requires software or funding would betray the form. Paper, pencil, and six named goods are enough to begin."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Paratext theory explains why a contents page deserves literary attention. Genette describes paratext as a threshold between text and off-text [3]. The threshold offers readers the possibility of stepping inside or turning back. A contents list is part of the peritext, the material inside the book. It names parts, assigns page numbers, and promises an intelligible whole. That promise can welcome a hesitant reader or warn her away. In an anthology of neighbours, the promise also distributes social recognition. The first names on the list receive a small ceremonial advantage. The last names receive a quieter and sometimes colder welcome. Theory therefore predicts that order will matter before any story is read.\n\nGross and Latham refine that prediction into a usable framework [4]. Their peritextual literacy framework sorts peritext into six functions. Production identifies the work, while promotion connects it with an audience. Navigation clarifies organisation, and the contents page is its clearest example. Intratextual elements address the reader from inside the work. Supplemental elements enrich understanding, and documentary elements point outward. A fanzine contents page performs several functions at once. It navigates, but it also promotes some authors by early placement. It identifies the issue as a neighbourhood object or as a mere collection. Teaching readers to notice those functions is itself literary education. Students learn that books are made, not simply found.\n\nLatham and Gross show how peritext can invite readers across the threshold [5]. Their study of award-winning nonfiction stresses curiosity and orientation. Curiosity matters in a fanzine handed out at a bakery or bus stop. A browser gives the booklet perhaps twenty seconds of first attention. Street names can spend those seconds on recognition and local pride. Surnames can spend them on searching for a cousin or classmate. Story lengths can spend them on a quick promise of brevity. Each invitation selects a different first reader. No invitation reaches everybody with equal warmth. Editors should therefore ask whom their threshold invites first.\n\nZine studies add a politics to that question of invitation. Duncombe presents zines as self-published works outside professional gatekeeping [6]. Their value lies partly in refusing the standards of mainstream media. Yet refusal does not abolish internal hierarchies among contributors. A handmade booklet still has a front, a middle, and a back. Someone still decides who opens the issue and who closes it. Alternative culture can reproduce ranking while denouncing it elsewhere. The audit proposed here is a guard against that quiet reproduction. It asks alternative editors to inspect their own thresholds. Self-inspection is consistent with the do-it-yourself ethic itself. Making the booklet by hand should include making its fairness by hand.\n\nPiepmeier shows that zines construct identity, community, and explanatory narrative [7]. Her account of girl zines stresses tangible, personalised booklets. Tangibility matters because a contents page is touched and scanned physically. Fingers pause on a known surname or a familiar corner. The pause is a small act of community recognition. Ordering can multiply such pauses or concentrate them on a few streets. A street-grouped list concentrates recognition into a walk through place. A surname list disperses recognition across the alphabet. A length list converts recognition into a calculation of available time. Each pattern builds a slightly different community in the reader's hand. Community is thus an effect of arrangement, not only of content.\n\nJenkins supplies the wider frame of participatory culture [8]. Participants produce and circulate media instead of merely consuming it. A neighbourhood fanzine is participatory in exactly that grassroots sense. Participation, however, has degrees and visible ranks. Contributors notice whether their work opens an issue or fills its end. Readers notice whether people like them appear early or late. Participatory rhetoric can hide those differences behind celebration. An audit keeps celebration honest by counting positions and encounters. Counting does not replace reading, but it disciplines editorial self-praise. It also gives quieter contributors a language for complaint. A complaint about position becomes discussable once positions are mapped.\n\nBrazilian peripheral literature sharpens the stakes of that map. Castro reads Elizandra Souza within a generation of peripheral writers and sarau culture [9]. In that world, writing contests narratives that reduce the periphery to violence or lack. A neighbourhood fanzine participates in the same contest at small scale. Its contents page can present streets as places of authorship. Or it can present authors as isolated names without territory. Street order asserts that literature grows from named local ground. Surname order asserts that each author stands as an individual creator. Length order asserts that the reader's time deserves respect. All three assertions answer real forms of disrespect. The audit must therefore avoid treating one assertion as the only politics. Plural goods require plural criteria, openly weighted by the community.\n\nAnthology studies confirm that arrangement itself carries meaning. Fox argues that selecting and ordering stories frames social commentary [10]. Proximity between tales can privilege a story or reinterpret its neighbours. A story about a flooded alley reads differently after a story about a dry hill. Sequence creates echoes that no single author wrote. Contents order is the visible skeleton of that sequence. Even readers who skip around first see the skeleton on one page. Skipping is itself guided by the list they scan. Alphabetical and length orders invite targeted skipping. Street order invites a stroll with detours. The difference resembles browsing a market versus consulting a directory. Both are legitimate ways to enter a collective work.\n\nThese literatures converge on one theoretical claim. A contents page is a navigational device, a promotional surface, and a social map. Its order allocates recognition before interpretation begins. That allocation can be audited with explicit goods and checkable counts. The audit does not need real readers to reveal structural trade-offs. Structure alone shows who is grouped, who is scattered, and who waits. Reception research could later test whether readers feel those structures. The present article stays theoretical and declares its composite model. Its claim is about editorial design, not about measured behaviour. Design claims still need discipline, which the next section supplies.\n\nOne further distinction prevents the theory from becoming decorative. Navigation answers the question of where things are. Promotion answers the question of what deserves attention first. Recognition answers the question of who belongs in this place. A contents page answers all three questions simultaneously, whether editors admit it or not. Surname order foregrounds navigation toward a known person. Length order foregrounds promotion of an easy first success. Street order foregrounds recognition of shared territory. The six goods in this audit translate those functions into scores. Place recognition and neighbour encounter capture the recognition function. Author findability captures navigation, while browsing ease captures promotion. Opening equity and coherence judge the social result of all three. This translation extends peritextual literacy into community editing practice [4]. It also fills the gap between celebrating zines and inspecting their internal order [6]. Theory thus becomes a checklist that a residents' meeting can actually use."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit of one declared invented composite issue. The issue contains eighteen short stories by eighteen invented residents. Six invented streets contribute three stories each to the booklet. The streets are named here only by their position in the model. Their stories vary in length from one page to four pages. Six stories occupy one page, six occupy two pages, and four occupy three pages. Two stories occupy four pages and close the length distribution. The total story length is therefore thirty-eight pages, excluding covers. That total can be checked from the counts just given. Six plus twelve plus twelve plus eight equals thirty-eight pages. A contents page and a short editorial note add two further pages. The invented booklet thus has forty pages in total. Nothing in the model copies a real fanzine or real residents.\n\nThree contents orders are applied to exactly the same eighteen stories. The first order groups stories by street, street after street. Within each street, the three stories follow their authors' surnames. The second order lists all eighteen stories by author surname alone. Street information appears only in small type beside each title. The third order sorts stories from shortest to longest. Ties in length are broken by author surname for reproducibility. Titles, page numbers, type size, and cover remain unchanged across orders. Only sequence and grouping change between the three versions. That restriction isolates order as the variable under audit. It mirrors the real editorial moment when texts are already chosen. At that moment, the editor cannot add stories, only arrange them. Arrangement is therefore the last free decision before printing.\n\nSix literary goods are scored for each order on a zero-to-five scale. Place recognition measures how strongly the list evokes the neighbourhood as territory. Author findability measures how quickly a known surname can be located. Browsing ease measures how inviting the opening entries feel to a sampler. Neighbour encounter measures mixing across streets in the early entries. Opening equity measures how fairly early positions are shared among contributors. Whole-issue coherence measures whether the sequence feels like one booklet. Scores are coding judgements by the author inside the declared model. They follow the structural counts reported in the discussion section. A score of five would mean the order serves that good almost perfectly. A score of zero would mean the order actively defeats that good. Half points are allowed where a good is served unevenly. The scale is ordinal and comparative, not a measurement of readers.\n\nTwo tables organise the evidence for the reader. The first table reports the six scores for each of the three orders. Means are computed by adding the six scores and dividing by six. Every mean in the article can be recomputed from that table. The second table reports structural counts behind several scores. Those counts include distinct streets among the first six entries. They also include the position of the longest and shortest stories. A further count records how many streets appear in the first third. First third means the first six of the eighteen entries. These counts are exact inside the invented model. They anchor judgement in inspectable arrangement rather than taste. Taste still enters the scores, and the article says so plainly.\n\nParticipatory culture research warns against celebrating participation without inspecting it [8]. The audit answers that warning by inspecting positions instead of intentions. Alternative media research likewise values circulation outside hegemonic channels [11]. García-Marín compares zines and podcasts as media of empowerment and counterculture. Circulation, however, begins with a browser deciding to enter the booklet. The contents page is the gate of that circulation. Libraries can widen the gate by hosting fan and community production [12]. Silva and Sabbag map fandom initiatives in public libraries in Brazil. A library-hosted fanzine still needs an order on its contents page. Institutional support does not dissolve the editorial question. It may even raise the stakes, because the booklet gains public visibility.\n\nSeveral safeguards keep the audit honest about its limits. First, the composite is declared invented in the abstract and declarations. Second, no score is presented as survey data or reading behaviour. Third, all arithmetic is shown so that readers can disagree precisely. A reader who weights findability above place can recompute a weighted mean. The tables support that disagreement instead of blocking it. Fourth, the article recommends a compensating index rather than a single winner. That recommendation follows from the plural-goods theory already presented. Fifth, sensitive attributes of invented authors are not modelled at all. The audit concerns streets, surnames, and lengths only. Real editors must additionally consider consent, safety, and chosen names. Those duties exceed this model and are flagged in the discussion.\n\nThe method also fits the school skill that frames the catalogue theme. Students creating authorial works must appropriate expressive resources deliberately. Arranging a contents page is one such deliberate appropriation. The audit gives a class a vocabulary for defending an arrangement. It also gives dissenting students numbers to argue against. Argument about order becomes part of literary creation, not an afterthought. That pedagogical use does not require the invented scores to be universal. A class can rebuild the model with its own stories and weights. Rebuilding is the point, because editors learn by arranging. The present numbers are a worked example, offered for reuse and revision.\n\nA worked sensitivity check shows how the audit handles disagreement. Suppose a group weights author findability twice as heavily as other goods. Surname order then gains ground, because its findability score is 4.8. Suppose instead that place recognition receives double weight. Street order then extends its lead over both rivals. Suppose browsing ease receives double weight for a bus-stop distribution. Length order then becomes the rational choice for that setting. None of these weightings is smuggled into the headline means. The headline means remain unweighted and fully recomputable from Table 1. Weighted versions belong to the community making the decision. That division of labour is the method in miniature. The article supplies structure, counts, and transparent default scores. The neighbourhood supplies values, context, and the final principle. Participatory editing means participants choose the weights, not merely the stories [8]. A teacher using this audit should therefore present weights as a discussion prompt."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The audit results show three different editorial personalities. Street order achieves the highest unweighted mean, at 4.02. Length order follows at 3.82, and surname order stands at 3.78. The gap between first and last is only 0.24 points. That small gap matters for interpretation. No order dominates the others across all six goods. Each order wins somewhere and loses somewhere else. A responsible editor therefore chooses a priority, not a perfection. The tables make that priority visible before printing. Visibility converts a private preference into a public principle.\n\nStreet order scores 4.8 on place recognition, the highest single score. Grouping three stories under each street name draws a map. The browser walks from one street to the next without leaving the page. Neighbour encounter also scores 4.5 under street order. Paradoxically, grouping by street still produces encounter across the issue. The reader who strolls the whole list visits every street in turn. Whole-issue coherence reaches 4.6 for the same reason. The booklet feels like a guided walk rather than a drawer of papers. Opening equity, however, scores only 3.6 under street order. The first street monopolises the first three positions. The last street waits until position sixteen for its first story. A resident of that street may feel appended to the neighbourhood. Author findability is weakest here, at 3.2. A reader seeking one surname must know that author's street first. Browsing ease stands at 3.4, because lengths arrive unpredictably. A sampler cannot promise herself a one-page story at the opening.\n\nSurname order reverses several of those strengths and weaknesses. Author findability reaches 4.8, as alphabetical logic predicts. Opening equity scores 4.4, because early positions look procedurally neutral. Nobody chose the first author; the alphabet appears to have chosen. That appearance is politically useful in a group wary of favouritism. Yet place recognition falls to 3.1, the lowest score in the table. Streets shrink to small type beside scattered titles. The neighbourhood dissolves into eighteen individual names. Neighbour encounter scores 3.3, despite heavy mixing of streets. Mixing without grouping produces variety without a map. The browser meets strangers but cannot locate their ground. Whole-issue coherence scores 3.5 for the same reason. The list resembles a directory more than a walk. Browsing ease reaches 3.6, slightly above street order. Predictability helps a searcher more than a sampler, however. A sampler still cannot know whether the first story is short.\n\nLength order wins browsing ease with a score of 4.9. Six one-page stories open the issue in quick succession. A hesitant browser can finish something within a minute. That early completion is a powerful invitation to continue. Opening equity scores 3.9, because brevity rather than favouritism opens the booklet. Whole-issue coherence also scores 3.9, as lengths gradually deepen. The issue feels like a ramp from snack to meal. Place recognition stands at 3.4, better than surname order. Short stories from several streets appear early and sketch the territory. Neighbour encounter scores 3.8 for that early variety. Author findability is the weak point, at 3.0. Nobody can guess where a surname hides inside a length band. The longest stories also suffer a visible demotion. Both four-page stories wait until positions seventeen and eighteen. Their authors may read that wait as punishment for ambition. An editor choosing length order must answer that reading honestly.\n\nThe structural counts behind the scores confirm the pattern. Among the first six entries, street order shows only two distinct streets. Surname order shows five distinct streets in its first six entries. Length order shows four distinct streets in the same window. If encounter meant mere variety, surname order would win that good. The audit instead defines encounter as meeting neighbours in located context. A street name in large type locates the neighbour being met. Small type beside a surname locates her only weakly. That definition is debatable, and the article declares it openly. A class that defines encounter as variety should rescore the table. Rescoring would raise surname order and narrow the final gap. The method survives that disagreement because its counts are public. Public counts let communities argue about values, not about arithmetic.\n\nPosition counts sharpen the equity discussion further. Under street order, the last street begins at position sixteen. Under surname order, every author can predict her approximate position. Under length order, the shortest stories occupy positions one to six. The longest story begins at position seventeen in length order. In street order, that same longest story sits inside its street group. In surname order, its position depends on an accident of spelling. Each rule thus creates a different class of waiting author. Street order makes whole streets wait together. Surname order makes late-alphabet authors wait alone. Length order makes ambitious long-story authors wait at the end. Waiting is unavoidable in any sequence of eighteen items. The ethical question is who waits, and whether the reason is defensible. A printed principle makes the reason available for challenge.\n\nThese findings speak directly to fanzine pedagogy. Guerra's participatory account implies that arrangement should also be participatory [1]. A class can vote on the ordering principle after seeing the audit. Voting without the audit would merely aggregate uninformed preferences. Voting with the audit forces reasons into the open. Santos and Oliveira show fanzines building a notion of the city [2]. Street order literalises that notion as a sequence of named ground. Castro's peripheral writers contest reductive images of their territory [9]. A contents map of authorial streets contests those images quietly. Fox reminds editors that proximity frames interpretation [10]. Street grouping makes neighbouring stories comment on shared ground. Surname scattering makes them comment on individual voice instead. Neither commentary is truer in the abstract. Each serves a different literary argument about the neighbourhood.\n\nThe strongest practical conclusion is therefore hybrid. Choose one main order that expresses the issue's declared purpose. Then add a small secondary index that repairs its weakest good. A street-ordered issue should add an alphabetical author index. A surname-ordered issue should add a street map or street index. A length-ordered issue should flag long stories as closing features. That flag converts demotion into a advertised finale. Secondary indexes cost little space on a contents page. They also teach readers that order is a choice with alternatives. Gross and Latham would call that lesson peritextual literacy [4]. Latham and Gross would add that thresholds should invite, not merely sort [5]. A hybrid threshold invites several kinds of first reader at once. It refuses to make one reader's ease another reader's exile.\n\nLimits of the model must be stated without apology. The scores are judgements, not observations of real browsers. Real readers bring kinship, rivalry, and memory to a contents page. Those forces could overwhelm every structural effect modelled here. The model also treats streets as equal in prestige. Real neighbourhoods contain streets that carry stigma or glamour. Grouping by street could then amplify an existing hierarchy. Editors in such places might prefer surname order as protection. Length is likewise not neutral where time poverty is unequal. Workers with little reading time may need short stories first. Retired readers may prefer the longest story at the opening. The audit cannot settle those local questions from outside. It can only force them into explicit editorial conversation.\n\nConsent and naming deserve separate emphasis beyond the model. Some residents may write under nicknames for safety or play. Surname order then sorts a chosen name, not a legal identity. Editors must never expose a legal name to complete an alphabetical list. Street grouping can also expose where a vulnerable author lives. A survivor, a minor, or a threatened activist may need vagueness. In such cases, protection outranks every score in the tables. The audit assumes consenting adult authors using chosen names freely. Where that assumption fails, the ordering question changes completely. Ethical editing begins before arrangement, with permission to appear at all. No contents design can repair a breach of that permission.\n\nA final discussion point concerns digital copies of printed fanzines. A scanned issue circulates beyond the streets that produced it. Distant readers lack the recognition that street names give locals. For them, surname and length orders may travel better. Libraries hosting community production face exactly this widening audience [12]. Alternative media also migrate across formats, as García-Marín observes [11]. Migration changes which threshold serves the new first reader. Editors can answer with different contents pages for print and scan. That duplication is cheap and intellectually honest. It admits that order serves a situated audience, not humanity in general. Situated honesty is the core virtue this audit recommends.\n\nThe hybrid recommendation also has a classroom form worth stating. Students first arrange eighteen title cards by street on a table. They then rearrange the same cards by surname and by length. Each rearrangement takes only a few minutes with physical cards. Students photograph each version and annotate who waits in each. The annotation exercise makes waiting visible without shaming any author. Discussion then turns to the secondary index each version needs. A street version needs surnames, and a surname version needs streets. A length version needs a proud label for its longest closing story. Students learn that repair is part of design, not an admission of failure. That lesson generalises far beyond fanzines into every collective publication. It also honours the participatory promise of the form itself [1][11]. Making together includes deciding together how the making will be entered."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit contents order in a neighbourhood fanzine. Three orders were compared on six declared literary goods. Street order achieved the highest mean score in the invented composite model. Its strength was place recognition joined to whole-issue coherence. Surname order best served author findability and procedural opening equity. Length order best served browsing ease for hesitant samplers. No order won everywhere, and the overall gaps were small. That pattern is the central result, not a failure of the audit. Plural goods produce plural winners under honest scoring.\n\nThe contribution is a reusable way to argue about arrangement. Editors can rebuild the tables with their own stories and weights. Teachers can turn the rebuild into a lesson on peritext and participation. Genette's threshold, Gross and Latham's navigation, and zine studies converge here [3][4][6]. A contents page allocates recognition before reading begins. Allocation deserves the same care as selection and editing. Printing the ordering principle makes that care accountable. Adding a secondary index repairs the chosen order's weakest good. Together, principle and index form the practical recommendation of this article.\n\nFuture work could test these structural claims with real readers. A class could observe which entries browsers touch first. Residents could report whether position affected their willingness to submit again. Such evidence would refine or overturn the present judgements. Until then, the declared composite offers a disciplined starting point. It keeps invention honest and arithmetic checkable. Above all, it treats neighbours as authors whose names deserve thought. The list of stories is part of the literature, not its packaging. Arrange it as if the neighbourhood were reading over your shoulder. In a fanzine, the neighbourhood usually is.\n\nThree practical steps follow for any group preparing a similar issue. First, name the purpose of the issue before arranging its contents. A memorial issue, a recruitment issue, and a celebration issue differ. Each purpose justifies a different ordering principle at the threshold. Second, test the chosen order against the six goods in Table 1. Mark especially who waits longest and who becomes hard to find. Third, print the principle and add the compensating secondary index. Those steps cost one meeting and a few lines of type. They return a contents page that residents can defend to one another. Defence matters when a neighbour asks why her story comes last. An editor with a printed principle can answer without improvising excuses. An editor without one can only appeal to habit or taste. Habit and taste are weak currencies in a community of equals.\n\nThe same steps serve teachers working with authorial creation in school. Students experience arrangement as interpretation, not as clerical tidying. They see that sequence argues, invites, and sometimes excludes. They practise repairing exclusion with an index instead of denial. Those are literary skills with civic consequences beyond the classroom. A student who audits a contents page reads every later book differently. Covers, lists, and indexes stop looking like neutral furniture. They become choices made by people, open to question and redesign. That critical alertness is precisely what peritextual literacy aims to teach [4][5]. It is also what participatory culture requires from its newest producers [8]. The neighbourhood fanzine is therefore a small school of public reading. Its contents page, arranged with care, may be its most democratic lesson."
+    }
+  ],
+  "slug": "neighbourhood-fanzine-contents-order-street-surname-length-browsing-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scores by contents order in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Street order",
+          "Surname order",
+          "Length order"
+        ],
+        [
+          "Place recognition",
+          "4.8",
+          "3.1",
+          "3.4"
+        ],
+        [
+          "Author findability",
+          "3.2",
+          "4.8",
+          "3.0"
+        ],
+        [
+          "Browsing ease",
+          "3.4",
+          "3.6",
+          "4.9"
+        ],
+        [
+          "Neighbour encounter",
+          "4.5",
+          "3.3",
+          "3.8"
+        ],
+        [
+          "Opening equity",
+          "3.6",
+          "4.4",
+          "3.9"
+        ],
+        [
+          "Whole-issue coherence",
+          "4.6",
+          "3.5",
+          "3.9"
+        ],
+        [
+          "Mean",
+          "4.02",
+          "3.78",
+          "3.82"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Structural counts behind the scores in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Street order",
+          "Surname order",
+          "Length order"
+        ],
+        [
+          "Distinct streets in first six entries",
+          "2",
+          "5",
+          "4"
+        ],
+        [
+          "First entry of last street",
+          "16",
+          "varies by surname",
+          "varies by length"
+        ],
+        [
+          "Position of longest story",
+          "inside its street group",
+          "depends on surname",
+          "17"
+        ],
+        [
+          "One-page stories in first six entries",
+          "varies by street",
+          "varies by surname",
+          "6"
+        ]
+      ],
+      "source": "Author's counts from the declared invented composite model."
+    }
+  ],
+  "title": "Street, Surname, or Shortest First: Contents Order and Browsing in a Neighbourhood Fanzine of Resident Stories"
+}
