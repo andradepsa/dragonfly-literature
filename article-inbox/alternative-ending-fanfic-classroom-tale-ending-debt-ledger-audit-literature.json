@@ -1,0 +1,286 @@
+{
+  "abstract": "The objective of this article is to audit three alternative-ending fanfics written for one short story read in class. The invented story ends with a young woman waiting for a dawn ferry, holding an unopened letter. One fanfic rescues her across the river at night. Another lets her refuse the crossing and stay. A third stops mid-river and leaves her future undecided. The method is a declared invented composite model built around a new approach, the ending debt ledger. Twelve promises planted early in the story are tracked as paid, renegotiated, or defaulted in each ending. Six literary scales, scored from zero to five, compare promise payoff, character consistency, closure, rereading desire, discussion diversity, and voice continuity. The results show that the happiest ending is not the strongest one. The rescue ending pays ten of twelve promises but breaks character consistency, scoring 2.9 on that scale. The refusal ending reaches the highest composite mean, 4.37, slightly above the original ending at 4.33. The open-door ending scores lowest on closure, 2.4, yet highest on discussion diversity, 4.9. The conclusion is that an alternative ending succeeds by renegotiating narrative debts honestly, not by paying every debt at any price.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model, ledger categories, and coding rules are fully described in the article itself.",
+    "ethics": "The short story, alternative endings, readers, comments, counts, and scores in this article are invented composite constructions declared as such. No real student, teacher, class, author, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{original} = (4.6+4.8+3.1+4.4+4.2+4.9)/6 = 26.0/6 = 4.33",
+    "M_{rescue} = (4.8+2.9+4.7+3.2+2.8+3.4)/6 = 21.8/6 = 3.63",
+    "M_{refusal} = (4.4+4.7+4.0+4.1+4.5+4.5)/6 = 26.2/6 = 4.37",
+    "M_{open} = (3.6+4.3+2.4+4.8+4.9+4.0)/6 = 24.0/6 = 4.00",
+    "D_{consistency} = 4.7 - 2.9 = 1.8",
+    "D_{discussion} = 4.9 - 2.8 = 2.1",
+    "D_{closure} = 4.7 - 2.4 = 2.3",
+    "S_{rescue} - S_{open} = 83.3 - 41.7 = 41.6"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "alternative ending",
+    "fanfiction",
+    "ending debt ledger",
+    "classroom reading",
+    "reader response",
+    "derived writing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:51:13Z",
+  "references": [
+    {
+      "authors": "Thomas, Bronwen",
+      "database": "project muse",
+      "source": "Storyworlds: A Journal of Narrative Studies",
+      "source_site": "muse.jhu.edu",
+      "title": "What Is Fanfiction and Why Are People Saying Such Nice Things about It?",
+      "url": "https://doi.org/10.5250/storyworlds.3.2011.0001",
+      "year": 2011
+    },
+    {
+      "authors": "Coppa, Francesca",
+      "database": "University of Michigan Press",
+      "source": "University of Michigan Press",
+      "source_site": "press.umich.edu",
+      "title": "The Fanfiction Reader: Folk Tales for the Digital Age",
+      "url": "https://doi.org/10.3998/mpub.9479376",
+      "year": 2017
+    },
+    {
+      "authors": "Black, Rebecca W.",
+      "database": "wiley",
+      "source": "Journal of Adolescent & Adult Literacy",
+      "source_site": "ila.onlinelibrary.wiley.com",
+      "title": "Access and Affiliation: The Literacy and Composition Practices of English-Language Learners in an Online Fanfiction Community",
+      "url": "https://doi.org/10.1598/JAAL.49.2.4",
+      "year": 2005
+    },
+    {
+      "authors": "Kermode, Frank",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "academic.oup.com",
+      "title": "The Sense of an Ending: Studies in the Theory of Fiction",
+      "url": "https://academic.oup.com/",
+      "year": 1967
+    },
+    {
+      "authors": "Iser, Wolfgang",
+      "database": "Johns Hopkins University Press",
+      "source": "Johns Hopkins University Press",
+      "source_site": "www.press.jhu.edu",
+      "title": "The Act of Reading: A Theory of Aesthetic Response",
+      "url": "https://www.press.jhu.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Hutcheon, Linda; O'Flynn, Siobhan",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.taylorfrancis.com",
+      "title": "A Theory of Adaptation",
+      "url": "https://doi.org/10.4324/9780203095010",
+      "year": 2013
+    },
+    {
+      "authors": "Barnes, Jennifer L.",
+      "database": "elsevier",
+      "source": "Poetics",
+      "source_site": "www.sciencedirect.com",
+      "title": "Fanfiction as Imaginary Play: What Fan-Written Stories Can Tell Us about the Cognitive Science of Fiction",
+      "url": "https://doi.org/10.1016/j.poetic.2014.12.004",
+      "year": 2015
+    },
+    {
+      "authors": "Magnifico, Alecia Marie; Curwood, Jen Scott; Lammers, Jayne C.",
+      "database": "wiley",
+      "source": "Literacy",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Words on the Screen: Broadening Analyses of Interactions among Fanfiction Writers and Reviewers",
+      "url": "https://doi.org/10.1111/lit.12061",
+      "year": 2015
+    },
+    {
+      "authors": "Fathallah, Judith May",
+      "database": "Amsterdam University Press",
+      "source": "Amsterdam University Press",
+      "source_site": "www.aup.nl",
+      "title": "Fanfiction and the Author: How Fanfic Changes Popular Cultural Texts",
+      "url": "https://doi.org/10.5117/9789089649959",
+      "year": 2017
+    },
+    {
+      "authors": "Lammers, Jayne C.; Marsh, Valerie L.",
+      "database": "wiley",
+      "source": "Journal of Adolescent & Adult Literacy",
+      "source_site": "ila.onlinelibrary.wiley.com",
+      "title": "Going Public: An Adolescent's Networked Writing on Fanfiction.net",
+      "url": "https://doi.org/10.1002/jaal.416",
+      "year": 2015
+    },
+    {
+      "authors": "Genette, Gerard",
+      "database": "University of Nebraska Press",
+      "source": "University of Nebraska Press",
+      "source_site": "www.nebraskapress.unl.edu",
+      "title": "Palimpsests: Literature in the Second Degree",
+      "url": "https://www.nebraskapress.unl.edu/",
+      "year": 1997
+    },
+    {
+      "authors": "Eco, Umberto",
+      "database": "Indiana University Press",
+      "source": "Indiana University Press",
+      "source_site": "iupress.org",
+      "title": "The Role of the Reader: Explorations in the Semiotics of Texts",
+      "url": "https://iupress.org/",
+      "year": 1979
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Every class that reads a short story together eventually reaches the same restless moment. The last page closes, someone sighs, and someone else says that the ending should have been different. That sentence is easy to dismiss as disappointment. It is also the beginning of literary criticism. A reader who wants another ending has already noticed a promise, a character trait, or an injustice that the finished text left unresolved. Fanfiction gives that noticing a written form. It turns a complaint about an ending into a new ending that other readers can judge [1].\n\nScholarship on fanfiction usually begins with borrowed worlds and beloved characters. Thomas defines fanfiction as stories produced by fans from existing plot lines and characters, often taking a storyworld in a new direction [1]. Coppa places such retelling inside a much older folk habit of communal tale telling, renewed by digital circulation [2]. Those definitions matter here because a classroom tale is a small canon. It has one authorial ending, a handful of characters, and a room full of readers who know exactly which details felt unfinished. Writing an alternative ending is therefore a precise, bounded act of transformation.\n\nThe catalogue theme behind this article is the creation of an alternative-ending fanfic for a short story read in class. The theme belongs to a wider family of derived productions, including parodies, stylizations, and fanfics that dialogue with a literary text. Its pedagogical force is easy to underestimate. Students are not merely inventing what happens next. They are testing whether the story they read contained another possible story inside it. Black showed that online fanfiction communities support sophisticated literacy practices through writing, reviewing, and social affiliation [3]. A classroom version keeps the writing and reviewing, while making the source text short enough for every choice to be visible.\n\nTo make that test concrete, this article invents one short story and three alternative endings for it. The story, called The Last Ferry in this model, concerns Ana, a young woman who reaches a river pier minutes after the evening bell. The ferryman, Old Tomas, follows a rule he has kept for thirty years. No boat crosses after the bell, whatever the weather and whoever is waiting. Ana carries an unopened letter from her estranged mother, a brass token for the fare, and a notebook of recipes she promised to deliver before morning. The original ending leaves her on the pier until dawn, letter still sealed, reconciliation postponed but not abandoned.\n\nThree fanfic endings rewrite that final scene in different directions. In the rescue ending, Tomas breaks his rule, rows Ana through rising wind, and delivers her to her mother's door before midnight. In the refusal ending, Tomas offers the crossing after all, and Ana declines it, opens the letter on the pier, and chooses to arrive in daylight on her own terms. In the open-door ending, Ana boards the boat, the letter is half read by lantern light, and the narration stops mid-river with the far bank still dark. Each ending is plausible as student writing. Each one also spends the story's earlier details in a different currency.\n\nThe central question is how to judge those spendings fairly. A teacher can praise imagination and still miss the literary work an ending performs. A class can vote for the happiest ending and learn nothing about why it feels cheap or earned. This article therefore proposes a new approach called the ending debt ledger. Early details in a story are treated as debts owed to the reader. A brass token, a rule about the bell, and a sealed letter all create expectations. An ending can pay a debt, renegotiate it into a new meaning, or default on it by ignoring what was planted.\n\nThe contribution of this article is to make alternative endings auditable without flattening them into a single taste ranking. The ledger separates three questions that classroom discussion often mixes together. Did the ending remember what the story promised? Did the characters remain themselves while the plot changed? Did the ending close the story, or did it deliberately leave a door open for further reading? Those questions can be scored, compared, and argued about with evidence from the text. They also explain why an ending that satisfies everyone immediately may weaken the story it claims to repair.\n\nFour claims guide the audit that follows. First, promise payoff alone cannot measure an ending, because paying every debt can break a character. Second, character consistency is the hidden price of rescue plots, especially when a rule-bound figure must suddenly become someone else. Third, openness is not the same as incompleteness, provided the open ending renegotiates its debts openly. Fourth, discussion diversity is a literary good in its own right, not a distraction from judgement. A good alternative ending should give a class more to argue about, not less, even when it also gives them the comfort of closure.\n\nThe article proceeds in four movements. The theoretical background connects endings, reader response, adaptation, and fanfiction research. The approach section defines the invented composite model, the twelve tracked promises, and the six scoring scales. The development and discussion section audits each ending against the original, using two tables and a small set of checkable calculations. The conclusion returns to the classroom, where the ledger becomes a practical tool for writers, reviewers, and teachers. Throughout, the story, endings, comments, and scores are declared inventions, built to test a method rather than to report an experiment."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Endings have a special authority over everything that precedes them. Kermode argued that human beings make sense of time by giving it concordant shapes, with beginnings that imply endings and endings that reinterpret beginnings [4]. A short story intensifies that shaping because its final scene is never far from its first paragraph. When Ana waits on the pier, the brass token in her pocket changes meaning. It stops being a fare and becomes evidence of a journey deferred. An alternative ending therefore rewrites more than the last page. It reaches backwards and reprices every planted detail in the story.\n\nReader-response theory explains why students feel entitled to perform that repricing. Iser described reading as an interaction in which the text offers gaps, or blanks, that the reader must fill through imagination [5]. The sealed letter in The Last Ferry is exactly such a blank. Its contents are withheld, so each reader supplies a mother, an apology, or an accusation from private experience. An alternative ending that opens the letter does not merely add information. It evicts dozens of imagined letters and replaces them with one written version. That eviction can feel like relief, betrayal, or theft, depending on how carefully it is done.\n\nAdaptation theory gives a name to the double loyalty involved. Hutcheon treats adaptation as both a product and a process of creation and recreation, appropriation and transformation [6]. A fanfic ending is an adaptation in miniature. It must remain recognisable as the same story while becoming a different story. Too much loyalty produces a summary with a new final paragraph attached. Too little loyalty produces an unrelated tale wearing borrowed names. The interesting zone lies between those failures, where a reader can feel both the original pressure and the new decision. Judging that zone requires criteria finer than fidelity alone.\n\nFanfiction research adds the social dimension that adaptation theory sometimes leaves abstract. Barnes characterised fanfiction writing as imaginary play that reflects both emotional engagement with source material and resistance to it [7]. That pairing describes the classroom perfectly. Students write alternative endings because they care about Ana, and because they resist the author's refusal to rescue her. Engagement without resistance would accept the dawn waiting as sufficient. Resistance without engagement would not bother to keep Tomas, the bell, or the token. The ledger proposed here tries to honour both impulses by asking what each act of resistance costs the story that inspired it.\n\nReviewing is the second half of that social process. Magnifico, Curwood, and Lammers showed that fanfiction reviewers do substantial communicative work, shaping writers through comments that praise, question, and redirect [8]. In a classroom, peer comments on alternative endings perform the same labour in public. A comment such as the ferryman would never do that is not mere opinion. It is a consistency audit delivered in ordinary language. A comment asking what happened to the recipe notebook is a ledger entry, pointing at an unpaid debt. The method below simply formalises judgements that good reviewers already make informally.\n\nThree distinctions from this literature structure the audit. The first is between payoff and closure. Payoff concerns planted details, while closure concerns the feeling that the story's central tension has settled. An ending can pay every detail and still feel unsettled, or close emotionally while leaving objects unexplained. The second distinction is between consistency and sameness. Characters may change, but the change must be earned by pressure the story has prepared. The third distinction is between openness and vagueness. An open ending withholds an outcome while clarifying what is at stake. A vague ending withholds both, and asks the reader to mistake confusion for depth.\n\nThese distinctions expose a common classroom trap. When students are asked to write a better ending, better often slides toward happier, faster, or more dramatic. The rescue ending wins that contest before discussion begins. Nobody votes against a daughter reaching her mother before midnight. Yet literary quality rarely coincides with maximal happiness. The original ending of The Last Ferry is built on postponement, and postponement is its meaning. Ana must learn whether she wants reconciliation or merely wants the anxiety of the letter to stop. An ending that removes the waiting may also remove the very pressure that made Ana interesting.\n\nThe opposite trap is reverence. A class may treat the published ending as untouchable and judge every fanfic as a failure of respect. That posture wastes the pedagogical gift of derived writing. Coppa's folk-tale framing reminds us that retelling is an old literary behaviour, not a modern act of vandalism [2]. Stories survived for centuries because tellers adjusted endings for new listeners. The question is never whether an ending may be changed. The question is whether the change knows what it is spending. A ledger makes that spending visible, so reverence and rebellion can argue on shared evidence.\n\nVoice is the final theoretical concern. A short story teaches its readers how to listen, through rhythm, image patterns, and the narrator's distance from events. An alternative ending written in a borrowed voice can feel seamless even when its plot is radical. An ending written in a clashing voice can feel false even when its plot is sensible. Voice continuity therefore belongs among the audit scales, beside payoff and consistency. It captures the difference between continuing a story and merely continuing its events. Students often sense this difference before they can name it, saying that an ending does not sound like the same story.\n\nTaken together, these theories suggest a plural standard of judgement. Kermode supplies the backward reach of endings [4]. Iser supplies the reader's share in filling blanks [5]. Hutcheon supplies the double loyalty of adaptation [6]. Barnes supplies engagement mixed with resistance [7]. Magnifico and colleagues supply the reviewing community that tests each new version [8]. No single scale can carry all of that weight. The audit therefore uses six scales and one ledger, accepting trade-offs as findings rather than treating them as noise. An ending that wins on every scale would be suspicious. Real endings, like real choices, pay for what they gain."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model. No real class, student, teacher, or published story was studied. The source tale, the three fanfic endings, the peer comments imagined for them, and every score in the tables were constructed for this article. That declaration matters because the numbers look empirical while functioning as a transparent thought experiment. Their purpose is to show how the ending debt ledger behaves when applied consistently. Readers who dislike a score can locate the exact promise or scale behind it and argue for a different value. The argument, not the number, is the pedagogical product.\n\nConstruction began with the source tale, written in the model as a story of about two thousand four hundred words. Ana arrives at the pier after the bell, argues gently with Tomas, and waits for dawn. Twelve promises were planted deliberately and listed before any ending was drafted. They include the brass token, the bell rule, the sealed letter, the recipe notebook, and Ana's fear of deep water. They also include her grandfather's rowing lessons, Tomas and his dead wife's lantern, the mother's unanswered messages, and a drawing by Ana's younger brother. The final promises are the rising wind, the dawn ferry timetable, and Ana's promise to arrive before a family lunch.\n\nEach alternative ending was then drafted at roughly six hundred words, replacing only the final scene. The rescue ending breaks the bell rule and delivers Ana before midnight. The refusal ending offers the crossing and lets Ana decline it, opening the letter on the pier. The open-door ending boards the boat and stops mid-river, with the letter half read. Keeping the replacement length similar prevents a longer ending from winning merely by explaining more. Keeping the earlier story fixed prevents writers from quietly replanting promises that suit their preferred conclusion. That constraint mirrors classroom reality, where the read text cannot be revised to excuse a weak ending.\n\nThe ledger codes every promise in every ending under three headings. A promise is paid when the ending uses the planted detail in the way the story prepared. A promise is renegotiated when the detail returns with a changed meaning that the ending acknowledges. A promise is defaulted when the detail disappears, contradicts its preparation, or is resolved by coincidence. The brass token illustrates the coding. In the original ending it remains unspent, which renegotiates it into a symbol of deferred arrival. In the rescue ending it pays the fare, a straightforward payment. In the open-door ending it is dropped into the river, a renegotiation that some readers may judge a default.\n\nSix scales complement the ledger, each scored from zero to five. Promise payoff measures how satisfyingly planted details return. Character consistency measures whether people act from prepared motives under new pressure. Closure satisfaction measures whether the central tension settles. Rereading desire measures whether the ending sends readers back to earlier scenes. Discussion diversity measures how many defensible interpretations the ending supports. Voice continuity measures whether the new pages sound like the same narration. Scores were assigned by the author of this article acting as a single coder, using written justifications for every value. That single-coder design is a limitation, declared openly rather than disguised as consensus.\n\nFathallah's account of fanfiction and authorship warns against treating derived writing as either pure homage or pure rebellion [9]. The coding rules follow that warning. A defaulted promise is not automatically a failure, because some defaults expose a promise the original story should not have made. A paid promise is not automatically a success, because payment can arrive through a character betrayal. The ledger records what happened to each debt. The scales judge how the transaction felt as literature. Keeping record and judgement separate prevents the arithmetic from swallowing the interpretation. Numbers summarise the audit, but the discussion must still explain them.\n\nClassroom reviewing supplies the social test for those judgements. Lammers and Marsh showed how networked fanfiction writing gives young authors audiences unlike those of ordinary school assignments [10]. In this model, imagined peer comments were used as a check on the coder's scores. If a scale claimed high discussion diversity, the imagined comments had to disagree with each other in defensible ways. If a scale claimed low consistency, at least one comment had to name the exact moment of betrayal. This device keeps the model honest about its own invention. Scores that cannot be dramatised as reader talk were revised downward.\n\nThree safeguards limit the model's claims. First, all counts are small and constructed, so no statistical inference is attempted. Second, the scales reward trade-off awareness, which is a stated value of this article rather than a neutral fact. Third, the source tale was designed with countable promises, while real stories plant promises unevenly and sometimes unconsciously. Those limits do not invalidate the ledger as a teaching tool. They define where it works best, namely on short texts read closely by a group that can list promises together. Longer novels would need sampling, chapter-level ledgers, and several coders arguing in the open.\n\nCalculations are deliberately simple and fully checkable. Composite means average the six scales for each ending. Ledger shares divide paid, renegotiated, or defaulted counts by the twelve tracked promises. Differences between endings are reported as plain subtractions, without significance tests or hidden weighting. Equal weighting is itself a choice, and the discussion revisits it. A teacher who values closure above discussion could weight the scales differently and reach another ranking. The ledger survives that disagreement because its entries remain visible under any weighting. Transparency, rather than a single correct ranking, is the methodological contribution being tested here.\n\nThe sealed letter shows why coding needs written justifications beside every entry. In the rescue ending, the letter is paid because Ana reads it at her mother's table. In the refusal ending, the same letter is also paid, but its meaning changes because Ana reads it alone. In the open-door ending, the letter is renegotiated, since spray removes the final lines. One object therefore carries three different transactions. A coder who recorded only opened or unopened would miss the literary difference entirely. The ledger records the transaction, while the justification preserves the reason a reader might dispute it. That dispute is welcome, because it returns discussion to the sentence where the meaning changed."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The original ending sets the baseline against which every fanfic must be measured. Ana waits on the pier, the letter stays sealed, and dawn promises a crossing that the story does not show. Its scores reflect a disciplined, melancholic design. Promise payoff reaches 4.6, because most planted details return as symbols of postponement. Character consistency reaches 4.8, since Tomas keeps his rule and Ana keeps her hesitation. Closure satisfaction falls to 3.1, deliberately, because reconciliation is deferred beyond the final page. Voice continuity is the highest score in the whole audit, at 4.9, as befits the ending the narration was built to reach.\n\nThat baseline already teaches an important lesson. The original ending does not pay every debt, and it is not trying to. Of twelve promises, it pays seven, renegotiates three, and defaults on two. The recipe notebook is never delivered, and the brother's drawing is never mentioned again. Those defaults are quiet but real. Students who sense incompleteness in the original are therefore not simply impatient. They have detected genuine unpaid entries in the ledger. Fanfic writing begins, in this reading, as an act of literary accounting. The student writer notices a default and offers to settle it, sometimes without knowing the price of settlement.\n\nThe rescue ending settles almost everything, and the price appears immediately. Tomas breaks his thirty-year rule, rows through rising wind, and delivers Ana to her mother's door. The letter opens, the notebook arrives, the token pays the fare, and the family lunch is saved. Promise payoff rises to 4.8, the highest in the audit, and closure satisfaction reaches 4.7. Ten of twelve promises are paid outright. By the ledger alone, this ending looks like a triumph of narrative housekeeping. The class that votes quickly will choose it, and the vote will feel like kindness toward Ana rather than a literary judgement.\n\nThe scales expose what the ledger alone conceals. Character consistency collapses to 2.9, because Tomas must become a different man in a single scene. His rule was not a puzzle waiting for an exception. It was the shape of his grief, his discipline, and his respect for the river. When he abandons it for a stranger's urgency, earlier scenes lose their meaning. Voice continuity also falls, to 3.4, because the narration must hurry where it previously lingered. Discussion diversity drops to 2.8, since the ending answers every question it raises. The rescue ending is generous with events and stingy with interpretation.\n\nGenette's theory of hypertextuality helps name that stinginess. A derived text transforms an earlier text, and the transformation can be playful, serious, or polemical in intent [11]. The rescue ending is serious in intent but unplayful in effect. It treats the source story as a problem to be solved rather than a structure to be conversed with. Every blank that Iser's reader might fill is filled by the writer instead [5]. The mother's letter says exactly what Ana hoped. The river, conveniently, does not punish the broken rule. Coincidence and kindness do the work that character and consequence should have done.\n\nThe refusal ending makes the opposite wager. Tomas, moved by Ana's patience, offers to break his rule after all. Ana looks at the boat, the letter, and the dark water, and declines. She opens the letter on the pier, reads that her mother has kept her room unchanged, and chooses the dawn ferry. The notebook will arrive late, the lunch will start without her, and the token stays in her pocket until morning. This ending pays eight promises, renegotiates three, and defaults on only one. Its ledger is less tidy than the rescue ending, and its literature is considerably stronger.\n\nScores confirm that impression across several scales. Character consistency reaches 4.7, because both figures act from prepared motives under new pressure. Tomas can offer mercy without ceasing to be Tomas, since the offer costs him visible effort. Ana can refuse rescue because her fear of water and her pride were planted early. Closure satisfaction reaches 4.0, higher than the original, because the letter finally opens. Discussion diversity reaches 4.5, because readers can argue whether refusal is courage, stubbornness, or fear wearing dignified clothes. The composite mean of 4.37 edges above the original ending's 4.33, a small margin with a clear meaning.\n\nThat margin deserves careful interpretation. It does not prove that students write better than authors, or that fanfic should replace published endings. It shows that a derived ending can outperform its source on a plural standard when it renegotiates debts honestly. The refusal ending keeps the original story's central insight, that waiting changes Ana, while removing its most frustrating default, the sealed letter. Eco described the reader as a collaborator whom the text anticipates and instructs [12]. Here the student writer becomes that collaborator made visible. The ending reads like the collaboration the source text was quietly requesting all along.\n\nThe open-door ending tests the other boundary of the method. Ana boards the boat, Tomas rows into darkness, and the letter is read by lantern light until spray blurs the final lines. The narration stops mid-river, with the far bank unseen and the mother's last sentence unread. Only five promises are paid, while four are renegotiated and three defaulted. Closure satisfaction falls to 2.4, the lowest score recorded. A teacher marking quickly might call this ending unfinished and move on. The ledger invites a slower judgement, because the defaults are acknowledged inside the scene rather than forgotten by the writer.\n\nIts strengths appear where closure-centred marking cannot see them. Rereading desire reaches 4.8, the highest in the audit, because the blurred final lines send readers back to every earlier mention of the mother. Discussion diversity reaches 4.9, since the class must argue about what the unread sentence probably said. Character consistency holds at 4.3, because nobody betrays a prepared motive. The composite mean settles at 4.00, below the refusal and original endings but well above the rescue ending's 3.63. Openness, in other words, is not the opposite of quality. Unexamined openness is, and this ending examines its own withholding.\n\nComparing the three fanfics clarifies the trade-offs that single-score marking hides. The rescue ending beats the open-door ending on closure by 2.3 points, yet loses to it on discussion diversity by 2.1 points. The refusal ending beats the rescue ending on consistency by 1.8 points, while paying two fewer promises outright. These are not contradictions to be averaged away. They are the actual literary choices the writers made, expressed in comparable units. A classroom discussion that starts from those differences will talk about character, consequence, and reader freedom. A discussion that starts from favourite endings will mostly talk about Ana's happiness.\n\nWeighting is the obvious objection, and it should be welcomed rather than feared. A teacher preparing students for an examination might weight closure and payoff heavily. Under that weighting, the rescue ending climbs and the open-door ending falls. A teacher preparing a reading circle might weight discussion diversity and rereading desire instead. Under that weighting, the open-door ending becomes the most valuable text in the room. The ledger does not settle that institutional argument. It makes the argument honest by showing exactly which values produce which ranking. Hidden weighting, by contrast, lets taste masquerade as objectivity in front of students.\n\nPeer reviewing is where the ledger earns its keep in practice. Magnifico and colleagues found that reviewers shape fanfiction through sustained communicative interaction [8]. A ledger gives those reviewers a shared vocabulary beyond liking and disliking. Comments can name a defaulted promise, challenge a renegotiation, or defend a consistency break as earned change. Writers can revise by paying a debt, acknowledging a default, or deepening a renegotiation. Revision thus becomes a set of visible transactions rather than a vague instruction to improve the ending. That visibility is especially kind to reluctant writers, who can see one concrete repair instead of facing a blank judgement.\n\nThere are risks in formalising what readers do intuitively. A ledger can tempt students to plant promises mechanically, as if stories were vending machines for payoffs. It can also punish ambiguity that a more patient reading would reward. The open-door ending survives only because the method distinguishes acknowledged withholding from forgetfulness. Teachers must protect that distinction in discussion, or the ledger will train accountants instead of readers. Used well, however, the tool returns attention to the text. Every score must point at a planted detail, a motive, or a sentence. Opinion remains welcome, but it must show its receipts.\n\nThe broader implication reaches beyond one invented ferry crossing. Alternative endings are often treated as creative garnish after the serious work of analysis is done. This audit suggests the reverse order can be more rigorous. Writing an ending forces analysis of promises, motives, voice, and closure simultaneously. Reviewing three endings forces comparison under explicit criteria. The fanfic becomes a laboratory in which literary concepts stop being vocabulary and start being decisions. That is the contribution claimed for the ending debt ledger. It converts a familiar classroom activity into an auditable practice, without pretending that audit exhausts the pleasure of reading.\n\nA further finding concerns authorship inside the classroom. Students often sign fanfic endings with playful pseudonyms, borrowing the habits of online fan communities. That small gesture changes how criticism lands. A defaulted promise can be discussed as a choice by the pseudonymous writer, rather than as a personal failure by a classmate. Fathallah's analysis of fanfiction and authorial authority is relevant here, because derived writers negotiate legitimacy while transforming respected texts [9]. The ledger supports that negotiation. It treats the student ending as a serious transaction with a source, worthy of the same accounting applied to the original. Seriousness, delivered through criteria rather than praise, may be the most motivating response a young writer can receive."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit three alternative-ending fanfics for a short story read in class. The rescue ending paid the most promises and satisfied closure, yet broke character consistency and narrowed discussion. The refusal ending renegotiated its debts honestly and reached the highest composite mean, 4.37. The open-door ending sacrificed closure while maximising rereading desire and discussion diversity. The original ending remained strong on consistency and voice, with defaults that explained why students wanted to rewrite it. No ending won every scale, and that plural result is the finding, not a failure of measurement.\n\nThe new approach proposed here, the ending debt ledger, gives classrooms a shared language for those trade-offs. Promises are listed before endings are judged. Payments, renegotiations, and defaults are recorded separately from literary judgement. Six scales then capture payoff, consistency, closure, rereading, discussion, and voice. Thomas's definition of fanfiction as new directions from existing storyworlds frames the activity [1]. Coppa's folk-tale lineage legitimises the retelling [2]. The ledger adds the missing accounting, so legitimacy does not become licence to ignore what the source story planted.\n\nFor teachers, the practical sequence is short enough to use. Read the story and list its promises together, arguing about which details truly create debts. Write alternative endings under a shared length limit, replacing only the final scene. Exchange endings for peer review, requiring comments to name ledger entries. Score the scales in groups, then compare rankings under different weightings. The disagreement between weightings is not a problem to hide. It is the moment students discover that literary value is argued from criteria, not discovered by voting for the happiest outcome.\n\nFor student writers, the ledger reframes revision as honourable negotiation. A defaulted promise can be paid, acknowledged, or defended as a deliberate refusal. A consistency break can be repaired by preparing the change earlier in the new ending. A vague opening can become a true open door by clarifying what is at stake. Black's work on fanfiction communities shows how affiliation and feedback sustain young writers [3]. Lammers and Marsh show how real audiences change the writing itself [10]. A classroom ledger borrows both lessons, giving writers readers who respond to decisions rather than to effort alone.\n\nLimitations remain plain. The model is invented, single-coded, and built on a story designed for countable promises. Real classrooms will produce messier ledgers, disputed codings, and endings that break the categories productively. Those disputes should be recorded rather than averaged away, because they reveal where a story's promises were ambiguous. Future work could apply the ledger to published alternative endings, translated stories, or endings written across a school term. Each application would test whether the categories survive contact with texts that were not designed for them. The method invites that test instead of claiming completion.\n\nThe final claim is modest and, for that reason, usable. An alternative ending is not good because it is happier, longer, or more surprising than the original. It is good when it knows which debts it is paying, which it is renegotiating, and which it is choosing to default on. Readers feel that knowledge as earned change, honest openness, or respectful transformation. Hutcheon's double loyalty of adaptation names the standard [6]. Barnes's engagement mixed with resistance names the motive [7]. The ledger simply lets a class point at the exact line where loyalty and resistance met, and argue, with evidence, about whether the meeting was worth it."
+    }
+  ],
+  "slug": "alternative-ending-fanfic-classroom-tale-ending-debt-ledger-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by ending in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Original ending",
+          "Rescue ending",
+          "Refusal ending",
+          "Open-door ending"
+        ],
+        [
+          "Promise payoff",
+          "4.6",
+          "4.8",
+          "4.4",
+          "3.6"
+        ],
+        [
+          "Character consistency",
+          "4.8",
+          "2.9",
+          "4.7",
+          "4.3"
+        ],
+        [
+          "Closure satisfaction",
+          "3.1",
+          "4.7",
+          "4.0",
+          "2.4"
+        ],
+        [
+          "Rereading desire",
+          "4.4",
+          "3.2",
+          "4.1",
+          "4.8"
+        ],
+        [
+          "Discussion diversity",
+          "4.2",
+          "2.8",
+          "4.5",
+          "4.9"
+        ],
+        [
+          "Voice continuity",
+          "4.9",
+          "3.4",
+          "4.5",
+          "4.0"
+        ],
+        [
+          "Composite mean",
+          "4.33",
+          "3.63",
+          "4.37",
+          "4.00"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Ending debt ledger for twelve planted promises in the declared invented composite model.",
+      "rows": [
+        [
+          "Ledger entry",
+          "Original ending",
+          "Rescue ending",
+          "Refusal ending",
+          "Open-door ending"
+        ],
+        [
+          "Promises paid",
+          "7",
+          "10",
+          "8",
+          "5"
+        ],
+        [
+          "Promises renegotiated",
+          "3",
+          "1",
+          "3",
+          "4"
+        ],
+        [
+          "Promises defaulted",
+          "2",
+          "1",
+          "1",
+          "3"
+        ],
+        [
+          "Total promises tracked",
+          "12",
+          "12",
+          "12",
+          "12"
+        ],
+        [
+          "Paid share",
+          "58.3%",
+          "83.3%",
+          "66.7%",
+          "41.7%"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Paying the Ending Debt: An Audit of Three Alternative-Ending Fanfics for a Classroom Short Story"
+}
