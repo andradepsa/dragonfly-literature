@@ -1,0 +1,281 @@
+{
+  "abstract": "The objective of this article is to audit how microphone handover and beat-rest rules shape a periphery rhyme battle as marginal literature. Three arrangements of one invented square battle are compared. In the first, the next MC grabs the microphone while the beat continues. In the second, a host names the next MC during a two-beat rest. In the third, the previous MC passes the microphone hand to hand during a four-beat rest. The method is a declared invented composite model with twenty-four exchanges per arrangement. It codes rhyme fit, listening uptake, turn equity, crowd participation, momentum, and belonging on transparent zero-to-five scales. The results show a clear trade-off between speed and listening. Immediate grabbing gives the strongest momentum, at 4.8, but the weakest listening uptake, at 2.8. Host handover gives the fairest turns, at 4.5. Circle handover gives the best rhyme fit, listening uptake, and belonging, at 4.6, 4.7, and 4.8. Composite means are 3.55, 4.05, and 4.33 respectively. The conclusion is that the pause before a reply is a literary device. Who holds the microphone, and for how long the beat rests, decides whether the battle rewards mere speed or audible listening.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The square, MCs, host, crowd, exchanges, counts, and scores in this article are invented composite constructions declared as such. No real battle, performer, student, teacher, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{grab} = (3.6+2.8+2.4+4.6+4.8+3.1)/6 = 21.3/6 = 3.55",
+    "M_{host} = (4.2+3.9+4.5+3.8+3.9+4.0)/6 = 24.3/6 = 4.05",
+    "M_{circle} = (4.6+4.7+4.1+4.4+3.4+4.8)/6 = 26.0/6 = 4.33",
+    "D_{uptake} = 4.7 - 2.8 = 1.9",
+    "D_{equity} = 4.5 - 2.4 = 2.1",
+    "D_{momentum} = 4.8 - 3.4 = 1.4",
+    "T_{beat} = 60/90 = 0.67 s; T_{4beats} = 240/90 = 2.67 s",
+    "P_{circle} - P_{grab} = 79.2 - 37.5 = 41.7 percentage points"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "periphery rhyme battle",
+    "marginal literature",
+    "microphone handover",
+    "beat rest",
+    "freestyle improvisation",
+    "spoken poetry performance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:43:03Z",
+  "references": [
+    {
+      "authors": "Minchillo, Carlos Cortez",
+      "database": "scielo",
+      "source": "Estudos de Literatura Brasileira Contemporânea",
+      "source_site": "www.scielo.br",
+      "title": "Poesia ao vivo: algumas implicações políticas e estéticas da cena literária nas quebradas de São Paulo",
+      "url": "https://doi.org/10.1590/2316-4018497",
+      "year": 2016
+    },
+    {
+      "authors": "Tennina, Lucía",
+      "database": "scielo",
+      "source": "Estudos de Literatura Brasileira Contemporânea",
+      "source_site": "www.scielo.br",
+      "title": "Saraus das periferias de São Paulo: poesia entre tragos, silêncios e aplausos",
+      "url": "https://doi.org/10.1590/S2316-40182013000200001",
+      "year": 2013
+    },
+    {
+      "authors": "Almeida, Itamara Patrícia de Souza; Marinho, Ana Cristina",
+      "database": "Revista do GELNE",
+      "source": "Revista do GELNE",
+      "source_site": "periodicos.ufrn.br",
+      "title": "Literatura marginal/periférica, “novos” saraus e slams",
+      "url": "https://doi.org/10.21680/1517-7874.2023v25n1ID29845",
+      "year": 2023
+    },
+    {
+      "authors": "Kaimoti, Ana Paula Macedo Cartapatti",
+      "database": "scielo",
+      "source": "Estudos de Literatura Brasileira Contemporânea",
+      "source_site": "www.scielo.br",
+      "title": "A poesia das autoras negras do slam: escrever e viver",
+      "url": "https://doi.org/10.1590/2316-40186909",
+      "year": 2023
+    },
+    {
+      "authors": "Somers-Willett, Susan B. A.",
+      "database": "University of Michigan Press",
+      "source": "University of Michigan Press",
+      "source_site": "press.umich.edu",
+      "title": "The Cultural Politics of Slam Poetry: Race, Identity, and the Performance of Popular Verse in America",
+      "url": "https://doi.org/10.3998/mpub.322627",
+      "year": 2009
+    },
+    {
+      "authors": "Hisama, Ellie M.",
+      "database": "oxford academic",
+      "source": "The Oxford Handbook of Critical Improvisation Studies",
+      "source_site": "academic.oup.com",
+      "title": "Improvisation in Freestyle Rap",
+      "url": "https://doi.org/10.1093/oxfordhb/9780199892921.013.24",
+      "year": 2016
+    },
+    {
+      "authors": "Liu, Siyuan; Chow, Ho Ming; Xu, Yisheng; Erkkinen, Michael G.; Swett, Katherine E.; Eagle, Michael W.; Rizik-Baer, Daniel A.; Braun, Allen R.",
+      "database": "nature",
+      "source": "Scientific Reports",
+      "source_site": "www.nature.com",
+      "title": "Neural correlates of lyrical improvisation: an fMRI study of freestyle rap",
+      "url": "https://doi.org/10.1038/srep00834",
+      "year": 2012
+    },
+    {
+      "authors": "Cross, Keith; Fujioka, Takako",
+      "database": "elsevier",
+      "source": "Neuropsychologia",
+      "source_site": "www.sciencedirect.com",
+      "title": "Auditory rhyme processing in expert freestyle rap lyricists and novices: An ERP study",
+      "url": "https://doi.org/10.1016/j.neuropsychologia.2019.03.022",
+      "year": 2019
+    },
+    {
+      "authors": "Cross, Keith",
+      "database": "springer",
+      "source": "Journal of Psycholinguistic Research",
+      "source_site": "link.springer.com",
+      "title": "Psychoacoustic Similarity Judgments in Expert Rappers and Laypersons",
+      "url": "https://doi.org/10.1007/s10936-023-09932-9",
+      "year": 2023
+    },
+    {
+      "authors": "Barbosa, Plinio A.",
+      "database": "MDPI",
+      "source": "Languages",
+      "source_site": "www.mdpi.com",
+      "title": "The Dance of Pauses in Poetry Declamation",
+      "url": "https://doi.org/10.3390/languages8010076",
+      "year": 2023
+    },
+    {
+      "authors": "Šturm, Pavel",
+      "database": "Karolinum Press",
+      "source": "Acta Universitatis Carolinae Philologica",
+      "source_site": "karolinum.cz",
+      "title": "Pausing and Tempo Variation as Strategies in Signalling Poetic Structure",
+      "url": "https://doi.org/10.14712/24646830.2025.21",
+      "year": 2025
+    },
+    {
+      "authors": "Wagner, Petra; Betz, Simon",
+      "database": "ISCA Archive",
+      "source": "Interspeech 2023",
+      "source_site": "www.isca-archive.org",
+      "title": "Effects of meter, genre and experience on pausing, lengthening and prosodic phrasing in German poetry reading",
+      "url": "https://doi.org/10.21437/Interspeech.2023-1443",
+      "year": 2023
+    },
+    {
+      "authors": "Simecek, Karen; Cooper, Andrew J.; Earley, Christopher",
+      "database": "oxford academic",
+      "source": "Journal of Philosophy of Education",
+      "source_site": "academic.oup.com",
+      "title": "Empowering young voices through performing poetry",
+      "url": "https://doi.org/10.1093/jopedu/qhaf075",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A rhyme battle in a periphery square begins before the first verse lands. A circle forms on warm pavement, a portable speaker finds its corner, and neighbours drift closer with plastic cups and phones. Two MCs face each other across a small clearing that the crowd itself maintains. The beat starts, one voice attacks, and the other must answer in rhyme, in rhythm, and in public. What looks like pure spontaneity therefore rests on small rules that everyone present can see. Who may speak, who must wait, and who physically holds the microphone are among those rules [1][2].\n\nThe catalogue theme behind this article is a rhyme battle of marginal literature in a periphery square. Marginal literature here names writing and performance produced from Brazil's urban peripheries, often outside large publishing circuits [1][3]. Saraus, slams, and rhyme battles have made such production visible in streets, bars, libraries, and squares [2][3]. Their force lies partly in content, because verses name rent, transport, policing, work, faith, and neighbourhood pride. Their force also lies in form, because a verse must survive interruption, applause, laughter, and an opponent's immediate reply [4][5]. This article isolates one formal hinge inside that survival: the handover between turns.\n\nThe research problem is narrow, and that narrowness is deliberate. Commentators often praise battle improvisation as speed, courage, or verbal combat, yet they rarely audit the seconds between one MC finishing and the next MC beginning. Those seconds contain a microphone changing hands, a beat either continuing or resting, a host naming or not naming the next voice, and a crowd deciding whether to shout, clap, or listen. A gap in the literature follows from that neglect. If the reply is literature, then the conditions that let a reply hear its opponent should also count as literary form [5][6].\n\nThree questions guide the audit that follows. First, does an immediate microphone grab reward momentum at the cost of listening uptake, meaning visible use of the opponent's image, word, or accusation? Second, does a host-led handover with a short beat rest make turns fairer without flattening the crowd's energy? Third, does a slower circle handover, in which the previous MC passes the microphone directly and the beat rests for four beats, improve rhyme fit and belonging enough to justify its loss of speed? Each question treats timing as composition rather than as dead air between compositions.\n\nThe original contribution is a small audit vocabulary for that hinge. Handover names the social transfer of the right to speak, made visible by a hand, a name, or a grab. Beat rest names a counted silence in the instrumental track, not an accidental failure of equipment. Listening uptake names the reply's audible debt to the verse it answers. Together, these three terms let a reader compare battle arrangements without reducing the event to a winner, a scoreboard, or a viral clip. The contribution is therefore a new model for reading turn design inside improvised poetry [6][7].\n\nConsider two replies to the same invented attack about a flooded bus stop. In one, the answering MC starts instantly with a memorized boast about speed, never mentioning water, buses, or wet shoes. In the other, four beats pass, the crowd repeats the word flood, and the reply turns the flooded stop into an image of a city that abandons its workers. Both replies may rhyme. Only the second visibly answers. That difference is literary before it is competitive, because a reply that ignores its prompt resembles a poem pasted over another poem. Antiphony requires uptake, not merely alternation [5][6].\n\nThe square also teaches through bodies, not only through verses. A circle that tightens during an attack and loosens during a handover is already editing the event. Children on shoulders, elders on plastic chairs, vendors pausing at the edge, and friends filming from behind all receive different versions of the same exchange. A microphone passed visibly across the clearing can be read even by someone who missed a word. A grab hidden by shoulders cannot. Visibility is therefore part of fairness in an oral genre, especially where print, tickets, and formal programmes are absent [1][2][3].\n\nA declared invented composite model supplies the numbers, and its status must stay explicit. No real square, MC, host, crowd, or battle was observed for this article. Instead, one plausible battle is constructed three times under three handover rules, with the same sixteen invented MCs and the same seventy-two exchanges. That construction cannot prove what any real community prefers. It can, however, expose trade-offs with arithmetic that any reader may check, dispute, and rerun under different values. Theoretical auditing of this kind is useful precisely because its assumptions remain on the table [8][9].\n\nOne further distinction prevents the audit from becoming a celebration of slowness. Waiting can be imposed as humiliation, just as speed can be chosen as brilliance. The question is never whether four beats are virtuous in themselves. The question is who controls the interval, whether the crowd understands it, and whether the answering voice returns with greater responsiveness. A rest granted by rule differs from a delay caused by broken equipment or a host's favouritism. Form lies in that shared intelligibility, not in the stopwatch alone [2][10].\n\nThe argument proceeds from the square outward and then back again. Marginal and peripheral literary scenes first supply the social ground, because a microphone in a square is never only a microphone [1][3]. Slam and freestyle research then supply accounts of audience, improvisation, rhyme processing, and pause [5][6][10]. The approach section defines the three arrangements, the six scales, and the counting rules. Development and discussion read the resulting tables as literary evidence about speed, fairness, and belonging. The conclusion returns to the opening circle, where a four-beat silence can sound less like emptiness than like respect."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Brazilian marginal literature is often described through books, anthologies, and independent publishing, yet its live scenes matter just as much. Minchillo argues that saraus and poetry slams in the peripheries of Brazil's largest metropolis challenge accepted ideas about what literature is and how it circulates [1]. Tennina likewise reads peripheral saraus through voices, silences, applause, and the social space those sounds organize [2]. A rhyme battle extends that insight under competitive pressure. The poem is not merely delivered to listeners; it is tested against an answering poem, a restless circle, and a beat that refuses to wait politely [1][2].\n\nAlmeida and Marinho connect newer saraus and slams to the collective logic of marginal and peripheral literature [3]. That collective logic is easy to miss when a battle is filmed as two faces and a winner. In the square, however, the crowd holds the circle, repeats a strong line, protects a shy newcomer, and signals when a joke has crossed into cruelty. Kaimoti's account of Black women slam poets shows how performance can claim literary space against a field that long treated such voices as marginal in the pejorative sense [4]. Handover rules belong to that claim, because they distribute audibility before any single verse begins [3][4].\n\nSlam research outside Brazil clarifies why audience response is part of the text rather than decoration around it. Somers-Willett treats slam as a performance of popular verse in which identity, race, and audience judgement shape the poem's public meaning [5]. A battle intensifies that relation by giving the audience two competing claims to loyalty. Applause after a punchline is therefore also a vote about whose listening counted. When the next MC starts too quickly, the crowd may still be cheering the previous line. When the beat rests, that cheer can finish, turn, and become attention for the reply [5].\n\nFreestyle improvisation adds a cognitive demand that written poetry usually hides. Hisama stresses that freestyle should not be studied only as an isolated brain performing under laboratory constraint, because ciphers and social settings shape the improvisation itself [6]. Liu and colleagues, using brain imaging, found that improvised rap reorganizes activity linked to spontaneous generation and executive monitoring [7]. Read together, those accounts warn against a simple romance of spontaneity. The MC is composing, remembering, listening, rhyming, and reading faces at once. A counted rest changes that workload by giving the next reply a brief, public planning interval [6][7].\n\nThe distinction between battle and slam should not be blurred, even though both belong to spoken poetry performance. Slam usually judges a prepared or semi-prepared poem performed by one poet, whereas a rhyme battle judges responsiveness between opponents. That difference raises the value of listening uptake in battles above its value in solo performance. A slam poet may succeed by ignoring the previous poet entirely. A battle MC who ignores the previous verse has failed the genre's basic contract, however polished the delivery sounds. Handover rules protect that contract by marking the moment when attack must become answer [4][5].\n\nCall and response offers an older name for the same contract. In many Black Atlantic musical and verbal traditions, a call is incomplete until a response recognizes, transforms, or contests it. The battle circle inherits that expectation even when participants describe their practice only as freestyle. A rest before the response does not weaken the call; it lets the call finish echoing in other bodies. Applause, laughter, a repeated rhyme word, or a sharp intake of breath can all serve as the crowd's intermediate response. The answering MC then replies to both opponent and circle [5][6].\n\nRhyme itself is processed under time pressure, and expertise changes that processing. Cross and Fujioka compared expert freestyle lyricists with novices during auditory rhyme judgement, showing different neural responses to rhyme sequences [8]. Cross later examined how expert rappers judge psychoacoustic similarity among half-rhymes, a skill close to the battle need for slant rhyme under speed [9]. These findings matter for handover design because a reply may fail in two distinct ways. It may miss the opponent's meaning, or it may hear the meaning and still miss a usable rhyme. Listening uptake and rhyme fit must therefore be coded separately [8][9].\n\nGender and age sharpen the equity question further. Kaimoti's discussion of Black women slam authors shows that claiming the microphone can itself contest a literary field structured by exclusion [4]. In a mixed battle circle, a grab rule may reward those already socialized to seize space loudly. A naming rule may protect a young poet, yet it may also expose her to a host's jokes or mispronounced name. A hand-to-hand pass may recognize her as a peer, yet an opponent could still perform contempt while passing. No rule is innocent; each distributes risk differently, which is exactly why an audit beats a slogan [4].\n\nPause research supplies the third leg of the framework. Barbosa shows that pauses in Portuguese poetry declamation help engage listeners and shape perceived pleasantness, with different patterns in Brazilian and European varieties [10]. Šturm finds that pause duration marks structural boundaries in spoken verse, with longer pauses at larger divisions [11]. Wagner and Betz likewise show that experienced readers use pausing and lengthening strategically rather than randomly [12]. A beat rest in a battle is louder than a declamation pause because the missing drum is felt in the body. Still, the principle travels: silence can mark a boundary, buy planning time, and invite the audience to complete a structure [10][11][12].\n\nPerforming poetry also carries a politics of voice that exceeds technique. Simecek, Cooper, and Earley argue that writing and performing poetry can empower young people from marginalized backgrounds by securing acknowledgment of voice [13]. Acknowledgment is a useful word for the square, because a newcomer needs more than permission to enter the circle. The newcomer needs a turn that others visibly grant, a name spoken with care, and enough silence to begin without being swallowed by the beat. Equity in this article therefore means more than equal seconds. It means an equal chance to be heard as answering, rather than merely interrupting [4][13].\n\nThese strands converge on a claim about form. Marginal literature in the square is collective in production, competitive in delivery, improvisational in cognition, and prosodic in its use of pause [1][3][6][10]. A handover rule touches all four dimensions at once. Grabbing the microphone dramatizes combat but may privatize the turn. Host mediation dramatizes fairness but may bureaucratize heat. Circle passing dramatizes mutual recognition but may slow the spectacle. The audit below does not ask which arrangement is authentic in the abstract. It asks what each arrangement makes easier, what it makes harder, and what kind of listening it teaches the crowd to value [5][13]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit built from a declared invented composite model. Its data are invented, its coding rules are explicit, and its arithmetic is reproducible from the tables. Sixteen invented MCs enter one invented periphery square on one invented evening. Each arrangement contains twenty-four exchanges, so the full model contains seventy-two exchanges. An exchange begins when one MC finishes a verse and ends when the answering MC completes the first four lines of reply. That boundary keeps attention on the handover and the reply's opening, where listening is easiest to hear [6][8].\n\nArrangement A is immediate grabbing with no beat rest. The answering MC takes the microphone from the previous MC's hand or from the host's loose grip while the instrumental continues. At ninety beats per minute, one beat lasts 0.67 seconds, because sixty divided by ninety equals 0.67 when rounded. Arrangement A therefore allows roughly zero counted beats of silence before the reply. Its promise is momentum: the crowd never cools, the opponent never escapes, and verbal combat feels continuous. Its risk is that speed becomes a filter favouring the already confident [5][7].\n\nArrangement B is host handover with a two-beat rest. The host receives the microphone, speaks the next MC's name, and returns the microphone as the beat rests for two beats. Two beats at ninety beats per minute last 1.33 seconds, because two multiplied by 0.67 equals 1.34 before rounding choices are stated. This article reports 1.33 seconds from the exact fraction, since one hundred twenty divided by ninety equals 1.33 when rounded. The host's naming makes the turn publicly granted rather than seized. Its risk is procedural cooling, because a battle can start to resemble a queue [3][13].\n\nArrangement C is circle handover with a four-beat rest. The previous MC passes the microphone directly to the answering MC, hand to hand, while the crowd repeats the final rhyme word once. The beat rests for four beats, which last 2.67 seconds, because two hundred forty divided by ninety equals 2.67 when rounded. That silence is long enough for breath, eye contact, and a visible decision about which opponent image to answer. Its promise is recognition: even the attacked MC grants the reply. Its risk is spectacle loss, because some listeners came precisely for relentless attack [2][10].\n\nSix literary goods are coded from zero to five in each arrangement. Rhyme fit measures whether the reply's opening rhymes land cleanly, including acceptable half-rhymes [9]. Listening uptake measures whether the reply visibly uses the opponent's image, accusation, or final word. Turn equity measures whether access to the microphone appears granted fairly across confidence levels. Crowd participation measures audible response that supports the exchange rather than drowning it. Momentum measures felt forward pressure. Belonging measures whether participants, especially newcomers, appear recognized as members of the circle [4][13].\n\nTempo is fixed at ninety beats per minute to keep the three rests comparable. Real beats vary, and a faster track would compress every silence. At one hundred twenty beats per minute, for example, four beats would last only 2.00 seconds, because two hundred forty divided by one hundred twenty equals two. At seventy beats per minute, four beats would last 3.43 seconds, because two hundred forty divided by seventy equals 3.43 when rounded. Reporting rests in beats rather than only in seconds therefore preserves the musical meaning of the rule. A host can count beats aloud, tap them on a thigh, or let the crowd clap them [10][12].\n\nTwo sensitivity checks guard against overreading the composite means. First, if momentum were weighted double, immediate grabbing would rise but would still trail on listening and equity. Its weighted total would be 26.1 across seven units, for a mean of 3.73, below the circle arrangement's weighted mean of 4.20 from 29.4 across seven units. Second, if belonging were removed entirely, circle handover would still lead with 21.2 points across five scales, or 4.24, against 20.3 and 4.06 for host handover. The ranking is therefore not produced by one favoured scale alone [8][9].\n\nCounting rules accompany the scales so that the model does not float free of events. Direct uptake is counted when the reply names or transforms a concrete element from the previous verse within four lines. A stalled start is counted when the answering MC repeats a filler, loses the rhyme, or restarts the opening line. A contested grab is counted when two hands claim the microphone or the host must intervene. Crowd response is counted when applause, chanting, or a repeated word is audible before the reply's fourth line ends. These criteria are simple enough for a school or community group to adapt [11][12].\n\nSelection, exclusion, and comparison rules complete the protocol. The sample excludes verses after the fourth reply line, because later brilliance should not rescue a failed handover. It excludes host jokes, sponsor thanks, and disputes about judging, because those belong to event management rather than reply form. It includes newcomers and veterans in the same counts, because equity would vanish if only stars were coded. Analysis compares means, selected differences, and count percentages across the three arrangements. No statistical significance is claimed, since invented composite data cannot support inference about real battles [7][8].\n\nCoding disagreements are treated as information rather than as noise to hide. If two coders dispute whether a reply truly transforms an opponent's image, the exchange is marked contested and discussed after the round. In the invented model, three of seventy-two exchanges carry that mark, which is 4.2 percent when rounded. Keeping contested cases visible protects the audit from false precision. A community that argues about uptake is already practising literary criticism, even if nobody uses that academic phrase in the square [3][5]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show first that speed and listening pull in opposite directions. Immediate grabbing earns the highest momentum score, 4.8, and a strong crowd participation score, 4.6. Yet it earns the lowest listening uptake, 2.8, and the lowest turn equity, 2.4. That pairing is the audit's central finding. A battle can feel electric while teaching its participants not to hear one another. The crowd roars, the beat never blinks, and the reply becomes a parallel attack rather than an answer. In literary terms, antiphony collapses into simultaneity [5][6].\n\nDirect uptake counts make the same point in plainer arithmetic. Under immediate grabbing, nine of twenty-four replies show direct uptake, which is 37.5 percent. Under host handover, fifteen of twenty-four replies do so, which is 62.5 percent. Under circle handover, nineteen of twenty-four replies do so, which is 79.2 percent when rounded. The gain from grabbing to circle passing is therefore ten additional answering replies in every twenty-four. Evidence of that size, inside the model, indicates that silence before speech can increase speech's responsiveness rather than merely delay it [10][11].\n\nRhyme fit improves with rest, but not by magic. Immediate grabbing scores 3.6, host handover scores 4.2, and circle handover scores 4.6. The difference between circle and grabbing is exactly 1.0 point on the zero-to-five scale. A plausible mechanism is planning time for rhyme selection, especially half-rhyme selection under pressure [8][9]. Stalled starts fall in the same direction, from seven under grabbing to four under host handover and two under circle handover. The model thus separates two kinds of failure that casual viewing merges. Some replies fail because the MC did not listen, while others fail because the rhyme arrived late [9].\n\nListening uptake also changes what counts as a strong insult. Under grabbing, the safest attack is generic: clothes, shoes, hair, neighbourhood, or a rehearsed claim of superiority. Such lines travel well because they require no attention to the opponent. Under a four-beat rest, a specific attack becomes riskier for its author, because the reply has time to seize its weakest image. If an MC mocks a rival's flooded street, the answer can ask who failed to drain that street. Specificity thus becomes a shared resource rather than a trap. The battle grows more literary as its images become answerable [1][5].\n\nTurn equity tells a different story, because the fairest arrangement is not the slowest one. Host handover scores 4.5 for equity, above circle handover at 4.1 and far above grabbing at 2.4. The host's public naming matters here. A named turn is harder to steal, and a shy MC does not need to wrestle for audibility. Contested grabs fall from six under immediate grabbing to one under host handover and two under circle handover. That finding complicates any romantic preference for pure circle mutuality. Recognition by peers is powerful, but an accountable mediator can protect access more reliably [3][13].\n\nNewcomer completion, although not a separate scale, is implied by equity and belonging together. A first-time MC under grabbing must enter through speed, which confuses courage with readiness. Under host naming, entry is granted, but the newcomer may feel displayed before being heard. Under circle passing, entry is granted by the very opponent who must next be answered. That sequence can lower the temperature without lowering the stakes. Simecek and colleagues' language of acknowledgment of voice captures the difference between being allowed to make noise and being recognized as speaking [13].\n\nBelonging, however, belongs to the circle arrangement. Circle handover scores 4.8, host handover scores 4.0, and grabbing scores 3.1. The hand-to-hand pass carries a meaning that naming alone does not. The previous MC, who has just attacked, physically grants the means of answer. The crowd's single repetition of the final rhyme word also turns listeners into witnesses of the transfer. Tennina's attention to silences and applause in peripheral saraus helps explain why such small gestures matter [2]. Belonging is not a mood added after literature; it is one of the conditions under which peripheral literature continues [1][2].\n\nThe crowd's repeated rhyme word deserves separate attention because it converts silence into participation. Without a task, a four-beat rest could invite side conversations, phone checking, or a vendor's shout. With one repeated word, listeners hold the opponent's ending in their mouths and hand it to the reply. That act resembles a refrain, a chorus, or a stanza boundary made social. Barbosa's work on pause and pleasantness, and Šturm's work on pause at structural boundaries, both suggest that timed silence can please when its function is legible [10][11].\n\nMomentum is the price, and the price should be named honestly. Circle handover scores 3.4 for momentum, which is 1.4 points below immediate grabbing at 4.8. Host handover sits between them at 3.9. Some spectators will experience the four-beat rest as a leak in the spectacle, especially on a phone video where context is thin. That objection deserves respect rather than dismissal. Battle culture values heat, surprise, and the feeling that a reply might arrive like a slap. A rule that improves listening while boring the square would fail as literature in public, however elegant its ethics sounded [5][6].\n\nRecording and circulation add a final complication that hosts increasingly face. A phone clip rewards the fastest punchline and often cuts the handover that made the reply intelligible. Viewers online may therefore learn a distorted genre in which listening looks like weakness. Keeping the pass, the name, and the rest inside the frame is an editorial decision with literary consequences. A square that films its own battles could require one wide shot during every handover. That small rule would preserve the circle as co-author rather than cropping it into background noise [2][3].\n\nCrowd participation suggests that boredom is not the necessary outcome. Grabbing scores 4.6, circle handover scores 4.4, and host handover scores 3.8. The circle therefore loses only 0.2 points of participation against grabbing, despite its longer silence. Audible crowd response counts support that reading: twenty-one of twenty-four exchanges under grabbing, seventeen under host handover, and twenty under circle handover. The repeated final word gives the crowd a job during the rest. Silence with a task differs from silence as waiting, just as a pause at a stanza boundary differs from a forgotten line [11][12].\n\nComposite means summarize the trade-off without abolishing it. Immediate grabbing totals 21.3 points across six scales, for a mean of 3.55. Host handover totals 24.3 points, for a mean of 4.05. Circle handover totals 26.0 points, for a mean of 4.33 when rounded. The circle arrangement therefore leads overall, but it does not win every good. It trails on momentum and equity, while leading on rhyme fit, listening uptake, and belonging. A responsible recommendation must keep those losses visible. Otherwise, an audit becomes advertising for the author's favourite rule [3][4].\n\nA hybrid rule follows from the evidence more honestly than a single winner. Use host naming to open each pairing and to protect newcomers, because equity peaks under mediation. Then use circle passing with a four-beat rest for replies inside the pairing, because listening and belonging peak there. Reserve immediate grabbing for a final speed round, announced as such, where momentum is the explicit good. That sequence treats arrangements as movements in a form rather than as rival moralities. It also mirrors literary structure: exposition grants names, development answers images, and climax accelerates [5][13].\n\nLimits remain substantial, and they shape what may be concluded. The model is invented, so its numbers demonstrate a way of seeing rather than a measured effect in any real square. Real battles differ by city, age, gender composition, sound equipment, policing, prize money, and whether verses are improvised or partly prepared. A four-beat rest at ninety beats per minute also differs from the same rest at one hundred forty beats per minute. Future fieldwork should code real exchanges with community consent, publish disagreements between coders, and ask MCs whether the rest felt like respect or interruption [6][13].\n\nThe strongest objection remains that real MCs may prepare lines in advance, making listening uptake partly theatrical. A prepared reply can insert one opponent word into a memorized verse and appear responsive. That possibility does not destroy the audit, because uptake still requires timing, selection, and public fit. It does warn against treating uptake as proof of pure improvisation. Freestyle has always mixed memory, formula, rehearsal, and invention, as Hisama's social account of improvisation implies [6]. The audit measures audible answerability, not the secret biography of each line [6][7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit microphone handover and beat-rest rules in a periphery rhyme battle. The method compared immediate grabbing, host handover with a two-beat rest, and circle handover with a four-beat rest. The results show that grabbing maximizes momentum, host handover maximizes turn equity, and circle handover maximizes rhyme fit, listening uptake, and belonging. Composite means of 3.55, 4.05, and 4.33 summarize that pattern without hiding its losses. The conclusion is therefore conditional rather than triumphal. A pause before a reply is a literary device whose value depends on the good a battle seeks.\n\nFor marginal literature, that conditional conclusion matters because audibility is never neutral. A microphone seized by the fastest hand can reproduce, inside the circle, the same exclusion that peripheral scenes resist outside it [1][4]. A microphone granted by name can protect a newcomer, while a microphone passed hand to hand can turn an opponent into a witness. Listening uptake rising from 37.5 percent to 79.2 percent inside the model gives that claim a checkable shape. The numbers are invented, but the question they sharpen is real: who gets time to answer well [3][13]?\n\nThe hybrid recommendation can be stated as a practical sequence for one evening. Open each pairing with host naming, so that access is publicly granted and newcomers are protected. Continue with circle passing and a four-beat rest, so that replies must show listening uptake. Close with one announced speed round under immediate grabbing, so that momentum receives its due without governing the whole night. Judges, if present, should reward direct uptake explicitly rather than treating it as a pleasant extra. That sequence keeps equity, belonging, rhyme fit, and heat in productive tension [5][13].\n\nSuch a sequence also gives teachers a bridge between square and school without domesticating either. Students can compare a reply that merely alternates with a reply that answers, using the same counting rules proposed here. They can hear how a half-rhyme succeeds, how a pause marks a boundary, and how a name grants a turn. Those are structural and stylistic features of a literary genre, not decorations around content. Marginal literature then enters study as form-making intelligence from the periphery, which is where it belonged all along [1][3][9].\n\nTeachers, hosts, and young MCs could test the audit without expensive equipment. Count direct uptake in twenty-four replies, mark stalled starts, and note contested grabs under each handover rule. Keep the beat tempo constant, state the rest in beats, and let participants dispute the coding afterward. Such a test would honour the collective logic of saraus, slams, and battles better than importing a silent classroom rubric [2][3]. It would also treat pause as craft, following research on declamation and spoken verse [10][11][12]. The square already knows that timing is meaning; the audit merely writes that knowledge down.\n\nA final word belongs to the host, whose small decisions often decide whether rules feel like care or control. Count the rest visibly, pronounce names correctly, protect the pass from grabbing hands, and announce any speed round before it begins. Those gestures cost nothing and change the literature that can happen next. In a periphery square, where marginal literature has long made form from scarce resources, four counted beats may be the cheapest stage machinery available. Used well, they let a reply arrive not only fast, but listening [1][13].\n\nReturn, finally, to the circle on warm pavement. The beat drops out, the crowd repeats one rhyme word, and the attacked MC places the microphone in the answering hand. Four beats pass, about 2.67 seconds, long enough for breath and recognition. Then the reply begins, carrying the opponent's image back transformed. That is not dead air. It is the audible hinge on which marginal literature turns from attack into answer, from speed into listening, and from a contest of voices into a community that can hear itself think [5][6]."
+    }
+  ],
+  "slug": "periphery-rhyme-battle-microphone-handover-beat-rest-reply-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by microphone handover arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Immediate grab, 0-beat rest",
+          "Host handover, 2-beat rest",
+          "Circle handover, 4-beat rest"
+        ],
+        [
+          "Rhyme fit",
+          "3.6",
+          "4.2",
+          "4.6"
+        ],
+        [
+          "Listening uptake",
+          "2.8",
+          "3.9",
+          "4.7"
+        ],
+        [
+          "Turn equity",
+          "2.4",
+          "4.5",
+          "4.1"
+        ],
+        [
+          "Crowd participation",
+          "4.6",
+          "3.8",
+          "4.4"
+        ],
+        [
+          "Momentum",
+          "4.8",
+          "3.9",
+          "3.4"
+        ],
+        [
+          "Belonging",
+          "3.1",
+          "4.0",
+          "4.8"
+        ],
+        [
+          "Composite mean",
+          "3.55",
+          "4.05",
+          "4.33"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Exchange counts by handover arrangement in the declared invented composite model (24 exchanges each).",
+      "rows": [
+        [
+          "Count",
+          "Immediate grab",
+          "Host handover",
+          "Circle handover"
+        ],
+        [
+          "Direct uptake replies",
+          "9 of 24 (37.5%)",
+          "15 of 24 (62.5%)",
+          "19 of 24 (79.2%)"
+        ],
+        [
+          "Stalled starts",
+          "7",
+          "4",
+          "2"
+        ],
+        [
+          "Contested microphone grabs",
+          "6",
+          "1",
+          "2"
+        ],
+        [
+          "Audible crowd responses",
+          "21",
+          "17",
+          "20"
+        ],
+        [
+          "Beat rest at 90 bpm",
+          "0 beats (0 s)",
+          "2 beats (1.33 s)",
+          "4 beats (2.67 s)"
+        ]
+      ],
+      "source": "Author's counting of the declared invented composite model."
+    }
+  ],
+  "title": "Passing the Microphone, Holding the Beat: Handover and Beat-Rest Rules in a Periphery Rhyme Battle"
+}
