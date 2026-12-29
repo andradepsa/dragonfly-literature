@@ -1,0 +1,265 @@
+{
+  "abstract": "The objective of this article is to audit the suitcase label as a return address in a Portuguese emigrant poem. Three label arrangements accompany one invented poem written home to distant family. The first label gives only a destination address abroad. The second adds a return address for the family house. The third keeps both addresses, an enclosure list, and one crossed old label. The method is a declared invented composite model with transparent zero-to-five coding. It compares destination clarity, home recognition, epistolary voice, return plausibility, family reply readiness, and object memory. The results show a trade-off between postal clarity and literary belonging. Destination-only labelling scores highest for clarity, at 4.6, yet lowest overall, at 3.20. Adding the return address raises the composite mean to 4.17. The layered label reaches 4.45, with object memory at 4.8 and family reply readiness at 4.6. The conclusion is that a suitcase label can act as a second poem. Its addresses stage departure, saudade, possible return, and the family voice that may answer.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The poem, suitcase, labels, family, readers, comments, counts, and scores in this article are invented composite constructions declared as such. No real emigrant, family, reader, student, teacher, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{destination} = (4.6+2.8+3.1+2.4+3.0+3.3)/6 = 19.2/6 = 3.20",
+    "M_{return} = (4.2+4.4+4.0+4.5+4.1+3.8)/6 = 25.0/6 = 4.17",
+    "M_{layered} = (3.9+4.7+4.5+4.2+4.6+4.8)/6 = 26.7/6 = 4.45",
+    "D_{home} = 4.4 - 2.8 = 1.6",
+    "D_{return} = 4.5 - 2.4 = 2.1",
+    "D_{clarity} = 4.6 - 3.9 = 0.7",
+    "D_{comments} = 34 - 16 = 18"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "Portuguese emigrant poem",
+    "suitcase label",
+    "return address",
+    "saudade",
+    "epistolary voice",
+    "home and family"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:11:59Z",
+  "references": [
+    {
+      "authors": "Truzzi, Oswaldo; Matos, Maria Izilda",
+      "database": "scielo",
+      "source": "Revista Brasileira de História",
+      "source_site": "www.scielo.br",
+      "title": "Saudades: sensibilities in letters from Portuguese e/immigrants (Portugal-Brazil 1890-1930)",
+      "url": "https://doi.org/10.1590/1806-93472015v35n70011",
+      "year": 2015
+    },
+    {
+      "authors": "Saper, Craig",
+      "database": "scielo",
+      "source": "Gragoatá",
+      "source_site": "www.scielo.br",
+      "title": "Saudades: toward a sociopoetics of diaspora, migration, and exiled writing",
+      "url": "https://doi.org/10.22409/gragoata.v28i62.58721.en",
+      "year": 2023
+    },
+    {
+      "authors": "Amante, Susana",
+      "database": "mdpi",
+      "source": "Encyclopedia",
+      "source_site": "www.mdpi.com",
+      "title": "Saudade as a Cultural Concept",
+      "url": "https://doi.org/10.3390/encyclopedia6030071",
+      "year": 2026
+    },
+    {
+      "authors": "Altman, Janet Gurkin",
+      "database": "ohio state university press",
+      "source": "Ohio State University Press",
+      "source_site": "ohiostatepress.org",
+      "title": "Epistolarity: Approaches to a Form",
+      "url": "https://ohiostatepress.org/books/BookPages/AltmanEpistolarity.html",
+      "year": 1982
+    },
+    {
+      "authors": "Parish, Nina; O'Reilly, Caitlin",
+      "database": "taylor francis",
+      "source": "Museums and Social Issues",
+      "source_site": "www.tandfonline.com",
+      "title": "Suitcases, Keys and Handkerchiefs: How are objects being used to collect and tell migrant stories in Australian museums?",
+      "url": "https://doi.org/10.1080/15596893.2017.1386015",
+      "year": 2017
+    },
+    {
+      "authors": "Galaz Valderrama, Caterine; Callén Moreu, Blanca",
+      "database": "taylor francis",
+      "source": "Tapuya: Latin American Science, Technology and Society",
+      "source_site": "www.tandfonline.com",
+      "title": "Migrating with objects: material abandonment, continuity, and hope in the context of migratory precarity in Chile",
+      "url": "https://doi.org/10.1080/25729861.2025.2502726",
+      "year": 2025
+    },
+    {
+      "authors": "Fathi, Mastoureh; Ní Laoire, Caitríona",
+      "database": "springer",
+      "source": "Migration and Home, IMISCOE Research Series, Springer",
+      "source_site": "link.springer.com",
+      "title": "Materialities of Home in Migration",
+      "url": "https://doi.org/10.1007/978-3-031-51315-2_4",
+      "year": 2024
+    },
+    {
+      "authors": "Oliveira, Isabel Tiago de; Candeias, Pedro; Peixoto, João; Azevedo, Joana; Malheiros, Jorge Macaísta",
+      "database": "sociologia problemas e praticas",
+      "source": "Sociologia, Problemas e Práticas",
+      "source_site": "revistas.rcaap.pt",
+      "title": "Return and circulation of Portuguese emigrants in the early 21st century",
+      "url": "https://doi.org/10.7458/SPP2016817155",
+      "year": 2016
+    },
+    {
+      "authors": "Peixoto, João; Candeias, Pedro; Ferreira, Bárbara; Oliveira, Isabel Tiago de; Azevedo, Joana; et al.",
+      "database": "springer",
+      "source": "New and Old Routes of Portuguese Emigration, Springer",
+      "source_site": "link.springer.com",
+      "title": "New Emigration and Portuguese Society: Transnationalism and Return",
+      "url": "https://doi.org/10.1007/978-3-030-15134-8_3",
+      "year": 2019
+    },
+    {
+      "authors": "Ziyamuhamedova, Shahnoza",
+      "database": "scielo",
+      "source": "Bakhtiniana: Revista de Estudos do Discurso",
+      "source_site": "www.scielo.br",
+      "title": "A Comparative Analysis of the Theme of Homeland Loss in the Lyric Poetry of Babur and Contemporary Poets",
+      "url": "https://doi.org/10.1590/2176-4573e68707",
+      "year": 2025
+    },
+    {
+      "authors": "Clawson, Corey D.",
+      "database": "aigne journal",
+      "source": "Aigne Journal",
+      "source_site": "aigne.ucc.ie",
+      "title": "Writing Saudade: Navigating Home, Homeland, and Sexuality in the Work of Gabriela Mistral and Elizabeth Bishop",
+      "url": "https://doi.org/10.33178/aigne.vol8.4",
+      "year": 2020
+    },
+    {
+      "authors": "Matos, Maria Izilda Santos; Truzzi, Oswaldo Mario Serra",
+      "database": "historia unisinos",
+      "source": "História Unisinos",
+      "source_site": "revistas.unisinos.br",
+      "title": "Present in absentia: Immigrant letters and requests for family reunification",
+      "url": "https://doi.org/10.4013/htu.2015.193.06.e",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A suitcase label looks too small for literary analysis. It carries a name, a street, a town, and perhaps a telephone number. Yet an emigrant poem often begins where such a label ends. Someone has left one address and has not fully arrived at another. The poem speaks across that unfinished movement. It asks family at home to hear a voice from elsewhere.\n\nThe catalogue theme behind this article is a Portuguese poem about an emigrant writing to distant family. The new angle is an audit of the suitcase label beside the poem. The label is treated as a threshold text rather than packaging. It frames who may be found, who may reply, and where return remains imaginable. Small print can therefore alter a large feeling.\n\nThe problem is that readings of emigrant poetry can float into general nostalgia. Saudade then becomes a mood without an address. Historical letters show a more concrete practice. Portuguese immigrants and relatives exchanged news, blessings, requests, and expressions of longing across long separations [1]. Their writing joined affection to practical information. A poem inherits that double duty when it writes home.\n\nRecent scholarship also resists reducing saudade to private sadness. Saper links saudades with diaspora, migration, and exiled writing as connected practices [2]. Amante presents saudade as a cultural concept shaped by absence, memory, emigration, and national imagination [3]. Those accounts invite attention to forms that carry longing. A label, an envelope, and a return address are such forms.\n\nThe research question is direct. How does a suitcase label change the reading of a Portuguese emigrant poem? A second question concerns balance. Which label arrangement best supports clarity, home recognition, voice, return, reply, and object memory? The objective is not to praise clutter. The objective is to test when extra address lines deepen rather than distract.\n\nThree arrangements structure the comparison. Arrangement A shows only the destination address abroad. Arrangement B adds the family house as a return address. Arrangement C keeps both addresses, lists three enclosures, and leaves an older label crossed out. The invented poem, the invented suitcase, and the invented readers stay constant. Only the label changes.\n\nThe invented poem has twenty-four short lines. Its speaker rents one room near a noisy station. A blue suitcase stands beside the bed. Inside lie a work shirt, dried herbs, a photograph, and an unsent birthday card. The speaker addresses a mother, a sister, and a house with a lemon tree. No real family stands behind these details.\n\nThis article makes an explicit contribution to emigrant-poem reading. It separates destination, return, enclosure, and erasure as four label operations. It also offers a new approach for auditing threshold texts around poems. Teachers can adapt the audit without needing private family archives. Readers can compare arrangements while keeping invention clearly declared.\n\nThe stakes exceed one suitcase. Migration writing often negotiates presence through substitutes. A photograph stands for a face. A remittance stands for care. A recipe stands for a kitchen. An address stands for a person who might still be reached. Each substitute can comfort, accuse, or mislead. The label audit makes those effects visible.\n\nA destination-only label tells a clean story. The traveller has arrived, and the suitcase knows where it belongs. A return address tells a less settled story. It admits loss, error, and possible reversal. A layered label tells a longer story still. Old routes remain legible beneath new instructions. The poem gains time depth from those layers.\n\nFamily readers may value different lines. A mother may search first for the home address. A sister may notice the enclosure list. A postal worker may need destination clarity above all. Literary reading should not dismiss that practical need. The audit therefore keeps clarity as one measure among six. Beauty does not excuse an unreadable address.\n\nThe sections that follow build the argument in stages. Theoretical Background connects epistolary form, migrant objects, saudade, and return. Approach defines the invented composite model and its coding rules. Development and Discussion reports the scores and interprets each arrangement. Conclusion restates the contribution and its limits for future reading.\n\nConsider the handle before the first line. Fingers lift weight, straps creak, and a label swings into view. That small movement already tells a story about departure. Someone packed under pressure or with unusual care. Someone expected strangers to handle intimate belongings. The poem begins inside that expectation. It turns handling into address, and address into a fragile form of care.\n\nA label also separates public from private information. Strangers may read the town but not the reason for leaving. They may see a surname without knowing its pronunciation at home. Family readers fill those gaps from memory. The audit asks how much filling each arrangement invites. Too little detail leaves kin outside. Too much detail turns privacy into display.\n\nGenerational reading adds another pressure. Grandparents may remember paper labels tied with string. Younger readers may expect barcodes, tracking codes, and phone screens. The invented label uses handwriting to slow recognition down. Handwriting carries hesitation, schooling, and haste. A crossed line therefore feels personal. A printed correction would feel administrative instead.\n\nThe article does not claim that every emigrant poem needs a suitcase. Some poems travel through songs, recipes, prayers, or work tools. The suitcase is a test case because it joins text and object. It can be carried, lost, opened, and inspected. Those verbs give interpretation a physical grammar. The label tells readers where that grammar points.\n\nA final introductory caution concerns scale. One label cannot represent Portuguese emigration as a whole. Destinations, periods, classes, and family forms vary widely. The audit uses one scene to isolate a mechanism. That mechanism can then be questioned elsewhere. Small scale is a method here, not a claim about a nation.\n\nReaders should therefore watch the margins as well as the lines. Margins hold corrections, crossings, and second thoughts. In emigrant writing, second thoughts often carry the history. A first address records intention. A corrected address records experience. The distance between them is where this article works, slowly and with declared invention."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Epistolary theory gives the label its first warrant. Altman defines epistolarity through the use of letter properties to create meaning [4]. Address, distance, confidentiality, and expected reply are not decorations. They organise the relation between writer and reader. A suitcase label shares several of those properties. It names sender, destination, and a possible path back.\n\nThe emigrant poem is not always a literal letter. Still, it often borrows the letter situation. A speaker says you to someone absent. News arrives late, and reply remains uncertain. The poem may be read aloud by people who were not its first addressees. That delay creates a second audience. The label helps readers imagine the first one.\n\nHistorical correspondence sharpens the point. Truzzi and Matos analyse sensibilities in letters from Portuguese e/immigrants between 1890 and 1930 [1]. Their account shows longing written through formulas, greetings, and repeated assurances. Such formulas did relational work under separation. A return address performs related work in miniature. It promises that the channel has two ends.\n\nMatos and Truzzi also describe immigrant letters as presence within absence. Requests for family reunification turned writing into action at a distance. Even a short address line can carry that pressure. It says where a body might go next. It also says which household still claims that body. Presence remains fragile, but it gains coordinates.\n\nMigrant-object research gives the suitcase equal weight. Parish and O'Reilly ask how suitcases, keys, and handkerchiefs tell migrant stories in museums [5]. Ordinary objects gain public meaning when institutions collect and caption them. A poem can do similar captioning work. It selects one object and teaches readers how to see it. The label becomes its caption.\n\nObjects also travel, disappear, and resist tidy symbolism. Galaz Valderrama and Callén Moreu study migrating with objects under precarious conditions [6]. Their work treats transported things as companions and memory agents. A suitcase label is both object and text. It suffers rain, friction, handwriting, and replacement. Those material traces can enter poetic meaning.\n\nHome in migration is likewise material rather than abstract. Fathi and Ní Laoire distinguish objects of memory, everyday use, and identity in migrant homes [7]. A suitcase can belong to all three groups at once. It stores clothes for work. It preserves herbs from home. It displays a name in a foreign station. The label condenses those functions.\n\nSaudade theory prevents a purely postal reading. Saper treats saudades as a sociopoetics of diaspora, migration, and exiled writing [2]. Amante traces saudade through literature, music, emigration, and collective memory [3]. Together, they suggest that longing needs media. Voice, paper, objects, and addresses give it routes. Routes can fail, and failure itself becomes expressive.\n\nReturn research adds a necessary caution. Oliveira and colleagues examine return and circulation among Portuguese emigrants in the early twenty-first century [8]. Return may be retirement, early movement, circulation, or another departure. A return address should not be read as a guaranteed homecoming. It marks an option, not a promise. Poetic hope often lives inside that distinction.\n\nPeixoto and colleagues likewise connect new Portuguese emigration with transnational ties and varied return plans [9]. Family contact, visits, remittances, and settlement can coexist. The emigrant may belong in two places without feeling whole in either. A layered label visualises that condition. Neither address cancels the other completely. Crossed ink still shows through.\n\nLyric poetry about homeland loss offers a comparative lens. Ziyamuhamedova analyses symbols and metaphors for homeland loss in lyric poetry [10]. Such images help readers connect private longing with cultural identity. In the present model, the label is a modest symbol. It lacks the grandeur of sea, road, or threshold. Its modesty is precisely its force.\n\nWriting saudade can also cross languages and traditions. Clawson examines saudade in the work of Gabriela Mistral and Elizabeth Bishop [11]. Exile, translation, and unhomeliness shape that encounter. The lesson for this audit is methodological. A borrowed or inherited word needs a scene. The suitcase label supplies a scene with handles, straps, and handwriting.\n\nReader response completes the frame. Family readers do not decode addresses neutrally. They recognise handwriting, nicknames, parish names, and old street spellings. A stranger sees logistics where kin see biography. The audit therefore codes home recognition separately from destination clarity. One measure serves the carrier. The other serves the household.\n\nFour operations emerge from this background. Destination locates the traveller abroad. Return keeps the family house reachable. Enclosure lists what the suitcase claims to contain. Erasure preserves an earlier route under correction. Each operation can support or weaken the poem. The model tests their combined effect rather than assuming harmony.\n\nAddress also involves power. Who writes the label, and who is written about? A traveller may write both addresses with confidence. A relative may write them for someone with limited schooling. An official may shorten a name to fit a form. Each hand changes the voice around the poem. The audit treats handwriting as part of address, not decoration.\n\nSilence belongs in the theory as well. A missing return address may signal shame, danger, or a broken family tie. It may also signal haste at a station. Readers should not convert every omission into trauma. The model scores effects within one invented scene. It does not diagnose motives from blank space. Restraint protects both poem and people.\n\nTranslation complicates the home address. Street names may need accents that foreign keyboards omit. A village nickname may resist official spelling. Family readers recognise the imperfect version at once. Carriers may need the standardised version instead. Arrangement B balances those audiences. Arrangement C risks pleasing kin while confusing the route.\n\nTime is the final theoretical element. Labels belong to a journey with a date, even when no date appears. Ink fades, tape yellows, and addresses expire. A poem can outlive every route printed beside it. That mismatch creates a second saudade. Readers long not only for home, but for a time when home was reachable by post.\n\nThe household is not a passive receiver in this frame. Family members may forward parcels, correct addresses, or withhold replies. They may read the poem aloud and argue over its tone. Their responses become part of its social life. A return address recognises that agency. It gives the household a route for answering back."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model. No real poem, suitcase, family, reader, or journey was studied. The model combines one invented twenty-four-line poem with three label arrangements. Twelve invented readers represent family, neighbours, students, and one postal worker. Their scores are coding devices, not survey evidence. Transparency matters more than false realism.\n\nThe first step was selection of the catalogue situation. Inclusion required a Portuguese emigrant speaker, distant family, and a poem that writes home. Exclusion removed famous named poems and private correspondence. That choice avoids borrowing authority from real lives. It also keeps the audit focused on arrangement. The sample is therefore a controlled composite, not a corpus.\n\nThe second step was construction of the poem. Its speaker describes a rented room, night work, and a blue suitcase. The middle lines inventory a shirt, herbs, a photograph, and a card. The closing lines ask whether the lemon tree still shades the yard. The poem avoids a final decision about return. Openness lets each label tilt the ending differently.\n\nThe third step was label design. Arrangement A gives name, street, town, and country abroad. Arrangement B adds the family house, village, and country of origin. Arrangement C adds both addresses, three enclosures, and one crossed older label. Font size stays constant across arrangements. Handwriting stays legible in every version.\n\nThe fourth step defined six criteria. Destination clarity asks whether a carrier could route the suitcase. Home recognition asks whether family readers identify the household. Epistolary voice asks whether the label strengthens direct address. Return plausibility asks whether going back feels possible without becoming certain. Reply readiness and object memory complete the set.\n\nEach criterion uses a zero-to-five scale. Zero means the label blocks that literary or practical good. Five means the label supports it with unusual strength. Half points mark mixed effects within one arrangement. The protocol requires a short reason for every score. Reasons must cite a label feature, not a general mood.\n\nThe analysis compares composite means and selected differences. A mean summarises balance across six goods. It does not prove that every reader values those goods equally. Difference scores expose where one arrangement gains most. Counts of comments, questions, speakers, and rereading requests add a second view. Those counts are also invented composite data.\n\nSource selection followed the same discipline. References had to address letters, saudade, migrant objects, home, return, or homeland-loss poetry. Recent work was included beside older epistolary theory. Recognised indexes and publishers were preferred where the fit was genuine. No reference was used as decoration. Each source supports a named step in the argument.\n\nComparison rules guard against circular praise. Arrangement C cannot win merely because it contains more ink. Extra lines must improve recognition, voice, reply, or memory. They may also reduce clarity through crowding. Arrangement A can therefore win one criterion while losing overall. That tension is a finding, not a design flaw.\n\nValidity limits are explicit. Invented readers cannot reveal real family behaviour. Scores cannot estimate effects in classrooms or museums. The model can only clarify concepts and generate questions. Its value lies in making assumptions inspectable. A future corpus study could test the operations on published poems.\n\nEthical limits also shape the procedure. Real addresses must never be reproduced for classroom display. Real suitcase labels may expose migration status or family conflict. Teachers should invent labels or use published literary examples with permission. The composite model protects privacy by design. It also prevents students from mining their own families for grades.\n\nThe approach finally separates three kinds of claim. Historical claims rest on cited scholarship about letters and migration. Interpretive claims rest on the invented poem and label arrangements. Numerical claims rest only on the declared coding arithmetic. Keeping those layers apart prevents a tidy mean from masquerading as history. The next section follows that rule.\n\nCitation practice followed first-appearance order throughout the article. Historical letter research anchors the opening problem [1]. Saudade scholarship then frames longing as practice and cultural concept [2][3]. Epistolary theory supplies the formal vocabulary for address and reply [4]. Object and home studies guide the suitcase criteria [5][6][7]. Return studies prevent hopeful overreading [8][9].\n\nScoring examples were fixed before arrangement totals were calculated. A score near 5 required a visible label feature and a clear reader effect. A score near 3 marked a mixed or indirect effect. A score below 3 marked blockage, absence, or serious confusion. Those anchors reduce the temptation to reward a favourite arrangement. They also make disagreement discussable in a classroom.\n\nSensitivity checks were built into the interpretation. Removing object memory would still leave the layered label ahead. Removing destination clarity would widen its advantage unfairly. Giving clarity double weight would narrow the gap without reversing it. Those checks show which values drive the ranking. They also warn readers that means encode choices, not natural laws.\n\nLanguage choices received the same audit discipline. The article avoids naming a real destination country for the speaker. It avoids dialect imitation and decorative foreign phrases. Saudade remains because scholarship and the catalogue theme require the term. Other details stay concrete and translatable. That restraint keeps attention on address rather than local colour.\n\nA last procedural rule concerned arithmetic presentation. Every mean in the tables can be recomputed from visible scores. Every difference names the two values being compared. Counts are reported as counts, never converted into invented percentages. That plain presentation suits a theoretical model. It lets readers disagree with coding while trusting the calculations."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear trade-off between routing and belonging. Arrangement A earns 4.6 for destination clarity, the highest single clarity score. Its other scores remain modest, especially return plausibility at 2.4. The composite mean is 3.20. A clean label helps the suitcase travel. It does less to help the poem remember.\n\nArrangement B changes the emotional geometry. Adding the family return address lowers clarity slightly, from 4.6 to 4.2. Home recognition rises from 2.8 to 4.4. Return plausibility rises from 2.4 to 4.5. The composite mean reaches 4.17. One extra address block turns delivery into dialogue.\n\nArrangement C produces the strongest overall balance. Its composite mean is 4.45 across the six criteria. Object memory reaches 4.8, and reply readiness reaches 4.6. Destination clarity falls to 3.9 because the label grows crowded. The layered version wins despite that cost. It wins through memory, voice, and family recognition.\n\nTable 1 reports the six scales and composite means. The arithmetic is simple enough for any reader to check. Arrangement A sums to 19.2, and 19.2 divided by 6 equals 3.20. Arrangement B sums to 25.0, giving 4.17 after rounding. Arrangement C sums to 26.7, giving 4.45 exactly. No hidden weighting shapes those means.\n\nDestination clarity deserves respect rather than irony. A lost suitcase can mean lost documents, medicine, or work clothes. Parish and O'Reilly show how museum objects become story carriers only after survival and collection [5]. In transit, survival comes first. Arrangement A therefore has real dignity. Its weakness is literary narrowness, not practical failure.\n\nHome recognition explains much of the gain in B. The family house name lets invented readers place the speaker. A village, a lane, and a house nickname restore social coordinates. Truzzi and Matos show how letters maintained ties through repeated relational formulas [1]. The return address is one such formula. It repeats belonging in block capitals.\n\nEpistolary voice also strengthens when both ends appear. Altman helps explain why address and expected reply create meaning [4]. Arrangement A speaks mainly to a carrier. Arrangement B speaks to carrier and household. Arrangement C speaks to both, plus whoever packed the enclosures. The poem's you gains a visible destination.\n\nReturn plausibility needs careful wording. A return address does not prove that return will happen. Oliveira and colleagues describe return and circulation as varied movements [8]. Peixoto and colleagues also stress settlement, visits, remittances, and re-emigration [9]. The score rewards credible possibility, not certainty. Ambiguity keeps the poem honest.\n\nReply readiness rises most in the layered arrangement. The enclosure list tells family what should arrive. Herbs invite a recipe in response. A photograph invites naming the people shown. An unsent card invites a question about delay. Each item gives the household something specific to answer. Silence becomes harder to sustain.\n\nObject memory reaches its peak for a related reason. Fathi and Ní Laoire separate memory, use, and identity objects in migrant homes [7]. The enclosure list names all three kinds. A work shirt signals present labour. Herbs carry taste and place. A photograph carries kinship. The suitcase becomes a small portable household.\n\nMaterial wear adds another layer. Galaz Valderrama and Callén Moreu remind readers that objects can be lost, discarded, or kept under pressure [6]. A crossed old label records that pressure without a speech. Someone changed plans, moved rooms, or corrected a mistake. The poem need not explain the crossing. Readers feel the revision.\n\nSaudade becomes more precise under this audit. Saper links saudades with diaspora and exiled writing rather than vague yearning [2]. Amante likewise places saudade within emigration and collective memory [3]. The label gives longing a route, a delay, and a possible wrong turn. Precision does not reduce feeling. It shows feeling at work.\n\nTable 2 adds discussion counts from the invented reader group. Arrangement A prompts 16 comments and 7 questions. Arrangement B prompts 28 comments and 14 questions. Arrangement C prompts 34 comments and 18 questions. Distinct speakers rise from 5 to 9 to 11. More label detail gives more readers an entry point.\n\nRereading requests follow the same pattern. Arrangement A produces 3 requests, B produces 8, and C produces 12. The crossed label especially invites a second look. Readers ask which address came first. They ask why the card remained unsent. Those questions send them back into the poem. Paratext becomes a rereading engine.\n\nThe counts should not be mistaken for classroom evidence. They are invented composite values chosen to expose a mechanism. Still, the mechanism is plausible and testable. Specific objects and addresses create discussable gaps. Generic nostalgia creates agreement without much to examine. A teacher can test that contrast with published poems.\n\nCounterarguments remain important. A crowded label may romanticise poverty or displacement. It may turn a worker into a symbol for comfortable readers. It may also expose private information if copied from real life. The audit answers by keeping invention explicit. It also retains clarity as a scored good. Sentiment cannot overrule safety.\n\nAnother objection concerns authorial intention. A poet may never have imagined the suitcase label. The audit does not claim hidden intention. It studies how a threshold text changes reading when placed beside a poem. That is a reception and design question. Altman supports attention to formal properties rather than biography alone [4].\n\nComparative lyric reading suggests wider use. Ziyamuhamedova shows how homeland-loss symbols connect readers with identity [10]. Clawson shows saudade moving through exile and translation [11]. A label audit could travel across those contexts. It would need local address customs and local histories. The operations may travel better than the scores.\n\nMatos and Truzzi provide a final historical check. Immigrant letters could request reunification and exercise authority across distance [12]. A return address may therefore carry obligation as well as comfort. Family may ask why the traveller has not come back. The label can accuse while it consoles. Arrangement C earns voice partly through that tension.\n\nThe strongest reading is consequently layered but not maximal. Both addresses should remain legible. Enclosures should be few and specific. One erasure can suggest revision without turning the label into a palimpsest puzzle. Beyond that point, clutter would likely reduce clarity and trust. The model identifies a balance, not a licence for excess.\n\nThe destination-only arrangement also changes the poem's ending. Without a return address, the final question about the lemon tree sounds unanswered. The speaker seems sealed inside the rented room. Family becomes memory rather than correspondent. That reading is powerful, but narrower than the poem allows. Arrangement A produces exile as a one-way street.\n\nArrangement B softens that finality without cancelling distance. The family house remains on the label, so reply stays imaginable. The lemon tree question can travel back with the suitcase. Home recognition rises because the household has a written place. The poem becomes a letter again. Its speaker is absent, yet still addressable from both ends.\n\nThe enclosure list changes how readers judge the speaker. Herbs suggest care for taste and health. A photograph suggests loyalty. An unsent card suggests delay or embarrassment. Together, they prevent a simple heroic portrait. The emigrant is tender, tired, and slightly evasive. That mixture strengthens epistolary voice more than any slogan could.\n\nThe crossed label carries the sharpest ambiguity. It may record a changed room, a failed job, or a corrected spelling. Readers cannot know, and the poem refuses to explain. That refusal is productive because migration histories contain revisions. A clean label hides them. A crossed label admits that plans have already changed once. Return may change them again.\n\nDiscussion counts reveal a social effect beyond private reading. More speakers enter when the label offers more hooks. One reader follows the herbs, another follows the card. A third asks about the old address. Interpretation becomes distributed across the group. That distribution mirrors family knowledge itself. No single relative holds the whole story.\n\nThere is also a risk of over-reading small print. A label cannot bear every claim about nation, class, gender, and memory. The audit limits itself to six named goods. It asks whether each good rises or falls under each arrangement. Wider claims need wider evidence. That modesty is part of the contribution, not an apology after it.\n\nThe layered label also changes who counts as a reader. A carrier reads for route, a mother reads for recognition, and a student reads for symbol. None of those readings cancels the others. The poem becomes richer when they are held together. It becomes poorer when one audience monopolises the label. Literary study should keep the carrier in the room.\n\nExperience also explains why clarity alone cannot settle value. A perfectly routed suitcase may still arrive as a stranger. Its contents may be intact while its story remains unread. Conversely, a delayed suitcase may gather meaning through waiting. The audit holds both truths without letting either erase the other. Delivery and belonging are related, but they are not identical goods.\n\nOne more distinction protects the reading from sentimentality. Belonging is not the same as possession. The family house on a label does not own the traveller. The destination address does not own the future either. Both lines offer contact without guaranteeing control. That distinction lets the poem honour attachment while respecting the emigrant's separate life abroad."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit a suitcase label as a return address in a Portuguese emigrant poem. The objective was to move saudade from vague mood toward visible routes. The method compared three invented label arrangements under six transparent criteria. The results favoured the layered label, with a composite mean of 4.45. Destination-only labelling remained clearest, at 4.6 for clarity.\n\nThe conclusion is that threshold texts can carry literary weight. A destination address locates the traveller abroad. A return address keeps family and home reachable. An enclosure list turns objects into prompts for reply. A crossed label preserves revision, delay, and changed plans. Together, they stage voice before the first line begins.\n\nThe contribution is a portable audit for emigrant poetry. It separates destination, return, enclosure, and erasure instead of praising detail in general. The new approach also keeps practical clarity inside literary judgement. That balance matters for poems about work, travel, and family separation. A beautiful label that cannot be read has failed one of its duties.\n\nHistorical letters support the central intuition. Portuguese immigrant correspondence joined longing to news, obligation, and hoped-for reply [1]. Migrant-object scholarship likewise shows how suitcases and small things carry stories [5]. The invented model does not replace that evidence. It organises a reading question that evidence makes worth asking.\n\nLimits must stay in view. The poem, readers, scores, and counts are invented composite constructions. They cannot prove how real families respond. They cannot rank published poems or measure classroom learning. Their proper use is conceptual clarification and lesson design. Future work should test the audit on published texts with documented contexts.\n\nTeachers can use the model without exposing private addresses. Students can invent a label for a published emigrant poem. They can defend each line through destination, return, enclosure, or erasure. They can also argue for removing a line that crowds or sentimentalises. Disagreement then has criteria, evidence, and arithmetic to examine.\n\nFamily remains the quiet centre of the argument. The poem writes home because home still answers in imagination. A return address gives that imagination a place to land. It also admits that landing may never occur. Saudade lives between those two truths. The suitcase label, small and weathered, holds them together.\n\nFuture audits could compare labels with envelopes, parcel forms, and phone contact names. Each threshold text distributes privacy and reply differently. A contact name may preserve intimacy without an address. A parcel form may list value where a poem lists longing. Comparison would sharpen the present operations. It would also test whether erasure always deepens reading.\n\nThe suitcase finally rests between two addresses. One tells strangers where to carry it. The other tells family where an answer might go. The poem lives in the tension between those instructions. Reading the label first does not diminish the verse. It teaches the eye where the verse has been, and where it still hopes to return.\n\nThat shared room is where the audit ends. Carrier, family, student, and speaker meet around one small card. Each needs a different line to remain legible. The poem asks them to share attention without sharing every secret. A good label, like a good emigrant poem, knows exactly how much to reveal.\n\nContact without control may be the label's deepest lesson. It asks strangers to carry carefully and family to answer freely. It leaves the traveller neither erased nor captured. Between destination and return, the poem finds a voice that can be reached. That reachability, fragile and revised, is enough to begin reading again."
+    }
+  ],
+  "slug": "portuguese-emigrant-poem-suitcase-label-return-address-voice-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary and practical scales by suitcase label arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Destination only",
+          "Return address added",
+          "Layered label"
+        ],
+        [
+          "Destination clarity",
+          "4.6",
+          "4.2",
+          "3.9"
+        ],
+        [
+          "Home recognition",
+          "2.8",
+          "4.4",
+          "4.7"
+        ],
+        [
+          "Epistolary voice",
+          "3.1",
+          "4.0",
+          "4.5"
+        ],
+        [
+          "Return plausibility",
+          "2.4",
+          "4.5",
+          "4.2"
+        ],
+        [
+          "Family reply readiness",
+          "3.0",
+          "4.1",
+          "4.6"
+        ],
+        [
+          "Object memory",
+          "3.3",
+          "3.8",
+          "4.8"
+        ],
+        [
+          "Composite mean",
+          "3.20",
+          "4.17",
+          "4.45"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Discussion counts by suitcase label arrangement in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Destination only",
+          "Return address added",
+          "Layered label"
+        ],
+        [
+          "Comments",
+          "16",
+          "28",
+          "34"
+        ],
+        [
+          "Questions",
+          "7",
+          "14",
+          "18"
+        ],
+        [
+          "Distinct speakers",
+          "5",
+          "9",
+          "11"
+        ],
+        [
+          "Rereading requests",
+          "3",
+          "8",
+          "12"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "The Suitcase Label as Return Address: Auditing Voice and Home in a Portuguese Emigrant Poem"
+}
