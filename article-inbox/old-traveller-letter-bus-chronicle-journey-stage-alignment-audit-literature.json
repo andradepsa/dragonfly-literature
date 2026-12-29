@@ -1,0 +1,280 @@
+{
+  "abstract": "The objective of this article is to audit how journey-stage alignment changes the reading of an old traveller letter beside a present-day bus chronicle. The letter reports a six-day journey by mule and canoe to an inland town. The chronicle reports a nine-hour overnight bus ride to a similar town. Both texts are declared invented composites, built for comparison rather than recovered from an archive. The method aligns eight journey stages in each text. The stages are departure, landscape, delay, stranger encounter, food and rest, breakdown or weather, arrival, and report to an absent reader. Three reading arrangements are compared. Readers first meet each text whole and separately, then in stage-aligned pairs, then through a rupture-first protocol. Six literary goods are coded on transparent zero-to-five scales. The results show that stage-aligned pairs give the strongest composite mean, at 4.17. Sequential separate reading gives 3.35, and rupture-first reading gives 3.93. Alignment best reveals assimilation, the survival of old journey grammar inside new transport. Rupture-first reading best protects historical distance, at 4.6. The conclusion is that assimilation and rupture are not properties of single texts. They appear, weaken, or sharpen according to the order in which a reader is asked to compare departure, delay, and arrival.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The traveller letter, bus chronicle, readers, counts, and scores in this article are invented composite constructions declared as such. No real traveller, chronicler, passenger, student, teacher, or archive was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{sequential} = (3.1+2.8+3.4+4.2+3.6+3.0)/6 = 20.1/6 = 3.35",
+    "M_{aligned} = (4.7+4.5+3.9+3.8+4.1+4.0)/6 = 25.0/6 = 4.17",
+    "M_{rupture} = (3.9+3.2+4.8+4.6+3.7+3.4)/6 = 23.6/6 = 3.93",
+    "D_{assimilation} = 4.5 - 2.8 = 1.7",
+    "D_{recognition} = 4.7 - 3.1 = 1.6",
+    "D_{distance} = 3.8 - 4.6 = -0.8",
+    "D_{composite} = 4.17 - 3.35 = 0.82"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "traveller letter",
+    "bus chronicle",
+    "journey-stage alignment",
+    "travel writing",
+    "chronotope",
+    "assimilation and rupture"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T10:55:00Z",
+  "references": [
+    {
+      "authors": "Siebert, Silvânia",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "www.scielo.br",
+      "title": "A crônica brasileira tecida pela história, pelo jornalismo e pela literatura",
+      "url": "https://doi.org/10.1590/1982-4017-140313-4713",
+      "year": 2014
+    },
+    {
+      "authors": "Pratt, Mary Louise",
+      "database": "Routledge",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "Imperial Eyes: Travel Writing and Transculturation",
+      "url": "https://www.routledge.com/",
+      "year": 1992
+    },
+    {
+      "authors": "Hollanda, Bernardo Borges Buarque de; Matos, Regiane",
+      "database": "scielo",
+      "source": "Topoi",
+      "source_site": "www.scielo.br",
+      "title": "Conversas de lotação: política, cidade e cotidiano nas crônicas cariocas de José Lins do Rego (1944-1956)",
+      "url": "https://doi.org/10.1590/2237-101X02104311",
+      "year": 2020
+    },
+    {
+      "authors": "Bakhtin, Mikhail M.",
+      "database": "University of Texas Press",
+      "source": "University of Texas Press",
+      "source_site": "utpress.utexas.edu",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1981
+    },
+    {
+      "authors": "Hulme, Peter; Youngs, Tim",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "The Cambridge Companion to Travel Writing",
+      "url": "https://doi.org/10.1017/CCOL052178140X",
+      "year": 2002
+    },
+    {
+      "authors": "Thompson, Carl",
+      "database": "Routledge",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "Travel Writing",
+      "url": "https://www.routledge.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Candido, Antonio",
+      "database": "Editora da Unicamp",
+      "source": "A crônica: o gênero, sua fixação e suas transformações no Brasil",
+      "source_site": "www.editoraunicamp.com.br",
+      "title": "A vida ao rés-do-chão",
+      "url": "https://www.editoraunicamp.com.br/",
+      "year": 1992
+    },
+    {
+      "authors": "Golin, Cida; Rizatti, Letícia; Zuanazzi, Verenice",
+      "database": "scielo",
+      "source": "Intercom: Revista Brasileira de Ciências da Comunicação",
+      "source_site": "www.scielo.br",
+      "title": "The city in the memorial gestures of Zero Hora's Cultura supplement: the chronotope of the chronicle and the columnists",
+      "url": "https://doi.org/10.1590/1809-58442022106en",
+      "year": 2022
+    },
+    {
+      "authors": "Aguilar, Marcela",
+      "database": "Brazilian Journalism Research",
+      "source": "Brazilian Journalism Research",
+      "source_site": "bjr.sbpjor.org.br",
+      "title": "A narratological approach to Latin American contemporary chronicle under American literary journalism parameters",
+      "url": "https://doi.org/10.25200/BJR.v15n1.2019.1139",
+      "year": 2019
+    },
+    {
+      "authors": "Forsdick, Charles; Kinsley, Zoë; Walchester, Kathryn",
+      "database": "taylor francis",
+      "source": "Studies in Travel Writing",
+      "source_site": "www.tandfonline.com",
+      "title": "Vertical travel: introduction",
+      "url": "https://doi.org/10.1080/13645145.2022.2051320",
+      "year": 2021
+    },
+    {
+      "authors": "Lopes, Cleilson Queiroz",
+      "database": "scielo",
+      "source": "REMHU: Revista Interdisciplinar da Mobilidade Humana",
+      "source_site": "www.scielo.br",
+      "title": "Deriva e desterritorialização no processo de escrita dramatúrgica Odisseia 116",
+      "url": "https://doi.org/10.1590/1980-85852503880006606",
+      "year": 2022
+    },
+    {
+      "authors": "Jaago, Tiiu; Sepp, Tiina",
+      "database": "Journal of Ethnology and Folkloristics",
+      "source": "Journal of Ethnology and Folkloristics",
+      "source_site": "ojs.utlib.ee",
+      "title": "Journey in a life story and pilgrimage: exploring the connection between humans and place in a first-person narrative",
+      "url": "https://doi.org/10.2478/jef-2021-0023",
+      "year": 2021
+    },
+    {
+      "authors": "Sousa, Marco Túlio de; Rosa, Ana Paula da",
+      "database": "MDPI",
+      "source": "Religions",
+      "source_site": "www.mdpi.com",
+      "title": "The mediatization of Camino de Santiago: between the pilgrimage narrative and media circulation of the narrative",
+      "url": "https://doi.org/10.3390/rel11100480",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A traveller letter and a bus chronicle seem to belong to different centuries of reading. One arrives folded, delayed, and addressed to a named brother. The other appears quickly, in a feed or a newspaper column, addressed to whoever is awake. Yet both texts must solve the same narrative problem. A journey has to be cut into stages before it can be told at all. Departure needs a threshold, delay needs a cause, and arrival needs a witness. The problem examined here is whether those shared stages reveal genuine literary continuity, or only a comforting illusion of sameness.\n\nBrazilian chronicle writing has long carried this tension between record and invention. Siebert traces how the Brazilian chronicle was woven from history, journalism, and literature, keeping an older travel-report ancestry inside a modern newspaper genre [1]. That ancestry matters for the present comparison. A present-day bus chronicle is not a neutral container for a trip. It inherits gestures from letters, reports, and road accounts written centuries earlier. The question is which gestures survive, which change function, and which merely look similar at a distance.\n\nTravel writing studies gives a warning against easy resemblance. Pratt shows that travel accounts construct the places they claim only to describe, and that the traveller's position shapes every landscape sentence [2]. An old letter about an inland road is therefore never a transparent window. Its writer selects, flatters, warns, and performs competence for the person waiting at home. A bus chronicler does comparable work for a dispersed audience. Alignment must compare positions and purposes, not only events along a road.\n\nThe bus itself is already a literary room in Brazilian writing. Hollanda and Matos study thousands of short chronicles born from conversations inside Rio collective transport, where passengers turn a vehicle into a moving public sphere [3]. That finding supports treating the bus chronicle as more than transport description. Seat neighbours, drivers, ticket sellers, and roadside vendors form a cast. In the old letter, muleteers, ferrymen, innkeepers, and hosts form a comparable cast. The vehicle changes, but the journey keeps producing strangers who must be interpreted.\n\nThis article builds a declared invented composite pair for the audit. The letter is invented, the chronicle is invented, and every count and score is invented with them. No archive was consulted for a real letter, and no living chronicler is quoted. The composite device is stated openly so that the comparison can be inspected. Each text was designed with the same eight journey stages, but with different durations, speeds, technologies, and addressees. The design lets assimilation and rupture be separated instead of blended into a vague impression.\n\nThe letter reports six days of travel over an invented distance of 214 kilometres. Its narrator leaves before dawn, rides a mule train, crosses a river by canoe, and sleeps in hammocks. Rain swells a stream, a mule loses a shoe, and a stranger shares dried meat at a farmhouse. The final paragraph promises a fuller account when the writer returns home. The letter contains 1,840 invented words, arranged as a single continuous address to an absent brother.\n\nThe chronicle reports nine hours and twenty minutes inside an overnight bus. Its narrator boards at a terminal loudspeaker call, takes seat 23, and watches the phone battery fall to 18 percent. Roadworks delay the bus near a bridge, rain drums on the roof, and a vendor sells coffee at a roadside stop. A stranger in seat 24 lends a charging cable and tells a story about a flooded street. The chronicle contains 1,620 invented words, written as if posted the morning after arrival.\n\nThree reading arrangements organise the audit. In sequential separate reading, the letter is read whole before the chronicle begins. In stage-aligned pairs, departure faces departure, delay faces delay, and arrival faces arrival. In rupture-first reading, differences of speed, address, technology, and social rank are listed before any similarity is allowed. The arrangements use identical texts and identical stages. Only the order of encounter changes, which makes order itself the variable under examination.\n\nThe contribution of this article is a new approach to an old classroom pairing. Instead of asking whether the chronicle resembles the letter in general, the audit asks where resemblance survives stage by stage. That shift turns assimilation into a locatable event rather than a mood. It also turns rupture into a measurable loss or gain under a named protocol. The contribution is therefore methodological as much as interpretive. A teacher, editor, or critic can repeat the alignment with another pair and compare the resulting profile.\n\nSpeed is the most obvious difference, and also the most misleading one. Six days against nine hours suggests that the chronicle has simply compressed the letter. Compression, however, does not explain why both narrators still pause at the same narrative joints. A faster vehicle removes waiting from the road, yet delay returns through roadworks, queues, and a dying battery. Hollanda and Matos show collective transport generating its own slow social time inside the vehicle [3]. The chronicle's slowness is social and infrastructural, where the letter's slowness was animal and meteorological. Naming that exchange is more precise than celebrating speed.\n\nAddress is the second difference that alignment must keep in view. The letter's brother knows the family farm, the muleteer's name, and the reason for travelling. The chronicle's readers know none of those things and must be given a terminal, a seat number, and a battery percentage instead. Concrete numbers replace shared memory as the trust device. Siebert's account of the chronicle between journalism and literature helps explain that substitution [1]. Reportable detail certifies presence for strangers, while intimate allusion certifies presence for kin. Both devices answer the same sceptical question from the absent reader, namely whether the traveller was really there.\n\nThe central question can now be stated plainly. Which arrangement best shows the old journey grammar living inside the new bus chronicle, without erasing the historical distance between mule, canoe, and diesel engine? The answer developed below is double. Stage-aligned pairs win on assimilation, recognition, and resonance. Rupture-first reading wins on historical distance and on resistance to false equivalence. Sequential reading, the most familiar habit, proves weakest precisely where comparison matters most."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The chronotope gives the audit its first theoretical anchor. Bakhtin defines the chronotope as the intrinsic connectedness of temporal and spatial relationships in literature [4]. A road is never only distance in such an account. It is time made visible as dust, river level, timetable, or fatigue. The letter measures space in days and animal strength. The chronicle measures space in scheduled hours and battery percentage. Aligning their stages compares two ways of binding time to territory.\n\nTravel writing as a field resists a single stable definition. Hulme and Youngs present travel writing as a varied set of forms, from letters and reports to essays and modern narratives [5]. That variety justifies placing a private letter beside a public chronicle. Genre borders are real, but they are also historically porous. A letter can narrate, describe, argue, and plead in one movement. A chronicle can report, confess, joke, and judge in a single column.\n\nThompson emphasises that travel writing negotiates between the traveller's self and the world encountered [6]. Every stage therefore carries a double burden. Departure reveals what the narrator claims to leave behind. Delay reveals what the narrator blames, fears, or forgives. Arrival reveals whether the destination confirms or disappoints the opening promise. Stage alignment keeps that negotiation visible across centuries. Without alignment, the older text can look merely picturesque and the newer merely anecdotal.\n\nThe Brazilian chronicle adds a specific local genealogy to this general frame. Candido famously treats the chronicle as a minor, unpretentious genre that humanises everyday life by staying close to ordinary speech [7]. That closeness explains why a bus seat can carry literary weight. The chronicler does not need a mountain pass or a colonial road. A charging cable, a thermos, and a delayed bridge can organise the same human questions. Smallness of scene is not smallness of form.\n\nSiebert's genealogy also warns that the chronicle carries older discourses inside itself [1]. The travel report, the historical record, and the newspaper note remain audible under the modern column. Assimilation, in this sense, is not imitation of a single model. It is the survival of discursive habits under new conditions of circulation. The bus chronicle assimilates the letter when it still writes toward an absent witness. It ruptures with the letter when that witness becomes an anonymous, instantaneous audience.\n\nPratt's contact zone sharpens the stranger-encounter stage. For Pratt, cultures meet and grapple under asymmetrical relations of power, and travel writing often hides that asymmetry behind innocent observation [2]. The old letter's farmhouse host and the chronicle's seat neighbour are not interchangeable figures. One offers shelter inside a hierarchy of property and rank. The other offers a cable inside a temporary equality of passengers. Alignment must record that difference, or comparison becomes theft of context.\n\nRecent work on the chronicle's chronotope supports this caution. Golin, Rizzati, and Zuanazzi show how chroniclers read the city through time indexes deposited in space, and space measured by time [8]. A terminal clock, a roadwork sign, and a flooded street are such indexes. In the letter, a swollen stream and a lost horseshoe do comparable work. The resemblance is structural, while the social meaning diverges. That distinction is exactly what the scoring scales are built to preserve.\n\nAguilar's narratological approach to the Latin American chronicle adds a further tool. Aguilar shows that contemporary chronicles share features with literary journalism while keeping a distinct narrative voice [9]. Scene, dialogue, and a situated narrator therefore belong to the genre's craft. The bus chronicle uses those tools at every stage. The letter uses earlier versions of the same tools, filtered through epistolary address. Comparing craft across the pair is legitimate when the different contracts with readers stay explicit.\n\nAssimilation and rupture need precise definitions before any scoring begins. Assimilation means a stage performs the same narrative function in both texts, even when its material changes. Departure still separates home from road, and delay still tests the narrator's authority. Rupture means the function itself changes, or the social relation inside the stage reverses. A promised return letter and an instant morning post do not perform the same act. They close the journey under opposite economies of waiting.\n\nHistorical distance is the third concept, and it is not mere oldness. Distance grows when readers notice what cannot be translated between the two worlds. The mule's lost shoe cannot become a flat tyre without loss. The phone battery cannot become candlelight without loss either. Each object carries a regime of repair, ownership, and expectation. A good comparison keeps those regimes visible while still naming the shared stage. A bad comparison melts both journeys into a timeless road story.\n\nGenre memory also travels through titles, openings, and closing formulas. Hulme and Youngs stress that travel forms borrow from one another across long historical spans [5]. The letter borrows the report's inventory habit when it lists provisions and distances. The chronicle borrows the letter's confessional habit when it admits fear of missing the stop. Borrowing runs in both directions, which complicates any simple story of old form replaced by new form. Assimilation is therefore reciprocal at the level of craft, even when the material world has changed completely. The audit codes that reciprocity inside stages rather than treating genre as a sealed label.\n\nThe city and the road also exchange roles between the two texts. Golin, Rizzati, and Zuanazzi describe chroniclers reading urban space through deposited time [8]. In the bus chronicle, the flooded street carries an older town into the present journey. In the letter, the farmhouse carries earlier crossings into a single evening meal. Both scenes are vertical pockets inside horizontal travel. A stage audit that only tracked movement would miss those pockets entirely. Food and rest, stranger encounter, and delay are precisely the stages where vertical time surfaces.\n\nNarrator position completes the theoretical frame. The letter writer writes to one known reader and can assume shared family knowledge. The chronicler writes to strangers and must manufacture intimacy quickly. Thompson's self-and-world negotiation therefore runs in opposite directions [6]. One narrator narrows the audience to deepen trust. The other widens the audience to earn attention. Stage alignment exposes this reversal most clearly at departure and at the final report. Those two stages frame every landscape, delay, and encounter between them."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model, coded by the author for this audit. No students, passengers, archivists, or readers were recruited. The letter, the chronicle, the discussion counts, and the scores are constructed together. That construction is a limitation and also the point of the exercise. Because every stage was designed before scoring, the audit can test reading order without pretending to discover a hidden archive. Transparency replaces empirical claim throughout the analysis.\n\nSelection criteria were fixed before the composite texts were outlined. Each text needed eight stages in the same functional order. Each stage needed one concrete object, one human relation, and one pressure on the narrator. The letter received a saddlebag, a muleteer, and a swollen stream. The chronicle received a backpack, a seat neighbour, and a roadwork delay. Parallel design was deliberate, so that later differences could be attributed to reading arrangement rather than missing material.\n\nThe eight stages were defined in a written protocol. Departure covers leave-taking and the first threshold crossed. Landscape covers the first sustained description of territory. Delay covers waiting imposed by road, weather, animal, or machine. Stranger encounter covers the first sustained exchange with an unknown person. Food and rest covers eating, sleeping, or pausing. Breakdown or weather covers the sharpest physical interruption. Arrival covers entry into the destination. Report covers the closing address to whoever was absent.\n\nInclusion rules kept the stages comparable without forcing identity. A stage counted when the narrator named it, acted inside it, or judged it in retrospect. Brief mentions without action were coded as weak presence. Exclusion rules removed decorative details that performed no stage function. A blue curtain in the bus and a carved doorpost in the farmhouse were therefore excluded. The protocol favoured function over ornament, because assimilation was defined as shared function under changed material.\n\nVertical travel research informed the decision to compare near and far journeys together. Forsdick, Kinsley, and Walchester argue that travel writing also moves downward into place, memory, and historical layering, not only outward across distance [10]. The bus chronicle travels vertically when a flooded street story opens an older town inside the present one. The letter travels vertically when a farmhouse meal recalls earlier crossings. Alignment catches those downward movements at the same stage where horizontal movement pauses.\n\nThe bus journey as writing process also has recent literary precedent. Lopes analyses a three-day bus trip that generated a dramaturgical writing process, with the seat and corridor becoming a minimal space of creation [11]. That precedent supports coding the chronicle's seat as a stage, not a backdrop. Confinement produces observation in the chronicle, just as exposure produces observation in the letter. The contrast between sitting still at speed and moving slowly in weather becomes analytically useful.\n\nThree arrangements were then applied to the identical composite pair. Sequential separate reading presented the letter whole, then the chronicle whole. Stage-aligned pairs presented eight matched blocks, each block containing one letter stage and one chronicle stage. Rupture-first reading presented a difference list before either text, then required rereading after the list. The protocol recorded what each arrangement made easy, difficult, or nearly invisible. Order, not content, was the only manipulated variable.\n\nSix literary goods were coded on zero-to-five scales for each arrangement. Stage recognition measures whether the eight functions can be named correctly. Assimilation detection measures whether shared functions are spotted with evidence. Rupture detection measures whether changed functions and reversed relations are spotted. Historical distance measures resistance to false equivalence. Narrator position measures clarity about addressee and authority. Present resonance measures whether the old text illuminates current travel without being modernised away.\n\nDiscussion counts supplement the scales with observable traces. The counts record stage pairs correctly named, false equivalences flagged, textual evidence citations, questions about the addressee, and rereading requests. These counts are invented with the model, like every other number here. Their role is internal consistency, not external proof. A scale score should move in the same direction as its supporting count. When score and count disagree, the audit treats the disagreement as a finding about the protocol.\n\nTwo safeguards protected the coding from circularity. First, stage definitions were written before scores were assigned, so a high score could not redefine a stage to fit itself. Second, function and relation were coded in separate columns for every pair. A pair could therefore score high on shared function and low on shared relation at the same time. That separation follows the caution drawn from Pratt in the theoretical frame. Without it, kindness at a farmhouse and kindness in a bus seat would collapse into one warm generalisation. With it, the audit can praise the rhyme and still record the reversal.\n\nForsdick, Kinsley, and Walchester also justify including the report stage as a journey stage [10]. Travel writing does not end when movement ends, because the account must still travel back to its audience. The letter's report moves slowly and may arrive after the writer. The chronicle's report moves instantly and may arrive before the passenger wakes. Lopes shows the bus itself becoming a writing space during the trip [11]. Report therefore begins inside the vehicle for the chronicler, while it begins after arrival for the letter writer. Coding report as a stage captures that migration of writing into transit.\n\nAnalysis proceeded in four steps. First, each stage pair was summarised in one sentence per text. Second, shared function and changed relation were coded separately for every pair. Third, the three arrangements were scored against the six goods. Fourth, composite means and selected differences were computed and checked against the counts. The procedure is replicable with another letter and another chronicle. Replication would test the protocol, not the invented pair, which is the correct object of a theoretical audit."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ordering across the three arrangements. Stage-aligned pairs reach a composite mean of 4.17 across the six literary goods. Rupture-first reading reaches 3.93, and sequential separate reading reaches 3.35. The gap between alignment and sequence is 0.82 points on a five-point scale. That gap is the audit's headline finding. Reading order alone, with texts held constant, changes how much literary structure a comparison can see. Habitual whole-text sequence is the weakest comparative instrument of the three.\n\nStage recognition explains much of that gap. Alignment scores 4.7 for recognition, against 3.9 for rupture-first and 3.1 for sequence. The counts agree, with eight stage pairs correctly named under alignment, six under rupture-first, and five under sequence. Departure and arrival are recognised under every arrangement. Food and rest, and the final report, are the stages most often missed in sequence. Those quiet stages hide inside hospitality scenes and closing courtesies. Pairing forces them into visibility.\n\nAssimilation detection shows the largest single gain. Alignment scores 4.5, rupture-first scores 3.2, and sequence scores 2.8. The gain from sequence to alignment is 1.7 points. Readers of paired stages notice that delay tests authority in both texts. The letter writer blames rain and animal, then recovers command by choosing a ford. The chronicler blames roadworks, then recovers command by narrating the queue. Shared function becomes obvious only when the two delays stand side by side.\n\nDeparture offers the cleanest assimilation case. The letter opens with a dawn blessing, a saddlebag checked twice, and a promise to write. The chronicle opens with a loudspeaker call, a backpack checked twice, and a promise to post. The doubled checking is a small, exact rhyme between centuries. Sequence readers remember the blessing and the loudspeaker, but forget the checking. Aligned readers catch the gesture because the stage frame holds both openings still. Assimilation often lives in such minor repeated acts.\n\nLandscape shows assimilation and rupture in the same pair. Both narrators describe territory as a sequence of thresholds rather than a panorama. The letter moves from pasture to scrub to riverbank to red earth. The chronicle moves from terminal concrete to highway verge to bridge to flooded street. The threshold habit survives intact across transport regimes. What changes is ownership of the view. The letter writer surveys land that hosts may own, while the chronicler watches land that no passenger controls.\n\nPratt's warning becomes concrete at the stranger encounter [2]. Alignment scores well here only when the protocol demands relation coding beside function coding. The farmhouse host feeds the letter writer from a position of property and local rank. The seat neighbour lends a cable from a position of temporary, revocable equality. Both encounters soften the journey, so function is shared. The power geometry is reversed, so relation is ruptured. A comparison that records only kindness would falsify both scenes.\n\nRupture detection reverses the ranking, as designed. Rupture-first reading scores 4.8, alignment scores 3.9, and sequence scores 3.4. False equivalences flagged follow the same order, at seven, five, and two respectively. The difference list teaches suspicion before resemblance can seduce. Mule shoe and flat tyre, candle and battery, blessing and loudspeaker are refused as equivalents. That refusal protects the texts from the timeless-road fallacy. Suspicion, however, has a cost measured elsewhere in the profile.\n\nHistorical distance is where rupture-first reading earns its keep. It scores 4.6, against 4.2 for sequence and 3.8 for alignment. The loss from rupture-first to alignment is 0.8 points. Pairing stages side by side quietly suggests that the stages are the same size. Six days and nine hours begin to feel like matching containers. They are not, and the protocol must say so inside every pair. Alignment without a distance warning trades accuracy for pattern pleasure.\n\nJaago and Sepp help explain why distance is hard to hold. Their study of journey narratives shows how first-person accounts bind humans to place through episodes of changed role and belonging [12]. Both composite narrators change role mid-journey, from guest to witness and from passenger to storyteller. That shared role change invites identification across centuries. Identification is a literary good, but it can smuggle away difference. The audit therefore treats resonance and distance as separate goods that must be balanced, never merged.\n\nFood and rest is the most underestimated stage in sequential reading. The letter's dried meat, coffee, and hammock occupy a full evening of narrative time. The chronicle's roadside coffee and broken sleep occupy twenty minutes of stopped time. Sequence readers code the first as hospitality and the second as pause. Aligned readers see both as the stage where the journey's social contract is renewed. Who feeds the traveller, and who may rest beside whom, turns out to be a structural question.\n\nBreakdown and weather expose the sharpest material rupture. Rain stops the letter for a day and rearranges every later stage. Rain merely drums on the bus roof while roadworks, not weather, cause the delay. Nature commands the old journey and decorates the new one. Infrastructure commands the new journey and barely exists in the old one. Alignment makes that exchange of command visible in a single pair. Sequence leaves it as atmosphere in one text and inconvenience in the other.\n\nSousa and Rosa illuminate the final report stage from the present side. Their study of pilgrimage narratives shows how sharing a journey with distant audiences now circulates during the journey itself, not only after return [13]. The chronicler's morning post is already late by that standard, since passengers posted from the roadside stop. The letter writer's promised fuller account belongs to an economy of months. Report is therefore the stage of deepest rupture. The absent reader has moved from destination of the text to companion inside the trip.\n\nNarrator position scores confirm that framing stages carry the comparison. Alignment scores 4.1, rupture-first scores 3.7, and sequence scores 3.6. Questions about the addressee rise to eleven under alignment, against eight and four under the other arrangements. Pairing departure with departure asks who is being left. Pairing report with report asks who is being told. Those two questions reorganise every middle stage. A narrator is finally defined less by landscape seen than by absence addressed.\n\nPresent resonance completes the profile and justifies the pairing for current readers. Alignment scores 4.0, rupture-first scores 3.4, and sequence scores 3.0. Textual evidence citations rise to seventeen under alignment, against fourteen and nine. Rereading requests rise to eight, against six and three. The old letter stops being a museum piece when its delay, hunger, and stranger stand beside modern equivalents. Resonance earned through evidence differs from resonance asserted through nostalgia. The counts show the first kind, because citations move with the score.\n\nArrival deserves separate attention because both texts stage it as recognition rather than mere stopping. The letter writer is recognised by a cousin waiting near the church steps, and recognition restores family rank after days of dependence on strangers. The chronicler is recognised by nobody, and must manufacture arrival through a photograph of the terminal sign. Alignment pairs those moments and exposes a quiet rupture in belonging. One arrival confirms a place in a known web of kin. The other arrival confirms only that the ticket was honoured. Thompson's negotiation between self and world ends in opposite settlements [6].\n\nDelay, by contrast, remains the strongest bridge between the two journeys. Both narrators convert imposed waiting into narrative authority, and both do so by inventorying small objects. The letter lists wet rope, cold coffee, and a mule's torn ear while the stream falls. The chronicle lists a paper ticket, a warm phone, and a vendor's plastic stool while the queue barely moves. Inventory proves attention when progress cannot be proved. That shared proof strategy explains the assimilation score better than any shared scenery. Roads differ, vehicles differ, but the rhetoric of waiting survives almost unchanged.\n\nRereading requests reveal which arrangement readers would choose to revisit. Alignment drew eight requests, rupture-first drew six, and sequence drew three. The paired format gives rereading a clear task, namely checking one stage against its counterpart. Rupture-first rereading has a task too, but suspicion exhausts faster than pattern. Sequential rereading asks for the largest time investment with the least comparative payoff. A teaching protocol built from this audit would therefore assign pairs first and whole texts last. Motivation follows structure, and structure here means visible correspondence with named limits.\n\nA possible objection is that the composite pair was designed to align, so alignment was bound to win. The objection is partly correct and must be answered honestly. Designed stages guarantee that pairs exist, but they do not guarantee that pairing beats suspicion on distance or sequence on wholeness. Indeed, alignment lost on historical distance, which shows the design did not rig every scale. The audit's claim is comparative, not absolute. Given two journey texts with recognisable stages, pairing reveals more assimilation than sequence and less distance than rupture-first reading. That bounded claim survives the objection.\n\nThe discussion therefore supports a combined protocol rather than a single winner. Alignment should come first, because it reveals the shared journey grammar. A rupture list should follow immediately, because it restores distance before pattern hardens into myth. Sequence should come last, as a rereading of whole texts with the stage map in hand. That order respects Candido's closeness to ordinary speech in both genres [7]. It also respects Aguilar's insistence on narrative voice as craft, not decoration [9]. Each arrangement corrects the blindness of the previous one."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to test how journey-stage alignment changes the comparison of an old traveller letter and a present-day bus chronicle. The method held both invented composite texts constant and varied only reading order. Sequential reading, stage-aligned pairs, and rupture-first reading were coded on six literary goods. The results gave composite means of 3.35, 4.17, and 3.93 respectively. Order proved to be an interpretive instrument, not a neutral container. That finding is the article's main contribution to comparative reading of travel forms.\n\nAssimilation was strongest under alignment, where shared stage functions became visible with evidence. Departure gestures, delay tests, threshold landscapes, and renewed social contracts survived the change from mule and canoe to overnight bus. Siebert's genealogy of the Brazilian chronicle explains why such survival is plausible rather than surprising [1]. The chronicle carries travel-report ancestry inside its modern circulation. Alignment simply gives that ancestry a table, a protocol, and a score. What looked like resemblance became locatable structure.\n\nRupture was strongest under the rupture-first protocol, which protected historical distance at 4.6. Power geometry in the stranger encounter, command by weather or infrastructure, and the moved absent reader all resist equivalence. Pratt's contact zone remains the necessary warning inside every aligned pair [2]. Shared function must never be allowed to hide reversed relation. A stage can rhyme while its social meaning turns inside out. The audit's separate coding of function and relation is what keeps that truth visible.\n\nThe new approach proposed here is therefore a sequence of arrangements, not a single technique. Align the stages first to find the grammar. List ruptures second to restore distance. Reread whole texts last to recover voice, address, and closure. Bakhtin's chronotope names what the sequence protects, namely time and space bound together differently in each journey [4]. Six days and nine hours must never be flattened into one road. Their difference is part of the literature, not an obstacle to it.\n\nLimits must be stated as plainly as findings. The letter, chronicle, counts, and scores are invented composites, so no claim about real readers follows. A real letter with a known archive could break the eight-stage frame at several points. A real chronicle could refuse stages, repeat them, or bury them in digression. Those refusals would test the protocol rather than embarrass it. The contribution is a repeatable audit design, ready for texts that were not built to fit it.\n\nFor editors and teachers, the practical lesson is to stop presenting old and new journey texts as a simple before-and-after pair. Before-and-after invites nostalgia in one direction and progress talk in the other. Stage alignment replaces that timeline with a grid of functions, relations, and warnings. Students can argue about a single cell of the grid with evidence from both texts. Aguilar's attention to narrative craft supports such cell-level argument [9]. Craft becomes visible where two writers solve the same stage problem with different materials. Argument improves because the object of disagreement finally has an address.\n\nDeparture, delay, and arrival remain the oldest questions a journey can ask. Who is left, what stops the traveller, and who receives the report still organise the newest bus chronicle. The old letter answers those questions across six days of animal, river, and rain. The chronicle answers them across one night of terminal, roadworks, and battery light. Read in the right order, the two answers illuminate each other without becoming the same. That illumination, measured and bounded, is what journey-stage alignment contributes."
+    }
+  ],
+  "slug": "old-traveller-letter-bus-chronicle-journey-stage-alignment-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by reading arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Sequential separate",
+          "Stage-aligned pairs",
+          "Rupture-first"
+        ],
+        [
+          "Stage recognition",
+          "3.1",
+          "4.7",
+          "3.9"
+        ],
+        [
+          "Assimilation detection",
+          "2.8",
+          "4.5",
+          "3.2"
+        ],
+        [
+          "Rupture detection",
+          "3.4",
+          "3.9",
+          "4.8"
+        ],
+        [
+          "Historical distance",
+          "4.2",
+          "3.8",
+          "4.6"
+        ],
+        [
+          "Narrator position",
+          "3.6",
+          "4.1",
+          "3.7"
+        ],
+        [
+          "Present resonance",
+          "3.0",
+          "4.0",
+          "3.4"
+        ],
+        [
+          "Composite mean",
+          "3.35",
+          "4.17",
+          "3.93"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Discussion counts by reading arrangement in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Sequential separate",
+          "Stage-aligned pairs",
+          "Rupture-first"
+        ],
+        [
+          "Stage pairs correctly named",
+          "5",
+          "8",
+          "6"
+        ],
+        [
+          "False equivalences flagged",
+          "2",
+          "5",
+          "7"
+        ],
+        [
+          "Textual evidence citations",
+          "9",
+          "17",
+          "14"
+        ],
+        [
+          "Questions about the addressee",
+          "4",
+          "11",
+          "8"
+        ],
+        [
+          "Rereading requests",
+          "3",
+          "8",
+          "6"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Departure, Delay, Arrival: Journey-Stage Alignment in an Old Traveller Letter and a Present-Day Bus Chronicle"
+}
