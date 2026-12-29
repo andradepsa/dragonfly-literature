@@ -1,66 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "brazilian-programmer-remote-foreign-company-dollars-reais-code-convert-clock-belong",
-      "title": "Paid in Dollars, Living in Reais: A Brazilian Programmer Hired Remotely by a Foreign Company",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:52:02Z",
-      "published_long": "25 December 2026, 22:52 UTC (GMT)",
-      "abstract": "This article has a clear objective. It asks how students should read a Brazilian programmer hired remotely by a foreign company and paid in dollars while living in reais. The method follows one invented programmer, one laptop screen, and four careful rewrites of the same monthly pay cheque. Labour studies, urban geography, and literary theory supply the tools for that reading. Results show that coding, converting, clocking, and belonging are four different jobs hidden inside one bright word, remote. A dollar salary rarely proves that a programmer earns fairly, sleeps enough, or can refuse an impossible deadline. Therefore the conclusion rejects a simple choice between celebrating every foreign contract as escape and condemning every remote programmer as a traitor. A novel code, convert, clock, and belong framework is the original contribution offered here. For literary education, it gives students a protocol for auditing contracts, exchange rates, meeting calendars, and team chats, separating the photographed laptop from the lived street outside, and rewriting remote work until fairness can be questioned honestly together.",
-      "keywords": [
-        "brazilian programmer remote",
-        "foreign company dollars",
-        "paid in dollars reais",
-        "code convert clock belong",
-        "remote work inequality",
-        "literary education"
-      ],
-      "code": "wG5v2AGPnsnK",
-      "republished": true
-    },
-    {
-      "slug": "brighton-rock-and-a-razor-carried-along-a-seaside-pier-in-greene",
-      "title": "Brighton Rock and a razor carried along a seaside pier in Greene",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T20:00:00Z",
-      "published_long": "22 December 2026, 20:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine Pinkie and the razor in Brighton Rock in a seaside town of gangs and holiday crowds, where Pinkie Brown watching Fred Hale in a crowd tests the distance between a boy gangster playing at manhood and a boy damned by his own theology. The method is a comparative analysis of published sources and declared coded scenarios, organised around evil, innocence and religion. Evidence from scenes such as Rose serving tea in a shabby cafe and Ida Arnold pursuing justice with a photograph shows that timing, context and fear decide outcomes more often than any single rule. Results indicate that a boy damned by his own theology usually carries the human cost that a boy gangster playing at manhood conceals, although counterexamples keep the claim honest and limited. The conclusion therefore contributes a reusable protocol for judging Pinkie and the razor in Brighton Rock, and it extends classroom discussion toward evidence, consequence and careful rereading of the razor hidden for a racecourse fight.",
-      "keywords": [
-        "evil",
-        "innocence",
-        "Pinkie and the razor",
-        "religion"
-      ],
-      "code": "S3kyVurDxRp8",
-      "republished": true
-    }
-  ],
-  "rejected": [
-    {
-      "file": "julius-caesar-what-a-corpse-displayed-to-a-crowd-reveals-about-republican-virtue-manipulated-by-rhet.json",
-      "reasons": [
-        "abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: julius-caesar-what-a-corpse-displayed-to-a-crowd-reveals-about-republican-virtue-manipulated-by-rhet | discipline: Literature | article_type: game-design\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 144097,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-wG5v2AGPnsnK",
-    "Dragonfly-S3kyVurDxRp8"
-  ]
+  "code_check": []
 }
