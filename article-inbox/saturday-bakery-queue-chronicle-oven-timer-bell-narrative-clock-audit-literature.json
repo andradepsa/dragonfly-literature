@@ -1,0 +1,277 @@
+{
+  "abstract": "The objective of this article is to audit how an oven timer bell works as a narrative clock in a Saturday bakery queue chronicle. The chronicle is a declared invented composite, built in three versions with the same queue, narrator, characters, and ending. Only the placement of the bell changes across the versions. The method compares bell rings, clock mentions, people-ahead mentions, sensory details, and dialogue turns. It also codes six literary goods on a zero to five scale. Those goods are temporal legibility, suspense, fairness, character individuation, sensory grounding, and genre lightness. The results show that four evenly spaced bells raise the mean score to 4.22. A single opening bell reaches 3.25, and a withheld final bell reaches 2.97. The withheld bell gives the strongest suspense, at 4.4, but weakens temporal legibility and fairness. The conclusion is that the oven timer bell is not decoration in this chronicle genre. It joins waiting, rhythm, queue position, and the smell of bread into one readable narrative clock. This contribution offers a novel audit framework for writers, teachers, and readers of everyday literary forms.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The bakery, queue, narrator, neighbours, counts, and scores in this article are invented composite constructions declared as such. No real shop, customer, student, teacher, or reader was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{A} = (2.4+3.8+2.6+3.1+3.4+4.2)/6 = 19.5/6 = 3.25",
+    "M_{B} = (4.6+4.1+4.3+3.9+4.4+4.0)/6 = 25.3/6 = 4.22",
+    "M_{C} = (1.9+4.4+2.2+2.7+3.0+3.6)/6 = 17.8/6 = 2.97",
+    "\\Delta_{BC} = 25.3/6 - 17.8/6 = 7.5/6 = 1.25",
+    "\\Delta_{BA} = 25.3/6 - 19.5/6 = 5.8/6 = 0.97",
+    "G_{temporal} = (4.6-1.9)/1.9 \\times 100 = 142.1\\%",
+    "G_{fairness} = (4.3-2.2)/2.2 \\times 100 = 95.5\\%",
+    "T_{cycle} = 24/4 = 6 \\text{ minutes}, \\quad \\Delta_{position} = 8/4 = 2 \\text{ places per cycle}"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "bakery queue chronicle",
+    "oven timer bell",
+    "narrative clock",
+    "waiting and rhythm",
+    "chronotope and literary genre",
+    "queuing psychology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:29:04Z",
+  "references": [
+    {
+      "authors": "Candido, Antonio",
+      "database": "Editora da Unicamp",
+      "source": "A crônica: o gênero, sua fixação e suas transformações no Brasil",
+      "source_site": "www.editoraunicamp.com.br",
+      "title": "A vida ao rés-do-chão",
+      "url": "https://www.editoraunicamp.com.br/",
+      "year": 1992
+    },
+    {
+      "authors": "Golin, Cida; Rizzatti, Luísa; Zuanazzi, Vinícius",
+      "database": "scielo",
+      "source": "Intercom: Revista Brasileira de Ciências da Comunicação",
+      "source_site": "www.scielo.br",
+      "title": "The city in the memorial gestures of Zero Hora's Cultura supplement: the chronotope of the chronicle and the columnists",
+      "url": "https://doi.org/10.1590/1809-58442022106en",
+      "year": 2022
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "Cornell University Press",
+      "source": "Cornell University Press",
+      "source_site": "archive.org",
+      "title": "Narrative Discourse: An Essay in Method",
+      "url": "https://archive.org/stream/NarrativeDiscourseAnEssayInMethod/NarrativeDiscourse-AnEssayInMethod_djvu.txt",
+      "year": 1980
+    },
+    {
+      "authors": "Bakhtin, Mikhail M.",
+      "database": "University of Texas Press",
+      "source": "University of Texas Press",
+      "source_site": "utpress.utexas.edu",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1981
+    },
+    {
+      "authors": "Fludernik, Monika",
+      "database": "sage journals",
+      "source": "Language and Literature",
+      "source_site": "journals.sagepub.com",
+      "title": "Chronology, time, tense and experientiality in narrative",
+      "url": "https://doi.org/10.1177/0963947003012002295",
+      "year": 2003
+    },
+    {
+      "authors": "Lefebvre, Henri",
+      "database": "Continuum",
+      "source": "Continuum",
+      "source_site": "en.wikipedia.org",
+      "title": "Rhythmanalysis: Space, Time and Everyday Life",
+      "url": "https://en.wikipedia.org/wiki/Rhythmanalysis",
+      "year": 2004
+    },
+    {
+      "authors": "Souza, David Costa de; Cavalheiro, Juciane dos Santos; Páscoa, Márcio Leonel Farias Reis",
+      "database": "scielo",
+      "source": "Bakhtiniana: Revista de Estudos do Discurso",
+      "source_site": "www.scielo.br",
+      "title": "Crônicas by Milton Hatoum: Dialogism and Emancipation in Postmodernity",
+      "url": "https://doi.org/10.1590/2176-4573e56046",
+      "year": 2022
+    },
+    {
+      "authors": "Rafaeli, Anat; Barron, Greg; Haber, Keren",
+      "database": "sage journals",
+      "source": "Journal of Service Research",
+      "source_site": "journals.sagepub.com",
+      "title": "The Effects of Queue Structure on Attitudes",
+      "url": "https://doi.org/10.1177/109467002237492",
+      "year": 2002
+    },
+    {
+      "authors": "Zhou, Rongrong; Soman, Dilip",
+      "database": "oxford academic",
+      "source": "Journal of Consumer Research",
+      "source_site": "academic.oup.com",
+      "title": "Looking Back: Exploring the Psychology of Queuing and the Effect of the Number of People Behind",
+      "url": "https://doi.org/10.1086/346247",
+      "year": 2003
+    },
+    {
+      "authors": "Munichor, Nira; Rafaeli, Anat",
+      "database": "Journal of Applied Psychology",
+      "source": "Journal of Applied Psychology",
+      "source_site": "psycnet.apa.org",
+      "title": "Numbers or Apologies? Customer Reactions to Telephone Waiting Time Fillers",
+      "url": "https://doi.org/10.1037/0021-9010.92.2.511",
+      "year": 2007
+    },
+    {
+      "authors": "Buell, Ryan W.",
+      "database": "Management Science",
+      "source": "Management Science",
+      "source_site": "pubsonline.informs.org",
+      "title": "Last-Place Aversion in Queues",
+      "url": "https://doi.org/10.1287/mnsc.2020.3619",
+      "year": 2021
+    },
+    {
+      "authors": "Furnham, Adrian; Treglown, Luke; Horne, George",
+      "database": "Psychology",
+      "source": "Psychology",
+      "source_site": "www.scirp.org",
+      "title": "The Psychology of Queuing",
+      "url": "https://doi.org/10.4236/psych.2020.113033",
+      "year": 2020
+    },
+    {
+      "authors": "de Wijk, Rene A.; Smeets, Paul A. M.; Polet, Inge A.; Holthuysen, Nancy T. E.; Zoon, J.; Vingerhoeds, Monique H.",
+      "database": "elsevier",
+      "source": "Food Quality and Preference",
+      "source_site": "www.sciencedirect.com",
+      "title": "Aroma effects on food choice task behavior and brain responses to bakery food product cues",
+      "url": "https://doi.org/10.1016/j.foodqual.2018.03.015",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On Saturday morning, a bakery queue can hold a whole neighbourhood in miniature. One person carries a cloth bag folded twice. Another counts coins before reaching the counter. A child presses a forehead to the glass and names every cake. Behind the counter, trays slide in and out of the oven. Every few minutes, a small timer bell rings. Nobody in the queue needs that bell to buy bread. Yet the bell tells everyone that time is passing somewhere. It also promises that warm loaves are closer than they were. This article treats that modest sound as a serious literary device.\n\nThe bakery queue chronicle belongs to a genre built from ordinary days. Brazilian chronicle writing has long been praised for staying close to ground level. It takes small scenes seriously without inflating them into monuments [1]. Recent research also reads the chronicle through the chronotope. In that reading, time marks appear inside space, and space gains meaning through time [2]. A bakery queue fits that account almost too neatly. The line is a row of bodies, but it is also a calendar of appetite. Each step forward shortens the distance to breakfast. Each delay stretches the same few metres into a moral problem.\n\nThe problem addressed here is narrower than genre history. Critics often discuss setting, voice, humour, and social observation in chronicles. They less often audit the tiny timing devices that organise a scene. A bell, a shutter, a bus brake, or a kettle can pace the whole text. The research question is therefore precise. How does the placement of one oven timer bell change waiting, rhythm, fairness, and character in a Saturday bakery queue chronicle? The gap is practical as well as theoretical. Writers revise such devices by instinct, and teachers discuss them as atmosphere. This article asks whether their effects can be compared in an orderly way.\n\nNarrative theory gives the question a first vocabulary. Duration concerns the relation between story time and discourse time [3]. A queue scene can slow discourse until waiting feels endless. It can also compress twenty four minutes into three bright paragraphs. The bell intervenes in that relation from inside the story. It is heard by the characters, not only noticed by the reader. That double status makes it different from a chapter break. The bell belongs to the bakery, to the baker, and to the bread. At the same time, it segments the chronicle into audible chapters. The narrator does not need to announce that time has passed. The room announces it.\n\nThis article makes a novel contribution through a small audit framework. It compares three versions of one declared invented composite chronicle. The queue, narrator, characters, and ending stay constant across versions. Only the placement of the oven timer bell changes. One version rings the bell once at the opening. Another rings it every six minutes, four times in total. The third withholds the bell until the final moment. That design isolates timing from plot. It also keeps the chronicle recognisable as an everyday literary form. The contribution is a new framework for reading minor devices without pretending that a composite model is field evidence.\n\nThe stakes are modest, and that modesty is the point. A chronicle does not need a catastrophe to reveal how people judge fairness. It needs a line, a promise, and a reason to glance at the person ahead. The oven timer bell supplies a public measure for a private feeling. When it rings often, waiting becomes legible and shared. When it rings late, waiting becomes suspenseful but also suspicious. The following sections develop that claim through theory, method, and comparison. The bakery, queue, readers, and scores are invented composites declared as such. No real shop or customer is described anywhere in the model.\n\nConsider the neighbours whom the composite chronicle keeps constant. An older woman buys rolls for a grandson who still sleeps. A delivery rider, off duty, wants coffee bread for a shared house. A teenager rehearses an apology while holding a warm paper bag. None of these figures needs a full biography. The chronicle genre gives each person one gesture, one phrase, one appetite. That economy is a structural feature, not a failure of depth. Short everyday forms must individuate quickly or surrender to crowd description. The timer bell helps that economy by creating shared beats. When it rings, several private errands briefly face the same direction. The reader sees a community without being lectured about community. That is precisely the kind of effect a small audit can expose.\n\nThe curricular relevance follows from the same economy. Students often meet genre as a list of labels to memorise. Chronicle, poem, novel, and short story become boxes with fixed contents. A bakery queue offers a better lesson in structural peculiarity. The text is short, topical, voiced, and close to daily speech. Its ending resolves an errand rather than a destiny. Yet its internal timing can be as deliberate as a novel chapter. Moving one bell changes suspense, fairness, and companionship. That discovery teaches form as a set of choices with consequences. It also respects the pleasure of the scene. Bread remains bread, even while the bell becomes an instrument of analysis.\n\nThere is also a quieter reason to choose this scene. Almost every reader has waited for something warm, necessary, and slightly late. That shared memory lowers the cost of entering the chronicle. The writer does not need to explain why bread matters on Saturday. Hunger, habit, family duty, and small pleasure explain it together. Because the stakes are familiar, formal choices become visible. Readers can feel a bell arrive too late or too often. They can judge fairness from their own queue memories. The composite model borrows that familiarity without claiming their experience. It turns a common wait into a controlled literary instrument."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The chronicle is a hybrid form between journalism, essay, and short fiction. Its authority comes from nearness to daily life rather than distance from it. Candido describes the genre as taking small things and showing their unsuspected singularity [1]. That account matters for a bakery queue. Nothing in the scene is rare, and almost everything is repeatable. The same neighbours could return next Saturday with the same bags. Literary interest must therefore come from arrangement, voice, and timing. A timer bell is exactly the kind of small thing the genre can enlarge. It costs one sentence, yet it can govern the emotional weather of twenty four minutes.\n\nThe chronotope helps explain why such a sound carries spatial force. Bakhtin treats time and space in narrative as fused rather than separate [4]. In the bakery, the counter is not merely a place. It is the future tense of everyone standing in line. The door is the recent past, still warm from the street. The oven is a hidden present where dough becomes bread. The bell makes that hidden present audible at the front of the shop. It therefore joins three zones that the queue cannot see at once. Street, line, and oven briefly share one measure. Few devices in a short chronicle can do so much with so little explanation.\n\nGenette supplies a complementary account of narrative duration [3]. Scene approximates the pace of the represented event. Summary compresses a longer stretch into fewer words. Pause lets discourse continue while story action rests. A queue chronicle constantly negotiates those speeds. Dialogue at the counter tends toward scene. The long middle of waiting invites summary, memory, or description. The bell can interrupt a pause and return the text to scene. It can also mark summary, letting six minutes pass inside one ring. Placement thus decides whether waiting is endured, skipped, or savoured. The same twenty four minutes can feel bureaucratic, comic, or tender.\n\nFludernik adds that tense and chronology also serve experientiality [5]. Readers do not only reconstruct when events happened. They feel how duration is inhabited by a consciousness. In a queue, that feeling is rarely neutral. Hunger, embarrassment, and small talk change the texture of each minute. A narrator who hears regular bells experiences time as segmented. A narrator who hears none experiences time as one undivided block. The difference is not only informational. It changes which details become foreground and which sink into background. A coin, a cough, or a smell can become an event when no bell divides the wait. Regular bells return those details to a shared public rhythm.\n\nLefebvre's rhythmanalysis widens the frame beyond the single text [6]. Everyday life is made of overlapping rhythms, some imposed and some bodily. Bakery work has a production rhythm of mixing, proofing, baking, and cooling. Customers bring domestic rhythms of waking, dressing, walking, and eating. Saturday adds a weekly rhythm of leisure that still begins with errands. The queue is where those rhythms meet and sometimes clash. Eurhythmia names a constructive fit among rhythms. Arrhythmia names conflict or dissonance among them. The timer bell can align production and appetite for a moment. Its absence can leave the two rhythms grinding against each other.\n\nChronicle voices also matter, because a queue is a small parliament. Research on Brazilian chronicles stresses dialogism and the refraction of social voices [7]. In the composite chronicle, neighbours comment, joke, complain, and correct one another. Those voices keep the narrator from owning the meaning of waiting. One customer treats the line as a weekly reunion. Another treats it as theft of the morning. The bell enters that conversation as a nonhuman speaker. It cannot argue, but it can interrupt. Its authority is practical rather than moral. When it rings, even complainers look toward the oven. The chronicle gains a chorus cue that no single character controls.\n\nWaiting research clarifies why such cues affect judgement. Queue structure shapes attitudes, predictability, and perceived justice [8]. A single visible line promises that arrival order will be respected. People also compare themselves with those behind them. More people behind can improve affect and reduce leaving [9]. Information about position can likewise improve reactions to a wait [10]. The bell is not position information in a strict sense. Still, it signals progress in the process that produces the desired good. It says that the bakery is working, even when the line barely moves. That signal can soften the suspicion that nothing is happening.\n\nThe end of the line has its own psychology. Last place aversion describes the discomfort of having nobody behind [11]. The narrator in the composite begins ninth among twelve people. Three people behind provide a small downward comparison. New arrivals can change that feeling during the wait. A chronicle can register those shifts through glances and jokes. Furnham and colleagues summarise several classic claims about queuing [12]. Occupied time feels shorter, uncertain waits feel longer, and unfair waits aggravate. Those propositions translate readily into narrative choices. Dialogue occupies time, bells reduce uncertainty, and visible order protects fairness. The audit below turns those translations into explicit coding categories.\n\nSensory grounding completes the theoretical frame. Bakery aroma can affect choice behaviour and the salience of bakery products [13]. In prose, smell does similar work without a laboratory. It reaches the queue before the bread does. It gives the future a flavour and makes delay both sweeter and harder. The bell and the aroma form a pair of advance signals. One is heard, the other is smelled, and both promise completion. When bells are regular, aroma seems to confirm a schedule. When the bell is withheld, aroma can feel like teasing. The chronicle genre thrives on such small promises. Its lightness depends on keeping them credible.\n\nBrevity intensifies every timing choice in a chronicle. A novel can recover from a slack chapter with later architecture. A short chronicle has perhaps nine hundred words to earn its ending. One repeated sound therefore occupies a large share of its structure. Four bells in nine hundred words create a visible skeleton. One bell creates a frame, and a withheld bell creates a trapdoor. Those are different architectures, not decorative variants. The audit treats them accordingly. It asks what each skeleton lets the narrator notice. It also asks what each skeleton prevents the narrator from noticing. Attention is the scarce resource that bell placement allocates.\n\nThe bell also works as an indexical sign. Smoke indicates fire, and a timer bell indicates elapsed baking time. Unlike a spoken announcement, it does not explain itself. Characters must infer which tray, which batch, and whose bread. That inference is part of the pleasure of the scene. Regular bells train the queue to infer together. Each ring becomes easier to read than the previous one. A withheld bell leaves inference private and anxious. The narrator guesses alone, and guessing breeds suspicion. Chronicle lightness depends on inference remaining playful. When inference turns resentful, the genre darkens toward complaint. The composite versions map that threshold with unusual clarity."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses a declared invented composite chronicle of about nine hundred words. The scene is fixed before any version is compared. Twelve people stand in one Saturday morning bakery queue. The narrator begins in ninth position, with eight people ahead. Three people stand behind the narrator at the opening. The total represented wait is twenty four minutes. Two people ahead are served in each six minute cycle. Four cycles therefore clear the eight people ahead. The narrator reaches the counter at minute twenty four. Those numbers are model assumptions, not observations from a real bakery.\n\nThree versions share the same skeleton, characters, order, and ending. Version A rings the oven timer bell once near the opening. Version B rings it at minutes six, twelve, eighteen, and twenty four. Version C withholds the bell until the narrator reaches the counter. The bread purchase, neighbour jokes, and final warm loaf remain constant. Inclusion criteria require every version to keep the same queue positions. Exclusion criteria remove new subplots, accidents, and price disputes. That protocol prevents a dramatic incident from stealing the timing effect. The only planned difference is the placement and frequency of the bell.\n\nThe analysis follows four explicit steps. First, the composite skeleton is written as a neutral sequence of beats. Second, the three bell placements are inserted into that sequence. Third, countable markers are recorded for each version. Those markers are bell rings, clock mentions, and people-ahead mentions. Sensory details and dialogue turns are counted as well. Fourth, six literary goods are coded on a zero to five scale. The coding criteria are defined before scores are compared. This procedure is an audit of a model, not a reader experiment. Its value lies in making revision choices visible and contestable.\n\nTemporal legibility measures whether readers can reconstruct elapsed time. Suspense measures forward pull toward the counter and the bread. Fairness measures whether waiting feels ordered and publicly justified. Character individuation measures whether neighbours emerge as distinct people. Sensory grounding measures concrete smell, heat, texture, and sound. Genre lightness measures the chronicle tone of ease, humour, and nearness. A score of five means the quality is strong and well integrated. A score of zero would mean absence or serious damage. Half points are allowed when a quality is present but uneven. The scale is ordinal and judgement based, despite its numeric dress.\n\nThe comparison uses means, differences, and simple percentages. Means summarise the six goods for each version. Differences show where bell placement helps or harms. Percentages are used only for two large contrasts. Countable markers are reported beside the coded scores. That pairing guards against a purely impressionistic verdict. If a version scores high on legibility, its clock mentions should support the claim. If it scores high on character, dialogue turns should not collapse. The approach also checks internal arithmetic in the queue model. Eight people ahead divided by four cycles gives two people per cycle. Twenty four minutes divided by four bells gives one bell each six minutes.\n\nSeveral limits must stay attached to every result. The chronicle is invented, and the coding is the author's judgement. No students, customers, or readers were sampled for this article. The model cannot prove how any real audience would respond. It can show how one writerly variable reorganises a controlled scene. That is a theoretical and pedagogical contribution, not an empirical claim. The design also simplifies bakery work into regular six minute cycles. Real ovens, trays, and staffing rarely behave so neatly. Those simplifications are declared so that readers can discount them. A future study could test the versions with actual readers. This article stops at the audit that such a study would need.\n\nA worked beat sequence shows how the protocol operates. At minute zero, the narrator joins behind eight people. The older woman mentions her grandson, and the rider checks a phone. At minute six, two customers leave with full bags. At minute twelve, the teenager finally sends the apology message. At minute eighteen, the child at the glass chooses a cake. At minute twenty four, the narrator reaches the counter. Version B places a bell on each of those four turning points. Version A places its only bell before the first beat. Version C saves its bell for the counter moment. The beats themselves never move, which keeps comparison honest. Duration theory explains why identical beats feel different [3]. Queue research explains why visible progress changes judgement [8].\n\nTwo sensitivity checks protect the audit from its own neatness. First, a two-bell variant was considered as a mental control. Bells at minutes twelve and twenty four would halve the segmentation. Temporal legibility would likely fall between versions A and B. That expectation is reported as reasoning, not as a coded result. Second, the coding was checked against the countable markers. High legibility required clock and position mentions to support it. High character scores required dialogue turns to remain present. Where scores and counts disagreed, the score was revised downward. That rule prevents elegant theory from overruling the model text. It also makes the audit replicable by another reader. Anyone can recount markers and dispute the six coded goods.\n\nThe coding scale deserves one further clarification. Scores compare versions inside the model, not against canonical chronicles. A 4.6 for temporal legibility does not rank this text in literary history. It says that, among the three versions, regular bells clarify time best. Likewise, a 2.97 mean does not condemn withheld bells everywhere. It records their cost inside one Saturday bakery queue. Keeping that scope explicit protects the audit from inflation. Small models are useful when their borders stay visible. The borders here are the fixed queue, the fixed ending, and the declared invention."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that bell placement changes the visible machinery of time. Version A has one bell ring, two clock mentions, and three people-ahead mentions. Version B has four bell rings, five clock mentions, and six people-ahead mentions. Version C has one bell ring, one clock mention, and two people-ahead mentions. The counts are small, but their pattern is clear. Regular bells invite the narrator to name time and position more often. That invitation matters because position information can improve waiting reactions [10]. In prose, the reader receives the same reassurance as the narrator. The queue stops being a vague crowd and becomes a measurable advance.\n\nSensory and dialogic counts move in the same direction. Version A contains six sensory details and four dialogue turns. Version B contains nine sensory details and seven dialogue turns. Version C contains five sensory details and three dialogue turns. The regular bell seems to create occasions for noticing. Each ring can release a smell, a joke, or a glance toward the oven. That finding fits the claim that occupied time feels shorter [12]. It also fits evidence that bakery aroma raises product salience [13]. In version B, sound and smell arrive as paired confirmations. In version C, smell must carry the whole promise alone. The result is intensity without much companionship.\n\nCoded scores sharpen the contrast among versions. Version B reaches a mean of 4.22 across the six literary goods. Version A reaches 3.25, and version C reaches 2.97. The advantage of B over C is 1.25 scale points. The advantage of B over A is 0.97 scale points. Those are large differences inside a deliberately narrow model. They do not prove that every chronicle needs four bells. They show that, in this queue, regular audible progress supports several goods at once. Temporal legibility rises from 1.9 in C to 4.6 in B. That is an increase of about 142 percent on the coded scale. Fairness rises from 2.2 in C to 4.3 in B, about 96 percent.\n\nFairness is the most socially interesting finding. A queue already promises order through visible arrival sequence. Research shows that structure alone can shape perceived justice [8]. Yet the withheld bell weakens that promise in the composite. Customers cannot tell whether bread is advancing behind the counter. Suspicion fills the silence, even though nobody cuts the line. Regular bells answer suspicion without a speech from the baker. They certify that work is proceeding in cycles. The narrator can forgive slow movement when production is audible. Version A sits between the extremes on fairness, at 2.6. One opening bell certifies the system, then leaves it unconfirmed. Trust decays as the minutes accumulate.\n\nSuspense tells a different and necessary story. Version C scores 4.4 on suspense, above B at 4.1 and A at 3.8. Withholding the bell creates a single withheld answer. Will the bread be ready when the narrator finally arrives? That question pulls the chronicle toward the counter. The cost is that neighbours become thinner as characters. Character individuation falls to 2.7 in C, against 3.9 in B. Dialogue turns also fall from seven to three. The queue becomes a corridor for one appetite. A chronicle usually wants the opposite movement. It wants the corridor to widen into a neighbourhood [1]. Suspense alone therefore cannot govern the genre judgement.\n\nPeople behind the narrator help explain the character effect. More people behind can improve affect during a queue wait [9]. Last place, by contrast, can increase switching and abandonment [11]. In version B, each bell prompts a small social recalibration. The narrator notices who has arrived and who has been served. Those notices give neighbours entrances, exits, and brief lines. In version C, attention narrows toward the silent oven. The three people behind matter less because the future feels blocked. The chronicle loses the downward comparison that makes waiting bearable. It also loses jokes that depend on shared timing. A bell, in short, is a cue for the chorus.\n\nGenre lightness produces the one score where B does not lead. Version A scores 4.2 on lightness, slightly above B at 4.0. A single opening bell leaves the prose freer to wander. The narrator can remember childhood Saturdays or watch pigeons outside. Regular bells keep returning attention to the task. That return is useful, but it can feel mechanical if overused. The difference is small, only 0.2 points. Still, it marks a real revision warning. A narrative clock should pace the chronicle, not police it. Writers could vary bell descriptions to avoid metronome prose. One ring could be bright, another muffled by trays. Variation would preserve rhythm while restoring ease.\n\nThe theoretical frame helps name that balance. Genette's duration categories show bells converting pause into scene [3]. Fludernik's experientiality shows why segmented time feels inhabitable [5]. Lefebvre's rhythms show production and appetite approaching eurhythmia [6]. Dialogic chronicle research shows why neighbour voices must survive [7]. Version B succeeds because it satisfies those frames together. It gives time a public measure without silencing the queue. Version C creates arrhythmia between smell and sound. The nose receives promises that the ear cannot confirm. Version A begins in eurhythmia and drifts toward uncertainty. The audit thus distinguishes three kinds of waiting, not merely three bell counts.\n\nFor teaching, the model offers a clean revision exercise. Students can move one timing device and recount the effects. They can ask whether fairness, suspense, or lightness should lead. They can also test a version with two bells instead of four. That exercise fits the chronicle genre because the scene stays ordinary. It also teaches that structure is not only plot order. A repeated sound can be structure at the scale of a paragraph. The evidence here is composite and declared, so claims stay modest. Within those limits, the finding is robust across counts and scores. Regular bells make waiting legible, fair, social, and sensory. Withholding the bell buys suspense by taxing almost everything else.\n\nA position by position reading shows the mechanism in motion. The narrator begins ninth, with eight people ahead and three behind. After the first bell in version B, seven people remain ahead. After the second bell, five remain, and the counter feels reachable. After the third bell, three remain, and ordering choices begin. The narrator rehearses quantities, coins, and a greeting for the baker. The fourth bell coincides with arrival and warm bread. Each ring therefore converts waiting into a smaller, named remainder. Version C offers no such staircase. The narrator is ninth, then somehow at the counter. Summary must swallow the middle, or description must stretch it. Either choice taxes the chronicle's social surface.\n\nFairness in the composite is not only about arrival order. It also concerns kindness inside that order. Suppose the older woman is invited ahead by a neighbour. In version B, the queue can absorb that gift calmly. Everyone knows roughly how much time the gift costs. In version C, the same kindness may look like queue jumping. Uncertainty makes generosity harder to read. That contrast is a finding about interpretation, not about manners. Public timing signals protect private decency. They give witnesses a shared measure for judging exceptions. A chronicle can dramatise that protection in one exchanged glance. Few abstract claims about fairness survive contact with a hungry queue. The bell helps this one survive.\n\nThe two-bell mental control also deserves discussion. Many real chronicles would probably choose that middle path. Two bells would segment the wait without metronome regularity. Suspense could remain higher than in version B. Lightness could recover the small deficit observed against version A. The audit does not code that variant, so no score is claimed. Its plausibility still limits the headline finding. Four bells win inside this controlled comparison. They are not a recipe for every bakery, market, or bus stop. Genre judgement must weigh scene length and narrator temperament. A dreamy narrator may need fewer public signals. A comic narrator may thrive on relentless ringing. The framework supports that judgement instead of replacing it.\n\nGeneralisation beyond bakeries should stay equally careful. A pharmacy queue has anxiety that bread cannot sweeten. A ticket queue has scarcity that can poison fairness. A school canteen queue has friendship performed through saving places. Each setting has its own timing devices and advance signals. Shutters, screens, whistles, and announcements can play the bell's role. The audit questions transfer more safely than the scores. Where does the scene announce progress? Who hears that announcement, and who is excluded? What happens to character when the signal is withheld? Those questions travel across everyday genres. The numeric answers belong to this composite bakery alone."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to test the oven timer bell as a narrative clock. The Saturday bakery queue chronicle was built as a declared invented composite. Three versions kept the same queue, narrator, characters, waiting, and ending. Only bell placement changed across the versions. The method compared countable markers and coded six literary goods. Those goods were temporal legibility, suspense, fairness, character individuation, sensory grounding, and genre lightness. The results show a clear ordering of the versions. Four evenly spaced bells reached a mean score of 4.22. A single opening bell reached 3.25, and a withheld final bell reached 2.97.\n\nThe withheld bell was not useless in the chronicle. It produced the strongest suspense, at 4.4 on the coded scale. Its weakness was the price paid elsewhere in the scene. Temporal legibility and fairness fell when waiting had no public rhythm. Character individuation and sensory grounding also thinned. The regular bell joined queue position, rhythm, and the smell of bread. It made waiting readable without turning the chronicle into a timetable. Genre lightness remained the one caution for the regular version. A single opening bell was slightly lighter, though far less legible.\n\nThe conclusion is that minor timing devices deserve explicit audit. In this chronicle genre, the oven timer bell is not decoration. It is a narrative clock that distributes fairness, suspense, and companionship. This contribution offers a novel framework for writers, teachers, and readers. It also leaves a clear next step for empirical work. Real readers could judge the three versions without knowing the design. Until then, the composite model supports a modest theoretical claim. When a queue must wait, let the room occasionally say that time is working.\n\nThe framework also clarifies what revision should protect first. If suspense is the goal, withholding the bell is a legitimate choice. The writer should then rebuild character and sensory grounding elsewhere. Extra dialogue, memory, or street detail could repay the tax. If fairness and companionship lead, regular bells earn their place. The writer should vary their description to protect genre lightness. If lightness leads, one opening bell may be enough. The writer should accept weaker temporal legibility as the price. Those are usable trade-offs for a Saturday bakery queue chronicle. They turn instinct about rhythm into an explicit narrative clock decision.\n\nFor readers, the lesson is a habit of listening. Everyday literary forms often hide structure inside ordinary sounds. A timer bell can segment waiting, certify fairness, and cue neighbours. It can also be withheld to sharpen suspense at a cost. The objective, method, results, and conclusion of this audit align on that point. Waiting is never only duration in a chronicle. Waiting is rhythm made social, and rhythm made audible. The oven timer bell lets a small genre prove it.\n\nThat habit of listening also returns dignity to minor forms. A chronicle about a bakery queue need not apologise for its scale. Its smallness is what lets structure be heard so clearly. Four bells, one bell, or a withheld bell change the social meaning of waiting. They redistribute suspense, fairness, character, sensory grounding, and genre lightness. The narrative clock is therefore a genre instrument, not a gimmick. Writers can tune it, teachers can demonstrate it, and readers can hear it. The bread arrives either way, warm in its paper bag. What changes is whether the queue arrives together."
+    }
+  ],
+  "slug": "saturday-bakery-queue-chronicle-oven-timer-bell-narrative-clock-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Countable markers by bell placement in the declared invented composite chronicle.",
+      "rows": [
+        [
+          "Version",
+          "Bell rings",
+          "Clock mentions",
+          "People-ahead mentions",
+          "Sensory details",
+          "Dialogue turns"
+        ],
+        [
+          "A: opening bell only",
+          "1",
+          "2",
+          "3",
+          "6",
+          "4"
+        ],
+        [
+          "B: bell every six minutes",
+          "4",
+          "5",
+          "6",
+          "9",
+          "7"
+        ],
+        [
+          "C: withheld final bell",
+          "1",
+          "1",
+          "2",
+          "5",
+          "3"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Six literary-good scores by bell placement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "A: opening",
+          "B: every six minutes",
+          "C: withheld"
+        ],
+        [
+          "Temporal legibility",
+          "2.4",
+          "4.6",
+          "1.9"
+        ],
+        [
+          "Suspense",
+          "3.8",
+          "4.1",
+          "4.4"
+        ],
+        [
+          "Fairness",
+          "2.6",
+          "4.3",
+          "2.2"
+        ],
+        [
+          "Character individuation",
+          "3.1",
+          "3.9",
+          "2.7"
+        ],
+        [
+          "Sensory grounding",
+          "3.4",
+          "4.4",
+          "3.0"
+        ],
+        [
+          "Genre lightness",
+          "4.2",
+          "4.0",
+          "3.6"
+        ],
+        [
+          "Mean",
+          "3.25",
+          "4.22",
+          "2.97"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "The Oven Timer as Narrative Clock: Waiting and Rhythm in a Saturday Bakery Queue Chronicle"
+}

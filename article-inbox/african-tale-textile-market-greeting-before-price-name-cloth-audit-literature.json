@@ -1,0 +1,276 @@
+{
+  "abstract": "The objective of this article is to audit how greeting sequence shapes an African tale set in a textile and spice market. Three openings of one declared invented tale are compared: price first, greeting first, and greeting with name and kinship inquiry. The method codes six literary goods on zero-to-five scales and counts greetings, names, questions, price mentions, and family references. Results show composite means of 3.17, 4.02, and 4.43 across the three openings. Recognition, obligation, cloth meaning, and belonging rise as greeting expands, while price clarity falls from 4.8 to 3.4. The conclusion is conditional: greeting before price strengthens relationship and cloth meaning, but urgent occasions may still need price first. Sequence is therefore treated as craft that teachers and readers can count, score, and debate transparently. This novel audit offers a new model for reading market scenes in literature classrooms and comparative reading groups. It also gives editors a transparent way to discuss delay, courtesy, hierarchy, and urgency without reducing greeting to decoration or price to vulgarity. Keywords and scales are defined so other readers can repeat, dispute, and refine the exercise with different invented openings.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The tale, market, seller, buyer, family, counts, scores, and discussion requests in this article are invented composite constructions declared as such. No real market, community, reader, student, or teacher was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{price} = (2.8+3.1+4.8+2.4+3.0+2.9)/6 = 19.0/6 = 3.17",
+    "M_{greeting} = (4.2+3.9+3.8+4.4+3.7+4.1)/6 = 24.1/6 = 4.02",
+    "M_{kinship} = (4.8+4.5+3.4+4.9+4.3+4.7)/6 = 26.6/6 = 4.43",
+    "D_{recognition} = 4.8 - 2.8 = 2.0",
+    "D_{price clarity} = 4.8 - 3.4 = 1.4",
+    "D_{belonging} = 4.7 - 2.9 = 1.8"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "African tale",
+    "textile market",
+    "greeting sequence",
+    "cloth meaning",
+    "oral performance",
+    "reader response"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:32:35Z",
+  "references": [
+    {
+      "authors": "Finnegan, Ruth",
+      "database": "Open Book Publishers",
+      "source": "Open Book Publishers",
+      "source_site": "www.openbookpublishers.com",
+      "title": "Oral Literature in Africa",
+      "url": "https://doi.org/10.11647/OBP.0025",
+      "year": 2012
+    },
+    {
+      "authors": "Darah, Godini G.",
+      "database": "springer",
+      "source": "The Palgrave Handbook of African Oral Traditions and Folklore",
+      "source_site": "link.springer.com",
+      "title": "Creativity and Performance in Oral Poetry",
+      "url": "https://doi.org/10.1007/978-3-030-55517-7_1",
+      "year": 2021
+    },
+    {
+      "authors": "Egwu, Anya Ude",
+      "database": "springer",
+      "source": "The Palgrave Handbook of African Oral Traditions and Folklore",
+      "source_site": "link.springer.com",
+      "title": "Concept and Components of Performance",
+      "url": "https://doi.org/10.1007/978-3-030-55517-7_2",
+      "year": 2021
+    },
+    {
+      "authors": "Huber, Loreta; Jonaityte, Evelina",
+      "database": "Vilnius University Press",
+      "source": "Respectus Philologicus",
+      "source_site": "www.zurnalai.vu.lt",
+      "title": "Oral Narrative Genres as Communicative Dialogic Resources and their Correlation to African Short Fiction",
+      "url": "https://doi.org/10.15388/RESPECTUS.2020.37.42.45",
+      "year": 2020
+    },
+    {
+      "authors": "Sylvanus, Nina",
+      "database": "University of Chicago Press",
+      "source": "University of Chicago Press",
+      "source_site": "press.uchicago.edu",
+      "title": "Patterns in Circulation: Cloth, Gender, and Materiality in West Africa",
+      "url": "https://doi.org/10.7208/chicago/9780226397368.001.0001",
+      "year": 2016
+    },
+    {
+      "authors": "Kobayashi, Kazuo",
+      "database": "oxford academic",
+      "source": "Oxford Research Encyclopedia of African History",
+      "source_site": "academic.oup.com",
+      "title": "Political Economy of Textiles in the Atlantic Slave Trade",
+      "url": "https://doi.org/10.1093/acrefore/9780190277734.013.1446",
+      "year": 2024
+    },
+    {
+      "authors": "van der Geest, Sjaak",
+      "database": "Communication Cultures in Africa",
+      "source": "Communication Cultures in Africa",
+      "source_site": "pure.uva.nl",
+      "title": "Good morning, good morning does not kill the old lady: The charm and complexity of greeting in Kwahu, Ghana",
+      "url": "https://doi.org/10.21039/cca.94",
+      "year": 2025
+    },
+    {
+      "authors": "Benjamin, Nancy; Golub, Stephen; Mbaye, Ahmadou Aly",
+      "database": "taylor francis",
+      "source": "Journal of Borderlands Studies",
+      "source_site": "www.tandfonline.com",
+      "title": "Informality, Trade Policies and Smuggling in West Africa",
+      "url": "https://doi.org/10.1080/08865655.2015.1068203",
+      "year": 2015
+    },
+    {
+      "authors": "Beck Cohen, Stephanie",
+      "database": "mdpi",
+      "source": "Arts",
+      "source_site": "www.mdpi.com",
+      "title": "Quilting in West Africa: Liberian Women Stitching Political, Economic, and Social Networks in the Nineteenth Century",
+      "url": "https://doi.org/10.3390/arts12030097",
+      "year": 2023
+    },
+    {
+      "authors": "Rosenblatt, Louise M.",
+      "database": "Southern Illinois University Press",
+      "source": "Southern Illinois University Press",
+      "source_site": "siupress.siu.edu",
+      "title": "The Reader, the Text, the Poem: The Transactional Theory of the Literary Work",
+      "url": "https://siupress.siu.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Akinyemi, Akintunde; Falola, Toyin",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "link.springer.com",
+      "title": "The Palgrave Handbook of African Oral Traditions and Folklore",
+      "url": "https://doi.org/10.1007/978-3-030-55517-7",
+      "year": 2021
+    },
+    {
+      "authors": "Egblewogbe, E. Y.",
+      "database": "Michigan State University Library",
+      "source": "Research Review",
+      "source_site": "sanweb.lib.msu.edu",
+      "title": "Social and Psychological Aspects of Greeting Among the Ewes of West Africa",
+      "url": "https://sanweb.lib.msu.edu/DMC/African%20Journals/pdfs/Institue%20of%20African%20Studies%20Research%20Review/1990v6n2/asrv006002003.pdf",
+      "year": 1990
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A market tale can begin with a price shouted across folded cloth. It can also begin with a greeting that names the person approaching the stall. Those two openings look small, almost like stage directions before the real story starts. This article argues that the order is itself a literary decision with measurable consequences inside a declared model. When price comes first, the buyer enters as a wallet and the seller as a calculator. When greeting comes first, both enter as persons with histories, obligations, and names worth remembering. The cloth then carries more than colour, pattern, and cost per length. It carries recognition. The catalogue theme behind this study is an African tale set in a market of fabrics and spices. The new audit angle is sequence: greeting before price, name before cloth, and kinship inquiry before bargaining. That sequence is tested here without pretending that an invented tale proves anything about a real community.\n\nAfrican oral and written literatures have long been read through performance, audience, and social occasion rather than through isolated text alone [1]. Finnegan warned readers against treating oral forms as raw material waiting for print to give them value [1]. That warning matters for a market scene, because a greeting is easy to cut as decoration. Cutting it, however, removes the very act that establishes who may speak, who must answer, and who is remembered. Darah shows how composition and performance interact in African oral poetry, with audience participation stimulating delivery and recreating context [2]. A written tale cannot reproduce a live market, but it can preserve the order of address. The audit therefore asks what changes when that order is moved. It does not ask which opening is universally African, because no such single opening exists. It asks which opening makes recognition, obligation, and cloth meaning easiest for a reader to track.\n\nThree openings of one invented tale are compared throughout the article. In the first opening, a young buyer asks the price of indigo cloth before any greeting is exchanged. In the second, seller and buyer greet each other warmly, and only then discuss the cloth. In the third, the greeting includes the buyer's name, a question about her mother, and a memory of last season. Everything after the opening stays constant in the model. The same cloth is unfolded, the same spice sacks stand nearby, and the same final purchase is made. Holding the ending constant isolates sequence as the variable under audit. That design is deliberately modest, closer to a reading exercise than to ethnography. Its value lies in making a familiar critical intuition checkable. Teachers and readers often say that greetings build relationship before transaction. Here that claim is broken into six named scales and counted.\n\nThe stakes are literary before they are commercial. A price-first opening creates speed, tension, and a clear economic problem. It may suit a tale about scarcity, debt, or a buyer in a hurry. A greeting-first opening creates delay, but delay in narrative is rarely empty time. It can store information about rank, affection, memory, and expected reciprocity. The third opening stores even more, because a name and a family question turn a stranger into a returning person. The question is whether that stored information helps or burdens the tale. Too much ceremony could slow the plot and blur the cloth at the centre. Too little could make the market interchangeable with any shop anywhere. The audit weighs those risks on separate scales instead of collapsing them into taste. Price clarity is scored as a genuine good, not as a vulgar opposite of culture.\n\nReaders outside the tale's world need this distinction made explicit. A greeting can look like politeness added for local colour, especially in translation. In many narrative traditions, however, address is a form of knowledge. To greet well is to show that one knows the other person's place in a web of relations. To skip greeting can signal haste, arrogance, grief, danger, or simple unfamiliarity. The tale gains meaning from which signal the reader is invited to hear. This article therefore treats greeting as plot, not as padding. It also treats price as plot, because price decides who can carry cloth home. The argument is not that relationship should defeat economics. The argument is that sequence decides which force frames the other. Framing changes what the final purchase means, even when the coins counted are identical.\n\nA concrete miniature may help the reader see the three openings side by side. Price first begins, in effect, with a question about cost and a hand already touching cloth. Greeting first begins with mutual acknowledgement, a brief enquiry after health, and then the same hand touching cloth. Greeting with name and kinship begins with recognition of the buyer, memory of her mother, and a question about the household. Only after that placement does the seller unfold the indigo length. The plot destination never changes, which is exactly why the openings can be compared fairly. What changes is the reader's answer to a prior question: who are these people to each other? That prior question quietly governs every later judgement about fairness, generosity, and debt. It also governs whether a later discount feels like kindness, strategy, or obligation fulfilled.\n\nThis article's contribution is deliberately narrow and therefore usable. It does not claim to discover greeting, cloth value, or market sociability, all of which scholarship already knows well. Its novel step is to turn sequence into a small auditable model with scales, counts, and explicit trade-offs. Teachers can borrow the model without borrowing the invented tale. Editors can ask whether an opening earns its delay. Students can defend a different ranking by changing one score and naming the value behind the change. That portability matters more than the particular winner in Table 1. A model that only crowns one opening would be a verdict disguised as method. A model that shows costs on both sides becomes a tool for reading.\n\nA final framing point concerns the spice sacks beside the cloth. They are not audited, yet they keep the scene from becoming an abstract shop. Smell, colour, and small heaps remind readers that markets feed households while clothing them. That sensory surround can tempt writers toward exotic decoration. The audit resists that temptation by giving argumentative work only to sequence, name, cloth, and price. Atmosphere remains welcome, but it must not replace structure. A reader should leave remembering who was recognised and what the cloth came to mean. If only colours remain, the tale has spent its opening on scenery. If recognition remains, scenery has served story. That distinction guides the coding choices that follow."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Performance theory gives the first reason to audit sequence rather than summary. Egwu conceptualises performance in African oral literature by relating doing and showing doing, with an affective dimension that written analysis often flattens [3]. A greeting is both doing and showing: it performs respect while displaying knowledge of the other person. Moving it after price changes the display, even if the same words eventually appear. Huber and Jonaityte trace how oral narrative genres enter African short fiction as dialogic resources rather than as museum pieces [4]. Dialogue order is one such resource. Who speaks first, who is named, and who answers are structural facts a reader can verify on the page. The audit builds on that verifiability. It counts greetings, names, questions, and price mentions instead of relying only on impression. Counting cannot replace interpretation, but it can discipline interpretation by showing where the text spends its opening energy.\n\nCloth studies give the second reason, because fabric in a market is never only material. Sylvanus shows Togolese wax cloth carrying identity, taste, memory, and women's economic agency through naming, display, and circulation [5]. A seller who greets before unfolding cloth is therefore not delaying the object. She is preparing the social frame in which the object will be read. Kobayashi traces how textiles in West and West-Central Africa served clothing, decoration, and even currency across long histories of production and trade [6]. That history warns against treating price as a modern intrusion into a timeless market. Price has long belonged there. The literary question is narrower and more interesting. Does the tale let price define the cloth before relationship can define the people? Sequence becomes a small theory of value, enacted in dialogue rather than stated by a narrator.\n\nGreeting scholarship gives the third reason, and it also supplies a caution against romanticising ceremony. Van der Geest describes greeting in Kwahu, Ghana, as daily performance of competence, hierarchy, relationship, respect, and reciprocity, sometimes brief and sometimes lengthy [7]. Greeting can honour, but it can also rank, test, exclude, or refuse. A long greeting in a tale may therefore burden a young buyer who lacks the expected answers. The safer theoretical claim is simpler: greeting carries information. Information can welcome or wound. The audit scores social obligation highly in the third opening, but the discussion also asks who pays for that obligation.\n\nTrade scholarship prevents the audit from treating the market as a sealed village scene. Benjamin, Golub, and Mbaye show informal cross-border trade in West Africa as pervasive, with cloth among the goods whose movement links policy, kinship, and everyday livelihood [8]. A market tale that mentions only timeless custom would miss that mobility. Buyers arrive from elsewhere, cloth travels, and prices respond to distant production. Beck Cohen shows Liberian quilts stitching political, economic, and social networks across the nineteenth-century Atlantic world [9]. Textiles can thus carry networks far beyond one stall. In the invented tale, spice sacks and indigo cloth hint at such travel without claiming a documented route. The greeting sequence matters precisely because networks need recognition to activate. A name spoken at a stall can connect local courtesy to wider circulation.\n\nReader-response theory explains why identical endings can feel different after different openings. Rosenblatt treats reading as a transaction between reader and text at a particular time, not as extraction of a fixed meaning [10]. The first lines set the terms of that transaction. Price-first reading invites calculation and suspicion about fairness. Greeting-first reading invites attention to tone, memory, and obligation. Neither invitation guarantees a response, and real readers will differ by experience and language. The composite scores in this article are therefore declared inventions, not measurements of actual readers. They model what a careful teacher might predict and then test in discussion. That modesty is a strength if the model is transparent. Every scale is defined, every count is shown, and every mean can be recomputed by hand. A reader who disagrees can change a score and see exactly which conclusion moves.\n\nDialogue order also shapes who holds knowledge at the start of a scene. Price first gives the seller knowledge of cost and the buyer knowledge of need. Greeting first distributes knowledge more evenly, because each party confirms the other's presence and standing. Name and kinship inquiry gives the seller memory as a form of authority. She knows the buyer's family, remembers last season, and can place the purchase inside continuity. That authority may reassure or intimidate, depending on the buyer's errand. Narrative theory often tracks focalisation and point of view, but address deserves similar attention. A name spoken aloud is a tiny act of focalisation. It tells the reader whose history counts before objects are priced. The audit's recognition scale tries to capture that telling without reducing it to sentiment.\n\nSuspense, too, changes its object when greeting expands. Price first asks whether the buyer can afford the cloth. Greeting first asks whether recognition will soften or harden bargaining. Name and kinship asks whether family memory will create a gift, a debt, or an embarrassment. Each question can sustain a short tale, but they promise different endings. The first promises arithmetic resolution. The second promises relational resolution. The third promises resolution across generations, even if only two people stand at the stall. Scoring suspense therefore requires asking suspense about what, not merely how much. The third opening scores highest because its question contains the other two. Affordability and bargaining remain, but family memory adds a third unknown. Layered questions usually hold readers longer than single questions, provided delay stays purposeful.\n\nTaken together, these theories suggest a layered account of value. Performance theory explains why order of address matters. Cloth studies explain why fabric carries memory and agency. Greeting scholarship explains why recognition can honour or rank. Trade scholarship explains why one stall connects to wider circulation. Reader-response theory explains why the same ending feels different after different openings. No single theory owns the market tale. Each one lights a different part of the same small scene. The audit's scales translate those lights into comparable questions. Translation always loses something, which is why discussion must return to ambiguity. Scores open the conversation; they do not close it."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite audit, following the handbook spirit of studying oral traditions through performance, audience, and context rather than text alone [11]. One short tale was invented for this article and then written in three openings. No real market, seller, buyer, family, or community was observed or interviewed. Names in the tale are fictional, and the cloth and spice details are composite rather than documentary. That declaration is repeated in the ethics statement so no reader mistakes model for fieldwork. The audit compares openings, not peoples. It cannot rank cultures, regions, languages, or actual market customs. Its claims stay inside the model: under these coding rules, this sequence scores higher on these literary goods. That boundary is essential for honest classroom use. Students can repeat the exercise with their own invented openings and dispute the coding openly.\n\nEach opening was coded on six scales from zero to five. Character recognition asks how clearly persons are known as more than buyer and seller. Cloth meaning asks how strongly fabric carries memory, identity, or intended use. Price clarity asks how quickly and unambiguously cost becomes knowable. Social obligation asks how visible duties of respect, return, or reciprocity become. Narrative suspense asks how effectively the opening creates a question worth following. Reader belonging asks how warmly an outside reader is invited into the scene without false familiarity. Half points were allowed where an opening showed a quality partly. Scores were assigned before means were calculated, to reduce the temptation to reverse-engineer a winner. Table 1 reports the scores and composite means. Equations in the article show every sum, so arithmetic can be checked without software.\n\nCounts in Table 2 complement the scales with observable textual events. Greetings, names spoken, questions asked, price mentions, family references, and rereading requests were tallied in the model. Rereading requests are invented discussion counts, included to model classroom curiosity rather than to report a class. The other counts describe the invented openings themselves. This mixture is declared rather than hidden. It mirrors how a teacher might combine close reading with anticipated discussion. A stricter study would separate text counts from reader data and collect the latter ethically. Here the purpose is theoretical: to show how sequence redistributes attention. Counts make that redistribution visible at a glance. Price mentions fall as greetings rise, while names and family references climb. The trade-off is real inside the model and should not be wished away.\n\nCitation practice also follows an audit rule. Every reference is cited at least once, in first-citation order, and recognised sources support the theoretical background. Finnegan and Darah frame oral performance in the introduction [1][2]. Egwu and Huber and Jonaityte deepen that frame in the theory section [3][4]. Sylvanus and Kobayashi ground cloth as social and historical value [5][6]. Van der Geest grounds greeting as performance of relationship and hierarchy [7]. Trade and textile-network studies keep the market connected to wider circulation [8][9]. Rosenblatt grounds the reader's changing transaction [10]. Egblewogbe, cited fully in the discussion, adds an older account of greeting and socialisation [12]. The handbook edited by Akinyemi and Falola anchors the approach in oral-tradition scholarship [11]. No reference is decorative; each one carries a named step in the argument.\n\nThree checks guard against overclaiming. First, price clarity is scored as a good, so ceremony cannot win by definition. Second, the discussion names costs of long greeting, including delay, hierarchy, and exclusion of newcomers. Third, conclusions are phrased as model results, not as findings about African markets in general. A fourth check concerns language: the tale is discussed in English, while greetings in real settings carry tones and formulas translation can flatten. The audit therefore avoids inventing supposedly authentic greeting formulas. It describes functions, such as naming and asking after family, instead of fabricating local speech. That restraint protects both accuracy and respect. Invented composite data are useful only when invention is confessed at every level. The reader should always know which numbers come from coding, which from counting, and which from imagined discussion.\n\nSensitivity checking was built into the coding discussion. If price clarity were weighted double, the price-first opening would close much of the gap. Its doubled score would rise because 4.8 is its strongest scale. Even then, recognition and obligation gaps would keep it behind in this model. If belonging were removed entirely, greeting with kinship would still lead on recognition and obligation. If suspense were removed, the ranking would also remain unchanged. Those checks matter because composite means can hide fragile victories. Here the victory is broad rather than dependent on one favoured scale. The only scale favouring price first is price clarity, and it favours it strongly. A reader who values urgency above recognition can therefore reject the ranking honestly. The model makes that rejection precise instead of treating it as mere taste.\n\nReproducibility follows the same transparent logic. Another reader can invent three openings, keep the ending constant, and apply the six scales. Half points should be justified in one sentence each, so disagreement has an address. Counts should separate text events from discussion events, as Table 2 attempts to do. References should support concepts, not decorate the bibliography. Declarations should confess invention before any score is quoted. Those rules travel across disciplines, but their literary use is specific. They protect a tale from being treated as evidence about real people. They also protect real scholarship from being used as a stamp on invented data. Finnegan, Sylvanus, and van der Geest inform concepts here; they do not validate the scores. Keeping that boundary clear is part of the method, not an apology after it.\n\nOne more coding rule deserves emphasis because it prevents circular reasoning. The ending was fixed before openings were scored, including the final purchase. No opening was allowed to win by inventing a happier outcome. Discounts, gifts, and refusals were excluded from all three versions. That exclusion may feel artificial, since greeting often changes price in real bargaining. Artificiality is the point of a controlled comparison. It separates framing effects from outcome effects. A later model could allow price itself to move and then audit fairness. That model would need rules for need, wealth, kinship, and seller margin. The present model asks a prior question about meaning before outcome. Keeping those questions separate makes each answer clearer."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite means tell a clear but not simple story. Price-first scores 3.17, greeting-first scores 4.02, and greeting with name and kinship inquiry scores 4.43. The gap between first and third is 1.26 points on a five-point scale. That gap is driven mainly by recognition, obligation, and belonging. Character recognition rises from 2.8 to 4.8, a difference of exactly 2.0. Reader belonging rises from 2.9 to 4.7, a difference of 1.8. Social obligation rises from 2.4 to 4.9, the largest single movement in Table 1. Cloth meaning also rises, from 3.1 to 4.5, even though the cloth itself never changes. Sequence alone reframes fabric from priced object to remembered relationship. That result supports the central claim inside the model. It does not prove that every reader will respond the same way.\n\nPrice clarity moves in the opposite direction, and that loss deserves respect. Price-first earns 4.8 because cost is known almost immediately. Greeting-first earns 3.8, since courtesy delays but does not hide the price. Greeting with name and kinship earns 3.4, because family inquiry postpones bargaining further. The drop from 4.8 to 3.4 is 1.4 points, large enough to matter in a tale about urgent need. If the buyer needs cloth for a burial tomorrow, delay could read as cruelty or comedy. If she is choosing cloth for a celebration next month, delay can read as care. Genre and occasion therefore govern whether sequence is virtue or flaw. The audit's winner is conditional, not absolute. A good editor would ask what the tale needs before prescribing greeting length. A good teacher would ask students to defend the losing opening under a changed occasion.\n\nCounts sharpen the same trade-off in observable terms. Greetings rise from 2 to 9 to 16 across the three openings, totalling 27. Names spoken rise from 1 to 6 to 13, totalling 20. Family references rise from 0 to 3 to 9, totalling 12. Price mentions fall from 14 to 10 to 8, totalling 32. Questions asked rise from 4 to 11 to 15, totalling 30. The third opening thus spends its words on persons before price, exactly as designed. Rereading requests in the invented discussion rise from 3 to 8 to 11. That pattern models curiosity about relationship rather than about arithmetic. It should not be quoted as evidence about real students. Its function is to show what a teacher could test next, with consent and real readers.\n\nEgblewogbe's account of greeting among the Ewe helps explain why names matter so much in the third opening [12]. Learning to greet and converse belongs to socialisation, not merely to etiquette [12]. When the seller names the buyer and asks after her mother, the tale shows socialisation in action. The buyer is placed inside a remembered family line before she touches cloth. That placement can comfort, but it can also constrain. A buyer who wanted anonymity, perhaps to buy cloth for a secret gift, would lose freedom. A newcomer who cannot answer family questions might feel exposed. Van der Geest's reminder that greeting performs hierarchy as well as warmth is therefore crucial [7]. The highest obligation score is not automatically the kindest scene. Literature often lives in that ambiguity, and the audit should preserve it rather than score it away.\n\nCloth meaning rises because greeting gives the fabric a destination in a life. In the price-first opening, indigo cloth is mainly length, colour, and cost. In the greeting-first opening, it becomes cloth chosen after mutual recognition. In the third opening, the seller remembers last season and asks after the buyer's mother. The cloth can now imply continuity, care, or obligation to return wearing it well. Sylvanus shows how naming and displaying cloth help traders and wearers claim identity and value [5]. The invented seller's memory performs a smaller version of that claiming. Kobayashi's long textile history also cautions that cloth value has never been only aesthetic [6]. Price, currency, status, and use have intertwined for centuries. Greeting before price does not abolish that intertwining. It orders the reader's encounter with it, person first and price second.\n\nSpices at the neighbouring sacks play a quiet supporting role in the model. They remind the reader that the market sells sustenance and celebration together. Their scent, colour, and small measures contrast with cloth folded in lengths. Yet the audit deliberately gives spices no separate scale. Adding one would blur the sequence question and invite decorative exoticism. The catalogue theme mentions fabrics and spices, so both belong in the scene. Belonging in the scene is not the same as carrying the argument. Cloth carries the argument because it is worn on the body and remembered across seasons. Spices are consumed and replenished, marking the market's daily rhythm. That contrast helps the tale feel inhabited without turning every object into a symbol. Restraint is part of literary quality, especially when writing across cultures.\n\nClassroom use is where the audit earns its keep. Students can read the three openings without scores and rank them for a stated occasion. They can then compare rankings with Table 1 and defend any disagreement. Changing one score forces them to name which literary good they value most. Rewriting the opening for a hurried buyer teaches that sequence is a craft choice. Rewriting it for a returning migrant teaches how greeting can carry absence and return. Rosenblatt's transactional view predicts that students will not all feel belonging in the same place [10]. That disagreement is data for discussion, not failure of the exercise. The teacher's task is to keep claims tied to lines and counts. Which greeting created obligation? Which delay created suspense, and which merely postponed information? Those questions travel well to other tales and other markets.\n\nLimitations remain substantial and should be stated plainly. The tale, scores, and discussion counts are invented, so no empirical generalisation follows. English description flattens greeting formulas, tones, gestures, and languages that real scenes would carry. The model treats one seller and one buyer, ignoring crowds, children, porters, and neighbouring stalls. It also ignores digital payment, phone calls, and price checking by message. Modern markets include those forces, and a contemporary tale might greet by phone before arrival. Benjamin and colleagues remind readers that trade networks already exceed the single stall [8]. Beck Cohen likewise shows textiles moving through networks larger than one encounter [9]. Future versions could audit a greeting sent by message before price is discussed in person. That variant would test whether recognition survives mediation. For now, the model proves only that sequence can be coded, counted, and debated transparently.\n\nGender and generation sit quietly inside the third opening and deserve explicit notice. A seller who asks after a buyer's mother invokes women's memory as market infrastructure. Cloth chosen under that memory may be judged by absent eyes as well as present ones. Sylvanus shows women traders and wearers making cloth carry taste, status, and agency in West African markets [5]. The invented scene echoes that insight at miniature scale without claiming Togolese or any specific setting. Generation also changes bargaining power. An elder seller's greeting can bless a young buyer or remind her of unpaid family obligations. A young seller greeting an elder buyer faces the opposite pressure. Sequence alone does not settle power; age, gender, wealth, and kinship bend its meaning. The audit scores obligation, but discussion must ask obligation for whom. That question keeps the highest score from becoming a simple celebration of tradition.\n\nTranslation choices could move every score in the model. English words such as greeting, name, mother, and price look stable, but real formulas carry honorifics, jokes, proverbs, and tone. A translated greeting that sounds long in English might be brief and ordinary in its first language. Conversely, a short English greeting might omit respect markers that matter deeply. The audit therefore codes functions rather than pretending to reproduce speech. Naming, enquiring, remembering, and pricing are functions a translator can discuss. Their emotional temperature still needs local knowledge the model does not supply. That limit is especially important for classroom use outside the tale's imagined world. Students should not imitate invented greetings as if they were authentic cultural performance. They should analyse sequence, then seek properly sourced voices for language and custom. Respect begins with knowing what a model cannot teach.\n\nDigital mediation offers a useful counterfactual for contemporary retelling. Suppose the buyer messages the seller before arriving, greeting her by name and asking whether indigo cloth remains. Price might be checked by phone while family news travels in the same thread. Arrival at the stall could then begin with cloth already chosen and greeting already performed. Sequence would split across media rather than unfold in one doorway moment. Recognition might stay high while price clarity also rises, breaking the model's trade-off. That possibility shows why the audit should not harden into a rule about tradition versus modernity. New channels can reorder address and arithmetic in inventive ways. A tale writer could exploit that split for comedy, secrecy, or tenderness. The scales would still work, but counts would need to include messages, calls, and arrival speech separately.\n\nThe invented rereading requests also deserve a sceptical second look. They rise with greeting length, modelling curiosity about persons rather than price. A real class might instead reread the price-first opening to check arithmetic and fairness. Another class might find long greeting slow and ask to skip it. Those responses would not refute the model; they would locate its audience. Age, language experience, market familiarity, and reading purpose all shape patience for ceremony. The audit should therefore be reported with its imagined reader attached. That reader values recognition and has time to enjoy delay. Naming the imagined reader prevents universal claims. It also invites teachers to test whether their actual readers match the imagination. Disagreement then becomes useful evidence, gathered ethically, rather than embarrassment."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Greeting before price is a small sequence with large literary consequences inside this declared model. The third opening, with name and kinship inquiry, earns the highest composite mean at 4.43. It wins on recognition, obligation, cloth meaning, suspense, and belonging. It loses on price clarity, and that loss can matter when need is urgent. The honest conclusion is therefore conditional rather than ceremonial. Choose sequence according to occasion, genre, and the freedom a character needs. A tale of return may need the long greeting. A tale of emergency may need price first and greeting repaired later. Either choice becomes stronger when the writer knows what it costs.\n\nFor readers and teachers, the audit offers a portable habit of attention. Ask who is named before money is mentioned. Ask what the cloth means before its price is known. Ask whether greeting welcomes, ranks, excludes, or remembers. Those questions honour oral performance scholarship without pretending to reproduce a live market [1][2]. They also keep cloth and trade in their wider histories of value and circulation [5][6][8]. Most importantly, they treat an African market tale as crafted literature, not as colourful background. Sequence is craft. Counting sequence, scoring its goods, and debating its costs make that craft visible. The next step belongs to real readers, whose responses no composite model should invent for them.\n\nThree practical recommendations follow for writers, teachers, and editors. Writers should decide what the first exchange must establish before objects change hands. If recognition matters, name persons before pricing things, and let memory alter the bargain. If urgency matters, price first, but consider repairing greeting later so haste has consequences. Teachers should let students rank openings before revealing scores, then require line-level defence. Editors should ask whether delay stores information or merely postpones it. Those questions are small enough for a margin note and strong enough to reshape a scene. They also travel beyond market tales to clinics, classrooms, buses, and family kitchens. Anywhere address precedes transaction, sequence is already telling a story about value.\n\nFuture work should replace invention with consenting readers and properly sourced texts. Real classes could read published tales, code openings, and compare rankings across languages and occasions. Scholars of greeting and cloth could correct the scales where functions have been flattened. Writers could test digital greetings, anonymous buying, and elder-younger reversals. Each extension would improve the model by exposing where it fails. Until then, the present audit stands as a transparent theoretical exercise. Its numbers are checkable, its inventions are declared, and its conclusion is conditional. Greeting before price wins here because recognition, obligation, and belonging outweigh delayed clarity. On another occasion, with another buyer and another need, price first may win honourably. Knowing why is the literary gain.\n\nIn short, sequence is never neutral in a market tale. Price first makes arithmetic the doorway. Greeting first makes recognition the doorway. Name and kinship make memory the doorway, with obligation close behind. Each doorway admits the reader to a different room, even when the cloth and coins stay the same. The audit shows that difference in scores, counts, and trade-offs that anyone can recompute. It also shows the cost of the winning doorway in delayed price clarity. That honesty is the article's main safeguard against romanticising courtesy. Courtesy can welcome, rank, delay, or exclude. Price can clarify, hurry, wound, or liberate. Literature begins when a writer chooses an order and accepts its consequences. Readers honour that choice best by noticing it, naming it, and debating what it made possible."
+    }
+  ],
+  "slug": "african-tale-textile-market-greeting-before-price-name-cloth-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by opening sequence in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Price first",
+          "Greeting first",
+          "Greeting, name and kinship"
+        ],
+        [
+          "Character recognition",
+          "2.8",
+          "4.2",
+          "4.8"
+        ],
+        [
+          "Cloth meaning",
+          "3.1",
+          "3.9",
+          "4.5"
+        ],
+        [
+          "Price clarity",
+          "4.8",
+          "3.8",
+          "3.4"
+        ],
+        [
+          "Social obligation",
+          "2.4",
+          "4.4",
+          "4.9"
+        ],
+        [
+          "Narrative suspense",
+          "3.0",
+          "3.7",
+          "4.3"
+        ],
+        [
+          "Reader belonging",
+          "2.9",
+          "4.1",
+          "4.7"
+        ],
+        [
+          "Composite mean",
+          "3.17",
+          "4.02",
+          "4.43"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Text and invented discussion counts by opening sequence in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Price first",
+          "Greeting first",
+          "Greeting, name and kinship"
+        ],
+        [
+          "Greetings",
+          "2",
+          "9",
+          "16"
+        ],
+        [
+          "Names spoken",
+          "1",
+          "6",
+          "13"
+        ],
+        [
+          "Questions asked",
+          "4",
+          "11",
+          "15"
+        ],
+        [
+          "Price mentions",
+          "14",
+          "10",
+          "8"
+        ],
+        [
+          "Family references",
+          "0",
+          "3",
+          "9"
+        ],
+        [
+          "Rereading requests",
+          "3",
+          "8",
+          "11"
+        ]
+      ],
+      "source": "Author's counting of the declared invented composite model."
+    }
+  ],
+  "title": "Greeting Before Price: Name, Cloth and Recognition in an African Textile-Market Tale"
+}
