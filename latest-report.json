@@ -1,79 +1,43 @@
 {
   "approved": [
     {
-      "slug": "buried-key-seasonal-tending-secret-garden-burnett",
-      "title": "The buried key and seasonal tending: locked grief in The Secret Garden",
+      "slug": "hedgehog-balls-flamingo-mallets-croquet-trial-alice-carroll",
+      "title": "Hedgehog balls and flamingo mallets: croquet, trial, and rules in Alice",
       "discipline": "Literature",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T22:52:00Z",
-      "published_long": "28 December 2026, 22:52 UTC (GMT)",
-      "abstract": "Objective: this article examines how a buried key and seasonal tending unlock grief in The Secret Garden, where Mary Lennox, Colin Craven, Dickon Sowerby, and Archibald Craven learn care through a walled Yorkshire garden. Method: structured close reading coded doors, keys, seeds, weather, appetite, walking, and secrecy from Mary's arrival from India to Colin's first steps and his father's return. Results: the analysis shows that healing is not a single magical cure. It is repeated tending across winter, spring, and summer, in which children clear, plant, wait, eat, argue, and keep a secret that gradually becomes a household truth. Counterexamples matter, because the garden begins in a wife's death and a husband's avoidance, Colin's improvement risks equating worth with walking, and servants and colonial displacement frame the children's freedom. Conclusion: seasonal tending therefore contributes a model of recovery as shared maintenance, where a key opens a door but only repeated care keeps it open.",
+      "published_at": "2026-12-28T23:00:00Z",
+      "published_long": "28 December 2026, 23:00 UTC (GMT)",
+      "abstract": "Objective: this article examines how hedgehog balls, flamingo mallets, soldier hoops, and a tart trial expose rules as power in Alice's Adventures in Wonderland, where the Queen of Hearts commands games and courts that cannot be played fairly. Method: structured close reading coded equipment, commands, interruptions, evidence, verdicts, and Alice's growth from the caucus race and tea party to the croquet ground and final trial. Results: the analysis shows that Wonderland rules are not absent. They are abundant, arbitrary, and enforced by shouting, so that a child must learn when obedience is absurd and when refusal becomes reason. Counterexamples matter, because some creatures help Alice, some rules protect the weak, and nonsense also creates play, poetry, and freedom from moralising adults. Conclusion: croquet and trial therefore contribute a model of rule literacy in which a player survives by noticing who makes the rules, who suffers them, and when a game must be called a pack of cards.",
       "keywords": [
-        "The Secret Garden",
-        "buried key",
-        "seasonal tending",
-        "Frances Hodgson Burnett",
-        "children's literature"
+        "Alice's Adventures in Wonderland",
+        "croquet",
+        "trial",
+        "rules",
+        "Lewis Carroll"
       ],
-      "code": "WIuqBSyxa0Bl"
-    },
-    {
-      "slug": "combination-against-himself-luzhin-defense-nabokov",
-      "title": "A combination against himself: chess pattern and life in The Luzhin Defense",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T22:54:00Z",
-      "published_long": "28 December 2026, 22:54 UTC (GMT)",
-      "abstract": "Objective: this article examines how a chess combination turns against its inventor in The Luzhin Defense, where Aleksandr Luzhin reads childhood, exile, love, and marriage as moves in a hostile game. Method: structured close reading coded boards, openings, adjournments, patterns, protective wraps, and windows from the father's party to the Berlin tournament and the final fall. Results: the analysis shows that chess first rescues Luzhin from a shapeless childhood by giving him pattern, rank, and a portable homeland. The same pattern then imprisons him, because every kindness looks like a gambit and every repetition looks like an attack prepared in advance. Counterexamples matter, because his wife offers care without combination, chess also contains beauty and play, and Nabokov's own artistry warns against reducing a man to a diagnosis. Conclusion: the fatal combination therefore contributes a model of expertise as shelter that becomes a trap when pattern recognition loses the right to stop.",
-      "keywords": [
-        "The Luzhin Defense",
-        "chess combination",
-        "pattern recognition",
-        "Vladimir Nabokov",
-        "exile"
-      ],
-      "code": "L2gNRauOat3p"
+      "code": "wWBh4GEKmJ9w"
     }
   ],
   "rejected": [
     {
-      "file": "a-doll-s-house-how-a-door-slammed-on-a-marriage-carries-a-wife-discovering-she-is-a-person.json",
+      "file": "timetable-guest-list-obituary-great-gatsby-fitzgerald.json",
       "reasons": [
-        "abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "PDF missing title: expected text \"A timetable of guests: Nick's list as obituary in The Great Gatsby\" not found in extracted PDF text"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: a-doll-s-house-how-a-door-slammed-on-a-marriage-carries-a-wife-discovering-she-is-a-person | discipline: Literature | article_type: game-design\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "bearings-withheld-map-contract-treasure-island-stevenson.json",
-      "reasons": [
-        "theme already published or too similar to published 'long-john-silver-parrot-and-the-treasure-map-in-treasure-island' title 'Long John Silver parrot and the treasure map in Treasure Island' (title word overlap 43%/25%, must be under 40%; shared words: ['island', 'map', 'treasure']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bearings-withheld-map-contract-treasure-island-stevenson | discipline: Literature | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'long-john-silver-parrot-and-the-treasure-map-in-treasure-island' title 'Long John Silver parrot and the treasure map in Treasure Island' (title word overlap 43%/25%, must be under 40%; shared words: ['island', 'map', 'treasure']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "rhinoceros-conformity-as-contagion-made-visible-by-neighbours-turning-into-beasts.json",
-      "reasons": [
-        "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 0, synonym/acronym 2, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: rhinoceros-conformity-as-contagion-made-visible-by-neighbours-turning-into-beasts | discipline: Literature | article_type: game-design\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 0, synonym/acronym 2, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: timetable-guest-list-obituary-great-gatsby-fitzgerald | discipline: Literature | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"A timetable of guests: Nick's list as obituary in The Great Gatsby\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 205232,
+  "batch_inbox_bytes": 79766,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-WIuqBSyxa0Bl",
-    "Dragonfly-L2gNRauOat3p"
+    "Dragonfly-wWBh4GEKmJ9w"
   ]
 }
