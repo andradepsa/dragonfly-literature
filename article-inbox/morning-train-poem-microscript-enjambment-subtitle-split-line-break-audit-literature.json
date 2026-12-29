@@ -1,0 +1,272 @@
+{
+  "abstract": "The objective of this article is to audit where subtitle cards should split enjambed lines in a video microscript made from a morning train poem. Enjambment means that a sentence runs past a line ending without closing there. Three policies are compared for one invented eighteen-line poem with seven enjambments. Syntax-first chunking joins each run-on sentence into one long card. Line-faithful chunking gives every poetic line its own card. A hybrid policy keeps enjambed lines separate, marks the carryover, and merges only short end-stopped neighbours. The method is a declared invented composite model with transparent zero-to-five scales. It codes enjambment visibility, syntactic clarity, reading ease, image attention, voice synchrony, and rereading invitation. The results show a trade-off rather than a winner on every scale. Syntax-first cards clarify grammar, scoring 4.7, but hide every enjambment and score 1.6 for visibility. Line-faithful cards preserve all seven breaks and score 4.8 for visibility, yet fragment grammar. Hybrid cards reach the highest composite mean, 4.25, against 4.15 and 3.02. The conclusion is that a subtitle split is a reading of the poem. Editors should mark carryover instead of silently repairing it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The poem, commuter, microscript, subtitle versions, counts, and scores in this article are invented composite constructions declared as such. No real poem, student, teacher, viewer, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{syntax} = (1.6+4.7+3.1+2.8+3.5+2.4)/6 = 18.1/6 = 3.02",
+    "M_{line} = (4.8+3.4+3.8+3.9+4.6+4.4)/6 = 24.9/6 = 4.15",
+    "M_{hybrid} = (4.5+4.2+4.4+4.1+4.3+4.0)/6 = 25.5/6 = 4.25",
+    "D_{syntax} = 60/11 = 5.45\\ \\mathrm{s}",
+    "D_{line} = 60/18 = 3.33\\ \\mathrm{s}",
+    "D_{hybrid} = 60/15 = 4.00\\ \\mathrm{s}",
+    "C_{long,3s} = 54/3 = 18\\ \\mathrm{characters\\ per\\ second}",
+    "C_{long,4s} = 54/4 = 13.5\\ \\mathrm{characters\\ per\\ second}"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "enjambment",
+    "morning train poem",
+    "video microscript",
+    "subtitle chunking",
+    "poetry film",
+    "lineation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:25:18Z",
+  "references": [
+    {
+      "authors": "Longenbach, James",
+      "database": "Graywolf Press",
+      "source": "Graywolf Press",
+      "source_site": "www.graywolfpress.org",
+      "title": "The Art of the Poetic Line",
+      "url": "https://www.graywolfpress.org/",
+      "year": 2008
+    },
+    {
+      "authors": "Koops van 't Jagt, Ruth; Hoeks, John C. J.; Dorleijn, Gillis; Hendriks, Petra",
+      "database": "John Benjamins",
+      "source": "Scientific Study of Literature",
+      "source_site": "benjamins.com",
+      "title": "Look before you leap: How enjambment affects the processing of poetry",
+      "url": "https://doi.org/10.1075/ssol.4.1.01jag",
+      "year": 2014
+    },
+    {
+      "authors": "Hutcheon, Linda; O'Flynn, Siobhan",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.tandfonline.com",
+      "title": "A Theory of Adaptation",
+      "url": "https://doi.org/10.4324/9780203095010",
+      "year": 2013
+    },
+    {
+      "authors": "O'Halloran, Kieran",
+      "database": "sage journals",
+      "source": "Language and Literature",
+      "source_site": "journals.sagepub.com",
+      "title": "Filming a poem with a mobile phone and an intensive multiplicity: a creative pedagogy using stylistic analysis",
+      "url": "https://doi.org/10.1177/0963947019828232",
+      "year": 2019
+    },
+    {
+      "authors": "Tsur, Reuven; Gafni, Chen",
+      "database": "Studia Metrica et Poetica",
+      "source": "Studia Metrica et Poetica",
+      "source_site": "ojs.utlib.ee",
+      "title": "Enjambment - Irony, Wit, Emotion. A Case Study Suggesting Wider Principles",
+      "url": "https://doi.org/10.12697/smp.2018.5.2.01",
+      "year": 2018
+    },
+    {
+      "authors": "Schauffler, Nadja; Schubö, Fabian; Bernhart, Toni; Eschenbach, Gunilla; Koch, Julia; Richter, Sandra; Viehhauser, Gabriel; Vu, Thang; Wesemann, Lorenz; Kuhn, Jonas",
+      "database": "ISCA Archive",
+      "source": "Speech Prosody 2022",
+      "source_site": "www.isca-archive.org",
+      "title": "Prosodic realisation of enjambment in recitations of German poetry",
+      "url": "https://doi.org/10.21437/SpeechProsody.2022-108",
+      "year": 2022
+    },
+    {
+      "authors": "Postarnak, Svetlana; Castro, São Luís; Silva, Susana",
+      "database": "John Benjamins",
+      "source": "Scientific Study of Literature",
+      "source_site": "benjamins.com",
+      "title": "The role of linguistic prosody in the responses to recited poetry",
+      "url": "https://doi.org/10.1075/ssol.19019.pos",
+      "year": 2021
+    },
+    {
+      "authors": "Corcoran, Rhiannon; de Bezenac, Christophe; Davis, Philip",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "www.frontiersin.org",
+      "title": "'Looking before and after': Can simple eye tracking patterns distinguish poetic from prosaic texts?",
+      "url": "https://doi.org/10.3389/fpsyg.2023.1066303",
+      "year": 2023
+    },
+    {
+      "authors": "Tremlett, Sarah",
+      "database": "Intellect Books",
+      "source": "Intellect Books",
+      "source_site": "www.intellectbooks.com",
+      "title": "The Poetics of Poetry Film: Film Poetry, Videopoetry, Lyric Voice, Reflection",
+      "url": "https://www.intellectbooks.com/the-poetics-of-poetry-film",
+      "year": 2021
+    },
+    {
+      "authors": "Van der Merwe, Linette",
+      "database": "scielo",
+      "source": "Tydskrif vir Geesteswetenskappe",
+      "source_site": "scielo.org.za",
+      "title": "Investigating multimodal metaphors in the poetry film 'Stad in die mis' (Opperman)",
+      "url": "https://doi.org/10.17159/2224-7912/2021/v61n4-1a4",
+      "year": 2021
+    },
+    {
+      "authors": "Szarkowska, Agnieszka; Gerber-Morón, Olivia",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "journals.plos.org",
+      "title": "Viewers can keep up with fast subtitles: Evidence from eye movements",
+      "url": "https://doi.org/10.1371/journal.pone.0199331",
+      "year": 2018
+    },
+    {
+      "authors": "Kruger, Jan-Louis; Wisniewska, Natalia; Liao, Sixin",
+      "database": "cambridge university press",
+      "source": "Applied Psycholinguistics",
+      "source_site": "www.cambridge.org",
+      "title": "Why subtitle speed matters: Evidence from word skipping and rereading",
+      "url": "https://doi.org/10.1017/S0142716421000503",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A poem about a morning train already contains two kinds of motion. One motion belongs to the carriage, the platform, and the passing suburbs. The other motion belongs to syntax crossing, or refusing to cross, a line ending. When that poem becomes a short video microscript, a third motion appears. Subtitle cards replace one another at the bottom of a phone screen. Each replacement either honours the poetic line or quietly rewrites it.\n\nThe question sounds technical, yet it is literary at its centre. A line ending is not packaging around meaning. It is one of the places where meaning is made, delayed, or redirected [1]. Longenbach treats lineation as a relation between line and syntax rather than a decorative edge [1]. An end-stopped line lets those two units close together. An enjambed line pulls them apart for a moment. The reader feels grammar leaning forward while the eye is asked to pause.\n\nThat small disagreement becomes visible when subtitles enter the work. A subtitle editor usually chunks speech into readable units. The editor asks where a phrase can break without confusing a viewer. A poetry editor asks a different question about the same break. The second question concerns what the break performs. Joining two lines into one card may help grammar and hurt suspense. Splitting at every line ending may preserve suspense and hurt grammar. Neither choice is neutral, however practical it looks in an editing timeline.\n\nEye-tracking research gives this editorial problem an empirical edge. Readers do not process enjambed poetry exactly as they process prose [2]. Prospective enjambment leaves syntax visibly incomplete at the line end. Retrospective enjambment first looks complete, then forces reinterpretation on the next line [2]. Those are different reading events, so one subtitle rule may suit both poorly. A card change can imitate the page turn from line to line. It can also erase that turn by showing the whole sentence at once.\n\nAdaptation theory warns against calling either result simple fidelity. An adaptation repeats a source with variation across a new medium [3]. The microscript is therefore not a transparent window onto the poem. It is a derived work whose cuts, voices, images, and captions argue for one reading. Students creating such work need criteria for judging those arguments. Without criteria, the loudest rule wins by default. That rule is usually readability measured only as speed.\n\nPoetry film practice offers a richer set of expectations. Filming a poem can begin from stylistic analysis instead of loose illustration [4]. O'Halloran shows how attention to verbal detail can drive a screenplay [4]. Subtitle placement belongs inside that stylistic attention. It decides when a word becomes visible and how long it remains available. It also decides whether viewers meet a line ending as an event. A train window, a hand on a strap, and a caption change can coincide. Their coincidence may strengthen a metaphor or merely compete for attention.\n\nThis article audits three subtitle policies for one invented composite case. The poem has eighteen lines about a commuter, a delayed train, and dawn suburbs. Seven of its line endings are enjambed. Four enjambments are prospective, because syntax is plainly unfinished. Three are retrospective, because the next line revises an apparently settled phrase. Eleven lines are end-stopped and close with their syntax. The microscript lasts sixty seconds of captioned voice. No real poem, student, commuter, or classroom stands behind these materials.\n\nThe first policy is syntax-first chunking. It joins each run-on sentence into a single subtitle card. The second policy is line-faithful chunking. It gives every poetic line a separate card, whatever the grammar does. The third policy is a hybrid with marked carryover. It keeps enjambed lines on separate cards and adds a small continuation mark. It merges only short neighbouring lines that already end with closed syntax. The comparison therefore isolates the split point as the main variable.\n\nSix literary goods structure the audit. Enjambment visibility asks whether viewers can notice the line break. Syntactic clarity asks whether they can follow who does what. Reading ease asks whether card length and dwell time stay manageable. Image attention asks whether captions leave room to watch the train. Voice synchrony asks whether text changes near the spoken line ending. Rereading invitation asks whether the ending sends viewers back to earlier lines. A policy can win one good by spending another.\n\nThe central claim is modest but consequential for student creators. A subtitle split should be treated as an interpretation with a visible cost. Hybrid marked carryover performs best in the composite model developed here. It does not win because compromise is automatically wise. It wins because it names the tension instead of hiding it. The continuation mark tells viewers that grammar is still travelling. The separate card tells them that the line nevertheless ended. Both signals can coexist on a small screen.\n\nThree cautions frame everything that follows. First, the scores are declared inventions, not measurements of real viewers. Second, the poem is a composite built to expose a decision, not to represent a canon. Third, accessibility needs may override aesthetic preference in particular cases. A viewer who depends on captions deserves clarity before cleverness. The audit therefore asks how clarity can be served without silently deleting form. That question matters for derivative works in school, community video, and online poetry alike.\n\nThe contribution of this article is a new model for naming subtitle decisions in poetry microscripts. It extends adaptation discussion from whole works down to the single card change. That small unit is where many student adaptations quietly succeed or fail. A teacher can point to one split and ask what it preserved. A student can answer with evidence instead of taste alone. The model also gives accessibility review a precise object to inspect. Instead of debating captions in general, reviewers can test marked carryover directly. They can ask whether the mark helps, confuses, or merely decorates. Each answer leads to a different revision of the same sixty seconds.\n\nMorning travel gives the model a concrete social setting. Commuters watch short videos with sound low or entirely muted. Captions then carry rhythm that headphones would otherwise supply. A poem about their own journey may reach them inside that journey. The screen becomes a second carriage window, smaller and brighter. If captions flatten enjambment, the poem arrives as information. If captions mark suspension, the poem arrives as experience. That difference justifies auditing a detail that software treats as formatting."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The poetic line earns its force through relation, not isolation. A line can parse syntax by following a phrase boundary [1]. It can annotate syntax by cutting against the phrase. It can end-stop where punctuation and grammar close together. Longenbach's distinctions help editors name what a subtitle preserves [1]. A syntax-first card converts annotating lines into parsing units. That conversion may be useful, but it is still a conversion. Calling it mere captioning hides the literary change.\n\nEnjambment sharpens the relation between line and sentence. In prospective enjambment, incompleteness is obvious before the turn. A verb may wait for its object across the break. In retrospective enjambment, the first line can seem sufficient alone. The following line then attaches a modifier or reverses the sense. Koops van 't Jagt and colleagues found distinct processing patterns for these forms [2]. Their experiments also separated poetry reading from prose reading. Layout itself guided integration, delay, and reinterpretation.\n\nPerformance adds another layer to the printed break. Tsur and Gafni argue that listeners respond to performed enjambment, not abstraction [5]. A reader can suppress the line ending and stress continuity. Another reader can pause low and stress separation. A third performance can stretch the final word without full silence. Each choice changes irony, wit, and emotional pressure [5]. Subtitles add a visual performance beside the vocal one. A card change can pause even when the voice runs on. Conversely, one long card can run on while the voice hesitates.\n\nProsody research shows that speakers can mark both signals at once. Schauffler and colleagues studied recitations of German poetry by one professional speaker [6]. Pauses and pitch reset weakened at enjambed endings. Final lengthening still marked the verse boundary [6]. That finding matters for caption design. A hybrid mark can imitate final lengthening in visual form. It need not imitate a full stop or a long silence. Small signals can carry formal information without blocking sense.\n\nListener response complicates any simple preference for smoothness. Postarnak, Castro, and Silva varied prosodic cues in recited poetry [7]. Comprehension and preference did not move in the same direction. Some clause pauses aided liking while hindering easy tracking. The authors suggest that losing the syntactic thread can itself please [7]. A subtitle policy should therefore not maximise clarity alone. It should ask what kind of difficulty the poem intends. Accidental difficulty from cramped cards differs from designed suspension.\n\nPoetic reading also involves looking back, not only moving forward. Corcoran, de Bezenac, and Davis compared poetic and prosaic texts with eye tracking [8]. Poetic pieces drew more and longer fixations. They also drew more regressive movements through the text [8]. A final line requiring reappraisal increased those backward movements. Subtitles normally forbid backward movement because cards disappear. The hybrid policy partly compensates by signalling unfinished business. Viewers know that a phrase will return for completion.\n\nPoetry film theory widens the frame beyond caption mechanics. Tremlett examines lyric voice, time, and formal characteristics across poetry film [9]. Text on screen is one voice among image, sound, and silence. A caption that explains everything can flatten that polyphony. A caption that vanishes too quickly can exclude viewers instead. The editorial task is balance under time pressure. Balance cannot be read from character count alone.\n\nMultimodal analysis makes the same point through metaphor. Van der Merwe studied an animated poetry film as transposed verbal text [10]. Meaning arose through combined modes rather than words alone [10]. In a train microscript, braking sounds can complete a suspended verb. A closing door can punctuate a line more firmly than a comma. Subtitle timing should coordinate with those modal cues. If the door closes before the card changes, punctuation arrives twice. If it closes after, the image may look like an afterthought.\n\nSubtitle research supplies the necessary counterweight. Szarkowska and Gerber-Morón tested viewers at several subtitle speeds [11]. Many viewers coped with fast subtitles and still followed images. Very slow subtitles could trigger rereading and frustration [11]. Speed alone therefore does not settle quality. Kruger, Wisniewska, and Liao found comprehension falling as speed rose [12]. Faster cards also produced more skipping and less rereading [12]. The two findings together reject a single magic rate. They support testing card length, dwell, and image load together.\n\nAdaptation and stylistics connect these strands for student work. Hutcheon treats adaptation as repetition with variation, not failed copying [3]. O'Halloran turns stylistic analysis into a method for filming poems [4]. Together they justify auditing subtitle splits as creative decisions. The question is not whether the microscript betrays the poem. Every version selects, compresses, and re-times something. The question is whether selection remains answerable to the poem's form. Enjambment is a precise place to test that answerability.\n\nA morning train poem is a useful test case for another reason. Trains already join suspension and arrival in everyday experience. Passengers wait inside motion, held between stations. Enjambed syntax creates a similar held interval in language. When subtitles merge the interval away, theme and form separate. When subtitles mark the interval, viewers feel commuting in the grammar. That alignment is the literary prize at stake. It is also easy to lose through routine caption habits.\n\nThree distinctions from the literature organise the coding scales. The first distinction separates line, sentence, and card as units. Line belongs to the poem, sentence to grammar, and card to the screen [1][2]. Confusing those units produces most routine caption errors. The second distinction separates clarity from ease. A complete sentence can be clear yet hard to read quickly [12]. A short fragment can be easy yet hard to interpret. The third distinction separates coping from attending. Viewers may cope with fast cards while missing the image [11]. Poetry asks for attending, not merely coping.\n\nMarked carryover can be read through each distinction. It keeps line and card aligned at enjambed endings. It admits that sentence and card do not align there. It trades a little clarity for greater ease and attention. It also borrows the speaker's final lengthening as a visual cue [6]. The mark is therefore not an ornament added after editing. It is a translation of prosody into typography. Like every translation, it loses something and gains something. The audit exists to state both sides of that exchange.\n\nDerivative creation in school needs such translation language. Students often describe their work as simply putting a poem on video. The phrase hides dozens of interpretive choices already made. Naming units, costs, and marks makes those choices discussable. Discussion is where literary learning becomes visible to a teacher. A polished video with unexamined captions may teach less than a rough one. The rough version can show exactly where form resisted the screen. Resistance, noticed and named, is a form of understanding."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model, built for audit rather than description. No dataset was collected and no viewer was observed. The sample is one fictional poem and three fictional subtitle versions. Selection criteria were formal variety, clear enjambment types, and a plausible phone format. Inclusion required eighteen lines, seven enjambments, and sixty captioned seconds. Exclusion removed rhyme schemes, because rhyme would add another timing signal. The protocol compares policies while holding poem, voice, images, and duration constant.\n\nStep one defines the composite poem in countable terms. It contains eighteen lines and one hundred thirty-two words. Its spoken text contains seven hundred eighty characters including spaces. Seven line endings are enjambed and eleven are end-stopped. Four enjambments are prospective and three are retrospective. The longest single line contains fifty-four characters. The shortest contains twenty-one characters. These figures are invented, but every later ratio can be checked from them.\n\nStep two builds the syntax-first version. Each complete sentence becomes one subtitle card. The poem has eleven sentences, so this version has eleven cards. Seven enjambed breaks disappear inside those cards. Six cards exceed forty-two characters, the audit threshold for a long card. Mean dwell equals sixty seconds divided by eleven cards. That quotient is five point four five seconds per card. The version favours grammatical wholeness over line visibility.\n\nStep three builds the line-faithful version. Every poetic line becomes one subtitle card. Eighteen lines therefore produce eighteen cards. All seven enjambed breaks remain visible as card changes. Only the fifty-four-character line exceeds the long-card threshold. Mean dwell equals sixty divided by eighteen, or three point three three seconds. The version favours line visibility over grammatical wholeness. It also asks viewers to assemble sentences across disappearing cards.\n\nStep four builds the hybrid marked-carryover version. Enjambed lines stay on separate cards, as in the line-faithful version. A small continuation mark closes each card that grammar leaves open. Three pairs of short end-stopped neighbours merge into shared cards. Eighteen lines minus three merges gives fifteen cards. All seven enjambed breaks remain visible. Two merged cards exceed forty-two characters. Mean dwell equals sixty divided by fifteen, or four seconds exactly.\n\nStep five codes six literary goods on zero-to-five scales. Zero means the good is absent in the composite judgement. Five means the good is fully realised under the stated constraints. Enjambment visibility rewards noticing the break as a break. Syntactic clarity rewards following agents, actions, and modifiers. Reading ease rewards manageable length, dwell, and change frequency. Image attention rewards time to watch windows, hands, and doors. Voice synchrony rewards alignment between spoken and visible endings. Rereading invitation rewards a reason to replay or revisit lines.\n\nThe coding is comparative and deliberately transparent. Scores are assigned policy by policy for each scale. Composite means average the six scores without weighting. Equal weighting is itself a declared choice, not a natural law. A teacher could weight clarity more heavily for younger viewers. An accessibility reviewer could weight reading ease above visibility. The tables therefore show every component score, not only totals. Readers can reweight the audit and see whether conclusions survive.\n\nAnalysis also tracks counts that do not depend on taste. Card totals, preserved breaks, hidden breaks, and long cards are counted directly. Dwell means come from the fixed sixty-second duration. Character speed examples come from stated character counts and dwell times. Source texts guide interpretation, while invented data supply the comparison. Search and review of scholarship informed the scales before coding began. Inclusion of subtitle research prevented form from swallowing access. Inclusion of prosody research prevented access from swallowing form.\n\nSeveral limits must stay attached to the results. One composite poem cannot represent all train poems or all free verse. Equal scales cannot capture a particular viewer's hearing, vision, or language history. The continuation mark is proposed, not tested with audiences. Image attention is judged from card load, not measured gaze. Voice synchrony assumes a competent single reading. These limits weaken generalisation but strengthen the audit's purpose. The model exposes trade-offs before real production money or class time is spent.\n\nTwo further checks guard the coding against quiet bias. The first check reverses the policy order during scoring. Scales are judged from hybrid to syntax-first on the second pass. Any score that changes without a stated reason returns to the first value. The second check asks what evidence would embarrass each policy. Syntax-first chunking is embarrassed by hidden breaks. Line-faithful chunking is embarrassed by vanishing fragments. Hybrid chunking is embarrassed by a mark viewers might misread. Naming embarrassment in advance keeps the composite honest.\n\nCitation practice follows the same discipline. Scholarship on lineation defines the object being preserved [1][2]. Scholarship on performance defines how that object sounds [5][6][7]. Scholarship on poetry film defines the screen context [4][9][10]. Scholarship on subtitles defines the access constraints [11][12]. No single field is allowed to settle the audit alone. That separation mirrors the classroom situation. Literature, media, and accessibility teachers may each claim the microscript. The model gives them shared numbers without forcing shared values.\n\nA sensitivity note accompanies the equal weighting. If syntactic clarity counted twice, syntax-first chunking would rise but still trail. Its doubled clarity adds four point seven to a seven-scale sum. The resulting mean would be twenty-two point eight divided by seven. That quotient is three point two six, still below both rivals. If visibility counted twice, line-faithful chunking would pass the hybrid. Its sum would become twenty-nine point seven over seven scales. That quotient is four point two four. The hybrid visibility addition gives thirty point zero over seven. That quotient is four point two nine, so the hybrid still leads. The arithmetic shows robustness without pretending to be measurement."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is stark enough to fit in one sentence. Syntax-first chunking hides all seven enjambments inside sentence cards. Its visibility score is therefore one point six out of five. The score is not zero, because voice and image can still hint at suspension. A braking sound may mark a boundary that text conceals. Yet the subtitle itself teaches viewers to read prose sentences. The poem's lineation becomes private knowledge for whoever saw the page.\n\nSyntactic clarity reverses the ranking. Syntax-first cards score four point seven for clarity. Viewers receive complete agents, verbs, and objects together. Retrospective enjambments lose their trap, but they also lose their confusion. Nobody must revise a phrase after its card has vanished. For a noisy carriage scene with announcements, that gain is real. Captions often serve viewers who cannot rely on the voice. Clarity is an ethical good, not a philistine one [11][12].\n\nLine-faithful chunking protects the opposite good. It preserves seven of seven enjambed breaks as card changes. Visibility rises to four point eight, the highest single score in the model. Voice synchrony also reaches four point six. Text turns where the spoken line turns, even when grammar continues. The cost appears in syntactic clarity, which falls to three point four. Viewers must hold unfinished phrases in memory across card changes. Retrospective breaks are especially demanding under that rule.\n\nThe hybrid policy keeps the visible break and repairs part of the cost. Its visibility score is four point five, slightly below line-faithful purity. The continuation mark explains why the card ended early. Clarity rises to four point two, well above the line-faithful score. Reading ease reaches four point four, the best value on that scale. Fifteen cards change less frantically than eighteen cards. Four seconds of mean dwell also beat three point three three seconds. The mark does interpretive work that extra time alone cannot do.\n\nComposite means summarise the trade-off without erasing it. Syntax-first scores sum to eighteen point one, giving a mean of three point zero two. Line-faithful scores sum to twenty-four point nine, giving four point one five. Hybrid scores sum to twenty-five point five, giving four point two five. The hybrid lead over line-faithful chunking is only zero point one zero. That narrow margin matters for honest reporting. A different weighting could easily reverse those two policies. The large gap separates both from syntax-first concealment.\n\nReading ease deserves closer inspection because numbers can mislead. Mean dwell is longest under syntax-first chunking, at five point four five seconds. Longer dwell does not guarantee easier reading, however. Six of its eleven cards exceed forty-two characters. Viewers face fewer changes but denser blocks of text. Kruger and colleagues link speed with skipping and incomplete reading [12]. A dense card can produce similar skipping even with generous dwell. The eye must choose between finishing text and watching the platform.\n\nLine-faithful cards create the opposite burden. Only one card exceeds the long-card threshold. Each card is short enough to grasp quickly. Yet eighteen changes in sixty seconds keep pulling gaze downward. Image attention scores three point nine, below the hybrid value. Szarkowska and Gerber-Morón show that viewers can cope with fast subtitles [11]. Coping is not the same as savouring a poem, though. A commuter's face may register while a window metaphor escapes.\n\nThe longest line illustrates the arithmetic of attention. It contains fifty-four characters in the composite poem. Shown for three seconds, it runs at eighteen characters per second. Shown for four seconds, it runs at thirteen point five characters per second. The hybrid schedule can grant that line four seconds by merging elsewhere. Merged end-stopped pairs donate time to difficult enjambed lines. This redistribution is the hybrid policy's practical engine. It spends brevity where syntax already closes and buys time where syntax hangs.\n\nProspective and retrospective enjambments respond differently to marking. A prospective break already announces its own incompleteness. The continuation mark mainly confirms what grammar suggests. A retrospective break hides its incompleteness until the next line. Marking it warns viewers not to settle too early. That warning slightly reduces surprise, which some poems may want. It also prevents the false closure that makes revision feel like error. Teachers can discuss that choice line by line with students [5][7].\n\nVoice performance can strengthen or undo each policy. A reader who pauses fully at every line ending favours line-faithful cards. A reader who runs through enjambments favours syntax-first cards. A reader who lengthens final words without stopping favours the hybrid [6]. Subtitle editors should therefore record voice before finalising card splits. Cutting captions from the page alone ignores performed form. Cutting them from speech alone ignores printed form. The audit needs both documents on the desk.\n\nImage editing interacts with the same decision. A cut to closing doors can punctuate an end-stopped line beautifully. The same cut inside an enjambment can fake a full stop. Tremlett's account of lyric voice helps editors hear such punctuation [9]. Van der Merwe's multimodal reading helps them see it [10]. Hybrid marking gives image cuts a clearer grammar to follow. Editors can cut on closure and hold through carryover. The train then moves with the syntax instead of interrupting it.\n\nRereading invitation separates poetry captions from information captions. Syntax-first chunking scores two point four on that scale. Once grammar is solved, little asks for a second viewing. Line-faithful chunking scores four point four, because suspension remains memorable. Hybrid chunking scores four point zero, trading some mystery for orientation. Corcoran and colleagues connect poetic reading with backward eye movements [8]. A replay button is the video equivalent of that backward glance. Good captions should give viewers a reason to press it.\n\nAccessibility review might still reject the hybrid mark. Some viewers may read the mark as a typo or loading symbol. Others may need larger text, which changes every character threshold. Language learners may prefer complete sentences despite lost enjambment. Deaf viewers may prioritise speaker identification over lineation. These are not objections to dismiss after the aesthetic argument. They are design constraints that can reorder the scales. The composite model makes reordering easy because components stay visible.\n\nA classroom exercise can turn the audit into production knowledge. Students first mark prospective and retrospective breaks on the printed poem. They then caption the same recording under all three policies. Peers watch muted versions and report where sentences seemed to end. The class compares those reports with the poet's line endings. Disagreement becomes evidence about form, not a marking error. O'Halloran's stylistic route supports exactly this movement from analysis to making [4]. Hutcheon's adaptation frame keeps the exercise from worshipping fidelity [3].\n\nThe exercise also reveals a hidden curriculum in editing software. Default caption tools favour sentence units and character limits. They rarely ask whether a line ending was enjambed. Students may therefore learn prose chunking as if it were universal craft. Naming the three policies interrupts that default. A continuation mark is a small interface rebellion with literary intent. It says that unfinished grammar can be shown honestly. It also says that accessibility and form need not be enemies.\n\nLimits return at the point of recommendation. The hybrid wins narrowly inside one invented model. Real viewers might ignore the mark or find it fussy. Real poems might use enjambment for comedy, erotic delay, or political interruption. Each purpose could justify a different split. The durable recommendation is procedural rather than absolute. Audit the split, state the cost, and mark what the card conceals. A microscript that knows its own cuts is already better made.\n\nThe sensitivity arithmetic deserves a slower reading. Doubling clarity helps the syntax-first policy most, as expected. Even then, its mean reaches only three point two six. Hidden enjambment remains too expensive under this scale set. Doubling visibility helps line-faithful chunking, also as expected. Its mean rises to four point two four. The hybrid mean rises to four point two nine under the same change. A margin of zero point zero five is fragile, not triumphant. Honest reporting keeps that fragility in view. A teacher who prizes purity over orientation may choose line-faithful cards. The model supports that choice as a stated value judgement.\n\nCharacter thresholds also need contextual judgement. Forty-two characters is an audit line, not a law of perception. Large phone text may make thirty characters feel crowded. A tablet may absorb sixty characters without strain. Viewing distance, eyesight, and language familiarity all shift the burden [11][12]. The threshold works because it is declared before counting. Another production can declare thirty-six or forty-eight and recount. What matters is comparing policies under one stated rule. Undeclared thresholds let editors move the goalposts after seeing results.\n\nThe continuation mark itself needs design care. An ellipsis may suggest trailing thought rather than grammatical carryover. A hyphen may suggest a broken word rather than a broken line. A small arrow may suggest navigation rather than suspension. Indentation of the next card may signal continuation more quietly. Colour alone would fail viewers who cannot distinguish the colours. The composite model assumes a neutral mark explained by consistent use. Consistency teaches viewers the sign within the first two enjambments. By the third break, the mark should need no explanation.\n\nSound design can teach the same sign faster. A soft rail click at each enjambed card change would pair ear and eye. The click must not imitate a full stop or a door closing. It should sound like continuation, a joint in the track. Trains already provide that metaphor in their regular clatter. Editors who mute the poem for captions lose this teaching channel. They may need a stronger visual mark instead. Context therefore changes the right strength of the signal.\n\nThese refinements return the discussion to literary judgement. No scale can decide whether a particular suspension should hurt. A comic enjambment may want the trap left unmarked. A mournful enjambment may want the mark to feel like a held breath. A political enjambment may want interruption to remain abrasive. The audit does not flatten those purposes into one recipe. It forces each purpose to declare its caption cost. Declaration is the minimum standard for derivative work."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A subtitle card is a line break that moves. In a morning train poem microscript, that movement can honour or erase enjambment. Syntax-first chunking clarified grammar while hiding all seven breaks. Line-faithful chunking preserved every break while fragmenting sentences. Hybrid marked carryover preserved the breaks and restored much clarity. Its composite mean of four point two five led the audit narrowly. The narrow lead is part of the finding, not an embarrassment.\n\nEditors should begin from the poem's lineation, not from software defaults [1][2]. They should distinguish prospective suspension from retrospective revision. They should record the voice before locking card changes [5][6]. They should test length, dwell, and image load together [11][12]. Above all, they should mark carryover when grammar outruns the card. A small visible sign can keep faith with both access and form.\n\nThe train in the poem arrives whether captions notice the journey or not. Poetry lives in the held interval before arrival. Subtitles decide whether viewers inhabit that interval or skip it. Marking the split lets them wait inside the sentence. That waiting is the microscript's literary gift.\n\nThe objective was to audit subtitle splits, and the method compared three policies. Syntax-first chunking, line-faithful chunking, and hybrid marked carryover faced identical constraints. The results showed clarity, visibility, ease, attention, synchrony, and rereading in tension. Hybrid marked carryover reached the highest composite mean in the model. Line-faithful chunking followed closely and won enjambment visibility outright. Syntax-first chunking won syntactic clarity while hiding every enjambed break. Those results support marking carryover rather than silently repairing grammar. The conclusion is procedural: state the split, state its cost, and test the mark.\n\nThis contribution extends poetry film discussion to the humble subtitle card. It offers a new model that teachers can apply without special software. Students need only a printed poem, a recording, and three caption passes. They can count cards, preserved breaks, long cards, and mean dwell. They can argue about scales using numbers they produced themselves. That argument is literary education in a practical form. It joins close reading to media production instead of separating them. It also joins accessibility to form instead of treating them as rivals.\n\nFuture work should test the mark with real viewers. Deaf viewers, language learners, and poetry students may read it differently. Their responses could revise every score in the composite tables. A larger poem set could test comic, mournful, and political enjambments. Different screen sizes could move the long-card threshold. Such studies would replace declared invention with evidence. Until then, the model stands as an audit tool, not a verdict. Its value lies in making a hidden decision visible.\n\nA morning train poem knows about waiting inside motion. Enjambment lets grammar wait inside the line. Subtitles can either hide that waiting or share it. Marked carryover shares it with viewers who need the text. That sharing is the article's final recommendation. Let the card end, let the sentence travel, and show both truths."
+    }
+  ],
+  "slug": "morning-train-poem-microscript-enjambment-subtitle-split-line-break-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by subtitle policy in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Syntax-first",
+          "Line-faithful",
+          "Hybrid marked carryover"
+        ],
+        [
+          "Enjambment visibility",
+          "1.6",
+          "4.8",
+          "4.5"
+        ],
+        [
+          "Syntactic clarity",
+          "4.7",
+          "3.4",
+          "4.2"
+        ],
+        [
+          "Reading ease",
+          "3.1",
+          "3.8",
+          "4.4"
+        ],
+        [
+          "Image attention",
+          "2.8",
+          "3.9",
+          "4.1"
+        ],
+        [
+          "Voice synchrony",
+          "3.5",
+          "4.6",
+          "4.3"
+        ],
+        [
+          "Rereading invitation",
+          "2.4",
+          "4.4",
+          "4.0"
+        ],
+        [
+          "Composite mean",
+          "3.02",
+          "4.15",
+          "4.25"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Card counts and dwell by subtitle policy in the declared invented composite model (60 captioned seconds).",
+      "rows": [
+        [
+          "Count",
+          "Syntax-first",
+          "Line-faithful",
+          "Hybrid marked carryover"
+        ],
+        [
+          "Subtitle cards",
+          "11",
+          "18",
+          "15"
+        ],
+        [
+          "Enjambed breaks preserved (of 7)",
+          "0",
+          "7",
+          "7"
+        ],
+        [
+          "Enjambed breaks hidden",
+          "7",
+          "0",
+          "0"
+        ],
+        [
+          "Cards over 42 characters",
+          "6",
+          "1",
+          "2"
+        ],
+        [
+          "Mean dwell (seconds)",
+          "5.45",
+          "3.33",
+          "4.00"
+        ]
+      ],
+      "source": "Author's counting of the declared invented composite model."
+    }
+  ],
+  "title": "Where the Line Breaks on Screen: Enjambment Splits in Subtitles for a Morning Train Poem Microscript"
+}
