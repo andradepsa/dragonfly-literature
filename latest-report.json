@@ -1,66 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "cat-hat-seuss-chaos-rhyme-early-reader",
-      "title": "Chaos in a Tall Hat: The Cat in the Hat, Rhyme and the Early Reader",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T14:08:00Z",
-      "published_long": "21 December 2026, 14:08 UTC (GMT)",
-      "abstract": "The objective of this article is to examine how The Cat in the Hat by Dr. Seuss turns controlled vocabulary unleashing uncontrolled play into narrative experience for beginning readers. The approach is close reading of eight episodes, tracking power, voice, form and the changing meaning of the Cat's tall striped hat and his cleaning machine. Set in a rainy house with Sally, her brother and a fish, the rhymed picture book and early reader places the Cat, Thing One and Thing Two under the pressure of boredom, maternal absence and a fish who speaks for household rules, and episodes redistribute who decides and who is believed. Evidence from the episode sample shows recurrence with variation: rainy-day boredom, balance tricks and fish as conscience return altered, while a mere phonics exercise that ignores the book's argument about permission explains warmth, not patterning. The main result is that controlled vocabulary unleashing uncontrolled play is carried by the machinery of the rhymed picture book and early reader itself, in sequence, motif and ending, where the Cat cleans the house and leaves before Mother returns, leaving the question open. The conclusion is that teaching The Cat in the Hat through episodes and rival readings respects young interpreters. Therefore this article contributes a new framework, original in its scene-based model, that teachers and researchers can reuse, contest and extend to other books for beginning readers.",
-      "keywords": [
-        "the cat in the hat",
-        "dr seuss",
-        "early reader",
-        "rhyme",
-        "thing one and thing two"
-      ],
-      "code": "aVDIAEpGi83h",
-      "republished": true
-    },
-    {
-      "slug": "character-map-novel-teaching-relations-diagram",
-      "title": "Character Maps and Diagramming Relations in Teaching the Novel",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:00:00Z",
-      "published_long": "21 December 2026, 18:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine character Maps and Diagramming Relations in Teaching the Novel through the linked motifs of relations diagrammed and knowledge asymmetry. The method combines close analysis of decisive scenes, including a map redrawn after a revelation, with classic theory, recent criticism and documented teaching practice. The central finding is that character maps diagram relations, knowledge and power so students see structure beyond plot summary. Evidence from the student mapping relations and the character at the centre shows how power in arrows redistributes sympathy, knowledge and blame across the character map. The article also answers the counter-reading that represents the summary view that listing characters equals understanding relations, by tracking repetition, timing and cost rather than isolated symbols. Results therefore support an original contribution: a scene-by-scene account in which relations diagrammed explains the relation between private feeling and public order in Reading People, Reading Plots. The conclusion is that James Phelan makes relations diagrammed think, and that readers, teachers and translators should follow knowledge asymmetry and minor figures matter before settling the meaning of the student mapping relations or the ending.",
-      "keywords": [
-        "character map",
-        "diagram",
-        "novel teaching",
-        "relations",
-        "structure"
-      ],
-      "code": "UrnifYlycVkg",
-      "republished": true
-    }
-  ],
-  "rejected": [
-    {
-      "file": "chekhov-three-sisters-moscow-refrain-vershinin.json",
-      "reasons": [
-        "theme already published or too similar to published 'three-sisters-and-a-moscow-dream-deferred-through-provincial-winters-in-chekhov' title 'Three Sisters and a Moscow dream deferred through provincial winters in Chekhov' (title word overlap 43%/23%, must be under 40%; shared words: ['moscow', 'sisters', 'three']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chekhov-three-sisters-moscow-refrain-vershinin | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'three-sisters-and-a-moscow-dream-deferred-through-provincial-winters-in-chekhov' title 'Three Sisters and a Moscow dream deferred through provincial winters in Chekhov' (title word overlap 43%/23%, must be under 40%; shared words: ['moscow', 'sisters', 'three']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 124411,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-aVDIAEpGi83h",
-    "Dragonfly-UrnifYlycVkg"
-  ]
+  "code_check": []
 }
