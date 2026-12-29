@@ -1,27 +1,58 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "andromaque-the-pressure-of-a-captive-widow-refusing-a-king-on-love-chained-to-the-dead.json",
-      "reasons": [
-        "abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "back-matter-picture-books-author-notes-facts",
+      "title": "Back Matter in Picture Books: Author Notes, Facts and Second Readings",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:30:00Z",
+      "published_long": "21 December 2026, 16:30 UTC (GMT)",
+      "abstract": "This article examines back Matter in Picture Books: Author Notes, Facts and Second Readings, treating notes, glossaries and factual pages placed after the story ends as a literary and mediating practice rather than a decorative extra. The objective is to explain how the author's note as testimony and timelines after narrative shape what young readers notice, feel and discuss. The method combines close analysis of The Undefeated by Kwame Alexander and Kadir Nelson and Hidden Figures Young Readers Edition by Margot Lee Shetterly with a review of scholarship on children's and young adult literature. Six facets organise the analysis, from glossaries that honour home languages to adult mediation of factual pages, each tested against the tension of that spatial tension. The evidence shows that treating aesthetically back matter as a second, different reading changes the encounter in the canonical library table after storytime and the classroom inquiry corner, because attention, talk and memory are redistributed among participants. A central finding is that small material and performative choices carry interpretive weight that plot summary alone cannot capture. The article therefore contributes a new framework linking textual design, adult mediation and the developing agency of young readers. Its conclusion is practical as well as theoretical, since such memorised readers becomes achievable when mediators understand the choices before them. Teachers, librarians, caregivers and researchers are offered criteria for selecting, presenting and discussing such books with confidence.",
+      "keywords": [
+        "back matter",
+        "picture books",
+        "author notes",
+        "nonfiction",
+        "paratext"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: andromaque-the-pressure-of-a-captive-widow-refusing-a-king-on-love-chained-to-the-dead | discipline: Literature | article_type: game-design\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "x7wXxJGFIUrT",
+      "republished": true
     },
     {
-      "file": "bartholomew-fair-a-fair-where-hypocrites-are-exposed-in-smithfield-fair-in-london.json",
-      "reasons": [
-        "abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "bandeira-mafua-do-malungo-afro-brazilian-song",
+      "title": "Mafuá do Malungo: Bandeira, Afro-Brazilian Song and Play",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "Why does Manuel Bandeira's Mafuá do Malungo of 1948 still disturb settled accounts of Brazilian writing? That question states the objective. The approach follows singers, dancers and street figures; the poet as listener and mimic; children at play through episodes including street cries turned into verse. Motifs of Afro-Brazilian rhythm and vocabulary, play as serious form, the fair as poetic marketplace are tracked as they change value. The finding is precise: the book tests whether a canonical poet can borrow popular Black forms as homage without turning them into costume. Evidence is weighed against a counterreading rather than protected from it. The contribution extends scholarship with a novel framework joining form, place and teaching. Therefore the conclusion defends rereading this poetry collection as an argument, not a monument. Episodes examined include poems built on song refrains; street cries turned into verse; and dance rhythms in line breaks. The figures include singers, dancers and street figures; the poet as listener and mimic; children at play. Its moment is postwar Brazil and renewed debate over Afro-Brazilian culture and representation, and its device is refrain, rhythm and borrowed popular forms as composition.",
+      "keywords": [
+        "Manuel Bandeira",
+        "Mafuá do Malungo",
+        "Afro-Brazilian song",
+        "popular form",
+        "appropriation"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bartholomew-fair-a-fair-where-hypocrites-are-exposed-in-smithfield-fair-in-london | discipline: Literature | article_type: game-design\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'ghost-sonata-a-house-of-secrets-a-mummy-in-a-cupboard-and-a-hyacinth-girl' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "tc6l9mAro0M6",
+      "republished": true
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 88698,
+  "batch_inbox_bytes": 84851,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-x7wXxJGFIUrT",
+    "Dragonfly-tc6l9mAro0M6"
+  ]
 }
