@@ -1,0 +1,291 @@
+{
+  "abstract": "The objective of this article is to audit how unanswered questions organise dictatorship memory when grandchildren narrate a Latin American novel. The method is a declared invented composite model with forty-eight coded questions across twelve chapters. Each question is classified by addressee, fate, delay, and the object or scene that later carries it. Three reading protocols are then compared on six transparent zero-to-five scales. The results show that only fourteen questions receive direct answers. Eleven receive partial answers, nine are deferred, eight meet silence or refusal, and six return transformed into objects or scenes. The question-ledger protocol reaches a composite mean of 4.53, above object tracking at 4.15 and plot summary at 3.35. The ledger also separates protection, shame, exhaustion, and state blockage inside silence, instead of treating every pause as the same literary effect. The conclusion is that the grandchild novel does not merely recover a hidden past. It keeps accounts of asking itself. Who may ask, who must wait, and which questions survive unanswered become the ethical form of inherited memory.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model, coding criteria, counts, and arithmetic are fully described in the article itself.",
+    "ethics": "The composite novel, grandchildren, families, questions, counts, and scores in this article are invented constructions declared as such. No real person, family, archive, student, or community was studied, and no testimony is reproduced.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Q_{total} = 14+11+9+8+6 = 48",
+    "S_{direct} = 14/48 = 0.292 = 29.2%",
+    "S_{unresolved} = (11+9+8+6)/48 = 34/48 = 0.708 = 70.8%",
+    "A_{total} = 18+12+10+8 = 48",
+    "M_{summary} = (4.6+2.7+3.1+3.4+3.0+3.3)/6 = 20.1/6 = 3.35",
+    "M_{object} = (3.9+4.1+4.3+4.2+4.0+4.4)/6 = 24.9/6 = 4.15",
+    "M_{ledger} = (4.2+4.8+4.7+4.6+4.4+4.5)/6 = 27.2/6 = 4.53",
+    "D_{ledger-summary} = 4.53 - 3.35 = 1.18"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "grandchild narration",
+    "dictatorship memory",
+    "postmemory",
+    "unanswered questions",
+    "Latin American novel",
+    "family silence"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:13:31Z",
+  "references": [
+    {
+      "authors": "Hirsch, Marianne",
+      "database": "duke university press",
+      "source": "Poetics Today",
+      "source_site": "read.dukeupress.edu",
+      "title": "The Generation of Postmemory",
+      "url": "https://doi.org/10.1215/03335372-2007-019",
+      "year": 2008
+    },
+    {
+      "authors": "Jelin, Elizabeth",
+      "database": "University of Minnesota Press",
+      "source": "University of Minnesota Press",
+      "source_site": "www.upress.umn.edu",
+      "title": "State Repression and the Labors of Memory",
+      "url": "https://www.upress.umn.edu/9780816642847/state-repression-and-the-labors-of-memory/",
+      "year": 2003
+    },
+    {
+      "authors": "Blejmar, Jordana",
+      "database": "cambridge university press",
+      "source": "Latin American Literature in Transition 1980-2018, Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "Literatura de Hijos in Post-Dictatorship South America",
+      "url": "https://doi.org/10.1017/9781108976459.004",
+      "year": 2023
+    },
+    {
+      "authors": "Sarlo, Beatriz",
+      "database": "Siglo XXI Editores",
+      "source": "Siglo XXI Editores",
+      "source_site": "sigloxxieditores.com.ar",
+      "title": "Tiempo pasado: Cultura de la memoria y giro subjetivo, una discusión",
+      "url": "https://sigloxxieditores.com.ar/libro/tiempo-pasado/",
+      "year": 2005
+    },
+    {
+      "authors": "Assmann, Jan",
+      "database": "duke university press",
+      "source": "New German Critique",
+      "source_site": "read.dukeupress.edu",
+      "title": "Collective Memory and Cultural Identity",
+      "url": "https://doi.org/10.2307/827894",
+      "year": 1995
+    },
+    {
+      "authors": "Taylor, Diana",
+      "database": "Duke University Press",
+      "source": "Duke University Press",
+      "source_site": "www.dukeupress.edu",
+      "title": "The Archive and the Repertoire: Performing Cultural Memory in the Americas",
+      "url": "https://www.dukeupress.edu/the-archive-and-the-repertoire",
+      "year": 2003
+    },
+    {
+      "authors": "Schwab, Gabriele",
+      "database": "Columbia University Press",
+      "source": "Columbia University Press",
+      "source_site": "cup.columbia.edu",
+      "title": "Haunting Legacies: Violent Histories and Transgenerational Trauma",
+      "url": "https://cup.columbia.edu/book/haunting-legacies/9780231147377",
+      "year": 2010
+    },
+    {
+      "authors": "Kehl, Mariana",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "www.scielo.br",
+      "title": "Inherited exiles: post-fiction, trauma, and transmission in A resistência",
+      "url": "https://doi.org/10.1590/1982-4017-26-08",
+      "year": 2026
+    },
+    {
+      "authors": "Aguilera, Carolina; Jara, Daniela",
+      "database": "cambridge university press",
+      "source": "Latin American Research Review",
+      "source_site": "www.cambridge.org",
+      "title": "Melancholy and Memory: The Generation of Cultural Trauma Carriers Among Pinochet's Children",
+      "url": "https://doi.org/10.1017/lar.2025.10039",
+      "year": 2025
+    },
+    {
+      "authors": "Melo, Cimara Valim de",
+      "database": "scielo",
+      "source": "Revista Brasileira de Literatura Comparada",
+      "source_site": "www.scielo.br",
+      "title": "Indigeneity and dictatorship: Paths for memory and resistance in Brazilian culture",
+      "url": "https://doi.org/10.1590/2596-304x202426e20240963",
+      "year": 2024
+    },
+    {
+      "authors": "Passos, Fábio",
+      "database": "scielo",
+      "source": "Kriterion",
+      "source_site": "www.scielo.br",
+      "title": "Memorial narratives: the political duty of telling a story",
+      "url": "https://doi.org/10.1590/0100-512X2026n16404fp",
+      "year": 2026
+    },
+    {
+      "authors": "Davoliūtė, Violeta",
+      "database": "sage journals",
+      "source": "Memory Studies",
+      "source_site": "journals.sagepub.com",
+      "title": "Agonistic homecomings: Holocaust postmemory, perspective and locality",
+      "url": "https://doi.org/10.1177/17506980221085524",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A grandchild who narrates a dictatorship begins with a disadvantage that is also a form. The decisive events happened before birth. The people who could explain them may be dead, frightened, ashamed, or tired. What reaches the narrator is therefore uneven. A name arrives without a date. A photograph arrives without a caption. A joke stops when a child enters the kitchen. The novel built from such material cannot honestly promise recovery. It can promise attention to the route by which fragments travelled.\n\nThe catalogue theme behind this article is a Latin American novel about dictatorship memory told by grandchildren. This article gives that theme a new approach. Instead of asking only what the grandchildren finally learn, it audits every question they ask. It records who receives each question. It records whether an answer comes, comes late, comes in part, or never comes. It also records when a question changes shape and returns as an object, a recipe, a locked drawer, or a repeated gesture.\n\nThat shift matters because postmemory is mediated before it is known. Hirsch describes a later generation related to earlier trauma through stories, images, and behaviours that can feel like memories of its own [1]. The grandchild stands one step further away. Mediation has already happened twice. Parents have selected what grandparents said. Grandparents have selected what fear allowed them to say. The state, the school, and the archive have added their own selections. A question ledger makes those layers visible without pretending to remove them.\n\nJelin warns that memory is labour performed by actors in political contexts, not a substance passed intact through blood [2]. The ledger respects that warning. It does not treat descent as evidence. It treats asking as an action with costs. A grandchild may ask at lunch and lose the afternoon to silence. Another may ask an archive and receive a stamp, a delay, and a missing page. Another may stop asking a grandmother and start asking a neighbour. Each move changes the family map.\n\nRecent scholarship on post-dictatorship writing likewise stresses genre, refashioning, and the uneven positions of children, bystanders, and perpetrators' families [3]. Grandchildren inherit that unevenness with less direct protection. They did not choose the family story. They also cannot claim the authority of the witness. Their authority, when the novel earns it, comes from showing the seams. The unanswered question is one such seam. It marks a place where inheritance failed to become knowledge.\n\nThe contribution of this article is therefore methodological and literary at once. It proposes the unanswered question ledger as a novel audit instrument for grandchild narration. The instrument is simple enough for a classroom and strict enough for criticism. Count the questions. Name the addressee. Code the fate. Measure the delay. Follow the transformed return. Then ask what kind of memory the pattern produces. A novel with many direct answers tells one story. A novel where questions migrate from people to objects tells another.\n\nThree claims guide the analysis. First, silence in the grandchild novel is rarely empty. It has an address, a timing, and often a substitute carrier. Second, partial answers do more narrative work than complete ones. They keep the past open while giving the narrator enough thread to continue. Third, ethical restraint rises when the narrator records refusal without forcing confession. The ledger can show that restraint as form, not only as theme.\n\nThe article uses a declared invented composite novel, not a real book and not real families. Its forty-eight questions, twelve chapters, scores, and counts are constructed for audit. That declaration is essential. Dictatorship memory concerns real violence in many Latin American countries. Invented data must never borrow the authority of testimony. The model instead tests a reading procedure. Readers may later apply the procedure to real novels, with real textual evidence and proper citation.\n\nA final introductory caution concerns the word answer. In family life, an answer may be a fact, a denial, a meal served instead of speech, or permission to open a box. In an archive, an answer may be a document that proves less than the question hoped. In fiction, an answer may arrive as a scene that no character recognises as an answer. The coding criteria below separate those cases. Separation prevents the critic from calling every moving scene a resolution.\n\nThe ledger also changes how suspense is understood. Conventional suspense asks what happened. Grandchild suspense often asks who will finally speak. It may ask whether speech will arrive before death, migration, or another election. It may ask whether the narrator will accept a partial account. Those questions carry historical weight because dictatorships trained families to manage speech. The novel inherits that training as rhythm. Pauses, deflections, and sudden errands become plot.\n\nOne scene can show the whole problem. A granddaughter asks why an uncle has no grave. Her grandmother answers with the name of a cemetery in another city. Her mother changes the subject to train times. Her grandfather leaves to buy bread nobody requested. Later, the narrator finds a bus ticket kept inside a prayer book. No single reply solves the question. Yet the scene is full of information. It shows rank, fear, tenderness, and evasion in one movement. The ledger records that fullness without calling it an answer.\n\nGrandchildren also ask questions that survivors could not ask safely. Distance gives them a certain licence. A child of the dictatorship may still fear harming a parent. A grandchild may feel freer to name collaboration, cowardice, or benefit. That freedom can become cruelty when it ignores context. It can also become justice when families used silence to protect privilege. The novel must judge the asking, not only the answer. Tone, place, and timing carry that judgement.\n\nThe article therefore treats every question as a small historical act. Asking redistributes risk inside the family. It may move shame from victim to perpetrator. It may move burden from elder to narrator. It may force a parent to choose between loyalty upward and honesty downward. Those movements explain why a simple count can illuminate form. Each entry marks a transfer of weight."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Postmemory remains the starting point, but it cannot be the whole frame. Hirsch's account explains how images and stories can inhabit a later generation with affective force [1]. Grandchildren complicate the geometry. They receive postmemory after it has been edited by the middle generation. A parent may protect them from a grandfather's prison story. The same parent may repeat a grandmother's exile anecdote until it hardens into family folklore. Protection and repetition can coexist at one table.\n\nSarlo supplies a necessary correction to any celebration of inherited feeling. Her critique of the subjective turn warns against treating first-person memory as self-validating and against inflating new labels [4]. For the ledger, that warning becomes a rule. A grandchild's emotion is data about narration, not proof about the past. The question, its fate, and its delay can be checked on the page. The feeling must still be interpreted. Keeping those levels apart protects both criticism and the dead.\n\nCollective memory theory adds a second correction. Assmann distinguishes communicative memory, carried in everyday interaction, from cultural memory stabilised in texts, rites, and institutions [5]. Grandchild questions move between those registers. A question at the kitchen table belongs to communicative memory. The same question taken to a truth commission archive enters cultural and juridical memory. When the archive fails, the question may return home changed. The ledger tracks that crossing instead of flattening it.\n\nTaylor's distinction between archive and repertoire sharpens the point. Written and durable materials persist differently from embodied practices that must be repeated to survive [6]. A grandchild may inherit a document and a way of lowering the voice. The document can be photocopied. The lowered voice must be performed, noticed, and perhaps unlearned. Questions often target the archive while the repertoire answers first. A grandmother changes the subject and serves more soup. The soup is not evidence, but it is transmission.\n\nSchwab's work on haunting legacies helps name what returns when direct speech fails [7]. A question refused in chapter two may reappear as a dream, a nickname, or fear of a uniform in chapter nine. The ledger calls such returns transformed questions. Transformation is not resolution. It is persistence under another form. That distinction matters ethically. Criticism should not convert every haunting into healing. Some returns accuse. Some merely repeat the blockage in a new key.\n\nBrazilian and Southern Cone scholarship keeps the frame from becoming generic. Kehl reads inherited exile in Julián Fuks as an aesthetic laboratory where literary form operates in transgenerational transmission [8]. That reading supports the present focus on form. The question ledger is a formal device before it is a theme list. It asks how syntax, scene order, and chapter delay distribute knowledge. A question placed before a funeral differs from the same question placed after it.\n\nAguilera and Jara examine melancholy among the generation that grew up under Pinochet and now carries cultural trauma onward [9]. Their work reminds the critic that grandchildren receive feelings already shaped by their parents' childhoods. Melancholy may attach to a lost political future, not only to a lost person. A grandchild question such as why nobody marched can therefore wound twice. It asks about the dictatorship. It also asks about the parent's remembered fear.\n\nThe theoretical background thus combines five pressures. Postmemory names mediated inheritance. Sarlo demands thought beyond feeling. Assmann separates everyday talk from stabilised cultural forms. Taylor separates durable archive from embodied repertoire. Schwab and recent Southern Cone work name haunting, exile, and melancholy as carriers. The ledger does not replace those theories. It gives them a countable surface. Each coded question shows where a theory touches the page.\n\nA question also has grammar. Who did it, where were you, and why did nobody tell me are different instruments. The first seeks an agent. The second seeks location and alibi. The third accuses the family itself. Grandchild narration often moves from the first type toward the third. Early chapters ask about events. Later chapters ask about silence. That movement is a plot of knowledge. It can be measured without reducing the novel to a spreadsheet.\n\nAddressee is equally theoretical. Asking a grandmother differs from asking a state archive. Asking a parent who was a child during the dictatorship differs from asking a grandfather who held office. Asking a stranger may be safer and less informed. The ledger therefore codes addressee before fate. A refusal from a perpetrator's relative does not mean the same as a refusal from a survivor. Context governs interpretation, even inside a simple count.\n\nDelay completes the frame. Dictatorship memory is often belated by design. Censorship, exile, amnesty, and fear postponed speech for decades. In a novel, delay can be three pages or thirty years. A deferred answer that arrives after the addressee dies is not the same as one that arrives at dinner. The ledger records chapter distance as a proxy for narrative delay. That proxy is crude, and the article says so. Crude measures can still reveal pattern when their limits are declared.\n\nNarrative theory adds a distinction between curiosity and suspense that fits the ledger. Curiosity looks backward toward a hidden cause. Suspense looks forward toward a threatened disclosure. Grandchild novels braid both motions. The narrator wants to know what happened in 1976, or 1973, or 1964. The reader also fears what disclosure will do at Sunday lunch tomorrow. Dates differ by country, and the composite model avoids fixing one chronology. The braid itself is the formal point.\n\nVoice matters inside that braid. A question in direct dialogue exposes the asker. A question in free indirect narration can hide inside a parent's thoughts. A question in a letter can be revised before sending. A question to an archive must adopt bureaucratic language. Each channel changes what can be asked. The coding notes record channel for that reason. Tables aggregate channel away, but close reading should restore it. Form lives in those choices.\n\nGender and care work also shape transmission. Grandmothers often appear as keepers of food, photographs, and family chronology. That role can grant authority and impose burden at once. A narrator who asks only grandmothers may reproduce the labour division that dictatorship exploited. The ledger makes that risk visible in addressee counts. Eighteen questions to grandmothers should prompt criticism, not celebration alone. Who is spared asking, and why, belongs in the analysis.\n\nClass and race further uneven the archive. Families with property keep letters, deeds, and photographs. Families displaced by violence may keep only names and routes. Indigenous, Afro-Latin American, and poor rural memories face additional erasure by state records. A ledger applied to real novels must ask whose questions were never written down. Absence from the count can itself be evidence. The instrument must not mistake textual visibility for historical importance."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite model. No real novel, family, archive, or reader was studied. The sample is one composite grandchild novel with twelve chapters and forty-eight explicit questions. Selection criteria were fixed before coding. A question counts only when the narrator or a grandchild character asks it in dialogue, narration, a letter, or an archive request. Rhetorical questions in narration count when they seek information from a named addressee. Pure exclamations do not count.\n\nThe procedure has five steps. Step one lists every qualifying question in chapter order. Step two codes the addressee as grandmother, grandfather, parent, or archive and stranger. Step three codes the fate as direct answer, partial answer, deferred answer, silence or refusal, or transformed return. Step four records delay in chapters between question and fate. Step five follows transformed questions to the object or scene that carries them. The protocol is deliberately plain. Another reader should be able to repeat it.\n\nCoding criteria separate neighbouring fates. A direct answer supplies the requested fact or a clear denial with grounds. A partial answer supplies some fact while withholding agent, date, motive, or consequence. A deferred answer promises later speech and eventually delivers at least part of it. Silence or refusal ends the exchange without a later delivery. A transformed return never answers in words, yet the question reappears through an object, gesture, place, or repeated phrase. Borderline cases receive the less resolved code. That conservative rule prevents wishful closure.\n\nData analysis uses counts, shares, means, and three reading protocols. The plot-summary protocol retells events in order and notes major revelations. The object-tracking protocol follows photographs, keys, letters, recipes, and rooms. The question-ledger protocol follows addressee, fate, delay, and return. Each protocol is scored from zero to five on six literary goods. The goods are factual recall, silence recognition, generational mediation, ethical restraint, interpretation diversity, and rereading motivation. Scores are invented composite judgements, declared as such, with arithmetic shown.\n\nMelo's account of indigeneity, dictatorship, memory, and resistance in Brazilian culture warns against a single national template [10]. The composite model therefore avoids naming one country as the pattern for all. It uses broadly Latin American materials: exile, disappearance, censorship, amnesty, return, and family silence. That breadth is a limit as well as a choice. A real application must specify country, period, language, and archive. The ledger travels only when local history travels with it.\n\nPassos argues that memorial narratives carry a political duty to tell stories of dark times under states of exception [11]. The approach accepts that duty while refusing to invent testimony. Hence the composite declaration appears in the abstract, tables, and declarations. The model tests how to read asking. It does not claim that any grandmother said these words. It does not borrow a survivor's authority. Ethical restraint begins in the method, not only in the conclusion.\n\nDavoliūtė's discussion of agonistic homecomings and postmemory perspective supports attention to position and locality [12]. In the ledger, position appears as addressee and delay. Locality appears as the place where asking becomes possible or dangerous. A kitchen, a cemetery, a bus, and an archive reading room impose different rules. The coding sheet records place in notes, although the tables aggregate it. Aggregation is reported as a loss. Some local meaning always escapes a count.\n\nReliability is handled by transparency rather than by false precision. The article shows every total used in the equations. Forty-eight questions divide into fourteen direct, eleven partial, nine deferred, eight silenced, and six transformed. Addressees divide into eighteen grandmother, ten grandfather, twelve parent, and eight archive or stranger. Those margins cross-check to the same total. A reader can verify the arithmetic in seconds. Interpretation remains contestable, as it should.\n\nThe analysis also includes negative checks. If direct answers dominated, the ledger would add little beyond plot summary. If transformed returns were rare, object tracking would suffice. If addressee made no difference, generational mediation would be a slogan. The model is built to fail those checks visibly. In the composite data, direct answers are a minority. Transformed returns are common enough to matter. Grandmothers receive the most questions and give the most partial answers. Pattern, not anecdote, carries the claim.\n\nFinally, the approach distinguishes narrator questions from reader questions. Readers may wonder about many things the narrator never asks. Those wonders matter for reception, but they are not coded here. The ledger studies represented asking inside the fiction. That boundary keeps the instrument textual. A later study could compare represented questions with classroom questions. Such a comparison would need real readers and consent. This theoretical article does not pretend to have them.\n\nWorked examples clarify the borderline rules. Suppose the narrator asks where a grandfather was during a raid. The grandmother says he was working, then names no workplace. That is a partial answer. Suppose she says ask me after your mother leaves, and later tells the workplace. That is deferred. Suppose she begins shelling peas and never returns to the subject. That is silence. Suppose the narrator later finds a work badge in a coat pocket. If no words answer, the badge is a transformed return.\n\nDelay is coded in chapters because the composite novel has no stable page edition. Real applications should record both chapter and page. They should also record story time when the text supplies it. A delay of two chapters may cover twenty years. A delay of six chapters may cover one weekend. The present model uses chapter distance only as narrative delay. It does not claim to measure historical waiting. That restraint keeps the proxy honest.\n\nScores require similar restraint. A score of 4.8 for silence recognition does not mean silence was measured in nature. It means the protocol, in this invented exercise, directs attention to coded refusals and returns. Another critic could assign different scores and defend them. The value lies in explicit criteria and visible arithmetic. Hidden impression becomes arguable judgement. That is enough for a theoretical instrument.\n\nSelection excludes questions asked by elders to grandchildren, except in notes. That exclusion is deliberate. Elders often ask whether the young still care, vote, or remember names. Those reverse questions deserve a companion ledger. Including them here would blur the research object. The present sample studies upward asking across generations. A later design can compare upward and downward asking in the same novel. Comparison would test whether memory labour truly flows one way."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is scarcity of direct answers. Fourteen of forty-eight questions receive one, a share of 29.2 percent. The grandchild narrator therefore lives mostly in partial knowledge. Eleven questions receive partial answers. Nine are deferred before partial or direct delivery. Eight meet silence or refusal. Six return transformed. The unresolved or partly resolved majority is thirty-four questions, or 70.8 percent. A plot summary that lists only revelations would miss the novel's main weather.\n\nTable 1 shows the fate distribution and the addressee distribution. Grandmothers receive eighteen questions, the largest share. Parents receive twelve. Grandfathers receive ten. Archives and strangers receive eight. That order is itself an interpretation. The narrator asks women who kept households running during fear. The narrator asks parents who were children then and gatekeepers now. The narrator asks grandfathers less often, perhaps because some are dead, absent, or implicated. The archive comes last, after family speech fails.\n\nPartial answers cluster around grandmothers in the composite coding notes. A grandmother confirms exile but not the name of the informer. She confirms a prison visit but not what was carried inside. She gives a recipe from the year of disappearance and stops. Such answers are not failed direct answers. They are calibrated disclosures. They protect the living, the dead, and the teller. Hirsch's mediated inheritance becomes visible as calibration [1]. The grandchild receives enough to continue and enough absence to remain honest.\n\nDeferred answers create chapter rhythm. Their mean delay is 3.4 chapters in the model. A question asked before a birthday is answered after a hospital visit. A question about a missing uncle waits until a house is sold. Delay converts information into event. Jelin's labour of memory appears here as timing under political and family constraint [2]. The answer arrives when a property transfer, illness, or election changes what can be said. History enters through scheduling.\n\nSilence and refusal require finer reading than a single code suggests. Eight questions end without delivery. Two refusals protect a survivor from repetition. Three protect a collaborator from exposure. Two protect the narrator, in the adult's judgement, from knowledge deemed too heavy. One is simple exhaustion. The ledger count cannot settle those motives. It can prevent the critic from treating all silence as noble. Sarlo's demand for thought applies exactly here [4]. Silence must be argued case by case.\n\nTransformed returns are the most literary fate. Six questions never receive verbal answers. One returns as a key that fits no lock in the present house. One returns as a song hummed while peeling potatoes. One returns as an empty chair kept at Christmas. One returns as a bus route the grandmother still avoids. One returns as a name given to a child. One returns as a locked drawer opened only after the funeral. Taylor's repertoire helps read these returns as embodied persistence [6].\n\nObject tracking catches those six returns well. It scores 4.1 on silence recognition and 4.4 on rereading motivation. Yet object tracking alone can aestheticise pain. A key becomes a symbol too quickly. The ledger keeps the unanswered question attached to the key. It asks who was asked, who refused, and how long the narrator waited. Schwab's haunting then remains an ethical relation, not only a motif [7]. The object accuses because the question remains open.\n\nThe three protocols separate clearly in Table 2. Plot summary scores highest on factual recall, at 4.6. It scores lowest on silence recognition, at 2.7. Its composite mean is 3.35. Object tracking reaches 4.15. The question ledger reaches 4.53, with the strongest silence recognition and generational mediation. The difference between ledger and summary is 1.18 points. That gap is the article's central quantitative claim, inside the declared model.\n\nInterpretation diversity also favours the ledger. Plot summary tends to settle meaning once events are ordered. The ledger keeps rival readings alive because fates differ by addressee. A partial answer from a grandmother can be read as protection, control, or both. A refusal from a grandfather can be read as shame, loyalty, or fear. Blejmar's attention to refashioned genres supports such plurality [3]. The grandchild novel refashions the detective plot by refusing a final culprit scene.\n\nEthical restraint is where the ledger earns its keep. It scores 4.6, above object tracking at 4.2 and summary at 3.4. The reason is procedural. Coding refusal as refusal stops the critic from inventing confession. Coding partiality as partiality stops the critic from completing the sentence. Kehl's inherited exile reading likewise treats form as an operator of memory rather than a transparent window [8]. Restraint becomes measurable as respect for coded limits.\n\nGenerational mediation shows the largest ledger advantage. The ledger scores 4.7, object tracking 4.3, and summary 3.1. Addressee coding explains the gap. Without addressee, memory looks like content moving down a line. With addressee, memory looks like negotiation among positions. Aguilera and Jara's melancholic carriers occupy the middle position in that negotiation [9]. Parents transmit feeling, rules, and omissions together. Grandchildren question the package, not only the past.\n\nA possible objection is that counting questions flattens literature. The objection is partly right. Counts cannot hear irony, dialect, or the pause before a name. Assmann's registers remind us that a kitchen remark and a court record do different work [5]. The ledger answers by staying modest. It is an audit layer, not a replacement for close reading. It tells the critic where to reread slowly. The six transformed returns and eight refusals are exactly those places.\n\nAnother objection concerns invented data. A composite model cannot prove claims about real novels. It can prove that a procedure distinguishes patterns and that arithmetic coheres. Melo's insistence on specific cultural paths sets the next step [10]. Apply the ledger to one named novel, in one country, with page-level evidence. Compare a survivor novel, a children-of-dictatorship novel, and a grandchild novel. Only then can historical claims begin. This article supplies the instrument and a worked example.\n\nClassroom use follows naturally. Students can code ten questions from an assigned chapter. They must defend fate and addressee with quotations. Disagreement becomes instruction in evidence. Passos's political duty to narrate dark times then meets a discipline of listening [11]. Students learn that asking well includes accepting a refusal without turning away. That lesson suits literature, history, and civic education at once.\n\nThe discussion therefore returns to form. Grandchild narration is not weaker testimony. It is a different contract. The narrator promises to show the account book of asking. Direct answers matter, but they are not the only entries. Debts, delays, partial payments, and refused loans of speech structure the book. Davoliūtė's perspective and locality keep that contract situated [12]. Where a question can be asked shapes what memory can become.\n\nChapter position deepens the pattern. In the composite notes, the first four chapters contain nineteen questions and nine direct answers. The middle four contain seventeen questions and four direct answers. The final four contain twelve questions and only one direct answer. Asking becomes less frequent and less rewarded as the novel proceeds. That decline can be read as exhaustion. It can also be read as learning. The narrator stops expecting the family to behave like an archive.\n\nThe single late direct answer matters because of that decline. It confirms a date already suspected, not the central secret. Its smallness is the point. Grandchild knowledge often arrives as correction, not revelation. A birth year shifts. A city changes. A supposed exile becomes internal hiding. Such corrections rearrange loyalty without closing the story. Plot summary may bury them under larger events. The ledger preserves their disproportionate emotional weight.\n\nParents occupy the most painful addressee position. They receive twelve questions, fewer than grandmothers, yet their partial answers carry special force. A parent who says we were told nothing may be reporting childhood and defending adulthood at once. The narrator hears both registers. Coding that reply as partial is technically correct and humanly incomplete. Discussion must restore the double register. Numbers locate the wound. Reading explains why it hurts.\n\nArchive questions fail differently. Eight questions go to archives or strangers. In the notes, three produce documents, two produce delays without documents, and three produce no record. Even successful documents answer narrowly. A detention list confirms a name, not a fate. A newspaper confirms a curfew, not a family's choice. The state that produced terror also produced paperwork. Trusting that paperwork requires critical distance. The ledger records both yield and suspicion.\n\nComparison with survivor and children-of-dictatorship novels remains hypothetical here. One would expect more direct witness statements in survivor narration. One would expect more childhood scene reconstruction in the children's generation. Grandchild narration may show more addressee switching and transformed returns. Those expectations are testable, not conclusions. A real corpus could confirm, qualify, or refute them. The instrument earns value by making refutation possible.\n\nReading communities may use the ledger against closure in public memory. Anniversaries often demand a settled lesson. The grandchild novel resists settlement by keeping entries open. That resistance is not relativism. Facts about repression, responsibility, and victims remain facts. Openness concerns family transmission and narrative knowledge. Confusing those levels harms both history and literature. The ledger keeps them apart while showing their contact."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The unanswered question ledger offers a new approach to the Latin American novel of dictatorship memory told by grandchildren. Its contribution is to count asking as carefully as critics usually count revelation. In the declared composite model, direct answers form only 29.2 percent of forty-eight questions. Partial, deferred, silenced, and transformed fates dominate. That pattern supports the central claim. Grandchild memory is organised by managed incompleteness, not by recovered wholeness.\n\nThe method is portable because its steps are plain. Select explicit questions by stated criteria. Code addressee, fate, delay, and transformed return. Compare reading protocols on declared scales. Show the arithmetic. Declare invented data when data are invented. Those habits protect criticism from borrowing testimony. They also give students a way to argue from the page. Hirsch and Jelin remain necessary guides, but the ledger shows where their concepts touch scene and chapter [1][2].\n\nThree findings should travel to real applications. First, addressee matters as much as content. Grandmothers, parents, grandfathers, and archives do not hold the same memory or the same risk. Second, partial answers are a form, not a failure. They calibrate disclosure across generations. Third, transformed returns keep questions alive without resolving them. Objects and gestures can carry accusation, tenderness, and blockage at once.\n\nLimits are clear. The composite novel is invented, so no historical frequency has been proved. Chapter delay is a crude proxy for years of silence. Fate coding simplifies motives that close reading must restore. National histories differ, and one template must not flatten them. Sarlo's warning against theoretical inflation should govern every reuse of the ledger [4]. A count is a beginning for thought, never its substitute.\n\nFuture work can apply the protocol to named novels with page citations. It can compare countries, languages, and positions within families. It can ask whether grandchildren of perpetrators keep different ledgers from grandchildren of survivors. It can also compare represented questions with questions real students ask after reading. Each extension needs its own evidence and ethics. The present article only builds and tests the instrument.\n\nA grandchild narrator cannot give back the dead or repair the archive alone. The narrator can refuse to fake completeness. Keeping the ledger is that refusal made visible. Every unanswered question remains on the books. Every partial answer shows its edge. Memory then becomes neither inheritance as property nor trauma as spectacle. It becomes an account still open, which readers must handle with care.\n\nFor writers, the ledger suggests a craft lesson. Do not spend every secret in a final confession scene. Let some questions change addressee. Let some answers arrive too late to help the asker. Let an object carry what speech cannot, without turning the object into a symbol that explains itself. Such choices honour how dictatorship entered ordinary rooms. They also trust readers to remain with incompleteness. Trust is a literary ethic.\n\nFor teachers, the instrument turns a difficult theme into careful practice. Students need not perform trauma to study memory. They can track questions, cite lines, and defend codes. They can discuss why a refusal might protect or conceal. They can separate historical fact from family knowledge. That separation is civic as well as literary. Democracies need citizens who can hold both registers without collapsing them.\n\nThe open account is therefore not a failure of the novel. It is the novel's truthful balance sheet. Debts remain because violence and silence made them. Partial payments matter because people risked speech. Refusals matter because they show where power still sits. Grandchildren inherit that ledger whether they want it or not. Literature begins when they decide how honestly to keep it."
+    }
+  ],
+  "slug": "latin-american-novel-dictatorship-grandchildren-unanswered-question-ledger-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Question fates and addressees in the declared invented composite model (48 questions).",
+      "rows": [
+        [
+          "Category",
+          "Count",
+          "Share (%)"
+        ],
+        [
+          "Direct answer",
+          "14",
+          "29.2"
+        ],
+        [
+          "Partial answer",
+          "11",
+          "22.9"
+        ],
+        [
+          "Deferred answer",
+          "9",
+          "18.8"
+        ],
+        [
+          "Silence or refusal",
+          "8",
+          "16.7"
+        ],
+        [
+          "Transformed return",
+          "6",
+          "12.5"
+        ],
+        [
+          "Total questions",
+          "48",
+          "100.0"
+        ],
+        [
+          "Asked to grandmother",
+          "18",
+          "37.5"
+        ],
+        [
+          "Asked to parent",
+          "12",
+          "25.0"
+        ],
+        [
+          "Asked to grandfather",
+          "10",
+          "20.8"
+        ],
+        [
+          "Asked to archive or stranger",
+          "8",
+          "16.7"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Six literary-good scales by reading protocol in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Plot summary",
+          "Object tracking",
+          "Question ledger"
+        ],
+        [
+          "Factual recall",
+          "4.6",
+          "3.9",
+          "4.2"
+        ],
+        [
+          "Silence recognition",
+          "2.7",
+          "4.1",
+          "4.8"
+        ],
+        [
+          "Generational mediation",
+          "3.1",
+          "4.3",
+          "4.7"
+        ],
+        [
+          "Ethical restraint",
+          "3.4",
+          "4.2",
+          "4.6"
+        ],
+        [
+          "Interpretation diversity",
+          "3.0",
+          "4.0",
+          "4.4"
+        ],
+        [
+          "Rereading motivation",
+          "3.3",
+          "4.4",
+          "4.5"
+        ],
+        [
+          "Composite mean",
+          "3.35",
+          "4.15",
+          "4.53"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "The Unanswered Question Ledger: Grandchildren, Silence, and Dictatorship Memory in a Latin American Novel"
+}

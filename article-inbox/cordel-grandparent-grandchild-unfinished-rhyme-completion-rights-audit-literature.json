@@ -1,0 +1,276 @@
+{
+  "abstract": "The objective of this article is to audit who may finish an unfinished rhyme when a grandparent and a grandchild read a cordel chapbook together. The method is a declared invented composite model, not a field study of any real family. It codes sixty stanza pauses by pause type and by who completes the line. Three completion protocols are then compared on six transparent zero to five criteria. The results show that invited completion reaches a composite mean of 4.50. Elder resumption reaches 4.00, while open chorus reaches only 3.17. Under invited completion, the grandchild finishes thirty-one of sixty pauses, or 51.7 percent. The grandparent resumes twenty-one pauses, and eight endings are completed jointly. Predictable rhyme words invite the younger voice most strongly. Names, remembered places and moral closings return more often to the elder. The conclusion is that completion rights are a literary form of care. A pause can hand over the poem without surrendering its memory. This contribution offers a novel new approach to shared reading. It treats the unfinished rhyme as a small transfer of voice, authority and belonging between generations.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model, coding criteria, counts and arithmetic are fully described in the article itself.",
+    "ethics": "The grandparent, grandchild, pamphlet, pauses, counts and scores in this article are invented composite constructions declared as such. No real person, family, household or community was studied, and no testimony is reproduced.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Pause sample: 24 + 16 + 12 + 8 = 60 pauses",
+    "Invited completions: 31 grandchild + 21 grandparent + 8 joint = 60",
+    "Grandchild share under invitation: 31 / 60 = 0.517, or 51.7 percent",
+    "Rhyme-word completion by grandchild: 19 / 24 = 0.792, or 79.2 percent",
+    "Elder resumption mean: (5 + 5 + 2 + 5 + 3 + 4) / 6 = 24 / 6 = 4.00",
+    "Invited completion mean: (4 + 4 + 5 + 4 + 5 + 5) / 6 = 27 / 6 = 4.50",
+    "Open chorus mean: (3 + 3 + 5 + 2 + 3 + 3) / 6 = 19 / 6 = 3.17",
+    "Advantage of invitation over elder resumption: 4.50 - 4.00 = 0.50 points"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "cordel chapbook",
+    "unfinished rhyme",
+    "completion rights",
+    "grandparent grandchild reading",
+    "shared reading",
+    "oral poetry"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:19:10Z",
+  "references": [
+    {
+      "authors": "Slater, Candace",
+      "database": "University of California Press",
+      "source": "University of California Press",
+      "source_site": "www.indigo.ca",
+      "title": "Stories on a String: The Brazilian Literatura de Cordel",
+      "url": "https://www.indigo.ca/products/stories-on-a-string",
+      "year": 1982
+    },
+    {
+      "authors": "Galvão, Ana Maria de Oliveira",
+      "database": "scielo",
+      "source": "Educação & Sociedade",
+      "source_site": "www.scielo.br",
+      "title": "Oralidade, memória e a mediação do outro: práticas de letramento entre sujeitos com baixos níveis de escolarização, o caso do cordel (1930-1950)",
+      "url": "http://www.scielo.br/pdf/es/v23n81/13934.pdf",
+      "year": 2002
+    },
+    {
+      "authors": "Pizzignacco, Milla Maués Pelúcio",
+      "database": "scielo",
+      "source": "Cadernos CEDES",
+      "source_site": "www.scielo.br",
+      "title": "Motes para ler o mundo: os folhetos de cordel como mediadores de processos educativos com artes",
+      "url": "https://doi.org/10.1590/CC259065",
+      "year": 2022
+    },
+    {
+      "authors": "Read, K.; Regan, M.",
+      "database": "elsevier",
+      "source": "Cognitive Development",
+      "source_site": "www.sciencedirect.com",
+      "title": "The cat has a...: Children's use of rhyme to guide sentence completion",
+      "url": "https://doi.org/10.1016/j.cogdev.2018.04.004",
+      "year": 2018
+    },
+    {
+      "authors": "Ong, Walter J.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.tandfonline.com",
+      "title": "Orality and Literacy: 30th Anniversary Edition",
+      "url": "https://doi.org/10.4324/9780203103258",
+      "year": 2012
+    },
+    {
+      "authors": "Finnegan, Ruth",
+      "database": "crossref",
+      "source": "Open Book Publishers",
+      "source_site": "www.openbookpublishers.com",
+      "title": "Oral Literature in Africa",
+      "url": "https://doi.org/10.11647/OBP.0025",
+      "year": 2012
+    },
+    {
+      "authors": "Lea, R. Brooke; Elfenbein, Andrew; Rapp, David N.",
+      "database": "springer",
+      "source": "Memory & Cognition",
+      "source_site": "link.springer.com",
+      "title": "Rhyme as resonance in poetry comprehension: An expert-novice study",
+      "url": "https://doi.org/10.3758/s13421-021-01167-0",
+      "year": 2021
+    },
+    {
+      "authors": "Read, K.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "www.frontiersin.org",
+      "title": "Clues cue the smooze: Rhyme, pausing, and prediction help children learn new words from storybooks",
+      "url": "https://doi.org/10.3389/fpsyg.2014.00149",
+      "year": 2014
+    },
+    {
+      "authors": "Alonso Ruiz, Rosa Ana; Sanz Arazuri, Eva; Sáenz de Jubera Ocón, Magdalena; Valdemoros San Emeterio, María Ángeles; Ponce de León Elizondo, Ana",
+      "database": "semantic scholar",
+      "source": "Education Sciences",
+      "source_site": "pdfs.semanticscholar.org",
+      "title": "Do Grandparents Contribute to Their Grandchildren's Learning through Shared Leisure Activities?",
+      "url": "https://doi.org/10.3390/educsci14010084",
+      "year": 2024
+    },
+    {
+      "authors": "Massi, G.; Santos, A. R.; Berberian, A. P.; Ziesemer, N. B.",
+      "database": "scielo",
+      "source": "Revista CEFAC",
+      "source_site": "www.scielo.br",
+      "title": "Impact of dialogic intergenerational activities on the perception of children, adolescents and elderly",
+      "url": "https://doi.org/10.1590/1982-0216201618223015",
+      "year": 2016
+    },
+    {
+      "authors": "Yuan, Ye; Genatempo, Peter; Jin, Qiao; Yarosh, Svetlana",
+      "database": "acm",
+      "source": "Proceedings of the ACM on Human-Computer Interaction",
+      "source_site": "dl.acm.org",
+      "title": "Field Trial of a Tablet-based AR System for Intergenerational Connections through Remote Reading",
+      "url": "https://doi.org/10.1145/3653696",
+      "year": 2024
+    },
+    {
+      "authors": "Abreu, Márcia",
+      "database": "scielo",
+      "source": "Horizontes Antropológicos",
+      "source_site": "www.scielo.br",
+      "title": "Então se forma a história bonita: relações entre folhetos de cordel e literatura erudita",
+      "url": "https://www.scielo.br/j/ha/a/QL9WD98KHC5wQFZY7CZ6LMK/?format=pdf",
+      "year": 2004
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cordel chapbook is small enough to pass from hand to hand. Its verse, however, is built to travel by voice as much as by print. Scholars of Brazilian cordel describe cheap pamphlets, market sale, recitation and listening publics bound together [1]. The printed page therefore rarely ends the literary event. A reader sings, chants or declaims, and listeners lean toward the next line. In a family reading, that leaning has a precise address. A grandparent holds the booklet, remembers older readings and controls the pace. A grandchild listens for pattern, story and permission to join in. The problem of this article begins inside that permission. When the elder stops before a rhyming word, who may finish the rhyme?\n\nThat question sounds minor until its stakes are named. Completion can honour memory or interrupt it. It can teach metre, test attention, tease affectionately or steal a cherished turn. Historical work on cordel readers and listeners stresses collective reading aloud, memorisation and mediation by the person who voices the text [2]. The mediator is never a neutral loudspeaker. Voice decides where breath falls and where suspense gathers. A pause before the final word of a sextilha is especially charged. Three of the six lines normally carry the binding rhyme. The listener who has followed the pattern already hears a probable ending. Silence then becomes an invitation, a trap, a test or a gift.\n\nRecent scholarship also treats cordel pamphlets as mediators of literacy, art and cultural rights [3]. That framing matters for a kitchen table as much as for a classroom. Rights appear in miniature when a younger reader is allowed to supply a word. They also appear when an elder is protected from being corrected too quickly. The unfinished rhyme thus joins form to ethics. Rhyme predicts sound, but family custom allocates the right to speak that sound. A child may know the word and still wait. An elder may know it and deliberately withhold it. Between knowledge and utterance stands a small social contract. This article audits that contract as a literary mechanism.\n\nExperimental reading research gives the pause a cognitive edge. Children can use rhyme to anticipate a missing final word in a stanza [4]. Prediction is therefore not mere guessing after the fact. The ear prepares a candidate before the line closes. In cordel reading, preparation meets genealogy. The grandchild predicts from pattern, while the grandparent remembers from prior hearings. Two kinds of foresight meet in one silence. One is formal and immediate. The other is biographical and layered with places, voices and occasions. If the younger voice answers first, pattern briefly outruns memory. If the elder resumes, memory seals the pattern with authority. Neither outcome is automatically better. Each distributes dignity differently.\n\nThe catalogue scene behind this study is a conversation between grandparents and grandchildren after reading a cordel pamphlet. This article moves the audit one step earlier, into the reading itself. Its objective is to compare three rules for allocating completion. The first rule lets the elder always resume after any pause. The second rule invites the grandchild to complete, with elder repair kept available. The third rule opens completion to anyone present, as a chorus. The gap addressed here is practical as well as interpretive. Studies of shared reading often ask what adults scaffold or what children learn. Fewer ask who owns the last word of a predictable line. That ownership is where literary form becomes family governance.\n\nThe contribution claimed here is deliberately narrow and novel. A new approach is proposed: completion rights as an auditable unit of shared literary reading. The unit is not the whole poem, the whole session or the whole relationship. It is one pause, one expected ending and one decision about voice. Such smallness is a strength rather than a retreat. It lets rhyme accuracy, story continuity, younger voice, elder care, memory transfer and repair be scored separately. It also prevents a warm scene from being praised without analysis. Affection can still silence. Play can still exclude. Tradition can still invite. The audit asks which rule, under stated criteria, best protects both the poem and the two generations reading it [1][2].\n\nConsider the physical choreography around the booklet. The elder may hold it high, angled away from small hands. Or the pamphlet may rest between two knees, visible to both readers. A finger may travel under the verse, stopping just before the rhyming word. That finger is a traffic signal. It tells the grandchild that the road ahead is open. A tap on the page can mean try now. A shake of the head can mean listen first, speak later. Even the woodcut cover participates before reading begins. Its bold figure promises a hero, a saint, a trickster or a beast. The child who names that figure has already entered interpretation. Completion rights therefore start before the first stanza ends. They are rehearsed in posture, gaze, touch and the handling of a fragile object [3].\n\nAge changes the meaning of the same pause. A five-year-old may shout the rhyme word with delight and no sense of trespass. A twelve-year-old may know it and hide knowledge behind a shrug. A teenager may complete ironically, testing whether affection survives mockery. The elder also changes across the scene. Tired eyes may welcome help with small print. A proud performer may resent rescue that was never requested. A widowed reader may pause at a name because another voice once answered there. No protocol can read all these signals automatically. That is why invitation must remain revocable in both directions. The elder may withdraw the offer. The grandchild may refuse it without being shamed. Rights that cannot be refused become duties in disguise."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cordel form makes prediction unusually visible. The sextilha, a six-line stanza, commonly rhymes its second, fourth and sixth lines. Other stanza shapes exist, including longer forms with denser rhyme schemes [1]. Even a listener who cannot name the scheme can feel its return. Sound arrives like a step expected on a familiar stair. The final rhyming word is therefore partly present before it is spoken. That partial presence creates the ethical problem. If everyone hears the ending inwardly, silence is already populated. Speaking it aloud merely claims a share in what the form has prepared. Completion rights decide whether that claim is welcomed, tolerated or refused.\n\nOrality theory helps explain why print does not abolish voice. Ong argues that writing and print reshape thought, memory and social organisation rather than simply recording speech [5]. Cordel sits productively inside that tension. The pamphlet fixes verses for sale, storage and rereading. Performance then releases them again into breath, gesture and audience response. A grandparent reading to a grandchild reenacts that release at domestic scale. The page authorises the words, but the elder authorises the occasion. A pause exposes both authorities at once. The printed rhyme points one way, while the living reader may point another. Completion becomes a negotiation between text and presence.\n\nFinnegan warns against treating oral literature as a single, simple opposite of writing [6]. Genres differ in performance, audience role, memorisation and the fixity expected from performers. That caution protects this audit from romantic generalities. A cordel pause is not every oral pause. Its force comes from a specific stanza, a known rhyme habit and a family setting. Audience participation can be formalised, improvised, competitive or tender. The same unfinished line may invite chorus in one house and respectful waiting in another. Theory therefore supplies distinctions, not a universal verdict. The model below keeps those distinctions by separating pause types. Predictable rhyme, story turns, remembered names and moral closings are not treated as identical silences.\n\nRhyme also works as resonance inside comprehension. Lea, Elfenbein and Rapp found that rhyme can reactivate earlier poetic content, with experts anticipating rhymes more readily than novices [7]. The grandparent in this model is the local expert. Long familiarity lets the elder hear the ending before the pause begins. The grandchild may be a novice in this pamphlet yet expert in playground chants. Expertise is thus unevenly distributed by genre and biography. Invited completion lets novice anticipation become audible without denying elder expertise. Elder resumption keeps anticipation private and displays mastery. Open chorus multiplies anticipation until individual responsibility blurs. Each protocol stages a different relation between knowing and saying.\n\nPausing itself can teach. Read showed that rhyme, pausing and prediction can help children learn new words from storybooks [8]. A well-placed pause turns listening into preparation. The child does not merely receive the target word; the child reaches toward it. Cordel rhyme offers a similar reach, though inside a traditional verse economy. The reached-for word may be archaic, regional or morally weighted. Supplying it can therefore transfer vocabulary and worldview together. Refusing the reach may protect pronunciation or meaning. Allowing a wrong reach may create the very moment where explanation becomes memorable. Repair, not perfection, is the pedagogical hinge.\n\nIntergenerational leisure research adds a social frame. Alonso Ruiz and colleagues report that shared activities, including reading, can be perceived by grandchildren as occasions for learning from grandparents [9]. The direction of learning is not always one-way, however. Grandchildren also bring school literacy, digital habits and fresh questions. In a cordel reading, the elder may know the story world while the younger reader decodes print faster. Completion rights can acknowledge both competences. If only the elder finishes, print skill in the child remains service labour. If only the child finishes, memory in the elder becomes background. Invitation with repair lets competence alternate without pretending that both roles are identical.\n\nDialogic intergenerational activities have been linked to changed perceptions between younger and older participants [10]. Reading and writing together can support remembrance, reframing and stronger ties. The present audit translates that broad insight into a micro-rule. A pause is dialogic only if the other voice may enter without penalty. Entry must also be refusable, because forced performance can embarrass a shy reader. The elder needs a parallel protection. Being interrupted at a name from youth is not the same as being helped with a rhyme. Theory therefore points toward differentiated rights. The younger voice should be invited where form predicts strongly. The elder voice should retain priority where memory, grief or moral judgement concentrates. That differentiation is the hypothesis tested by the composite model [5][8].\n\nPerformance traditions often formalise the audience share. Call and response, refrain singing and choral repetition give listeners a known place to enter. Cordel reading can borrow that architecture without becoming a concert. The unfinished rhyme is a miniature refrain. It returns at predictable intervals and asks for a predictable sound. Yet the content inside the sound keeps changing. One stanza ends with a road, another with a mother, another with a knife or a prayer. Repetition of position makes variation of meaning audible. The grandchild learns that form is a doorway used many times. Each crossing carries different goods. Theory should therefore avoid separating sound play from moral education. In this genre, the rhyme word frequently is the moral weight [1].\n\nMemory in oral performance is rarely private storage. It is cueing, prompting, correcting and recognising together. One voice falters, another supplies a phrase, and the group decides whether the supply fits. Finnegan's comparative caution matters again here [6]. Some traditions prize exact reproduction; others prize inventive renewal. Cordel print adds a third arbiter, because the page can settle disputes. But consulting the page mid-performance has social costs. It may prove the elder wrong in front of the child. It may also teach that texts outrank persons, which is sometimes a liberating lesson. Invited completion softens that hierarchy. The page proposes, the elder disposes and the child experiments. Authority circulates instead of settling in one pair of hands.\n\nShared reading research often codes adult questions and child answers. That coding can miss the prior allocation of turns. Before a question is asked, someone must be licensed to speak. Before an answer is judged, someone must risk producing it. Completion rights name that licence at the smallest scale. They also reveal a difference between scaffolding and surrender. Scaffolding supports a performance the adult still owns. Invitation transfers a piece of ownership, however briefly. The transfer is visible because the rhyme word is short. Brevity makes the gift easy to give and easy to count. It also makes refusal easy to notice. A child repeatedly passed over learns the lesson quickly. Silence, repeated, becomes a curriculum of its own [9][10]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit using a declared invented composite model. No real grandparent, grandchild, household or pamphlet was observed. The sample is a constructed set of sixty stanza pauses. Each pause belongs to one of four selection categories. Predictable rhyme-word pauses number twenty-four. Story-turn pauses number sixteen. Memory or name pauses number twelve. Moral closing pauses number eight. The total is exact: twenty-four plus sixteen plus twelve plus eight equals sixty. These proportions are assumptions for reasoning, not measurements from the field. Declaring them openly lets any reader recalculate every result. The data are therefore composite, invented and checkable rather than empirical.\n\nStep one of the procedure defines a pause. A pause occurs when the elder stops before the final word or short phrase of a line. Ordinary breaths between stanzas are excluded by the inclusion criteria. Page turns are also excluded, because they allocate hands rather than voice. Step two classifies the expected ending. A rhyme-word ending is strongly predicted by sound. A story-turn ending changes what happens next. A memory ending carries a name, place or family association. A moral ending states the lesson or judgement. Step three records who completes the line under the invited protocol. The possible outcomes are grandchild, grandparent or joint completion.\n\nStep four compares three protocols across the same sixty pauses. Elder resumption means the grandparent always supplies the ending. Invited completion means the pause, gaze or gesture offers the ending to the grandchild. The elder may still repair, repeat or reclaim the line afterwards. Open chorus means any listener may complete, including siblings or visitors. The comparison is counterfactual and literary, not experimental. It asks what each rule does to form, voice and care. Remote reading research shows that shared reading can sustain intergenerational connection across distance [11]. Here the distance is generational rather than geographic. The protocol is the bridge, and the pause is its narrowest plank.\n\nSix criteria structure the analysis, each scored from zero to five. Rhyme accuracy asks whether the ending preserves sound and metre. Story continuity asks whether narrative sense survives the handover. Grandchild voice asks whether the younger reader gains real utterance. Elder authority and care ask whether dignity and guidance remain intact. Memory transfer asks whether names, contexts and associations pass across. Repair ease asks how gracefully error can be corrected. Scores are judgement codes inside the model, not observations. Their value lies in separation. A protocol can win on voice while losing on continuity. Another can protect the text while starving participation. The composite mean must never hide those trade-offs.\n\nThe scoring protocol follows explicit anchors. Five means the criterion is strongly served with little cost. Four means it is served well with a minor cost. Three means gains and losses are roughly balanced. Two means the criterion is weakly served. One means it is actively harmed, and zero means it is absent. No protocol receives zero or one in the final coding. That restraint reflects the scene: all three rules can occur inside affectionate families. The audit is not choosing between love and cruelty. It is choosing among plausible customs. Abreu shows that cordel readers apply their own criteria of evaluation to verse narratives [12]. This model likewise respects local criteria while making them explicit enough to compare.\n\nSeveral exclusions guard the analysis from overclaiming. The model does not measure literacy gains, school performance or emotional health. It does not claim that Brazilian families generally read in this way. It does not treat one invented pamphlet as representative of cordel diversity. Regional speech, race, class, disability and schooling would alter real completion rights. A grandchild who stutters, for example, may experience invitation as exposure. An elder with hearing loss may need completion as assistance rather than play. Those cases demand fieldwork and consent, not composite arithmetic. The present contribution is a framework for asking better questions. Its numbers discipline the argument; they do not replace listening to actual readers [2][10].\n\nThe coding sheet imagined by this audit has one row per pause. Columns record stanza position, pause type, expected ending and actual completer. Further columns note repair, laughter, correction and whether the line was repeated. Those extra columns are not scored in the present model. They remind the analyst that a completion is an event, not only an outcome. A correct word spoken timidly differs from the same word shouted in triumph. A wrong word followed by shared laughter differs from a wrong word followed by scolding. Future empirical work should preserve those differences. The composite model compresses them so that protocol comparison remains legible. Compression is declared, and its cost is acknowledged rather than hidden.\n\nReliability would matter in any field version of this study. Two coders should classify pause types independently before discussing disagreements. Memory pauses would probably generate the hardest boundary cases. A place name can be both predictable rhyme and family memorial. The protocol therefore assigns priority by function, not by sound alone. If the elder's biography is invoked, the pause counts as memory. If only pattern predicts the word, it counts as rhyme. Moral closings take priority when judgement is explicit. Story turns cover remaining narrative hinges. These priority rules prevent double counting. They also expose interpretation instead of pretending that categories fall from the page. Analysis begins in classification, long before averages are computed [12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the distribution of completions under invited completion. The grandchild finishes thirty-one of the sixty pauses. That is 51.7 percent of the constructed sample. The grandparent resumes twenty-one pauses, or 35.0 percent. Eight endings, or 13.3 percent, are completed jointly. The three counts sum exactly to sixty. This distribution already refutes two simplifications. Invitation does not hand the whole poem to the child. Neither does it leave the elder as sole performer. Voice moves, but it does not simply reverse direction. The poem becomes a relay in which the baton is sometimes held by both hands. That joint category matters, because shared utterance can be the warmest outcome [9].\n\nPause type explains where the relay moves fastest. Among twenty-four predictable rhyme-word pauses, the grandchild completes nineteen. The elder resumes three, and two endings are joint. The grandchild share in this category is 79.2 percent. Form does much of the teaching before any adult instruction begins. Rhyme narrows the candidate set, metre fixes the slot and story context favours one word. This finding aligns with evidence that children use rhyme to guide sentence completion [4]. It also aligns with the pause-and-prediction mechanism described for storybooks [8]. In cordel, however, success carries an extra pleasure. The child has not only guessed a word. The child has entered an old pattern and been heard inside it.\n\nStory-turn pauses distribute voice more evenly. Of sixteen such pauses, the grandchild completes seven. The elder resumes six, and three are joint. Prediction here is narrative rather than purely phonetic. A villain may flee, forgive, hide or return, and rhyme alone cannot decide. The younger reader must risk interpretation, not only sound. That risk is literarily valuable. It reveals whether the child expects punishment, mercy, trickery or escape. The elder can then confirm, tease or redirect the expectation. Completion becomes a small referendum on genre. Cordel tales often reward moral clarity, yet a child may import fairness from school stories. The pause exposes that meeting of narrative worlds [12].\n\nMemory and name pauses return authority to the elder. Of twelve pauses in this category, the grandparent resumes eight. The grandchild completes three, and one ending is joint. The elder share is 66.7 percent. This result should not be read as failure of participation. Names of places, saints, relatives, droughts, markets or old neighbours carry biographical weight. A wrong completion can feel like mishandling a keepsake. The grandchild may know the rhyme and still sense that the word is not theirs to pronounce first. Respectful waiting is also a literary competence. It shows that listening includes knowing when a line is a memorial object. Invited completion works because invitation can be declined by silence [6].\n\nMoral closing pauses are the most delicate category. Eight such pauses produce two grandchild completions, four elder resumptions and two joint endings. The moral line often tells listeners what the tale finally means. Letting the child supply it can test whether the lesson has landed. It can also turn judgement into a quiz with one approved answer. Joint completion offers a middle path. Elder and grandchild pronounce the lesson together, so instruction becomes affirmation. Yet jointness can also mask disagreement. A teenager may repeat the moral ironically while the elder hears assent. The model scores the surface act, not hidden intention. That limit is important. Completion rights govern audible voice; they cannot guarantee shared belief.\n\nThe protocol comparison sharpens the argument. Elder resumption scores five for rhyme accuracy and five for story continuity. It scores only two for grandchild voice, five for elder authority and care, three for memory transfer and four for repair ease. Its total is twenty-four, giving a mean of 4.00. This protocol protects the poem as artefact. It is strongest when the pamphlet is fragile, the elder is performing for guests or the story carries grief. Its weakness is pedagogical and relational. The grandchild practises attention without utterance. Memory is displayed more than transferred, because the younger voice never has to carry a piece of it aloud [2].\n\nInvited completion scores four for rhyme accuracy and four for story continuity. It scores five for grandchild voice, four for elder authority and care, five for memory transfer and five for repair ease. Its total is twenty-seven, giving a mean of 4.50. The half-point advantage over elder resumption is modest but consistent. Small losses in textual smoothness buy large gains in participation and transfer. Repair ease is decisive. A wrong rhyme word can be laughed over, repeated correctly and folded into the next stanza. Error becomes a handle for explanation. The elder remains guide, but guidance now responds to an audible attempt. That responsiveness is why invitation beats both monopoly and chorus [8][10].\n\nOpen chorus scores three for rhyme accuracy, three for story continuity and five for grandchild voice. It scores two for elder authority and care, three for memory transfer and three for repair ease. Its total is nineteen, giving a mean of 3.17. Chorus can be joyful at a party, a school sarau or a market performance. In the intimate grandparent-grandchild scene, however, it dilutes responsibility. A louder sibling may seize every ending. Visitors may complete from politeness while missing family associations. The elder becomes one voice among many, even when the memory is theirs. Voice for the young rises, but the specific intergenerational transfer weakens. The audit therefore distinguishes participation from mere noise.\n\nSensitivity checks show where the conclusion could bend. If rhyme accuracy were weighted double, elder resumption would gain ground. Its doubled total would be twenty-nine against thirty-one for invitation, still not overtaking it. If grandchild voice were weighted double, invitation would extend its lead. If elder authority were weighted double, the totals would be twenty-nine and thirty-one again. Invitation remains ahead under those simple reweightings. The result is not a law of family life. It is a robust outcome inside the declared criteria. Change the scene to a public performance and chorus may win. Change it to a mourning reading and elder resumption may be the only decent rule. Context can override the mean, and should [5][6].\n\nThe deeper finding concerns the meaning of a right. Completion rights are not property rights over a text. Nobody owns the rhyme word in the way one owns the pamphlet. The right is relational: a recognised permission to enter the line. It can be offered by gaze, withheld by pace, claimed by confidence or returned by silence. Cordel form makes that permission unusually legible because the ending is predictable. Shared reading research often focuses on questions, explanations and vocabulary [9][11]. This audit adds the allocation of the final word. That allocation is where respect becomes audible. A family that negotiates it well teaches literature as both inheritance and invitation.\n\nRepair episodes deserve separate attention inside the invited protocol. Suppose the grandchild supplies a word that rhymes but breaks the story. The elder can repeat the line with the printed ending and keep moving. That repair teaches that sound is necessary but not sufficient. Suppose instead the word fits the story but misses the rhyme. Repair then teaches the opposite lesson: sense must also sing. Suppose the word is archaic and mispronounced. The elder's repetition carries pronunciation, history and perhaps a family anecdote. Each repair type transfers a different layer of the tradition. Elder resumption avoids most repair by avoiding most attempts. Chorus multiplies attempts but diffuses who must answer for them. Invitation pairs attempt with accountable guidance [8].\n\nThe joint completions, though only eight, carry disproportionate symbolic weight. Two voices arriving at the same word enact agreement before agreement is discussed. Jointness can soften a moral, celebrate a rescue or seal a name. It can also rescue a faltering elder without exposing the falter. The grandchild who joins quietly, half a beat late, performs tact. That tact is literary knowledge in social form. It cannot be captured by rhyme accuracy alone. A scoring system that ignored jointness would miss the scene's tenderest mechanism. Counting it separately protects the analysis from a false binary. Voice is not always either mine or yours. Sometimes the line is completed by the relationship itself.\n\nA further result concerns who learns what. Under elder resumption, the grandchild learns listening, patience and the sound of mastery. Under chorus, the grandchild learns boldness and timing among competitors. Under invitation, the grandchild learns judgement about when to enter. That third lesson is the most transferable beyond cordel. Classrooms, workplaces and families all allocate final words. Knowing a thing and knowing whether this is your moment to say it are distinct competences. The elder learns something as well. Invitation reveals what the child expects, fears and values. A surprising completion is diagnostic. It shows the story the younger reader thought was being told. Teaching then begins from evidence rather than assumption [4][9].\n\nOne more comparison clarifies the stakes for literary education. A worksheet can ask what word rhymes with a given ending. That exercise isolates pattern from relationship. The family pause asks a harder question. It asks whether the knower is welcome to speak, and what happens if the answer is wrong. Cordel scholarship has long shown readers and listeners evaluating verse by criteria of their own [12]. Completion rights belong among those criteria. They judge not only the poem but the company. A beautiful stanza read possessively can still fail as transmission. A rough stanza shared generously can succeed. The audit's numbers point to that distinction. Invitation wins because it treats transmission as part of the work, not as packaging around it. The poem is not fully read until somebody else can carry a piece of it.\n\nThat carrying has a temporal dimension as well. The elder who invites completion is rehearsing a future absence. One day the pamphlet may be opened without that guiding voice. The grandchild who has supplied rhyme words already owns fragments of the performance. Those fragments can summon the rest, much as a refrain summons verses. Memory transfer scored five under invitation for exactly this reason. It is not nostalgia. It is preparation disguised as play. Elder resumption, by contrast, can postpone preparation indefinitely. The performance remains complete only while the performer remains present. Chorus prepares many carriers but attaches the fragments to no single lineage. Invitation prepares a named successor while the teacher is still there to repair. Few literary mechanisms are so economical."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit who may finish an unfinished rhyme in a cordel chapbook reading shared by grandparent and grandchild. The method coded sixty invented composite pauses and compared three completion protocols. The results favour invited completion, with a mean of 4.50 against 4.00 for elder resumption and 3.17 for open chorus. The grandchild completed 51.7 percent of pauses under invitation. The elder resumed 35.0 percent, and 13.3 percent ended jointly. Predictable rhyme words moved most readily to the younger voice. Memory, names and moral closings returned more often to the elder. That pattern is the article in miniature: form invites, memory governs, care decides.\n\nThe conclusion is not that children should always complete the line. Forced completion would destroy the very permission that makes invitation valuable. Nor should elders always resume, however beautiful their performance may be. A poem carried only by one voice can become a museum of that voice. Open chorus has its festive place, but intimacy needs address and responsibility. Invited completion keeps a named elder, a named grandchild and a repairable error. It lets rhyme accuracy dip slightly so that memory transfer can rise. It treats the unfinished rhyme as a threshold rather than a gap. Crossing that threshold together is the literary event.\n\nThis contribution offers a novel new approach for studying shared literary reading. Completion rights can be observed, coded and discussed without reducing a family scene to test scores. Future fieldwork could record real pauses with consent and compare houses, schools and public readings. Such work should attend to disability, language variety, gender, race and the price of pamphlets. It should also ask who is never invited. The present composite model cannot answer those questions. It can, however, prevent them from being forgotten. Every pause asks who may speak next. In cordel, where rhyme makes the next word almost audible, that question carries the whole ethics of transmission [1][3].\n\nFor teachers and librarians, the practical suggestion is modest. When reading rhymed narrative aloud, pause before predictable endings and invite completion explicitly. Make refusal safe, repair gentle and memory lines protected. Rotate invitation so that confident voices do not monopolise every rhyme. Notice which children are never chosen and ask why. Notice also which elders are treated as obstacles rather than guides. The same audit can travel to ballads, picture books, hymns, rap verses and family songs. Each genre will redraw the boundary between prediction and memory. The cordel chapbook remains the clearest case because its stanza advertises the ending. Form points to the word; custom decides whose mouth may release it.\n\nThe unfinished rhyme is therefore a small constitution for shared reading. It distributes voice, protects memory and rehearses repair. Invited completion, in this declared composite audit, best honours both generations. The grandparent remains keeper of names, judgement and pace. The grandchild becomes a real, if occasional, carrier of the verse. Between them, eight joint endings show that inheritance need not be a handover after death. It can be a word spoken together, on time, in rhyme. That is the contribution and the conclusion. A pause, properly offered, lets tradition change mouths without changing its tune [2][10].\n\nSo the answer to the title question is conditional, as good literary answers often are. The grandchild may finish the rhyme when form predicts it, invitation licenses it and repair stands ready. The grandparent should resume when the line carries a name, a grief or a judgement that needs its keeper. Both may finish together when agreement itself is the meaning. Nobody should seize the ending merely because they can. Completion is a right held in trust between generations. Exercised well, it lets an old pamphlet sound young without pretending to be new."
+    }
+  ],
+  "slug": "cordel-grandparent-grandchild-unfinished-rhyme-completion-rights-audit-literature",
+  "tables": [
+    {
+      "caption": "Invented composite pauses by type and completion outcome under the invited completion protocol. Counts are declared model assumptions, not observations of a real family.",
+      "rows": [
+        [
+          "Pause type",
+          "Pauses",
+          "Grandchild",
+          "Grandparent",
+          "Joint",
+          "Grandchild share"
+        ],
+        [
+          "Predictable rhyme word",
+          "24",
+          "19",
+          "3",
+          "2",
+          "79.2%"
+        ],
+        [
+          "Story turn",
+          "16",
+          "7",
+          "6",
+          "3",
+          "43.8%"
+        ],
+        [
+          "Memory or name",
+          "12",
+          "3",
+          "8",
+          "1",
+          "25.0%"
+        ],
+        [
+          "Moral closing",
+          "8",
+          "2",
+          "4",
+          "2",
+          "25.0%"
+        ],
+        [
+          "Total",
+          "60",
+          "31",
+          "21",
+          "8",
+          "51.7%"
+        ]
+      ],
+      "source": "Author's declared composite model; arithmetic is fully stated in the article and no real reader was observed."
+    },
+    {
+      "caption": "Protocol scores on six zero to five criteria in the declared invented composite model. Means are simple averages of the six criterion scores.",
+      "rows": [
+        [
+          "Protocol",
+          "Rhyme accuracy",
+          "Story continuity",
+          "Grandchild voice",
+          "Elder care",
+          "Memory transfer",
+          "Repair ease",
+          "Mean"
+        ],
+        [
+          "Elder resumption",
+          "5",
+          "5",
+          "2",
+          "5",
+          "3",
+          "4",
+          "4.00"
+        ],
+        [
+          "Invited completion",
+          "4",
+          "4",
+          "5",
+          "4",
+          "5",
+          "5",
+          "4.50"
+        ],
+        [
+          "Open chorus",
+          "3",
+          "3",
+          "5",
+          "2",
+          "3",
+          "3",
+          "3.17"
+        ]
+      ],
+      "source": "Author's coding under the anchors stated in the Approach section; no empirical dataset was produced."
+    }
+  ],
+  "title": "Who May Finish the Rhyme? Grandparent and Grandchild Completion Rights in a Cordel Chapbook Reading"
+}
