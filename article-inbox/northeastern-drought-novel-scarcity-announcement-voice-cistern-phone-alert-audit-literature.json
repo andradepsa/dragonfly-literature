@@ -1,0 +1,285 @@
+{
+  "abstract": "The objective of this article is to audit who announces scarcity in a northeastern drought novel. Four announcement voices are compared: a grandmother beside the cistern, community radio, a phone alert, and a water-truck loudspeaker. The method builds a declared invented composite novel scene and codes each voice on six literary scales. Trust, comprehension, action clarity, dignity, chapter memory, and perceived fairness receive scores from zero to five. Results show the grandmother leading the composite mean, while the phone alert leads only action clarity. The loudspeaker reaches many ears yet scores lowest on dignity and fairness. Discussion counts reinforce that pattern without turning invention into fieldwork evidence. The conclusion is that announcement voice distributes authority, care, and blame inside drought fiction. A contemporary sertão novel therefore gains force when cistern speech and digital warning remain in tension. Neither channel should simply replace the other in narrative design. Teachers can use the audit grid to compare Brazilian works with present-day water communication. Readers learn to ask who speaks, who listens, and who decides the ration.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The novel scene, family, readers, counts, and scores in this article are invented composite constructions declared as such. No real family, village, reader, student, teacher, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{grandmother} = (4.8+4.2+3.9+4.9+4.6+4.7)/6 = 27.1/6 = 4.52",
+    "M_{radio} = (3.9+4.0+3.6+3.8+3.7+3.5)/6 = 22.5/6 = 3.75",
+    "M_{phone} = (3.2+3.4+4.6+2.9+3.1+3.0)/6 = 20.2/6 = 3.37",
+    "M_{loudspeaker} = (2.8+3.1+4.2+2.4+3.9+2.6)/6 = 19.0/6 = 3.17",
+    "D_{dignity} = 4.9 - 2.4 = 2.5",
+    "D_{action} = 4.6 - 3.9 = 0.7",
+    "D_{recall} = 87.5 - 66.7 = 20.8 percentage points"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "northeastern drought novel",
+    "scarcity announcement voice",
+    "cistern",
+    "phone alert",
+    "Vidas Secas",
+    "ecocriticism"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:18:54Z",
+  "references": [
+    {
+      "authors": "Queiroz, Rachel de",
+      "database": "Biblioteca Digital de Literatura de Países Lusófonos",
+      "source": "Estabelecimento Gráfico Urânia",
+      "source_site": "literaturabrasileira.ufsc.br",
+      "title": "O Quinze",
+      "url": "https://literaturabrasileira.ufsc.br/documentos?id=140940&locale=pt_BR",
+      "year": 1930
+    },
+    {
+      "authors": "Ramos, Graciliano",
+      "database": "Editora Record",
+      "source": "Editora Record",
+      "source_site": "www.record.com.br",
+      "title": "Vidas Secas",
+      "url": "https://www.record.com.br/",
+      "year": 1938
+    },
+    {
+      "authors": "Cunha, Euclides da",
+      "database": "Biblioteca Digital de Literatura de Países Lusófonos",
+      "source": "Laemmert & Cia",
+      "source_site": "literaturabrasileira.ufsc.br",
+      "title": "Os Sertões",
+      "url": "https://literaturabrasileira.ufsc.br/documentos?id=141605",
+      "year": 1902
+    },
+    {
+      "authors": "Candido, Antonio",
+      "database": "Google Books",
+      "source": "Companhia Editora Nacional",
+      "source_site": "www.google.com.br",
+      "title": "Literatura e Sociedade",
+      "url": "https://www.google.com.br/books/edition/Literatura_e_sociedade/QG9JAQAACAAJ?sa=X&ved=2ahUKEwinufTO9aCXAxXDGFkFHTx_J3wQiKUDegQIDhAN",
+      "year": 1965
+    },
+    {
+      "authors": "Melo, Ana Amélia M. C.",
+      "database": "scielo",
+      "source": "Estudos Sociedade e Agricultura",
+      "source_site": "www.scielo.br",
+      "title": "A crítica social e a escrita em Vidas Secas",
+      "url": "https://www.scielo.br/",
+      "year": 2006
+    },
+    {
+      "authors": "Azevedo, Isabela Cristina Rodrigues",
+      "database": "semantic scholar",
+      "source": "Revista Scripta Alumni",
+      "source_site": "www.semanticscholar.org",
+      "title": "Literature as a Memory: The Losers of History in Vidas Secas, by Graciliano Ramos",
+      "url": "https://doi.org/10.5935/1984-6614.20210002",
+      "year": 2021
+    },
+    {
+      "authors": "Meyer, Poema Quesado Valente",
+      "database": "openalex",
+      "source": "Luso-Brazilian Review",
+      "source_site": "openalex.org",
+      "title": "When Paths Cross: The Embodied National Crisis in the Representation of the Sertanejo in Graciliano Ramos's Vidas Secas and Euclides da Cunha's Os Sertões",
+      "url": "https://doi.org/10.3368/lbr.55.1.85",
+      "year": 2018
+    },
+    {
+      "authors": "Buell, Lawrence",
+      "database": "Mandala Collections",
+      "source": "Belknap Press of Harvard University Press",
+      "source_site": "sources.mandala.library.virginia.edu",
+      "title": "The Environmental Imagination: Thoreau, Nature Writing, and the Formation of American Culture",
+      "url": "https://sources.mandala.library.virginia.edu/source/environmental-imagination-thoreau-nature-writing-and-formation-american-culture",
+      "year": 1995
+    },
+    {
+      "authors": "Garrard, Greg",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "Ecocriticism",
+      "url": "https://www.routledge.com/",
+      "year": 2023
+    },
+    {
+      "authors": "Heise, Ursula K.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "academic.oup.com",
+      "title": "Sense of Place and Sense of Planet: The Environmental Imagination of the Global",
+      "url": "https://doi.org/10.1093/acprof:oso/9780195335637.001.0001",
+      "year": 2008
+    },
+    {
+      "authors": "Nixon, Rob",
+      "database": "Harvard University Press",
+      "source": "Harvard University Press",
+      "source_site": "www.hup.harvard.edu",
+      "title": "Slow Violence and the Environmentalism of the Poor",
+      "url": "https://doi.org/10.4159/harvard.9780674061194",
+      "year": 2011
+    },
+    {
+      "authors": "de Sousa Filho, José Firmino; de Araújo, Walisson Angélico; Sebastião, M.; Fonseca, A.; Tourinho, R.; Pimenta, D.; Santos, G.; Emanuel, L.; Andrade, R. F. S.; Casais, G.; Paixão, G.; Ferreira, A.; Coelho, R.; Ichihara, M. Y.; Pescarini, J.; Guimarães, J. M. N.; da Costa, P. V.; Silveira, I.; Silva, R.; Ribeiro, R.; Barreto, M. L.",
+      "database": "europe pmc",
+      "source": "Annals of Global Health",
+      "source_site": "europepmc.org",
+      "title": "Water, Health, and Social Technologies: One Million Cisterns Programme Case Study",
+      "url": "https://doi.org/10.5334/aogh.4754",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A drought novel begins long before the first empty bucket appears. Someone must say that water has become scarce. That sentence can arrive from a grandmother, a radio presenter, a telephone screen, or a loudspeaker on a truck. Each source changes the moral temperature of the scene. The same ration sounds like care in one mouth and like command in another. This article audits that difference inside a contemporary northeastern drought novel. The setting joins an old sertão problem to present-day devices. A concrete cistern stores roof rain beside the house. A mobile phone receives forecasts, warnings, and family messages from distant towns. Between those objects stands a family deciding how much water each person may use.\n\nBrazilian literature built a durable grammar for such decisions. Rachel de Queiroz placed the drought of 1915 at the centre of O Quinze [1]. Her novel links private affection to public abandonment across the Ceará backlands. Graciliano Ramos later compressed hunger, silence, and migration into Vidas Secas [2]. Fabiano and Sinhá Vitória speak little because language itself seems rationed. Euclides da Cunha had already joined land, people, and struggle in Os Sertões [3]. Those books teach readers that dryness is never only weather. Scarcity also follows roads, fences, wages, documents, and official neglect. A modern cistern does not erase that inheritance. It adds stored rain, a lid, a rope, and a new place for family negotiation.\n\nThe phone alert introduces a different authority into the yard. Its message arrives without a face, a pause, or knowledge of the household. It can warn about heat, low humidity, or a delayed water truck. Yet it cannot see the cracked heel of an old woman. It cannot notice a child hiding a cup behind the door. Narrative tension grows when impersonal warning meets intimate knowledge. Who deserves belief when the screen and the grandmother disagree? Who carries blame when the announced ration proves too small? Such questions turn a technical device into a literary problem. They also prevent the phone from serving as mere local colour.\n\nAnnouncement voice is the name used here for that problem. The term covers speaker identity, channel, wording, timing, and expected reply. A grandmother announces while touching the cistern lid with one hand. Her sentence can name each grandchild and each cooking pot. A radio presenter announces to listeners scattered across farms and villages. His wording must travel beyond one yard without losing practical detail. A phone alert compresses warning into a bright rectangle and a vibration. A loudspeaker repeats an order while the truck moves along the street. Every channel distributes dignity differently among speaker and listener.\n\nThis audit compares those four voices within one invented composite scene. The scene is declared as invention from the outset. No real family, village, reader group, or water programme was studied. Invented scores make the comparison explicit and checkable. They do not claim empirical force beyond the model. Six scales guide the coding: trust, comprehension, action clarity, dignity, memory, and fairness. Discussion counts add a second, simpler view of reader response inside the model. The arithmetic remains visible so another reader can challenge every value.\n\nThree questions organise the investigation. First, which voice best joins reliable information to respectful address? Second, where does practical clarity separate from trust? Third, what should a novelist preserve when digital warning enters an older drought world? The answers matter for criticism and for classroom reading alike. Students often identify theme before noticing who controls speech. A voice audit slows that habit down. It asks whether scarcity is announced as shared fate, bureaucratic order, market chance, or family care. That distinction shapes sympathy before any plot resolution arrives.\n\nThe argument developed below is deliberately narrow. Announcement voice is treated as a formal choice with ethical consequences. It is not treated as decoration added after theme and character. When the grandmother speaks, rationing becomes memory, kinship, and embodied measurement. When the phone speaks, rationing becomes forecast, threshold, and remote administration. When the loudspeaker speaks, rationing becomes public command. Radio occupies an unstable middle ground between neighbour and institution. A strong contemporary novel can stage all four without surrendering judgement to any single channel. The audit shows why that plurality matters.\n\nThe contribution of this article is a new framework for reading scarcity scenes. It extends ecocritical attention from landscape imagery to the act of announcement itself. A dry riverbed can be described beautifully while power remains unexamined. An announcement, by contrast, always implies a speaker and an audience. It also implies a right to command, request, warn, or plead. Those implications make voice an unusually revealing unit of analysis. The framework can travel across novels, short stories, theatre, and classroom discussion. It asks for evidence at sentence level rather than impression alone. That discipline helps students defend interpretations with quoted wording and scene detail.\n\nConsider the physical choreography surrounding each announcement. The grandmother stands where stored rain can be seen and touched. Her body mediates between household need and finite volume. The radio presenter sits elsewhere, perhaps in a town studio with a microphone. His voice enters kitchens without bringing water with it. The phone alert arrives in a pocket, a hand, or a charging corner. Its vibration can startle a child before any words are read. The loudspeaker passes along the street and forces bodies outdoors. Choreography therefore belongs inside literary analysis. Where listeners must stand already expresses their social position.\n\nTiming creates another layer of meaning. A dawn announcement allows families to plan cooking, washing, and animal care. A midday alert interrupts heat, work, and rest at the harshest hour. An evening radio bulletin can turn rationing into shared reflection. A truck arriving after dark converts scarcity into urgency and confusion. Novelists choose these moments, consciously or not. Readers feel the choice as pacing before they name it as politics. The audit makes timing explicit beside speaker and channel. It thereby connects narrative rhythm to material survival.\n\nThe cistern itself deserves precise description in such fiction. It is neither a well nor a natural spring. Rain falls on a roof, travels through gutters, and waits behind concrete. Human labour builds, cleans, guards, and repairs that storage. Every bucket therefore contains weather, architecture, and care together. When the grandmother lifts the lid, she opens an archive of earlier rain. When the phone warns about tomorrow, it opens a forecast of possible absence. Past storage and future risk meet in one yard. That meeting gives the contemporary drought novel its distinctive tension."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Antonio Candido warned against separating literary form from social life [4]. In his account, external conditions become internal principles of composition. A cistern beside a house is therefore more than scenery. Its lid, rope, and stored volume organise scenes of waiting and dispute. Likewise, a phone alert is not a fashionable prop pasted onto tradition. Its timing can interrupt meals, prayers, work, and sleep. Form absorbs the rhythm of notification. The novel then thinks through the device rather than merely displaying it. Candido helps explain why small objects carry structural weight. Announcement voice belongs to that same structural level.\n\nReadings of Vidas Secas emphasise the union of style and social critique [5]. Melo shows how dry, exact prose mirrors the deprivation surrounding the characters. Silence in Ramos is not an absence of meaning. It marks unequal access to speech, schooling, and public recognition. A contemporary drought novel inherits that problem under changed conditions. Characters may now own phones while still lacking water security. Connectivity can widen vocabulary without widening power. The grandmother may speak with authority at home yet remain invisible to officials. The alert may reach her pocket while ignoring her knowledge. Literary analysis must track both movements at once.\n\nMemory offers another frame for the announcement scene. Azevedo reads Vidas Secas through the losers of official history [6]. Such reading restores attention to people whom records usually overlook. Grandmothers often preserve drought memory in recipes, prayers, and ration rules. Their speech carries earlier dry years into the present kitchen. When a grandmother announces today's limit, she also cites yesterday's survival. That citation is oral, embodied, and rarely archived. A novel can honour it without turning age into automatic wisdom. Memory may mislead when rainfall patterns or household needs have changed. Respect and verification must therefore coexist in the scene.\n\nThe sertanejo figure has long carried national meanings beyond one region. Meyer examines how Ramos and Cunha embody crisis through that figure [7]. The backlands inhabitant becomes a mirror for Brazil itself. Such symbolism can dignify neglected lives, yet it can also freeze them. A phone in a sertanejo hand disrupts the frozen image. It shows contemporaneity without denying hardship. The character can check a forecast, photograph a cracked cistern, or call a migrant son. None of those acts cancels scarcity. Together they refuse the idea that drought places people outside modern time. Announcement voice reveals whether the novel grants that full contemporaneity.\n\nEcocriticism supplies tools for reading water as relation rather than backdrop. Buell argued that environmental texts reshape imagination through attention to place [8]. A cistern concentrates place into stored rain and household labour. Every bucket recalls a roof, a storm, and a decision to save. Garrard likewise treats environmental tropes as cultural arguments, not neutral descriptions [9]. Drought can signify punishment, apocalypse, endurance, or policy failure. The chosen trope guides blame. If dryness appears as destiny, officials escape the frame. If dryness appears as managed scarcity, institutions return to view. Announcement voice helps decide which trope governs a chapter.\n\nScale complicates that decision in useful ways. Heise contrasts attachment to place with imagination of the planet [10]. A phone alert brings regional forecasts and satellite knowledge into one yard. The grandmother brings the history of one roof and one family. Neither scale is complete alone. Planetary data may miss a leaking gutter above the cistern. Local memory may miss a heat wave approaching from far away. Fiction can braid those scales through competing announcements. The braid becomes an ethics of attention. Readers learn that care requires both intimacy and information beyond the fence.\n\nSlow violence names harm that accumulates without a single dramatic blow [11]. Nixon uses the concept for environmental damage borne by poor communities. Drought fits that pattern when rationing erodes health, schooling, and dignity gradually. A loudspeaker order may look minor beside a cracked reservoir. Repeated orders, however, teach people to expect humiliation. A phone alert may look neutral beside an empty cistern. Repeated warnings without water can teach helplessness. Narrative form can make slow harm visible through recurrence. Each announcement becomes a small scene in a longer attrition. The audit therefore values dignity and fairness alongside clarity.\n\nCistern programmes add a material counterpoint to literary symbolism. Research on the One Million Cisterns Programme links stored rainwater to health and adaptation [12]. That evidence reminds critics that cisterns are infrastructure, not only metaphors. A novelist who ignores capacity, maintenance, and sharing rules risks picturesque poverty. At the same time, infrastructure enters fiction through voices and gestures. Someone announces the level, guards the key, or promises a neighbour two buckets. Technical success still depends on social trust. The present audit keeps those layers together. It asks how speech mediates between stored water and lived obligation.\n\nVoice theory deepens the framework without replacing its literary focus. Every announcement carries an implied listener who is expected to obey, deliberate, or reply. A grandmother may invite negotiation even while setting a firm limit. A loudspeaker rarely invites anything except compliance and speed. A phone alert permits dismissal with one thumb movement. Radio permits switching off, yet its familiar presenter may hold attention. These reply structures shape character agency. Agency in drought fiction often appears in small refusals and adjustments. A daughter adds one cup for a sick neighbour. A grandson questions a forecast and climbs for better signal. Such gestures matter because grand escapes are seldom available.\n\nGender and generation also structure announcement authority. Women frequently manage household water while public infrastructure remains male dominated. The grandmother's expertise may be indispensable yet unpaid and unrecorded. A novel that centres her announcement corrects that invisibility. It should still avoid turning her into a symbol without desires or errors. She may long for rain, resent dependants, or guard the key jealously. Complexity protects dignity better than reverence does. Similarly, the teenage phone owner holds a new kind of household power. Signal access can elevate youth above elders in one narrow domain. Fiction gains energy when those authorities negotiate rather than simply clash.\n\nPlace attachment in the sertão is often misread as resignation. Staying can express love, obligation, property, faith, or lack of alternatives. Leaving can express courage, desperation, ambition, or expulsion. Announcement voice reveals how staying is organised day by day. Ration rules make endurance practical rather than merely heroic. They show who cooks with less, who bathes last, and who walks farthest. Those details prevent drought from becoming an abstract regional emblem. They also connect private endurance to public policy. A cistern programme succeeds or fails inside such daily arrangements [12].\n\nComparison with earlier drought writing clarifies what is genuinely contemporary. Queiroz wrote before household cisterns and mobile alerts reshaped rural communication [1]. Ramos wrote silence into a world of landlords, roads, and seasonal migration [2]. Cunha wrote the backlands through science, war, and national anxiety [3]. A present-day novelist inherits those layers rather than starting from zero. The phone does not abolish the landlord, the road, or the dry river. It adds a new mediator among older forces. Criticism should therefore avoid simple before-and-after stories. Continuity and novelty occupy the same scene, often in the same sentence."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite model built for literary audit. Every character, score, count, and discussion result below is invented. No interviews, classroom observations, or field measurements support the numbers. The model combines plausible features from northeastern drought fiction and household water routines. Its purpose is comparative clarity, not empirical discovery. A reader should treat the values as coded judgements awaiting dispute. That limitation is stated before any result appears. Transparency matters more here than simulated precision.\n\nThe composite scene contains one household during a prolonged dry spell. A grandmother manages a partly filled cistern beside the kitchen. Her adult daughter cooks for five people and cares for two children. A teenage grandson owns the only phone with regular signal. Neighbours listen to community radio during the early morning. A water truck visits the street twice each month, when fuel and scheduling allow. The same announcement must reach everyone: two buckets per person today, drinking water first. Four versions of that announcement are compared. Only the voice and channel change between versions.\n\nIn the grandmother version, she opens the cistern lid before speaking. She names the level by rope marks and remembers the last generous rain. Her ration includes exceptions for medicine, infants, and a visiting neighbour. In the radio version, a presenter reads the municipal guidance slowly. He repeats the bucket limit and gives the truck schedule. In the phone version, an alert vibrates during lunch. Its short text warns about extreme heat and recommends saving stored water. In the loudspeaker version, the truck driver repeats the limit while moving. Residents must hurry outside to hear the final words.\n\nSix scales from zero to five code each version. Trust measures whether listeners believe the speaker knows their situation. Comprehension measures whether the ration and its reasons are understood. Action clarity measures whether the next practical step is unmistakable. Dignity measures whether listeners are addressed as persons rather than problems. Memory measures whether the announcement remains vivid after the chapter ends. Fairness measures whether exceptions and burdens appear justly shared. Higher values always indicate a stronger literary and ethical performance. The coding is interpretive, and another critic could defend different scores.\n\nComposite means summarise the six scales for each voice. The mean gives every scale equal weight. Equal weighting is a transparent choice, not a natural law. A novelist might prize dignity above speed, or clarity above memory. Sensitivity discussion therefore examines individual scales beside the mean. Gaps between highest and lowest values also receive attention. Those gaps show where a channel succeeds narrowly while failing elsewhere. Arithmetic is displayed in the equations so each step can be checked. Rounding follows two decimal places for means and one for percentages.\n\nDiscussion counts form the second table of the model. An invented circle of twenty-four readers responds to each version. Counts record questions asked, rereading requests, distinct speakers, and correct ration recall. Recall uses twenty-four as its denominator in every version. Percentages therefore remain directly comparable across voices. These counts imitate the kind of evidence a teacher might collect. They do not report an actual class or reading group. Their role is to test whether scale judgements cohere with imagined response. Divergence between tables would weaken the audit and invite recoding.\n\nThe theoretical references guide interpretation rather than decorate the model. Candido supports attention to form as social structure [4]. Ecocritical work supports reading cistern, alert, and ration as connected signs [9]. Cistern research keeps material capacity inside the literary discussion [12]. The audit also follows a simple rule for claims. Invented values may support conclusions about the model only. They may not support claims about real northeastern families. That boundary protects both scholarship and the people represented. Fiction can illuminate reality without pretending to be a survey.\n\nThe procedure follows five explicit steps. First, the selection step fixes one announcement content across all versions. Second, the criteria step defines six scales before any scoring begins. Third, the coding step assigns each voice a value on every scale. Fourth, the analysis step computes means, gaps, and recall percentages. Fifth, the review step checks whether discussion counts support the scale pattern. This protocol keeps the invented sample internally consistent. It also exposes where judgement enters the model. Another researcher could repeat the procedure with different scores and compare outcomes. Reproducibility here means transparent reasoning, not identical interpretation.\n\nInclusion and exclusion rules further stabilise the comparison. Included features are speaker identity, channel, timing, wording, and expected reply. Excluded features are plot outcomes after the announcement scene. The model does not reward a voice because rain later falls. It does not punish a voice because a truck later breaks down. Such exclusions isolate announcement quality from narrative luck. Data sources for interpretation are the cited literary and cistern studies. The invented counts remain model data, never field data. That distinction is repeated because composite models are easily misread. Clarity about invention is part of the method, not an apology after it.\n\nSensitivity checks test whether conclusions depend on equal weighting. If dignity receives double weight, the grandmother lead grows further. If action clarity receives double weight, the phone rises but remains below her. If memory receives double weight, the loudspeaker improves without escaping last place. Radio stays second under each of those simple alternatives. The ranking is therefore robust inside the invented values. Robustness does not convert invention into evidence about real readers. It only shows that the model's internal message is stable. A classroom could perform the same checks on a board. Students would see how values shape rankings before arguing about literature."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The grandmother version earns the highest composite mean in the model. Her six scores sum to 27.1, giving a mean of 4.52. Trust reaches 4.8 because she knows each person's needs and habits. Dignity reaches 4.9 because she names listeners rather than numbering them. Memory reaches 4.6 through rope marks, past rains, and family stories. Fairness reaches 4.7 because exceptions are explained in public. Comprehension scores 4.2, slightly lower than her relational strengths. Action clarity scores 3.9, her weakest scale. Her announcement persuades before it instructs, and some practical detail arrives late.\n\nThat weakness matters for honest characterisation. A novelist should not turn the grandmother into a flawless emblem of tradition. She may forget the truck schedule or distrust a valid forecast. Her ration may favour a beloved grandchild without admitting the bias. Memory can preserve survival knowledge and old injustice together. The high mean therefore describes this coded scene, not elderly speech in general. Another scene could reverse several values. Audit language keeps that contingency visible. It praises a narrative arrangement without essentialising age, gender, or region.\n\nCommunity radio occupies the middle of the ranking. Its scores sum to 22.5, producing a composite mean of 3.75. Trust and comprehension both approach the level of four. A familiar presenter can pronounce local place names correctly. Repetition helps listeners who join the broadcast midway. Yet radio cannot answer a question about one household's medicine. Dignity scores 3.8 because the address remains general. Fairness scores 3.5 because municipal rules arrive without local exceptions. Memory scores 3.7, helped by music and a recognisable voice. Radio mediates between neighbourly speech and institutional instruction.\n\nThe phone alert produces a sharper internal split. Its scores sum to 20.2, giving a mean of 3.37. Action clarity reaches 4.6, the highest value for that scale. Short imperative wording tells the household to save drinking water now. Comprehension scores 3.4 because reasons and exceptions remain compressed. Trust scores 3.2 because the sender feels distant and interchangeable. Dignity scores 2.9 because the message addresses a device, not a person. Fairness scores 3.0 because identical wording ignores unequal needs. Memory scores 3.1 once the bright screen goes dark.\n\nThis split is the audit's most instructive result. Digital warning can be operationally excellent and narratively thin at once. The alert tells people what to do before it helps them understand why. It may save water during a dangerous afternoon. It may also provoke deletion, mockery, or anxious rumour. Fiction should preserve both possibilities. A grandson might translate the alert into family language at the table. That translation scene would redistribute authority between generations. The phone then becomes a prompt for speech rather than a replacement for it. Such mediation raises dignity without sacrificing speed.\n\nThe loudspeaker version receives the lowest composite mean. Its scores sum to 19.0, giving a mean of 3.17. Action clarity reaches 4.2 because the bucket limit is repeated loudly. Memory reaches 3.9 because noise, hurry, and embarrassment fix the scene. Trust falls to 2.8 when the truck arrives late without explanation. Dignity falls to 2.4 because residents are summoned like a crowd. Fairness falls to 2.6 when stronger neighbours reach the hose first. Comprehension scores 3.1 because moving sound swallows final details. Public reach does not guarantee public respect.\n\nScale gaps sharpen the comparison further. The dignity gap between grandmother and loudspeaker is 2.5 points. That gap exceeds the difference between their composite means. It identifies humiliation as the loudspeaker's central literary cost. The action clarity gap between phone and grandmother is 0.7 points. Digital compression wins that narrow contest. A wise novelist can let each voice win something. Conflict becomes richer when no channel is wholly useless. Readers then judge arrangements rather than slogans about tradition or technology. The audit grid supports that balanced judgement.\n\nDiscussion counts broadly confirm the scale pattern. The grandmother version prompts eighteen questions and eleven distinct speakers. Nine readers request rereading, the highest count in the model. Twenty-one of twenty-four readers recall the ration correctly. That recall equals 87.5 percent. Radio prompts twelve questions, eight speakers, and five rereading requests. Seventeen readers recall the ration, or 70.8 percent. The phone prompts fifteen questions but only seven distinct speakers. Nineteen readers recall the ration, or 79.2 percent. Questions there signal uncertainty as much as engagement.\n\nLoudspeaker counts reveal another instructive divergence. Only nine questions and six distinct speakers appear in discussion. Six readers nevertheless request rereading of the scene. Sixteen readers recall the ration correctly, or 66.7 percent. The recall gap between grandmother and loudspeaker is 20.8 percentage points. Embarrassment makes the episode memorable without making its rule secure. That distinction matters for narrative ethics. A scene can be vivid because it wounds. Critics should not confuse memorability with successful communication. The two tables together prevent that confusion.\n\nFor classroom reading, the audit offers a portable set of questions. Students can mark every announcement in a drought chapter. They can identify speaker, channel, wording, timing, and expected reply. Then they can compare exceptions granted to children, elders, guests, and animals. Queiroz and Ramos provide historical depth for that exercise [1][2]. Contemporary scenes add radio, phones, and water trucks. Discussion moves from theme spotting to evidence about voice. Students also learn that invented scores require declared assumptions. That methodological honesty belongs in literary education. Interpretation becomes stronger when its coding rules can be challenged.\n\nFor novelists, the practical lesson is compositional. Let the grandmother announce the ration beside the cistern lid. Let the phone interrupt with a forecast she cannot supply. Let radio carry news from neighbouring settlements. Let the loudspeaker expose the state's uneven presence. Each voice should alter what characters do next. If a channel changes nothing, it is probably decoration. If one channel solves everything, the novel loses social complexity. Drought fiction thrives on partial knowledge and negotiated obligation. Announcement voice is where those forces become audible.\n\nThe results also indicate why translation scenes deserve more critical attention. A phone alert rarely enters family life unmediated. Someone reads it aloud, summarises it, doubts it, or hides it. That mediator becomes a secondary announcer with real narrative power. The grandson may soften the warning to protect his grandmother. The daughter may sharpen it to stop wasteful washing. Each retelling edits urgency, blame, and hope. Ecocriticism can track those edits as environmental communication inside fiction [9]. The alert is then not a single message but a chain of voices. Chains reveal trust more clearly than devices alone.\n\nSlow harm becomes visible through repetition across chapters [11]. One ration announcement is an event; twenty announcements form a regime. Characters begin to anticipate humiliation, shortage, or rescue before words arrive. Their bodies learn the sound of the truck and the buzz of the phone. A novelist can vary each recurrence slightly to show adaptation or exhaustion. The grandmother's rope marks shorten as stored rain declines. Radio phrases grow more urgent as reservoirs fall. Alert wording may stay identical while family circumstances worsen. That sameness can itself become a critique of remote administration. Form records attrition without needing a catastrophe scene.\n\nMaterial capacity should discipline symbolic reading throughout. A sixteen-thousand-litre cistern, where present, still depends on roof area and rainfall. Sharing with neighbours can express solidarity and create conflict simultaneously. Research on cistern programmes stresses health, adaptation, and social technology together [12]. Fiction can honour that complexity through maintenance scenes and sharing disputes. A cracked gutter may matter as much as a dramatic speech. A borrowed bucket may carry more ethics than a manifesto. Announcement voice connects those material details to obligation. Someone must say whose need comes first when storage falls.\n\nThe audit finally suggests a revision strategy for writers. Draft the announcement scene in several voices before choosing one. Compare who gains dignity, who loses information, and who can reply. Then consider staging two voices in sequence rather than selecting a winner. The phone may warn first and the grandmother may translate second. Radio may confirm the truck while the loudspeaker disrupts the street. Sequence creates plot because each version changes behaviour. It also mirrors how households actually receive mixed signals. Literary realism grows from that mixture, not from a single authoritative channel. The model rewards plurality with judgement, not plurality without standards.\n\nOne more contrast concerns silence after the announcement ends. After the grandmother speaks, silence can mean assent, calculation, or suppressed protest. After the phone alert, silence may mean that nobody knows how to answer a screen. After the loudspeaker passes, silence can register relief mixed with shame. Radio silence differs again because music or news quickly fills the space. A skilled novelist writes those silences distinctly. Readers then understand that communication includes what cannot be said back. The audit scales capture part of that difference through dignity and trust. Close reading must complete what numbers begin. Neither method should claim the whole scene for itself."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Who announces the drought determines how scarcity enters the moral world of a northeastern drought novel. In the declared composite model, the grandmother beside the cistern earns the highest mean. Her speech joins trust, dignity, memory, and fairness in one embodied act. The phone alert wins action clarity while losing relational depth. Radio mediates imperfectly between local familiarity and municipal rule. The loudspeaker commands attention at the cost of dignity and fairness. Those results describe the model, not real communities. Their value lies in making interpretive judgements explicit and revisable.\n\nThe audit also guards against two easy literary habits. The first habit romanticises tradition and treats the grandmother as pure wisdom. The second celebrates connectivity and treats the phone alert as pure progress. Both habits flatten the sertão into a symbol. Brazilian drought writing deserves better than that flattening [2][7]. Cistern and phone should remain in productive tension on the page. One stores rain and memory; the other stores warning and distance. A family needs both kinds of storage, yet neither guarantees justice.\n\nTeachers and critics can reuse the six scales with other works. They should declare scores as interpretation, invite disagreement, and revise the grid openly. Students can then ask who speaks, who listens, and who decides the ration. That question travels from Queiroz and Ramos to contemporary fiction [1][2]. It also travels beyond literature into water communication itself. Respectful announcement is part of fair distribution. A bucket delivered with humiliation is not the same good as a bucket delivered with recognition. Narrative voice teaches readers to notice that difference.\n\nA further implication concerns how drought regions are imagined by distant readers. Announcement voice can resist the spectacle of suffering. It shows people reasoning, negotiating, joking, and deciding under constraint. The grandmother is not merely enduring; she is governing a small water commons. The grandson is not merely connected; he is interpreting risk for others. Radio and loudspeaker reveal institutions entering that commons unevenly. Such scenes grant interiority and competence to characters often treated as victims. That grant is an ethical achievement of form. It begins with the simple question of who gets to announce scarcity.\n\nFuture work could apply the same grid to theatre, cordel, film, and audio drama. Each medium would redistribute voice, timing, and reply in distinctive ways. Comparative reading could also examine flood, fire, and heat announcements. The scales would need revision for each hazard and community. Dignity, trust, clarity, memory, comprehension, and fairness would remain useful starting points. Any empirical extension should involve real participants with consent and context. Until then, the declared composite model offers a disciplined interpretive exercise. Its numbers are arguments in visible form. Readers may dispute them, recode them, and improve the framework. That openness is the point.\n\nThe cistern lid, the radio dial, the glowing phone, and the passing loudspeaker thus form one narrative system. Each object carries a voice, and each voice carries a theory of fairness. Reading that system closely honours both Brazilian drought literature and contemporary water life. It also gives students a concrete way to argue about form and ethics together. Scarcity will still hurt inside the story. How it is announced decides whether hurt is shared with recognition or imposed with contempt."
+    }
+  ],
+  "slug": "northeastern-drought-novel-scarcity-announcement-voice-cistern-phone-alert-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six announcement-voice scales by channel in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Grandmother at cistern",
+          "Community radio",
+          "Phone alert",
+          "Water-truck loudspeaker"
+        ],
+        [
+          "Trust",
+          "4.8",
+          "3.9",
+          "3.2",
+          "2.8"
+        ],
+        [
+          "Comprehension",
+          "4.2",
+          "4.0",
+          "3.4",
+          "3.1"
+        ],
+        [
+          "Action clarity",
+          "3.9",
+          "3.6",
+          "4.6",
+          "4.2"
+        ],
+        [
+          "Dignity",
+          "4.9",
+          "3.8",
+          "2.9",
+          "2.4"
+        ],
+        [
+          "Memory after chapter",
+          "4.6",
+          "3.7",
+          "3.1",
+          "3.9"
+        ],
+        [
+          "Perceived fairness",
+          "4.7",
+          "3.5",
+          "3.0",
+          "2.6"
+        ],
+        [
+          "Composite mean",
+          "4.52",
+          "3.75",
+          "3.37",
+          "3.17"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Discussion counts by announcement voice in the declared invented composite model (24 invented readers).",
+      "rows": [
+        [
+          "Count",
+          "Grandmother at cistern",
+          "Community radio",
+          "Phone alert",
+          "Water-truck loudspeaker"
+        ],
+        [
+          "Questions asked",
+          "18",
+          "12",
+          "15",
+          "9"
+        ],
+        [
+          "Rereading requests",
+          "9",
+          "5",
+          "4",
+          "6"
+        ],
+        [
+          "Distinct speakers",
+          "11",
+          "8",
+          "7",
+          "6"
+        ],
+        [
+          "Correct ration recall",
+          "21",
+          "17",
+          "19",
+          "16"
+        ],
+        [
+          "Correct recall (%)",
+          "87.5",
+          "70.8",
+          "79.2",
+          "66.7"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Who Announces the Drought: Scarcity Announcement Voice, Cistern and Phone Alert in a Northeastern Drought Novel"
+}
