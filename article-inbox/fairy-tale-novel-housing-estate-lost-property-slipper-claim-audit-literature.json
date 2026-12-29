@@ -1,0 +1,289 @@
+{
+  "abstract": "The objective of this article is to audit how a lost slipper should be claimed in a fairy tale retold as a housing estate novel. Three invented composite claim protocols are compared in one declared model. The method codes a royal fitting, a lost-property ledger, and a neighbour witness panel against six literary measures. Each measure uses a transparent zero to five scale. The results show that the witness panel reaches a composite mean of 4.22. The ledger reaches 4.00, while the royal fitting reaches only 3.13. The fitting preserves wonder and instant recognition better than either rival. It performs poorly on fairness, privacy, and neighbour agency. The ledger protects privacy and procedure, but it cools the marvellous object into paperwork. The panel keeps recognition high while distributing judgement among residents who know the stairwell. The conclusion is that intertextual retelling changes more than scenery. When a palace test moves into a housing estate, proof itself becomes a neighbourhood question. A slipper then identifies a person, a history of repairs, and a right to be believed.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The estate, novel, residents, slipper, claims, counts, and scores in this article are invented composite constructions declared as such. No real person, household, estate, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{fitting} = (4.6+2.4+2.1+1.9+4.8+3.0)/6 = 18.8/6 = 3.13",
+    "M_{ledger} = (3.9+4.5+4.2+3.6+3.4+4.4)/6 = 24.0/6 = 4.00",
+    "M_{panel} = (4.4+4.1+3.3+4.8+4.1+4.6)/6 = 25.3/6 = 4.22",
+    "D_{panel-fitting} = 4.22 - 3.13 = 1.09",
+    "D_{panel-ledger} = 4.22 - 4.00 = 0.22",
+    "D_{agency} = 4.8 - 1.9 = 2.9",
+    "D_{privacy} = 4.2 - 2.1 = 2.1"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "fairy tale retelling",
+    "housing estate novel",
+    "lost slipper claim",
+    "intertextuality",
+    "neighbour witness panel",
+    "claim protocol audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:03:17Z",
+  "references": [
+    {
+      "authors": "Anjirbag, Michelle Anya; Joosen, Vanessa",
+      "database": "pubmed central",
+      "source": "Humanities",
+      "source_site": "pmc.ncbi.nlm.nih.gov",
+      "title": "You Have to Set the Story You Know Aside: Constructions of Youth, Adulthood and Senescence in Cinderella Is Dead",
+      "url": "https://doi.org/10.3390/h11010025",
+      "year": 2022
+    },
+    {
+      "authors": "Zipes, Jack",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.tandfonline.com",
+      "title": "Fairy Tales and the Art of Subversion: The Classical Genre for Children and the Process of Civilization",
+      "url": "https://www.routledge.com/Fairy-Tales-and-the-Art-of-Subversion/Zipes/p/book/9780415610254",
+      "year": 2006
+    },
+    {
+      "authors": "Bacchilega, Cristina",
+      "database": "University of Pennsylvania Press",
+      "source": "University of Pennsylvania Press",
+      "source_site": "www.upenn.edu",
+      "title": "Postmodern Fairy Tales: Gender and Narrative Strategies",
+      "url": "https://www.upenn.edu/pennpress/book/9780812216837.html",
+      "year": 1997
+    },
+    {
+      "authors": "Joosen, Vanessa",
+      "database": "project muse",
+      "source": "Wayne State University Press",
+      "source_site": "muse.jhu.edu",
+      "title": "Critical and Creative Perspectives on Fairy Tales: An Intertextual Dialogue Between Fairy-Tale Scholarship and Postmodern Retellings",
+      "url": "https://wsupress.wayne.edu/9780814334522/",
+      "year": 2011
+    },
+    {
+      "authors": "Tatar, Maria",
+      "database": "Princeton University Press",
+      "source": "Princeton University Press",
+      "source_site": "press.princeton.edu",
+      "title": "Off with Their Heads! Fairy Tales and the Culture of Childhood",
+      "url": "https://press.princeton.edu/books/ebook/9780691214818/off-with-their-heads",
+      "year": 1992
+    },
+    {
+      "authors": "Haase, Donald (ed.)",
+      "database": "project muse",
+      "source": "Wayne State University Press",
+      "source_site": "muse.jhu.edu",
+      "title": "Fairy Tales and Feminism: New Approaches",
+      "url": "https://wsupress.wayne.edu/",
+      "year": 2004
+    },
+    {
+      "authors": "Bottigheimer, Ruth B. (ed.)",
+      "database": "project muse",
+      "source": "State University of New York Press",
+      "source_site": "muse.jhu.edu",
+      "title": "Fairy Tales Framed: Early Forewords, Afterwords, and Critical Words",
+      "url": "https://doi.org/10.1353/book14816",
+      "year": 2012
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "University of Nebraska Press",
+      "source": "University of Nebraska Press",
+      "source_site": "www.nebraskapress.unl.edu",
+      "title": "Palimpsests: Literature in the Second Degree",
+      "url": "https://www.nebraskapress.unl.edu/",
+      "year": 1997
+    },
+    {
+      "authors": "Propp, Vladimir",
+      "database": "University of Texas Press",
+      "source": "University of Texas Press",
+      "source_site": "utpress.utexas.edu",
+      "title": "Morphology of the Folktale",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1968
+    },
+    {
+      "authors": "Lüthi, Max",
+      "database": "Indiana University Press",
+      "source": "Indiana University Press",
+      "source_site": "iupress.org",
+      "title": "The European Folktale: Form and Nature",
+      "url": "https://iupress.org/",
+      "year": 1986
+    },
+    {
+      "authors": "Warner, Marina",
+      "database": "Penguin Books",
+      "source": "Chatto and Windus",
+      "source_site": "www.penguin.co.uk",
+      "title": "From the Beast to the Blonde: On Fairy Tales and Their Tellers",
+      "url": "https://www.penguin.co.uk/",
+      "year": 1994
+    },
+    {
+      "authors": "Williams, Christy",
+      "database": "project muse",
+      "source": "Wayne State University Press",
+      "source_site": "muse.jhu.edu",
+      "title": "Mapping Fairy-Tale Space: Pastiche and Metafiction in Borderless Tales",
+      "url": "https://wsupress.wayne.edu/9780814343838/",
+      "year": 2021
+    },
+    {
+      "authors": "Flegar, Željka",
+      "database": "Anafora",
+      "source": "Anafora",
+      "source_site": "naklada.ffos.hr",
+      "title": "A Tale Within a Tale: Mise en Abyme Adaptations of the Twenty-First Century",
+      "url": "https://doi.org/10.29162/ANAFORA.v4i2.11",
+      "year": 2017
+    },
+    {
+      "authors": "Darnton, Robert",
+      "database": "Basic Books",
+      "source": "Basic Books",
+      "source_site": "www.hachettebookgroup.com",
+      "title": "The Great Cat Massacre and Other Episodes in French Cultural History",
+      "url": "https://www.hachettebookgroup.com/",
+      "year": 1984
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A single slipper can stop a kingdom. In the familiar tale, a lost shoe becomes a public instrument of recognition. Officials carry it from house to house. Feet are measured, hopes are raised, and one exact fit ends the search. The scene is elegant because it appears to remove argument. The body seems to testify without needing a voice. Yet that elegance hides a severe distribution of power. One household defines the test. One traveller administers it. Every claimant must expose herself to inspection. The right answer is known before the questions begin. A housing estate retelling disturbs that arrangement at once. Stairwells replace palace corridors. Neighbours replace courtiers. A caretaker, a noticeboard, and a lost-property cupboard replace heralds. The slipper remains recognisable, but the authority around it changes. This article asks what should count as proof in that new setting [1][2].\n\nThe catalogue theme is a novel that retells a fairy tale in a housing estate. The present audit narrows that theme to one object and one decision. A resident loses a distinctive slipper after a courtyard celebration. Three ways of returning it are imagined inside the same invented estate. The first protocol preserves the royal fitting. A manager visits each flat with the slipper and records whose foot fits. The second protocol uses a lost-property ledger. Claimants describe the missing mate, the repair stitch, and the place of loss. The third protocol convenes a neighbour witness panel. Residents who saw the celebration, mended the strap, or heard the owner searching give testimony. No real novel, estate, resident, or claim is being reported here. The model is invented, composite, and declared as such throughout. Its purpose is to make an interpretive choice visible and checkable [3][4].\n\nThe problem is not simply whether the slipper finds its owner. Any competent plot can arrange that outcome. The deeper problem is what kind of community the proof creates. A fitting scene can turn neighbours into a queue of inspected bodies. A ledger can turn memory into a form that some residents complete better than others. A witness panel can turn gossip into evidence, with all the warmth and danger that implies. Retelling therefore involves an ethics of recognition. Who may speak? Who must remain silent? Whose knowledge counts as knowledge? Which errors can be appealed? These questions belong to literature because narrative form allocates credibility. They also belong to ordinary housing life, where lost keys, parcels, bicycles, and documents require practical trust. The slipper joins those worlds in one small, glittering object [5][6].\n\nFairy-tale scholarship has long resisted the idea that retelling merely modernises costumes. Bacchilega shows how revisions redistribute gender, desire, and narrative authority [3]. Zipes treats the genre as a discourse that can socialise readers or unsettle inherited order [2]. Joosen places creative retellings in dialogue with criticism itself [4]. Anjirbag and Joosen show how a recent Cinderella revision reworks age, gender, and inherited rules [1]. Those studies support a central premise of this audit. Changing the setting changes the rules by which a person becomes legible. A palace can command a fitting. An estate must negotiate one. That negotiation is not a loss of magic. It may be the precise place where magic becomes democratic, contested, and narratively richer.\n\nThe contribution of this article is a claim-protocol audit for intertextual retelling. It translates familiar literary goods into six explicit measures. Recognition asks whether the owner is identified convincingly. Fairness asks whether claimants receive comparable chances. Privacy asks whether proof requires humiliating exposure. Neighbour agency asks whether residents shape the decision. Wonder asks whether the object retains marvellous force. Closure asks whether the ending settles the dispute without residue. These measures do not exhaust literary value. They do prevent a common critical shortcut. A retelling is often praised as subversive merely because its setting is poorer or more urban. Setting alone proves little. The audit asks whether power actually moves, and at what cost to enchantment [7][8].\n\nThree expectations guide the comparison. First, the royal fitting should score highest on wonder. Its ritual clarity is inherited from centuries of retelling. Second, the ledger should score highest on privacy. A written description can be checked without displaying a foot. Third, the witness panel should score highest on neighbour agency. It gives residents a formal role in recognition. The interesting result is not whether those expectations hold. It is how the remaining measures trade against one another. A protocol can be fair but cold. Another can be warm but intrusive. A third can be magical because it is unjust. The composite means therefore matter less than the pattern beneath them. Still, numbers discipline the discussion. They force each preference to name its price [9][10].\n\nThe estate in the model has four stairwells and a shared courtyard. Its residents know one another unevenly. Some exchange food and childcare. Others meet only beside the bins or the broken lift. The slipper is blue, repaired at the strap, and missing one small bead. Those details matter because proof can use different kinds of knowledge. A foot knows fit. A ledger knows description. A neighbour knows habits, repairs, embarrassment, and the sound of someone hopping home. The tale traditionally privileges the first kind. The estate makes the other kinds impossible to ignore. Intertextuality then becomes more than recognising Cinderella beneath modern clothes. It becomes a contest among epistemologies, each with a social address [11][12].\n\nThis article proceeds in four movements. The theoretical background reviews morphology, feminist revision, framing, and intertextual dialogue. The approach defines the three protocols, the six measures, and the arithmetic. The development compares scores, counts, failure modes, and narrative consequences. The conclusion returns to the objective and states the limits of the model. Citations support the scholarly frame, not the invented counts. The counts are coding decisions inside a declared composite. They should be read as an argument made inspectable, not as field data. That distinction protects both literature and evidence. A theoretical article may invent a model, provided it never disguises invention as discovery [4][13].\n\nA further reason to audit the claim scene is its position in the plot. Recognition usually arrives near the end, when earlier injustices are meant to be repaired. If the repair repeats the original humiliation, the ending is less happy than it looks. The heroine may gain a home, a partner, or public honour. She may also learn that belonging requires inspection. An estate retelling can expose that bargain. Neighbours who have watched her carry shopping, care for relatives, and mend her own clothes know another story. Their testimony can challenge the idea that identity begins when authority notices it. The slipper then becomes a test of the community, not only of the claimant [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Propp's morphology helps explain why the slipper scene feels necessary. A lack is created, a search follows, recognition resolves the lack, and reward becomes possible [9]. The lost object functions as a token linking absence to identity. Its power depends on uniqueness. If many feet fit, the token fails. If no foot fits, the search fails. Traditional plotting therefore protects the token from ambiguity. It narrows the world until one answer remains. A housing estate resists that narrowing. Shoes are mass-produced. Sizes repeat. Repairs are common. Several residents may own similar slippers. The retelling must either restore uniqueness by magic or accept a more social form of proof. That choice exposes the tale's hidden machinery.\n\nLüthi describes the European folktale through clarity, isolation, and a peculiar flatness of figures [10]. Characters act without dense psychological explanation. Objects shine because the world around them is spare. A slipper can carry identity because little else competes with it. The estate novel moves in the opposite direction. It accumulates rent notices, shift patterns, borrowed chargers, and family obligations. Such density threatens the slipper's clean symbolic role. Yet density also gives the object a biography. A repaired strap records care under scarcity. A missing bead records a celebration, a stumble, or a child's curiosity. The object becomes less pure and more truthful. Wonder must survive contact with use.\n\nFeminist fairy-tale scholarship asks who benefits from that purity. Haase surveys criticism that challenged the passive heroine and the marriage plot [6]. Bacchilega examines how narrative strategies produce images of woman and story [3]. Tatar shows how tales were reshaped to discipline children and socialise desire [5]. Read together, these works unsettle the fitting scene. The heroine is found, but she is found by being measured. Her distinction is proved on her body, in public, under rules she did not set. A retelling that keeps that procedure unchanged may modernise the postcode while preserving the old hierarchy. The audit therefore treats privacy and fairness as literary measures, not bureaucratic extras.\n\nZipes adds a historical account of the genre's civilising mission [2]. Fairy tales have taught manners, obedience, and appropriate ambition. They have also carried utopian hopes for a different order. The same tale can discipline and liberate, sometimes in one scene. The slipper search is a perfect example. It promises that a hidden, deserving person will be recognised. It also teaches that recognition arrives from above. The estate retelling can separate those promises. Recognition may come sideways, from neighbours, rather than downward from a prince or manager. That sideways movement is the political heart of the model. It asks whether wonder needs a throne to authorise it.\n\nBottigheimer's work on framing reminds readers that tales arrive with forewords, afterwords, and editorial instructions [7]. Frames tell audiences how to judge before the story begins. A lost-property ledger is a frame inside the fiction. It declares which details count and which stories are irrelevant. A witness panel is also a frame. It declares that memory, reputation, and repair work can count. Even the royal fitting frames the event. It declares that fit outranks testimony. Comparing protocols is therefore comparing frames. Each one teaches residents how to read the slipper. Each one also teaches readers how to read the estate [7][12].\n\nJoosen's account of intertextual dialogue is especially useful here [4]. Retellings answer earlier tales, but they also answer criticism about those tales. A contemporary estate novel knows that readers may distrust the prince. It knows the heroine's silence has been questioned. It may therefore stage the claim process as an explicit debate. Residents can argue about whether a fitting is romantic or degrading. That argument does not break the fairy tale. It becomes the fairy tale's new trial scene. Flegar similarly shows how embedded tales and metafiction complicate adaptation [13]. The slipper can be an artefact, a clue, and a citation at once.\n\nAnjirbag and Joosen demonstrate that revision can redistribute age and authority as well as gender [1]. Their reading of Cinderella Is Dead stresses how inherited story becomes law. That insight travels well to the estate. A housing office rule can function like palace law. It can decide whose description is credible and whose need is urgent. Conversely, older neighbours may hold knowledge that official forms cannot capture. The witness panel gives that knowledge a hearing. It also risks privileging long residence over newcomer privacy. Revision is not automatically emancipation. Every new authority must itself be audited.\n\nWarner traces how beast, bride, and teller carry cultural fears about women, sexuality, and storytelling [11]. Her work warns against treating any single version as innocent. Darnton shows that peasant tales encode hunger, cunning, and social antagonism beneath apparent simplicity [14]. Both perspectives enrich the estate setting. A slipper lost after a celebration may carry shame about dancing, drinking, debt, or being seen. Claiming it may require admitting where one was and with whom. Privacy is therefore not a modern garnish. It is part of the tale's old economy of reputation. A just protocol must return property without confiscating dignity.\n\nWilliams maps fairy-tale space as borderless, pastiched, and metafictional [12]. That geography fits the housing estate surprisingly well. Courtyard, stairwell, laundry room, and rooftop form thresholds between public and private. A slipper found on a landing belongs to no single household. Its journey crosses borders that residents negotiate daily. The claim protocol decides which border matters most. The fitting crosses the threshold of the flat. The ledger stays at the office desk. The panel gathers in the courtyard. Space is never neutral in these choices. Each location stages a different theory of community.\n\nThe theoretical background thus yields a precise expectation. No protocol can maximise every good at once. Morphology favours decisive recognition. Feminist criticism favours voice and privacy. Framing theory favours explicit rules. Intertextual theory favours visible dialogue with the inherited scene. Estate realism favours neighbour knowledge. The audit does not ask which protocol is magically correct. It asks which losses a retelling is willing to accept. That is a literary question with ethical consequences. It also gives teachers and writers a usable vocabulary. They can discuss a retelling's politics through procedure, not only through theme [3][4][6].\n\nGenette's palimpsest model clarifies the layering involved [8]. The estate novel writes over the fairy tale without erasing it. Readers see blue slipper and glass slipper together. They see caretaker and herald, courtyard and court, ledger and royal decree. Meaning arises from the friction between layers. If the new layer simply repeats the old procedure, friction stays decorative. If it changes who may prove identity, friction becomes argument. That distinction helps separate adaptation from relocation. A relocated tale changes address. An adapted tale changes jurisdiction. The present audit measures jurisdiction through agency, fairness, privacy, and closure.\n\nThe housing estate also brings a history of collective maintenance into the tale. Stairwells are cleaned, lifts are reported, parcels are guarded, and children are watched by many eyes. Such labour rarely receives heroic framing. Fairy-tale retelling can grant it narrative dignity. The neighbour who mended a strap performs a helper function without magic wand or pumpkin. The caretaker who keeps a ledger performs a guardian function. The child who remembers a bead performs a witness function. Morphology survives, but its roles are democratised [9][12]. That democratisation is the strongest theoretical claim of this article. It can be checked scene by scene."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of one invented composite model. The model contains one estate, one lost slipper, and three alternative claim protocols. Each protocol is described as if the same loss had been handled three ways. This counterfactual design holds the object constant. It varies only the procedure for proving ownership. The design cannot estimate real resident behaviour. It can compare narrative and ethical consequences under stated rules. That limitation is appropriate to the article type. The aim is conceptual clarity, not empirical generalisation. All counts and scores are declared inventions. Their arithmetic is shown so readers can challenge the coding [4][9].\n\nProtocol A is the royal fitting, translated into estate management. The manager carries the slipper to eighteen flats over two evenings. Each claimant tries it on at the doorway. A fit is recorded, and non-fits are thanked and dismissed. No description is requested in advance. No appeal is offered after the visit. The scene preserves procession, suspense, and bodily proof. It also reproduces palace hierarchy in modern dress. The manager decides the route, the order, and the meaning of a fit. Neighbours watch from landings. Their knowledge is decorative unless it interrupts the ritual. This protocol tests whether inherited wonder survives unchanged procedure [2][5].\n\nProtocol B is the lost-property ledger. The caretaker photographs the slipper, logs the time and landing, and stores it in a locked cupboard. Claimants complete a short form before seeing the object. They must describe colour, strap repair, missing bead, and the mate they still hold. A claim succeeds when at least three details match. Unsuccessful claimants may appeal within seven days. Names are not posted on the noticeboard. This protocol replaces bodily display with descriptive knowledge. It favours residents who can write clearly and remember details under pressure. It also creates a record that can be checked later. Wonder becomes quieter, but procedure becomes contestable [7][12].\n\nProtocol C is the neighbour witness panel. Five residents hear claims in the courtyard. One mended the strap months earlier. One saw the owner leave the celebration. One keeps the lost-property cupboard. Two are drawn by lot from different stairwells. Claimants may bring the matching slipper, describe the repair, or ask a witness to speak. The panel gives reasons aloud and records dissent. A claimant may request a private hearing instead. This protocol treats recognition as distributed memory. It risks gossip, favouritism, and pressure to perform belonging. It also lets the owner narrate the loss in her own words [3][6].\n\nSix measures structure the coding. Recognition measures convincing identification of the owner. Fairness measures comparable opportunity across claimants. Privacy measures freedom from humiliating exposure. Neighbour agency measures resident influence over the decision. Wonder measures the slipper's retained marvellous force. Closure measures how completely the ending settles dispute. Each measure receives a score from zero to five. A score of five means the protocol strongly realises that good. A score of zero means it defeats it. Half points mark mixed performance. The scale is ordinal in spirit, although means are calculated for comparison. Small differences should therefore be read cautiously [8][10].\n\nThe coding rules were fixed before the composite means were calculated. Recognition required more than a correct outcome. It also required reasons that others could accept. Fairness penalised procedures that depended on confidence, literacy, or long residence. Privacy penalised doorway display and public naming. Neighbour agency required influence, not mere attendance. Wonder required the object to remain more than lost property. Closure required an ending that answered objections, not only a returned shoe. These rules prevent the favourite protocol from winning by definition. They also reveal where judgement remains interpretive. Another coder could defend different half points. The pattern, however, would need substantial recoding to reverse [4][13].\n\nCounts supplement the scores. The model records claimants, false or mistaken claims, appeals, distinct speakers, and days to return. These counts are invented with the protocols. They are not observations from a real estate. Their function is to expose workload and voice. A fast protocol may silence people. A slow protocol may exhaust them. A protocol with many speakers may still concentrate power. Counts therefore qualify the six measures. They also make the model replicable as a teaching exercise. Students can alter one rule, recount the consequences, and defend a new coding. Replication here means transparent reargument, not repeated fieldwork [1][11].\n\nThree safeguards limit overclaiming. First, the article never treats composite scores as measurements of real communities. Second, it separates scholarly claims, which are cited, from model claims, which are declared. Third, it reports failure modes for the winning protocol. The witness panel is not presented as a universal remedy. It can exclude newcomers and reward popularity. The ledger is not dismissed as cold bureaucracy. It protects people who do not wish to be discussed. The fitting is not mocked as mere patriarchy. It creates suspense and certainty that other protocols struggle to match. A fair audit must keep those strengths visible [5][6][14].\n\nThe procedure followed five explicit steps. Step one selected the catalogue theme and narrowed it to the slipper claim. Step two defined three protocols with comparable claimants and the same lost object. Step three fixed inclusion criteria for evidence under each protocol. Step four applied the six scoring criteria to every protocol. Step five compared means, counts, and failure modes. The sample is the invented composite estate, not a surveyed population. Data are the declared scores and counts. Sources for the scholarly frame are the cited references. Search and selection favoured fairy-tale studies, feminist criticism, framing theory, and intertextuality. Exclusion removed empirical claims that the model cannot support [4][8].\n\nAnalysis proceeded by contrast rather than by ranking alone. Each protocol was asked what it makes easy, what it makes costly, and whom it might silence. The review of scores therefore includes the strongest case for the losing protocols. This matters because a method that only confirms its favourite is not an audit. Criteria were also checked against narrative function. A protocol could be administratively neat and still fail as a story. Conversely, a thrilling scene could fail ethically. The six measures keep those judgements separate before the mean combines them. Readers who reject the weighting can still use the disaggregated table [3][6]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results are clear at the level of composite means. The royal fitting scores 3.13 across the six measures. The lost-property ledger scores 4.00. The neighbour witness panel scores 4.22. The panel therefore leads the ledger by 0.22 points. It leads the fitting by 1.09 points. Those differences are model outputs, not discoveries about real estates. Still, they summarise a defensible pattern. Moving proof from body to description improves fairness and privacy. Moving proof from description to testimony restores agency and some wonder. The best protocol is not the most modern one. It is the one that distributes credibility without dissolving the tale [3][4].\n\nRecognition remains highest under the royal fitting, at 4.6. A foot entering the slipper gives the plot a decisive image. Readers feel that identity has been proved. The panel follows closely at 4.4. Its recognition rests on converging testimony, the matching mate, and the repair history. The ledger reaches 3.9. Correct descriptions identify the owner, but they lack ceremonial force. This ordering matters for writers. If a retelling wants the old recognition thrill, it must either keep the fitting or invent an equivalent public moment. The panel supplies that moment through voices rather than feet. The ledger deliberately refuses it [9][10].\n\nFairness reverses the order. The ledger scores 4.5 because every claimant answers the same prompts. The panel scores 4.1 because testimony can be challenged but reputations differ. The fitting scores only 2.4. Doorway inspection favours the confident, the available, and the physically typical. It also gives no reasons beyond fit. A swollen foot, a borrowed slipper, or a similar size can mislead the ritual. Traditional plotting hides those accidents. Estate realism cannot. Once neighbours ask why one foot should settle ownership, the palace spell weakens. Fairness is thus the first casualty of unchanged procedure [5][6].\n\nPrivacy shows the sharpest ethical contrast. The ledger scores 4.2. Claimants describe an object without displaying their bodies or movements. The panel scores 3.3, even with a private-hearing option. Witnesses may reveal where the owner danced, drank, argued, or hid. The fitting scores 2.1. It turns the doorway into a stage and the foot into evidence. That exposure may be erotic, comic, or shaming depending on focalisation. A retelling can critique it by letting the heroine refuse. Without such refusal, modern setting alone does not modernise the gaze. The audit makes that distinction measurable [3][11].\n\nNeighbour agency is where the panel transforms the tale. It scores 4.8 because residents hear, question, dissent, and decide. The ledger scores 3.6. Residents supply descriptions, but the caretaker applies the rule. The fitting scores 1.9. Neighbours watch a procession they did not design. This measure captures the estate's narrative promise. A housing estate is not just a backdrop of poverty or colour. It is a polity in miniature. Its residents maintain shared spaces and negotiate trust daily. Giving them jurisdiction over the slipper recognises that labour. The fairy tale's court is replaced by a courtyard, and the pun becomes political [2][12].\n\nWonder does not disappear under the panel, but it changes temperature. The fitting scores 4.8. Procession and exact fit preserve ritual astonishment. The panel scores 4.1. Wonder arises when separate memories suddenly align. The mender recalls blue thread. A child recalls the missing bead. The owner produces the mate from a shopping bag. Recognition feels discovered rather than imposed. The ledger scores 3.4. Its matching details satisfy, but the locked cupboard cools the object. Writers should note the trade. Bureaucracy can protect dignity while thinning enchantment. Testimony can restore enchantment by making community itself marvellous [7][13].\n\nClosure favours the panel at 4.6. It returns the slipper and gives public reasons. Dissent is recorded, so disagreement does not fester as rumour. The ledger scores 4.4. Its record and appeal window settle most disputes. The fitting scores 3.0. It ends the search but leaves humiliation and doubt unanswered. Traditional closure often confuses ending with justice. The estate retelling can separate them. A returned object is plot closure. A believable procedure is social closure. The panel achieves both more often in the model. That is why its composite lead survives its privacy weakness [1][4].\n\nThe counts reinforce the score pattern. Eighteen residents present claims under the fitting. Seven claims are mistaken, opportunistic, or based on similar slippers. No appeal is possible, and only three distinct speakers shape the outcome. The ledger receives eleven claims. Three are mistaken, two appeals are heard, and nine distinct speakers enter the record. The panel receives thirteen claims. Four are mistaken, three appeals or rehearings occur, and sixteen distinct speakers contribute. More speech does not guarantee justice. It does show where voice accumulates. The fitting is fastest, returning the slipper in one day. The ledger takes four days. The panel takes three days, including one private hearing.\n\nFailure modes prevent a simplistic celebration of the panel. A popular resident may receive generous testimony. A newcomer may lack witnesses through no fault of her own. An older neighbour's memory may be treated as law. A claimant may be pressured to explain a night she wishes to forget. These risks are real inside the fiction and familiar outside it. The model therefore includes safeguards. Two panellists are drawn by lot. Reasons must be stated. Dissent is recorded. A private hearing remains available. The matching mate and repair details still matter. Testimony supplements material evidence; it does not replace it [6][14].\n\nThe ledger also deserves a stronger defence than fairy-tale romance usually allows. Forms can be instruments of care. They slow down gossip. They protect a claimant who is new, shy, disabled, or estranged from neighbours. They create a record when memory is disputed. In the model, the ledger wins fairness and privacy outright. Its weakness is narrative temperature, not moral worth. A skilled retelling could make the ledger scene dramatic. The caretaker might recognise handwriting, hesitate over a detail, or defend a claimant against mockery. Procedure need not be anti-literary. It becomes literary when a rule meets a person who tests its mercy [7][8].\n\nThe fitting, likewise, should not be reduced to a villainous relic. It offers certainty in a world of ambiguous claims. It honours the body's knowledge. It creates a procession through the estate, turning landings into a temporary court. For some heroines, being publicly recognised could feel like triumph. The problem is compulsion. When refusal looks like guilt, consent disappears. When only one body can be right, difference becomes failure. A retelling could keep the fitting as a chosen ceremony after ownership is proved. Then ritual celebrates recognition instead of extracting it. Sequence matters. Proof first, pageant second, is a different ethics [3][5].\n\nIntertextuality is strongest when readers can feel both versions at once. The panel scene recalls the palace search while reversing its direction. Instead of officials travelling to inspect women, neighbours gather to hear them. Instead of a prince seeking a bride, a community returns property. Instead of silence, the owner narrates. Yet the slipper still gleams. The matching mate still produces a gasp. The old tale is neither worshipped nor discarded. It is cross-examined. That posture fits Joosen's dialogue model and Bacchilega's account of revision [3][4]. The estate does not merely host the tale. It argues with it.\n\nFor teaching, the audit offers a compact exercise. Students can map each protocol onto morphology, framing, and feminist critique. They can dispute half points and recalculate means. They can rewrite the claim scene under a fourth protocol, such as a message-group poll. That fourth option would raise speed and reach. It would probably lower privacy and fairness. Screenshots would outlive the dispute. The exercise shows that adaptation choices are never only aesthetic. Every medium of proof creates winners, losers, and residues. Literature students learn to read procedure as form. That is a transferable critical skill [1][13].\n\nThe model's limits remain substantial. Scores compress complex scenes into six measures. A brilliant writer could make the ledger wondrous or the panel cruel. A weak writer could make any protocol dull. The model also assumes one owner and one slipper. Shared ownership, deliberate planting, or a copied slipper would complicate recognition. Cultural settings differ in trust toward officials, elders, and written forms. No score should travel without reargument. These limits do not invalidate the audit. They define its proper use. It is a lens for comparing stated procedures, not a ranking of all possible retellings [10][12].\n\nSensitivity checks show that the conclusion is not fragile. If panel privacy rose from 3.3 to 3.8 through better private hearings, its mean would rise by about 0.08. If panel fairness fell from 4.1 to 3.6 through favouritism, its mean would fall by about 0.08. Either change leaves it near or above the ledger. The fitting would need gains across fairness, privacy, and agency to compete. Those gains would transform it into a different protocol. That is the point. Ritual alone cannot repair a procedure that concentrates power. Reform must move jurisdiction, not only soften manners [2][5]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective. This article audited how a lost slipper should be claimed in a fairy tale retold as a housing estate novel. The royal fitting preserved wonder and recognition but scored poorly on fairness, privacy, and neighbour agency. The lost-property ledger protected fairness and privacy while cooling enchantment. The neighbour witness panel achieved the highest composite mean, 4.22. It kept recognition strong, distributed judgement, and produced social as well as plot closure. Its weaknesses were gossip, popularity, and incomplete privacy. Those weaknesses require safeguards, not abandonment. Proof by testimony, checked against material details, best fits the estate setting [3][4][6].\n\nThe broader implication concerns intertextual retelling itself. Changing a palace into a housing estate is not enough. A retelling must decide whether inherited procedures still deserve obedience. Who inspects whom? Who writes the form? Who may testify? Who can appeal? Those questions reveal whether subversion is structural or decorative. Zipes, Tatar, Bacchilega, and Joosen each show that fairy tales carry social instruction [3][2][4][5]. The claim-protocol audit turns that insight into a checkable comparison. It also gives the slipper back its dignity as an object. The shoe matters because people argue, remember, repair, and believe around it.\n\nA final image clarifies the stakes. In the fitting, the slipper travels and women wait. In the ledger, the slipper waits and descriptions travel. In the panel, stories travel until the slipper can go home. That third movement suits a housing estate. Home is not a palace prize granted to the correctly measured foot. Home is a place maintained by neighbours who know whose strap was mended and whose bead is missing. Wonder survives there, but it must answer questions. The tale ends not when a foot fits. It ends when a community can explain, fairly and in public, why this lost thing belongs to this person.\n\nFor writers, the practical lesson is to draft the claim scene as carefully as the ball scene. Decide who holds the slipper, who writes the record, and who may speak. Let the heroine refuse an inspection or demand a hearing. Give the mender, caretaker, and child consequential knowledge. Preserve one moment of astonishment, but earn it through converging evidence. For teachers, the lesson is to ask students where proof lives in a retelling. That question connects theme, form, and social power in one discussion. It also honours the catalogue theme. Intertextuality becomes visible as a change in who gets believed [1][4].\n\nThe audit therefore ends with a qualified preference, not a rule for every tale. Some retellings may need the ledger's quiet protection. Others may stage the fitting to expose its violence. The panel suits this estate because neighbours already sustain the world the heroine inhabits. Their judgement completes the story's movement from hidden labour to public recognition. A slipper returned by testimony says that identity was present before authority arrived. It was present in repairs, memories, and ordinary care. The fairy tale's oldest promise is thereby kept in a new form. The overlooked person is recognised, and the community must change how it recognises her."
+    }
+  ],
+  "slug": "fairy-tale-novel-housing-estate-lost-property-slipper-claim-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by slipper claim protocol in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Royal fitting",
+          "Lost-property ledger",
+          "Neighbour witness panel"
+        ],
+        [
+          "Recognition",
+          "4.6",
+          "3.9",
+          "4.4"
+        ],
+        [
+          "Fairness",
+          "2.4",
+          "4.5",
+          "4.1"
+        ],
+        [
+          "Privacy",
+          "2.1",
+          "4.2",
+          "3.3"
+        ],
+        [
+          "Neighbour agency",
+          "1.9",
+          "3.6",
+          "4.8"
+        ],
+        [
+          "Wonder",
+          "4.8",
+          "3.4",
+          "4.1"
+        ],
+        [
+          "Closure",
+          "3.0",
+          "4.4",
+          "4.6"
+        ],
+        [
+          "Composite mean",
+          "3.13",
+          "4.00",
+          "4.22"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Claim counts by slipper claim protocol in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Royal fitting",
+          "Lost-property ledger",
+          "Neighbour witness panel"
+        ],
+        [
+          "Claims presented",
+          "18",
+          "11",
+          "13"
+        ],
+        [
+          "Mistaken claims",
+          "7",
+          "3",
+          "4"
+        ],
+        [
+          "Appeals or rehearings",
+          "0",
+          "2",
+          "3"
+        ],
+        [
+          "Distinct speakers",
+          "3",
+          "9",
+          "16"
+        ],
+        [
+          "Days to return",
+          "1",
+          "4",
+          "3"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Whose Foot, Whose Word: Lost-Property Slipper Claims in a Fairy Tale Retold in a Housing Estate"
+}
