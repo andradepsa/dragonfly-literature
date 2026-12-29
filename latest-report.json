@@ -1,78 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "jurupari-amazonian-law-flutes-myth",
-      "title": "Jurupari: Sacred Flutes, Law and Amazonian Origin Myth",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:53:00Z",
-      "published_long": "21 December 2026, 15:53 UTC (GMT)",
-      "abstract": "Readers meet Jurupari here through Jurupari: Sacred Flutes, Law and Amazonian Origin Myth, a tradition rooted in upper Rio Negro and Northwest Amazon peoples including Tukano, Baniwa and Desana traditions of Jurupari or Yurupary. The aim is to assess a specific proposition, that Jurupari makes law audible, because sacred flutes and trumpets carry ancestral voices that organise gender, initiation and social order. Methodologically, the article combines close reading, reception history and comparison with the Australian Aboriginal bullroarer and the Greek Dionysian mysteries, where sound and secrecy initiate members, drawing on recognised folklore and oral-literature scholarship. Results across six episodes involving Jurupari reveal redistribution of food, honour, risk and kin obligation beneath the marvellous surface. That pattern is inseparable from performance, since men play flutes in ritual contexts while women hear sound from outside, so audibility itself marks social position. Contested questions, above all how to describe gender exclusion and sacred secrecy without violating Indigenous protocols or repeating missionary demonology near Yurupary, are mapped instead of wished away. The conclusion credits endurance of Rio Negro to repeated usefulness, contributing a transferable reading of myth respecting named practice and audience judgement.",
-      "keywords": [
-        "Jurupari",
-        "Amazonia",
-        "sacred flutes",
-        "Indigenous myth",
-        "law"
-      ],
-      "code": "FvvzeEKM0eqc"
-    },
-    {
-      "slug": "just-ask-be-different-be-brave",
-      "title": "Just Ask!: Children with Disabilities Answer the Questions Others Whisper",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:00:00Z",
-      "published_long": "21 December 2026, 18:00 UTC (GMT)",
-      "abstract": "This article examines just Ask!: Children with Disabilities Answer the Questions Others Whisper, treating Sonia Sotomayor and Rafael Lopez's picture book in which children with different abilities invite questions as a literary and mediating practice rather than a decorative extra. The objective is to explain how the garden where every child is a plant and diabetes, asthma and Down syndrome named plainly shape what young readers notice, feel and discuss. The method combines close analysis of Just Ask Be Different, Be Brave, Be You by Sonia Sotomayor and Rafael Lopez (2019) and Just Help by Sonia Sotomayor and Angela Dominguez with a review of scholarship on children's and young adult literature. Six facets organise the analysis, from the invitation to ask rather than stare to difference as the garden's design, each tested against the tension of that linear tension. The evidence shows that the linguistic habit described earlier changes the encounter in the photographic place of reading, because attention, talk and memory are redistributed among participants. A central finding is that small material and performative choices carry interpretive weight that plot summary alone cannot capture. The article therefore contributes a new framework linking textual design, adult mediation and the developing agency of young readers. Its conclusion is practical as well as theoretical, since that mischievous outcome becomes achievable when mediators understand the choices before them.",
-      "keywords": [
-        "disability",
-        "inclusion",
-        "questions",
-        "difference",
-        "picture books"
-      ],
-      "code": "QurR9d34ZEEx"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "fairy-tale-novel-housing-estate-lost-property-slipper-claim-audit-literature.json",
-      "reasons": [
-        "theme already published or too similar to published 'fairy-tale-retold-housing-estate-novel-review' title 'A Fairy Tale Retold in a Housing Estate: Enchantment, Rent and the Stairwell Forest' (title word overlap 56%/31%, must be under 40%; shared words: ['estate', 'fairy', 'housing', 'retold', 'tale']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fairy-tale-novel-housing-estate-lost-property-slipper-claim-audit-literature | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'fairy-tale-retold-housing-estate-novel-review' title 'A Fairy Tale Retold in a Housing Estate: Enchantment, Rent and the Stairwell Forest' (title word overlap 56%/31%, must be under 40%; shared words: ['estate', 'fairy', 'housing', 'retold', 'tale']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "maritime-epic-comic-parody-splash-grid-crew-panel-area-audit-literature.json",
-      "reasons": [
-        "theme already published or too similar to published 'comics-parody-maritime-epic-voyage-review' title 'Panels Against the Storm: A Comics Parody of the Maritime Epic Voyage' (title word overlap 50%/24%, must be under 40%; shared words: ['epic', 'maritime', 'parody', 'voyage']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: maritime-epic-comic-parody-splash-grid-crew-panel-area-audit-literature | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'comics-parody-maritime-epic-voyage-review' title 'Panels Against the Storm: A Comics Parody of the Maritime Epic Voyage' (title word overlap 50%/24%, must be under 40%; shared words: ['epic', 'maritime', 'parody', 'voyage']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "neighbourhood-fanzine-photocopy-generation-contrast-legibility-audit-literature.json",
-      "reasons": [
-        "theme already published or too similar to published 'neighbourhood-fanzine-residents-short-stories-review' title 'The Neighbourhood Fanzine: Residents Write Short Stories and Publish Themselves' (title word overlap 50%/22%, must be under 40%; shared words: ['fanzine', 'neighbourhood', 'short', 'stories']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neighbourhood-fanzine-photocopy-generation-contrast-legibility-audit-literature | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'neighbourhood-fanzine-residents-short-stories-review' title 'The Neighbourhood Fanzine: Residents Write Short Stories and Publish Themselves' (title word overlap 50%/22%, must be under 40%; shared words: ['fanzine', 'neighbourhood', 'short', 'stories']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 221340,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-FvvzeEKM0eqc",
-    "Dragonfly-QurR9d34ZEEx"
-  ]
+  "code_check": []
 }
