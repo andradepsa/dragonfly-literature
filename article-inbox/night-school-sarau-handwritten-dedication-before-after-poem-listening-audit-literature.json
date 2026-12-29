@@ -1,0 +1,272 @@
+{
+  "abstract": "The objective of this article is to audit how handwritten dedication placement changes listening at a night school sarau where students read their own poems. Three arrangements are compared inside a declared invented composite model. The dedication is read aloud before the poem, read aloud after the poem, or left printed only on the programme. The method codes dedication recall, poem image recall, interpretation openness, authorship presence, discussion turn diversity, and willingness to read at the next sarau. The results show a clear trade-off. Dedication before gives the strongest dedication recall, at 4.6, and the most volunteers, at 11 listeners. Dedication after gives the best composite mean, at 4.13, with image recall at 4.4 and openness at 4.3. Printed only gives openness at 4.5 but dedication recall falls to 2.8. The conclusion is that dedication after the poem best balances honour, interpretation, and shared discussion, while dedication before remains strongest when public acknowledgement is the main purpose.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The sarau, poets, listeners, dedications, counts, and scores in this article are invented composite constructions declared as such. No real school, student, teacher, listener, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{before} = (4.6+3.7+3.2+4.5+3.9+4.2)/6 = 24.1/6 = 4.02",
+    "M_{after} = (4.1+4.4+4.3+4.0+4.2+3.8)/6 = 24.8/6 = 4.13",
+    "M_{printed} = (2.8+4.2+4.5+3.1+3.4+3.3)/6 = 21.3/6 = 3.55",
+    "D_{mean} = 4.13 - 4.02 = 0.11",
+    "P_{name,before} = 21/36 = 0.583 = 58.3\\%",
+    "P_{name,after} = 17/36 = 0.472 = 47.2\\%",
+    "P_{name,printed} = 8/36 = 0.222 = 22.2\\%",
+    "D_{openness} = 4.3 - 3.2 = 1.1"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "night school sarau",
+    "handwritten dedication",
+    "poesia reading aloud",
+    "student poets",
+    "listening interpretation",
+    "paratext threshold"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:42:02Z",
+  "references": [
+    {
+      "authors": "Vieira, Karina Mayara Leite",
+      "database": "Linha Mestra",
+      "source": "Linha Mestra",
+      "source_site": "lm.alb.org.br",
+      "title": "Sarau na educacao de jovens e adultos e os desdobramentos dos sentidos da leitura na escola",
+      "url": "https://lm.alb.org.br/index.php/lm/article/download/833/763",
+      "year": 2016
+    },
+    {
+      "authors": "Pardue, Derek; Oliveira, Lucas Amaral de",
+      "database": "scielo",
+      "source": "Vibrant: Virtual Brazilian Anthropology",
+      "source_site": "www.scielo.br",
+      "title": "City as mobility: a contribution of Brazilian saraus to urban theory",
+      "url": "https://doi.org/10.1590/1809-43412018v15n1a400",
+      "year": 2018
+    },
+    {
+      "authors": "Simecek, Karen; Cooper, Andrew J.; Earley, Christopher",
+      "database": "oxford academic",
+      "source": "Journal of Philosophy of Education",
+      "source_site": "academic.oup.com",
+      "title": "Empowering young voices through performing poetry",
+      "url": "https://doi.org/10.1093/jopedu/qhaf075",
+      "year": 2025
+    },
+    {
+      "authors": "Genette, Gerard",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "Paratexts: Thresholds of Interpretation",
+      "url": "https://www.cambridge.org/",
+      "year": 1997
+    },
+    {
+      "authors": "Rosenblatt, Louise M.",
+      "database": "project muse",
+      "source": "Southern Illinois University Press",
+      "source_site": "muse.jhu.edu",
+      "title": "The Reader, the Text, the Poem: The Transactional Theory of the Literary Work",
+      "url": "https://muse.jhu.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Alves, Jose Helder Pinheiro",
+      "database": "scielo",
+      "source": "Educar em Revista",
+      "source_site": "www.scielo.br",
+      "title": "Uma proposta de leitura de poesia a partir do acervo do PNBE",
+      "url": "https://doi.org/10.1590/0104-4060.36318",
+      "year": 2014
+    },
+    {
+      "authors": "Tennina, Lucia",
+      "database": "cambridge university press",
+      "source": "Latin American Research Review",
+      "source_site": "www.cambridge.org",
+      "title": "Entonces eso es literatura? Concepciones sobre lo literario en los saraus de poesia de la periferia de Sao Paulo",
+      "url": "https://doi.org/10.25222/larr.347",
+      "year": 2018
+    },
+    {
+      "authors": "Hilscher, Michelle C.; Cupchik, Gerald C.",
+      "database": "sage journals",
+      "source": "Empirical Studies of the Arts",
+      "source_site": "journals.sagepub.com",
+      "title": "Reading, Hearing, and Seeing Poetry Performed",
+      "url": "https://doi.org/10.2190/LGP5-Q4TM-D0U5-W029",
+      "year": 2005
+    },
+    {
+      "authors": "MacArthur, Marit J.; Zellou, Georgia; Miller, Lee M.",
+      "database": "crossref",
+      "source": "Cultural Analytics",
+      "source_site": "crossref.org",
+      "title": "Beyond Poet Voice: Sampling the (Non-) Performance Styles of 100 American Poets",
+      "url": "https://doi.org/10.22148/16.022",
+      "year": 2018
+    },
+    {
+      "authors": "Tangeras, Thor Magnus",
+      "database": "europe pmc",
+      "source": "Frontiers in Psychology",
+      "source_site": "europepmc.org",
+      "title": "Moments of meeting: A case study of Shared Reading of poetry in a care home",
+      "url": "https://doi.org/10.3389/fpsyg.2022.965122",
+      "year": 2022
+    },
+    {
+      "authors": "Skjerdingstad, Kjell Ivar; Tangeras, Thor Magnus",
+      "database": "taylor francis",
+      "source": "Cogent Arts and Humanities",
+      "source_site": "www.tandfonline.com",
+      "title": "Shared reading as an affordance-nest for developing kinesic engagement with poetry: A case study",
+      "url": "https://doi.org/10.1080/23311983.2019.1688631",
+      "year": 2019
+    },
+    {
+      "authors": "Choi, Kahyun; Kim, Minje",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "A Comparative Analysis of Poetry Reading Audio: Singing, Narrating, or Somewhere In Between?",
+      "url": "https://arxiv.org/abs/2404.00789",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A night school sarau changes the order in which a poem meets its listeners. The student poet stands beside a chair, holds a folded sheet, and waits for the room to settle. Classmates have arrived from work, buses, kitchens, counters, workshops, and family duties. Their attention is generous, but it is not unlimited. A short handwritten dedication may sit above the first line of the poem. It may name a mother, a neighbour, a teacher, a child, or a friend who could not attend. The dedication is small on the page. In the room, however, its placement becomes a literary decision. Reading it before the poem gives listeners a person before they receive an image. Reading it after the poem lets the image arrive first and then names its human address. Leaving it printed only, on a sheet passed around the chairs, makes the dedication available without giving it a voice. This article audits those three placements as different acts of listening, not as decorations around an unchanged poem.\n\nThe problem is easy to miss because a dedication looks secondary. Teachers often treat it as a polite preface, a private note, or a warm gesture outside interpretation. Yet listeners use small frames to decide how to hear what follows. A name spoken first can turn a bus window, a kitchen sink, or a school gate into evidence about a relationship. The same name spoken later can revise an image that listeners had already made their own. A silent printed dedication can be noticed by one listener and missed by another. These differences matter in a sarau where students read their own poems and where courage, authorship, and interpretation are closely joined. Research on youth and adult education shows that a school sarau can change the meanings of reading for students who once doubted their own literacy [1]. The question here is narrower. What does the timing of one handwritten dedication do to attention, memory, openness, and willingness to speak?\n\nBrazilian saraus have a public history that exceeds the classroom. In peripheral neighbourhoods of the state capital, open microphone poetry readings created circuits of authorship, listening, and recognition outside established literary institutions [2]. A night school sarau borrows some of that energy, although its room is smaller and its poets are classmates. The audience knows who works nights, who cares for parents, and who returned to school after many years. That knowledge can deepen listening. It can also narrow interpretation, because listeners may hear every image as a direct report from the poet's life. A dedication intensifies both possibilities. It publicly binds the poem to a person, and it invites the room to honour that bond. The audit therefore asks whether honouring the bond early helps or hinders the poem as a made object of language.\n\nPerforming poetry can also change how speakers understand their own voice. Simecek, Cooper, and Earley argue that writing and performing poetry may empower young people by opening a space where voice is acknowledged by others [3]. Night school students are not all young, and their risks differ from those in a youth workshop. Still, acknowledgement matters when an adult student reads a first poem aloud. A dedication can be the moment when the poet says, in effect, that the poem has an address and a debt. It can steady the voice before the difficult first line. It can also expose the poet more than the poem itself would have done. For that reason, placement is not only an audience question. It is also a question of protection, timing, and control for the person holding the sheet.\n\nThis article compares three arrangements of the same invented sarau material. In the first arrangement, each poet reads the handwritten dedication aloud before the poem. In the second, each poet reads the poem first and speaks the dedication immediately after the final line. In the third, the dedication appears only in print on the programme sheet, and nobody reads it aloud. The poems, poets, room, and listeners stay constant inside the model. Only the threshold moves. That controlled sameness is deliberate. It lets the audit separate the effect of placement from differences in poem quality, poet confidence, or audience mood. The model is invented and composite, and it is declared as such throughout. It does not report fieldwork, interviews, recordings, or measurements from a real school.\n\nThe contribution is a novel audit language and a new model for practice for a tiny paratextual choice. Sarau organisers already decide running order, introductions, applause, and printed programmes. They rarely ask where a dedication should sound. This article gives that decision six observable goods: dedication recall, poem image recall, interpretation openness, authorship presence, discussion turn diversity, and willingness to read at the next sarau. No single good should rule the evening. A placement that maximises recall may reduce openness. A placement that protects interpretation may weaken the public honour that the poet wanted to give. The audit therefore looks for trade-offs rather than a universal winner. Its central claim is that dedication after the poem offers the best balance in the model, while dedication before the poem remains strongest when public acknowledgement is the main purpose.\n\nThree cautions frame the whole analysis. First, a dedication is not a key that unlocks the true meaning of a poem. It is one signal among title, voice, rhythm, image, pause, and audience response. Second, listeners in a night school are not blank receivers. They bring work histories, faith, family roles, humour, and memories of earlier schooling. Third, the poet retains the right to keep a dedication private. An audit of placement must never become pressure to disclose a relationship. With those cautions, the article proceeds from theory to method, then to coded results and discussion. The aim is modest but useful. It shows how a few handwritten words, moved by less than a minute, can redistribute attention between person, image, and room.\n\nThe dedication also raises a question of scale. A sarau programme may list twelve poets, yet each poet brings a different household, workplace, and history of schooling into the room. One dedication thanks a sister who lent bus fare during a hard month. Another names a neighbour who watched a child during evening classes. A third honours a teacher who returned a draft with kind marginal notes. None of these lines explains a poem by itself. Together, they map the support network that made study possible. Listening to that map can change how classmates understand authorship. The poet is not a solitary talent discovered by the school. The poet is a person carried by relationships, some visible and some absent. Placement decides whether that support network is announced before the art or acknowledged after it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Genette's account of paratexts gives the audit its first concept. A paratext is a threshold that presents a text and guides its reception, rather than a sealed border outside the work [4]. Titles, prefaces, epigraphs, and dedications belong to that threshold zone. In a printed book, a dedication usually waits quietly before the main text. In a sarau, the threshold becomes temporal. The poet can speak it before the poem, speak it after the poem, or leave it visible only to eyes that find it on paper. Each choice changes when the listener crosses from ordinary room talk into the poem's address. The threshold can prepare, revise, or merely accompany. That is why placement deserves literary attention. It governs the order in which relationship and image become available to interpretation.\n\nA dedication differs from an introduction by another person. An introducer lends institutional authority and may summarise the poet before the poem begins. A dedication, by contrast, is normally written by the poet and points away from the poet toward someone else. It says that the poem travels toward a named life. When spoken first, it can make listeners protective. They may listen for gratitude, grief, apology, or celebration, and they may forgive weak lines because the gesture feels sincere. When spoken later, it can produce a second hearing inside memory. Listeners replay the poem with the named person now standing beside its images. When printed only, it rewards close looking but creates unequal access. Some listeners read the programme closely, while others watch the poet's face and miss the small line entirely.\n\nRosenblatt's transactional theory warns against treating meaning as a parcel delivered by the text alone. Reading is an event in which reader, text, and circumstances shape one another [5]. Listening at a sarau is also transactional, although the listener cannot pause or reread at will. Voice, timing, and room response become part of the circumstances. A dedication spoken before the poem enters the transaction early and may organise the listener's stance. A dedication spoken after enters as a late circumstance that can reorganise what was heard. Printed silence creates several transactions at once, because access to the dedication depends on eyesight, literacy confidence, seat position, and programme handling. The audit's scales follow from this view. Recall alone is not enough, because a transaction also includes openness, presence, and the courage to answer.\n\nPoetry teaching research adds a school based warning. Alves argues that poetry work in secondary education often follows a historicist pattern that contributes little to forming readers, while interactionist approaches involve the young reader in constructing the poem's meanings [6]. A night school sarau is not a lesson about literary periods. Its poets are present, and its listeners can answer back. Still, the warning applies in a new form. If the dedication is treated as the authorised explanation, discussion may become a search for the poet's intention. If it is treated as one threshold among others, listeners can compare image, rhythm, and address without surrendering their own readings. The placement question is therefore pedagogical as well as aesthetic. It affects whether the room practises interpretation or merely receives biography.\n\nStudies of peripheral saraus show that the event itself can redefine who counts as a literary speaker. Tennina examines how periphery saraus in that metropolis question and problematise the very term literature [7]. That questioning matters for dedication practice. In an established book, a dedication may honour a patron, spouse, editor, or famous friend. In a night school sarau, it may honour a grandmother who never learned to read, a workmate who covered a shift, or a daughter who helped with homework. The named person may be absent, present in the third row, or listening from the doorway. Speaking the name can therefore redistribute literary honour inside the room. The audit must record that social force without letting it swallow the poem. Authorship presence and dedication recall capture part of that force in the model.\n\nReception research also separates reading, hearing, and seeing a poem performed. Hilscher and Cupchik compared those modes and found different patterns of absorption, interpretive engagement, and narrative representation [8]. Their setting was not a Brazilian night school, and their poems were not student dedications. The value for this article is conceptual. Mode matters. A printed dedication belongs partly to reading, even inside an oral event. A spoken dedication belongs to hearing and to the visible body of the poet. Moving between print and voice changes the kind of attention available. The model therefore expects printed only dedication to score lower on shared recall, even if some individual listeners notice it deeply. Sharedness is a sarau good, because discussion needs a common object that the room can name together.\n\nVoice itself carries conventions that listeners may reward or resist. MacArthur, Zellou, and Miller sampled performance styles of one hundred American poets and challenged simple ideas about a single poet voice [9]. A student poet reading a dedication may use an everyday voice, then shift into a slower poem voice. That shift can mark the threshold clearly. It can also make the dedication sound like an apology before the poem has begun. If the dedication follows the poem, the voice often drops back into ordinary speech, and the room hears relief or gratitude. If it remains printed, the voice moves straight from title to first line. The audit does not score vocal beauty. It asks how placement changes what listeners remember, how freely they interpret, and whether more of them speak afterwards.\n\nThe theoretical expectation is a trade-off, not a miracle. Dedication before should raise dedication recall and authorship presence, because the named relationship frames every image. It may lower interpretation openness, because listeners anchor early. Dedication after should protect image recall and openness during the poem, then add relational force at the end. It may still support discussion, because the late name gives the room a fresh question. Printed only should protect openness for those who miss or ignore the line, but it should weaken shared recall and public honour. Willingness to read next time may follow acknowledgement more than interpretation. A poet who sees a dedication honoured aloud may volunteer again. A listener who imagines naming someone may also feel invited. The model tests whether those expectations can coexist in one coherent set of coded values.\n\nHandwriting adds another layer that print cannot reproduce. A handwritten dedication shows pressure, hesitation, crossings out, and the speed of the hand. Even when listeners cannot see the sheet clearly, the poet's glance at that line can signal intimacy. The words were not typeset by an institution. They were added, perhaps at a kitchen table, perhaps minutes before the event. That material trace supports authorship presence in the model. It also explains why printed only dedication feels thinner. Print equalises every dedication into the same font and size. Handwriting preserves difference. A shaky line, a firm underline, or a name written larger than the title can all speak before the voice begins. The audit cannot code those traces separately, but it treats them as part of the threshold that spoken placement activates."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model, built for audit reasoning rather than empirical proof. It imagines twelve student poets at one night school sarau. Each poet reads one short poem of fourteen to twenty two lines. Each poem has one handwritten dedication of four to nine words. The dedications name invented relatives, neighbours, teachers, workmates, and friends. Twenty four listeners sit in a semicircle, with a printed programme on each chair. The same twelve poems appear in all three arrangements. Only dedication placement changes. This sameness is artificial, and the article does not hide that fact. Its purpose is to make consequences visible and arithmetic checkable. A real sarau would add fatigue, friendship, applause, late arrivals, and poems of uneven strength.\n\nThe selection criteria keep the model close to the catalogue theme. Poems are written by the students themselves, not copied from famous authors. The setting is an evening school event, with adult and young adult learners reading to classmates. Dedications are handwritten on the poet's sheet and reproduced in print for the third arrangement. No dedication reveals a surname, address, workplace, or sensitive secret. That exclusion matters ethically and analytically. The audit studies placement, not exposure. Inclusion requires a named addressee, a legible line, and a poem that can stand without explanation. Exclusion removes dedications that summarise the poem, apologise for its quality, or instruct listeners how to feel. Those forms would confound placement with instruction. The protocol therefore isolates timing and channel as cleanly as an invented model can.\n\nCoding uses six scales from zero to five, where five marks the strongest presence of each literary good. Dedication recall asks whether listeners can name or describe the addressee after the reading. Poem image recall asks whether they can recall a central image without prompting. Interpretation openness asks whether discussion keeps more than one plausible reading alive. Authorship presence asks whether the poet is heard as a maker, not only as a witness. Discussion turn diversity asks how widely speaking turns spread beyond confident classmates. Willingness to read asks whether listeners volunteer, or say they would volunteer, for the next sarau. Each scale is coded for the whole arrangement, not for individual poems. The values are composite judgements inside the model, stated openly so readers can dispute them.\n\nShared reading research informs the discussion measures. Tangeras studied shared reading of poetry and the moments when participants collaborate in meaning making [10]. A sarau discussion is less facilitated than shared reading, but it also depends on pauses, echoes, and responses that let a poem resonate. The model therefore counts comments, questions, alternative readings, and volunteers, rather than treating applause as the only response. Skjerdingstad and Tangeras describe shared reading as a space where readers who find poetry difficult can sustain attention through communal safety [11]. Night school listeners may need similar safety before they speak. Dedication placement can help or hinder that safety. A named honour may warm the room, while an early biographical frame may make disagreement feel unkind.\n\nThe count table uses thirty six coded response cards in each arrangement. That number comes from twelve poems multiplied by three sampled listener responses per poem. Cards can record more than one kind of comment, so category counts need not sum to thirty six. A card may name the dedicatee, recall an image, offer an alternative reading, and ask the poet a question. Volunteers are counted separately as distinct listeners who offer to read next time, with a maximum of twenty four. These rules keep the arithmetic simple. Percentages use thirty six as the denominator for card based counts. Means use the six scale values in Table 1. Differences subtract one arrangement from another. Every equation can be checked from the tables without hidden data.\n\nAudio features are treated as background conditions, not as measured variables. Choi and Kim analysed poetry reading audio at large scale and found musical characteristics between singing and narration [12]. The present model does not imitate that computational method. It borrows only the reminder that silence, pitch, and beat shape reception. In the imagined sarau, each poet pauses for two seconds before the first line. The same pause follows the final line before applause. Dedication placement changes what fills the edges of that silence. Before placement fills the opening edge with a name. After placement fills the closing edge. Printed placement leaves both edges to title, breath, and room noise. Holding pause length constant prevents a simple timing confound inside the model.\n\nThe analysis compares arrangements in three steps. First, it reads each scale separately, because a mean can hide a serious loss. Second, it computes composite means to summarise balance across the six goods. Third, it checks the count table for discussion behaviour that scales alone might miss. A placement is judged better only when its gains do not depend on silencing interpretation or narrowing who speaks. That rule follows the article's literary purpose. A sarau should honour persons and poems together. It should not turn classmates into witnesses who only confirm the poet's intention. Nor should it protect interpretation by making acknowledgement invisible. The audit looks for the arrangement that keeps both obligations alive with the least damage to either.\n\nA sensitivity check keeps the model honest. If dedication recall in the after arrangement fell from 4.1 to 3.6, its composite mean would drop by about 0.08, to roughly 4.05. It would still sit near the before arrangement, because image recall and openness carry the balance. If interpretation openness in the before arrangement rose from 3.2 to 3.8, its mean would rise by 0.10, to about 4.12. The ranking would then nearly tie. Those small changes show that the conclusion depends on the trade-off pattern, not on one fragile digit. They also show where a real sarau could differ. A room trained to resist biographical anchoring might keep openness high even with an early dedication. A room that treats late dedication as an afterthought might lose recall. The model invites that local checking."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear trade-off across the three placements. Dedication before the poem gives the highest dedication recall, at 4.6, and the highest authorship presence, at 4.5. Listeners know whom the poem honours, and they hear the poet as someone who can address a life directly. The same arrangement gives the lowest poem image recall, at 3.7, and the lowest interpretation openness, at 3.2. The early name organises listening so strongly that images become illustrations of the relationship. Discussion still happens, but alternative readings are fewer. This pattern matches the threshold expectation from paratext theory [4]. A spoken dedication before the poem is a powerful frame, and powerful frames both guide and narrow. The room remembers the person more securely than the made image.\n\nDedication after the poem gives the most balanced profile. Dedication recall remains high at 4.1, only half a point below the before arrangement. Poem image recall rises to 4.4, the highest of the three. Interpretation openness reaches 4.3, close to the printed arrangement. Authorship presence is 4.0, lower than before placement but still strong. Discussion turn diversity is highest at 4.2, and willingness to read is 3.8. The late dedication therefore does not erase honour. It postpones honour until listeners have formed images of their own. When the name arrives, it revises rather than replaces those images. That sequence, consistent with a transactional view of reading [5], seems to invite speech, because listeners can compare what they heard before and after the name was known.\n\nPrinted only dedication protects openness in one sense and weakens shared listening in another. Interpretation openness is highest at 4.5, and poem image recall is solid at 4.2. Yet dedication recall falls to 2.8, authorship presence to 3.1, and discussion turn diversity to 3.4. The printed line creates unequal thresholds. Confident readers notice it, discuss it, and may dominate the response. Listeners who did not see it cannot join that part of the conversation. Others may feel that the dedication was hidden, even when the poet intended modesty. In a night school, print access is never neutral. Eyesight, lighting, literacy confidence, and programme handling all differ. Silence around a dedication can therefore look like privacy to one listener and exclusion to another.\n\nComposite means summarise the balance without settling every value question. The before arrangement sums to 24.1 across six scales, giving a mean of 4.02. The after arrangement sums to 24.8, giving 4.13. Printed only sums to 21.3, giving 3.55. The after advantage over before is small, only 0.11 on a five point scale. That small gap matters because it comes with large internal differences. Before placement wins recall and presence. After placement wins image, openness, and turn diversity. A teacher who values public honour above all may still choose before placement. A teacher who values interpretation and shared speech may choose after placement. The mean should start that conversation, not end it by arithmetic force.\n\nThe count table supports the same reading, echoing shared reading accounts of collaborative meaning making [10][11]. Comments naming the dedicatee appear on 21 of 36 cards when the dedication comes first, which is 58.3 percent. The figure falls to 17 cards, or 47.2 percent, when it comes after. Printed only produces 8 such comments, or 22.2 percent. Image comments move in the opposite direction. They appear on 14 cards in the before arrangement, 23 after, and 20 in print only. Alternative readings are rarest before, at 9 cards, and common after and in print, at 18 and 19 cards. These counts show attention being redistributed, not simply increased. The early dedication draws response toward the named person. The late dedication lets image and interpretation speak first, then adds the person to an already active discussion.\n\nQuestions to the poet complicate any simple preference. Before placement produces 16 question cards, after placement 15, and printed only 7. A spoken dedication, whenever it occurs, gives listeners something concrete to ask about. They may ask whether the named person has heard the poem, or why that person received it. Printed silence reduces questions because many listeners never register the dedication. Volunteers for the next sarau follow acknowledgement most closely. Eleven distinct listeners volunteer after the before arrangement, nine after the after arrangement, and six after printed only. That finding should not be dismissed. A sarau survives because new poets volunteer. If early dedication makes the event feel honouring and safe, it may serve the future of the sarau even while narrowing present interpretation.\n\nThe discussion therefore separates two purposes that organisers often merge. One purpose is honour: to name a debt publicly and let the room witness it. Before placement serves honour best, especially when the dedicatee is present or when the poet needs courage. The other purpose is interpretation: to let images work before biography explains them. After placement serves interpretation best while keeping honour audible. Printed only serves privacy and openness, but at the cost of shared knowledge. A wise sarau need not choose one rule for every poem. It can ask each poet, before the event, where the dedication should sound. That choice itself teaches literary judgement. It also prevents the teacher from turning a personal threshold into a uniform classroom routine.\n\nSeveral limits bound the model. The values are invented composite judgements, not observations from a real night school. Real listeners would know some dedicatees personally, and that knowledge could overwhelm placement effects. Real poems would vary in difficulty, humour, grief, and formal control. A dedication to a deceased parent would not behave like a dedication to a workmate who covered a shift. Applause, laughter, and a teacher's facial response could change discussion more than timing alone. The model also assumes that every listener can hear clearly. Poor acoustics would punish spoken dedication and reward print for some listeners. These limits do not cancel the audit. They mark where a real organiser should watch, ask, and adapt rather than obey a table.\n\nPractical guidance follows with those limits in view. Default to dedication after the poem when the sarau aims at interpretation, discussion, and balanced honour. Choose dedication before the poem when the dedicatee is present, when the poet requests that order, or when public acknowledgement is the heart of the evening. Use printed only when the poet wants privacy, but then make print genuinely accessible with large type and time to read. Never require a dedication, and never explain a student's dedication for them. A short pause after the final line protects the late dedication from sounding like an afterthought. A short pause after an early dedication protects the poem from sounding like evidence. In both cases, silence is part of the threshold, and the room should be taught to respect it.\n\nAge and schooling history may also moderate the pattern inside a real room. Older students who returned after decades may hear an early dedication as permission to take the poem seriously. Younger students may hear the same line as a cue to tease, unless the teacher protects the moment. Students with fragile literacy may follow print slowly and miss the opening lines while searching for the dedication. Students with strong reading habits may use print to prepare a response before others have heard the poem. These differences argue against a rigid rule. They favour a brief rehearsal conversation in which each poet chooses placement and the teacher explains the likely effects. Choice becomes part of literary formation. The poet learns that framing is not decoration, and classmates learn to listen for how framing works.\n\nThe volunteer count deserves one more look, because it points beyond a single evening. Eleven volunteers after early dedication, against nine after late dedication, is a small difference in the model. Yet sarau continuity often depends on small differences. One new poet can bring a friend, a workmate, or a family member to the next event. Early public honour may signal that ordinary relationships belong on the school stage. That signal can recruit poets whose main wish is gratitude rather than interpretation. A balanced programme could therefore mix placements deliberately. Poems of thanks could open with dedications, while poems of ambiguity could reserve them. The evening as a whole would then teach both honour and openness. No single poem would need to carry every good at once."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to test how handwritten dedication placement changes listening at a night school sarau. The method compared dedication before the poem, dedication after the poem, and printed only dedication inside a declared invented composite model. The results show that before placement maximises dedication recall, authorship presence, and volunteers. After placement gives the best composite balance, with stronger poem image recall, interpretation openness, and discussion turn diversity. Printed only protects openness for some listeners but weakens shared recall and public honour. The conclusion is that dedication timing is a literary decision with social consequences. Moving a few handwritten words across the poem redistributes attention among person, image, poet, and room.\n\nFor organisers, the safest default is to let the poem sound first and the dedication follow. That order respects the image before biography frames it. It still gives the named person a public place in the evening. It also invites listeners to notice how their reading changes when the address becomes known. That noticing is itself literary education, in the transactional sense described earlier [5]. Students learn that interpretation is sequential, revisable, and shared. They also learn that honour need not precede art in order to be real. When a poet prefers the dedication first, that preference should usually govern. The audit offers a default, not a command over someone else's threshold.\n\nThe model also leaves a clear task for real sarau practice. Teachers can ask poets where a dedication should sound and record the choice without forcing disclosure. They can watch who speaks after each placement and whether image talk survives biography talk. They can make printed programmes accessible enough that silence is a choice, not an accident. Such observation would test the model where it matters, in rooms shaped by the sarau histories described earlier [1][2], with tired workers, proud families, and uneven confidence. Until then, the composite values should be read as an argument in numbers. They make a trade-off visible and checkable. They do not prove that every night school will behave in the same way.\n\nA dedication is small, but small thresholds govern large acts of attention. At a night school sarau, a student poet offers both a made poem and a named debt. Listeners owe the poem their imagination and owe the person their respect. Placement decides which debt is heard first. The audit finds the richest balance when imagination is trusted first and respect is spoken immediately after. That sequence lets the poem be a poem before it becomes a message. It then lets the message honour its addressee in public. Few choices in a school evening are so brief, so personal, and so consequential for how literature is shared.\n\nThe final lesson is one of sequence. Literature in a school room is not only a text on a sheet. It is breath, order, pause, name, image, and answer. A dedication placed before the poem asks listeners to meet a relationship first. A dedication placed after asks them to meet an image first and then revise it with gratitude. A printed dedication asks only some listeners to notice. Each sequence creates a slightly different community for a few minutes. Choosing among them, openly and with the poet's consent, is part of teaching literature as a shared act. The threshold is small. The community formed around it is not."
+    }
+  ],
+  "slug": "night-school-sarau-handwritten-dedication-before-after-poem-listening-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by dedication placement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Dedication before",
+          "Dedication after",
+          "Printed only"
+        ],
+        [
+          "Dedication recall",
+          "4.6",
+          "4.1",
+          "2.8"
+        ],
+        [
+          "Poem image recall",
+          "3.7",
+          "4.4",
+          "4.2"
+        ],
+        [
+          "Interpretation openness",
+          "3.2",
+          "4.3",
+          "4.5"
+        ],
+        [
+          "Authorship presence",
+          "4.5",
+          "4.0",
+          "3.1"
+        ],
+        [
+          "Discussion turn diversity",
+          "3.9",
+          "4.2",
+          "3.4"
+        ],
+        [
+          "Willingness to read next",
+          "4.2",
+          "3.8",
+          "3.3"
+        ],
+        [
+          "Composite mean",
+          "4.02",
+          "4.13",
+          "3.55"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Response-card counts by dedication placement in the declared invented composite model (36 cards per arrangement).",
+      "rows": [
+        [
+          "Count",
+          "Dedication before",
+          "Dedication after",
+          "Printed only"
+        ],
+        [
+          "Comments naming dedicatee",
+          "21",
+          "17",
+          "8"
+        ],
+        [
+          "Image comments",
+          "14",
+          "23",
+          "20"
+        ],
+        [
+          "Alternative readings",
+          "9",
+          "18",
+          "19"
+        ],
+        [
+          "Questions to poet",
+          "16",
+          "15",
+          "7"
+        ],
+        [
+          "Distinct volunteers next sarau",
+          "11",
+          "9",
+          "6"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Before the First Line or After the Last: Handwritten Dedication Placement at a Night School Sarau"
+}

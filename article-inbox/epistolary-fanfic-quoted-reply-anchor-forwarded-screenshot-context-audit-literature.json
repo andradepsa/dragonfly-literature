@@ -1,0 +1,266 @@
+{
+  "abstract": "The objective of this article is to audit how quoted-reply anchors and forwarded screenshots change context recovery in an epistolary fanfic that replaces letters with phone messages. The method builds a declared invented composite model with 48 message units read in three arrangements. The arrangements are a plain chronological thread, a thread with quoted-reply anchors, and isolated forwarded screenshots. Six literary measures are coded from 0 to 5 for each arrangement, and four error or response counts are recorded per 48 units. The results show a composite mean of 4.22 for quoted replies, 3.40 for the plain thread, and 2.88 for screenshots. Quoted replies raise context recovery by 1.3 points over the plain thread. Screenshots raise intimacy by only 0.3 points while lowering irony detection by 1.8 points against quoted replies. Misattribution reaches 14 of 48 units in screenshots, or 29.2 percent, against 3 of 48, or 6.3 percent, with anchors. The conclusion is that the quoted reply works as the message equivalent of the letter heading. It preserves address, sequence, and tone without slowing the exchange. A forwarded screenshot, by contrast, behaves like a torn page. It keeps the handwriting and loses the envelope, the date, and the reply that gave the words their force.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The fanfic, characters, messages, counts, and scores in this article are invented composite constructions declared as such. No real fanfic, author, reader, student, teacher, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{plain} = (3.1+3.4+3.6+4.2+2.8+3.3)/6 = 20.4/6 = 3.40",
+    "M_{quoted} = (4.4+4.6+4.1+3.9+4.0+4.3)/6 = 25.3/6 = 4.22",
+    "M_{screenshot} = (2.4+2.9+2.6+4.5+2.2+2.7)/6 = 17.3/6 = 2.88",
+    "D_{context} = 4.4 - 3.1 = 1.3",
+    "D_{irony} = 4.0 - 2.2 = 1.8",
+    "D_{intimacy} = 4.5 - 4.2 = 0.3",
+    "R_{misattribution,screenshot} = 14/48 = 29.2 percent",
+    "R_{misattribution,quoted} = 3/48 = 6.3 percent"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "epistolary fanfic",
+    "quoted reply",
+    "forwarded screenshot",
+    "intertextuality",
+    "context recovery",
+    "digital literary reading"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:45:19Z",
+  "references": [
+    {
+      "authors": "Altman, Janet Gurkin",
+      "database": "Ohio State University Press",
+      "source": "Ohio State University Press",
+      "source_site": "ohiostatepress.org",
+      "title": "Epistolarity: Approaches to a Form",
+      "url": "https://ohiostatepress.org/books/BookPages/AltmanEpistolarity.html",
+      "year": 1982
+    },
+    {
+      "authors": "Thomas, Bronwen",
+      "database": "University of Nebraska Press",
+      "source": "StoryWorlds: A Journal of Narrative Studies",
+      "source_site": "muse.jhu.edu",
+      "title": "What Is Fanfiction and Why Are People Saying Such Nice Things about It?",
+      "url": "https://doi.org/10.5250/storyworlds.3.2011.0001",
+      "year": 2011
+    },
+    {
+      "authors": "Araújo, Mônica Daisy Vieira; Frade, Isabel Cristina Alves da Silva",
+      "database": "scielo",
+      "source": "Pro-Posições",
+      "source_site": "www.scielo.br",
+      "title": "Experiências de leitura literária digital por leitores jovens",
+      "url": "https://doi.org/10.1590/1980-6248-2018-0027",
+      "year": 2021
+    },
+    {
+      "authors": "Barbosa, Ericka Fernandes Vieira; Versuti, Andrea Cristina",
+      "database": "scielo",
+      "source": "Pro-Posições",
+      "source_site": "www.scielo.br",
+      "title": "O que pode a escrita de jovens em fandoms?",
+      "url": "https://doi.org/10.1590/1980-6248-2023-0047BR",
+      "year": 2024
+    },
+    {
+      "authors": "Curcino, Luzmara; Conti, Clarissa",
+      "database": "scielo",
+      "source": "Trabalhos em Linguística Aplicada",
+      "source_site": "www.scielo.br",
+      "title": "Cânones escolares e mashups literários: o incentivo à leitura por meio de adaptações fanfics",
+      "url": "https://doi.org/10.1590/010318138666560v6212023",
+      "year": 2023
+    },
+    {
+      "authors": "Yin, Kodlee; Aragon, Cecilia; Evans, Sarah; Davis, Katie",
+      "database": "acm",
+      "source": "Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems",
+      "source_site": "dl.acm.org",
+      "title": "Where No One Has Gone Before: A Meta-Dataset of the World's Largest Fanfiction Repository",
+      "url": "https://doi.org/10.1145/3025453.3025720",
+      "year": 2017
+    },
+    {
+      "authors": "Jing, Elise; DeDeo, Simon; Wright, Devin Robert; Ahn, Yong-Yeol",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Sameness Entices, but Novelty Enchants in Fanfiction Online",
+      "url": "https://doi.org/10.48550/arXiv.1904.07741",
+      "year": 2019
+    },
+    {
+      "authors": "Bakhtin, Mikhail M.",
+      "database": "University of Texas Press",
+      "source": "University of Texas Press",
+      "source_site": "utpress.utexas.edu",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://utpress.utexas.edu/",
+      "year": 1981
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "Google Books",
+      "source": "University of Nebraska Press",
+      "source_site": "books.google.com",
+      "title": "Palimpsests: Literature in the Second Degree",
+      "url": "https://books.google.com/books?id=KbYzNp94C9oC",
+      "year": 1997
+    },
+    {
+      "authors": "Hutcheon, Linda; O'Flynn, Siobhan",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.tandfonline.com",
+      "title": "A Theory of Adaptation",
+      "url": "https://doi.org/10.4324/9780203095010",
+      "year": 2013
+    },
+    {
+      "authors": "Jenkins, Henry",
+      "database": "New York University Press",
+      "source": "New York University Press",
+      "source_site": "nyupress.org",
+      "title": "Convergence Culture: Where Old and New Media Collide",
+      "url": "https://nyupress.org/",
+      "year": 2006
+    },
+    {
+      "authors": "Black, Rebecca W.",
+      "database": "Research in the Teaching of English",
+      "source": "Research in the Teaching of English",
+      "source_site": "www.rochester.edu",
+      "title": "Online Fan Fiction, Global Identities, and Imagination",
+      "url": "https://www.rochester.edu/warner/lida/wp-content/uploads/2022/10/Black_2009_Online-identities-fan-fiction_RTE.pdf",
+      "year": 2009
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A letter announces its own frame before its first sentence begins. The date sits at the top of the page. The name of the addressee follows, then a greeting that fixes the distance between writer and reader. A signature closes the unit and promises that a reply may come. Readers of epistolary fiction learn to read those frames as part of the story, not as packaging around it [1]. Remove the heading, and a confession can read like an accusation. Remove the date, and a farewell written before a reconciliation can read like a final rejection.\n\nThe catalogue theme behind this article is a fanfic that dialogues with an epistolary novel by exchanging letters for messages. That single substitution changes far more than vocabulary. A phone message also carries a frame, but the frame is built by software rather than by the writer. Timestamps appear automatically. Names sit in a header that scrolls away. A quoted reply can drag an earlier bubble into a later answer. A forwarded screenshot can cut one bubble out of the thread and send it to strangers. Each device redistributes the work that the letter heading once performed [1][2].\n\nThis article audits two of those devices. The first is the quoted-reply anchor, the small inset that repeats part of an earlier message above a new one. The second is the forwarded screenshot, an image of selected bubbles detached from the living thread. Both devices promise to preserve context. Both also edit context, because someone chooses what to quote, what to crop, and what to leave outside the frame. The audit asks which device better preserves the literary goods of epistolary form. Those goods include knowing who speaks, knowing what is being answered, and sensing how a line should sound.\n\nFanfiction is a fitting laboratory for this question. Fan writers rewrite known characters and storyworlds, and readers judge the rewriting against a remembered canon [2]. Brazilian research on young readers shows fanfiction among the most diffused forms of digital literary reading in the country [3]. Studies of youth writing in fandoms describe coauthorship, rapid feedback, and learning that escapes the hierarchy of the classroom [4]. School canon mashups show the same energy turned toward classic books, with fanfic adaptations used to invite young readers into older literature [5]. An epistolary fanfic therefore sits at a crossing point. It borrows an old form, the letter novel, and rebuilds it inside the newest everyday writing surface, the chat window.\n\nThe crossing is not merely thematic. Epistolary fiction always depended on mediation, on letters delayed, intercepted, copied, or read by the wrong person [1]. Chat fiction multiplies those accidents and makes some of them deliberate tools. A character can quote a sentence from three weeks earlier and force it into the present. Another character can screenshot a tender line and forward it as evidence, mockery, or proof of betrayal. The plot then turns on framing devices that real readers also use every day. Auditing those devices is thus a literary task before it is a technical one.\n\nThree questions organise the audit. First, how much context does each arrangement preserve for a reader who meets the exchange cold? Second, what happens to tone, especially irony, when a message travels without its neighbours? Third, does either device damage intimacy, the sense that two people are speaking to each other and not to an audience? The answers matter for writers who choose between thread, quote, and screenshot. They also matter for teachers who ask students to rewrite a letter scene as messages. Without an audit, the choice looks like decoration. With an audit, the choice becomes a decision about meaning.\n\nThe model used here is invented and declared as such. No real fanfic, author, reader, or classroom was studied. A composite epistolary fanfic of 48 message units was constructed for the audit. The same 48 units were coded in three arrangements, so differences come from framing rather than from new plot material. Six measures were scored from 0 to 5, and four counts were recorded per arrangement. Every number in the article can be checked against the two tables and the equations. The modesty of the model is deliberate. A small transparent model lets readers dispute each coding decision, which a large opaque corpus would not allow [6][7].\n\nThe central finding can be stated early. The quoted reply behaves like a letter heading that learned to travel. It carries addressee, antecedent, and a fragment of tone into the new message. The forwarded screenshot behaves like a torn page held up in a crowd. It preserves the look of intimacy while stripping the sequence that made the words intelligible. Intimacy scores even rise slightly for screenshots, which is precisely the danger. The image feels close, so readers trust it, even as attribution and chronology quietly fail. That gap between felt closeness and actual context is the article's main object.\n\nThe argument proceeds in four steps. The theoretical background joins epistolary theory, dialogism, adaptation, and fan studies. The approach defines the composite model, the measures, and the coding rules. The development and discussion reads the tables, tests rival explanations, and follows three worked scenes. The conclusion converts the audit into practical rules for writers and teachers. Throughout, citations anchor claims about the field, while numbers describe only the declared composite model. Keeping those two kinds of evidence apart is part of the audit itself.\n\nThe contribution of this article is a new framework for judging message devices by the epistolary functions they carry. Earlier discussions of fanfiction often praise remix, participation, and community, and those praises are earned [8][9]. Fewer discussions ask what happens to address and antecedent when a scene is built from bubbles. The framework proposed here is deliberately small. It names six measures, fixes coding rules before scoring, and forces every claim back to a table cell or an equation. Smallness is a virtue in an audit, because a reader can repeat the procedure on another scene in one sitting. A teacher can repeat it with students. A writer can repeat it during revision, before readers meet the scene cold.\n\nOne further distinction guides the whole argument. Context is not the same as information about context. A screenshot contains information, sometimes a great deal of it, including colours, spacing, and the exact shape of a bubble. What it often lacks is the relation that makes that information point in one direction rather than another. The quoted reply supplies relation by construction. It binds an answer to its antecedent in a single visual unit. That binding is the modern equivalent of writing the addressee's name at the top of a page. It tells the reader where the words are going and where they came from, at the same time."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Epistolarity names the use of the letter's formal properties to create meaning [1]. Altman showed that mediation, confidence, readership, and closure structure the epistolary novel from inside. A letter is written for an absent other, yet it also anticipates being reread, shown, or intercepted. That double address gives letter fiction its peculiar tension. The writer performs sincerity for one reader while the novelist performs it for many. Chat messages inherit the tension and sharpen it. A bubble is typed for one person, but the screenshot button always waits beside it.\n\nBakhtin's account of dialogism supplies the second pillar. For Bakhtin, a word is shaped in interaction with another word that it answers, resists, or anticipates [8]. Quotation is therefore never neutral transport. When a character quotes an earlier message, the old words enter a new speech situation and acquire a new accent. The quoted reply makes that dialogic structure visible on the screen. The antecedent sits in a grey inset, and the answer stands below it in a brighter bubble. Form literally draws the relation that Bakhtin described in prose.\n\nGenette's theory of transtextuality adds the relation between the fanfic and its source [9]. A hypertext derives from an earlier hypotext by transformation, imitation, or continuation. The epistolary fanfic is a hypertext twice over. It transforms a known storyworld, as fanfiction usually does [2]. It also transforms a genre, the letter novel, into a chat thread. Readers therefore track two debts at once. They ask whether the characters remain recognisable, and whether the letter form survives its translation into bubbles, ticks, and timestamps.\n\nAdaptation theory clarifies what survival could mean. Hutcheon treats adaptation as announced transposition, creative reinterpretation, and reception through memory of earlier works [10]. Fidelity to surface detail is a weak criterion under that account. A chat fanfic need not reproduce salutations or postage to remain epistolary. It must reproduce the functions those details served. Address, delay, privacy, and the expectation of reply are functions. The audit therefore scores functions rather than costumes. A quoted reply earns its value by restoring address and antecedent, not by looking old-fashioned.\n\nParticipatory culture explains why readers accept such transformations so readily. Jenkins described audiences who pool knowledge, remix stories, and treat media worlds as material for their own production [11]. Fanfiction studies similarly stress that texts stop looking like static objects once fans rewrite them [2]. Black's ethnography of adolescent fan writers showed identity work, transnational connection, and genre experimentation inside one archive community [12]. The chat thread extends that participation into the fiction itself. Characters forward, quote, and crop each other's words, mirroring what readers do with the story outside it.\n\nBrazilian scholarship grounds the discussion in the school and youth context that the catalogue theme implies. Curcino and Conti analysed literary mashups that rework national classics for young readers, asking what representations of reading those products circulate [5]. Araújo and Frade followed young Brazilian readers and found fanfiction prominent among digital literary experiences, alongside digitised books and comics [3]. Barbosa and Versuti mapped youth writing in fandoms and argued that coauthorship opens a more solidary, less stratified kind of learning [4]. Together, these studies warn against treating the message thread as a fall from literature. For many young readers, the thread is where literature already happens.\n\nLarge-scale studies add a caution about novelty. Yin and colleagues released anonymised metadata from millions of fanfiction stories, showing how strongly community engagement varies across fandoms [6]. Jing and colleagues found that sameness attracts broad recognition in fanfiction, while novelty pleases a narrower audience and only rare outliers flourish [7]. A formal experiment such as quoted-reply narration is thus a novelty risk. Readers may reward the familiar thread and punish the device that slows them down. The audit must therefore check whether anchors cost intimacy or reading ease. A device that preserves context but empties the scene would fail as literature, however tidy it looks as information design.\n\nThree concepts from this background become audit criteria. Context recovery asks whether a cold reader can rebuild who answers whom, and why now. Speaker attribution asks whether each bubble can be assigned to the right character without guessing. Chronology asks whether the order of confession, quarrel, and reconciliation survives the arrangement. Three further criteria protect the literary side of the form. Intimacy measures the felt privacy of the exchange. Irony detection measures whether teasing, sarcasm, and tender exaggeration keep their intended sign. Rereading ease measures whether a second pass clarifies the scene instead of multiplying doubts.\n\nThe screenshot deserves separate theoretical attention. A screenshot is an image of writing, not writing itself. It freezes fonts, colours, and bubble shapes, which produces a strong effect of authenticity. Yet it removes searchability, reply links, and the scroll that restores neighbours. In Genette's terms, it is a paratext that pretends to be the text [9]. In Altman's terms, it is an intercepted letter with the envelope thrown away [1]. The audit predicts a specific pattern for screenshots. Intimacy should stay high or rise, because the image feels like direct access. Attribution, chronology, and irony should fall, because the frame that carried those meanings has been cropped out.\n\nThe quoted reply predicts the opposite pattern. Its inset repeats the antecedent, so context recovery and attribution should rise. Its visual clutter might slightly reduce intimacy, since the machinery of reference becomes visible. Irony should improve, because the quoted line often contains the setup that the answer twists. If those predictions hold in the composite model, the device can be recommended as a functional heir of the letter heading. If intimacy collapses, the recommendation must be qualified. Theory thus gives the audit something to lose, which is what makes the exercise more than illustration.\n\nReader response theory, though not coded as a separate measure, explains why cold reading is the right test. A text that only works for readers who already know the story has outsourced its frame to memory. Fanfiction legitimately relies on shared memory of canon, and that reliance is part of its pleasure [8]. Inside the invented scene, however, the two friends share a history that the cold reader does not. The frame must lend the reader enough of that history to follow the quarrel. Quoted insets lend it in fragments, exactly where the need arises. Screenshots withhold it while simulating access, which produces confident misreading. Confident misreading is worse than admitted confusion, because it rarely triggers a reread.\n\nThe distinction also clarifies why intimacy is scored separately from understanding. Literary scenes often trade clarity for closeness, and the trade can be worth making. A whispered line in a novel may be half heard by design. The audit does not demand maximum scores everywhere. It demands that writers know which good they are spending and which they are buying. A screenshot spends attribution and chronology to buy a feeling of access. A quoted reply spends a little spontaneity to buy context and irony. Naming the trade is the theoretical advance, because unnamed trades get made by default, by whichever button the software puts nearest the thumb."
+    },
+    {
+      "title": "Approach",
+      "text": "The composite model is an invented epistolary fanfic in message form. Two characters, former school friends separated by a move to another city, exchange 48 message units across nine fictional days. The units include greetings, a borrowed book, a missed train, a photograph described but never shown, a quarrel about silence, and a reconciliation. Twelve units are direct answers to a specific earlier unit. Eight units contain irony or teasing whose sign depends on neighbours. Six units mention times, trains, or deadlines, so chronology can be checked. The plot is intentionally ordinary, because framing devices should be tested on material that does not shout.\n\nThree arrangements present the same 48 units. In the plain thread, units appear in chronological order with names and timestamps, but without quoted insets. In the quoted-reply arrangement, each of the 12 direct answers carries an inset repeating the unit it answers. In the screenshot arrangement, the 48 units are divided into 12 forwarded images of 4 bubbles each, with headers and timestamps cropped out. The screenshot crop imitates a common forwarding habit. The sender keeps the dramatic bubbles and removes the boring frame, which is exactly where address and date live [1].\n\nCoding followed written rules fixed before scoring. Context recovery scored 5 when a cold reader could state who answered whom and why, using only the arrangement. It scored 0 when the exchange read as unrelated fragments. Speaker attribution scored 5 when every bubble could be assigned without inference from content alone. Chronology scored 5 when the order of the six time-bearing units could be rebuilt exactly. Intimacy scored 5 when the exchange felt addressed to one person, with no audience implied. Irony detection scored 5 when all eight teasing units kept their intended sign. Rereading ease scored 5 when a second pass resolved doubts instead of creating new ones.\n\nScores are the author's coding of the declared composite, reported to one decimal place. They are not measurements of real readers. Their function is comparative and transparent, like a worked example in a textbook. A reader who disputes a score can locate the exact cell in Table 1 and propose a rival value. The equations then show how any rival value would move the means. This design follows the article's quality rule for invented data. Composite numbers must be declared, internally consistent, and checkable by hand.\n\nFour counts complement the scales. Misattributions count bubbles assigned to the wrong speaker on a first cold reading. Chronology errors count time-bearing units placed in the wrong order. Context requests count moments where the coder marked that an outside explanation would be needed. Tone comments count units where the arrangement itself drew attention to how a line should sound. The first three counts are errors or needs, so lower is better. Tone comments are ambiguous by design. They can signal richness, when readers notice play, or friction, when readers notice confusion. The discussion separates those readings instead of hiding them inside a single score.\n\nEach arrangement contains the same 48 units, so rates share one denominator. A count of 14 misattributions means 14 of 48 units, which is 29.2 percent when rounded to one decimal. A count of 3 means 6.25 percent, reported as 6.3 percent. Means divide the sum of six scale scores by 6. Differences subtract one arrangement from another, with the direction named each time. No statistical test is claimed, because there is no sample. The arithmetic is descriptive bookkeeping for a theoretical argument [10][2].\n\nTwo rival explanations were built into the design. The first says that any added frame helps, so screenshots should help too, since they add the visual frame of the phone. The second says that any visible machinery hurts intimacy, so quoted replies should feel colder than the plain thread. Both rivals make predictions that the tables can disappoint. That is deliberate. An audit that cannot disappoint its author is only a metaphor with numbers attached.\n\nThe approach also respects the ethics of fan studies. Real fan communities have norms about quotation, archiving, and taking work out of context [11][12][6]. Studying invented material avoids extracting real fans' writing for an argument they never consented to join. The cost is clear, and the article states it plainly. Findings describe a model, not a population. Their value lies in sharpening concepts and generating rules that real classrooms or writers can test. Brazilian studies of young readers supply the real-world backdrop against which those rules would be tried [5][3][4].\n\nFinally, the coding treats the letter novel as the functional baseline, not as a museum piece. A heading with place, date, and addressee once did four jobs at once. It named the speaker, named the addressee, fixed the moment, and implied the previous letter being answered. The audit asks how those four jobs are redistributed among thread header, timestamp, quoted inset, and screenshot crop. That question keeps the comparison honest. The message thread is not judged for failing to be paper. It is judged for how well its own devices perform the old jobs in new material [1][9].\n\nThe procedure followed five steps, recorded here so that another coder can repeat the analysis. Step one was selection of the scene type, a two-character exchange with a quarrel and a reconciliation. Step two was construction of the 48 units under inclusion criteria that required twelve direct answers, eight irony-bearing units, and six time-bearing units. Step three was arrangement of the identical units into the three formats under one protocol. Step four was coding against the criteria defined above, with exclusion of any unit that could not appear in all three arrangements. Step five was comparison of the resulting data by means, differences, and rates, with each source number traced back to its table cell.\n\nTwo safeguards deserve mention because they shape how the numbers may be used. First, the coder scored the screenshot arrangement last, after the other two, to reduce the temptation to punish it for theory's sake. Second, every score was checked against the counts for consistency. An arrangement with many misattributions could not also receive a high attribution score. That cross-check is a modest form of internal review. It cannot create external validity, and the article does not claim any. It can only prevent the tables from contradicting each other, which is the minimum a declared composite model owes its readers."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Table 1 reports the six scale scores for the three arrangements. The plain thread earns a composite mean of 3.40, with intimacy as its strength at 4.2 and irony detection as its weakness at 2.8. The quoted-reply arrangement reaches 4.22, leading on context recovery, attribution, chronology, irony, and rereading ease. The screenshot arrangement falls to 2.88, despite the highest intimacy score of the three, at 4.5. The pattern matches the theoretical prediction with uncomfortable neatness. Screenshots feel closest and inform least. Quoted replies look busiest and clarify most.\n\nContext recovery shows the largest single gain. It rises from 3.1 in the plain thread to 4.4 with quoted replies, a difference of 1.3 points. The mechanism is easy to see in a worked scene. One character writes, on the third day, that the borrowed book can stay on the shelf. Eleven units later, after the quarrel, the other answers that the shelf was never the problem. In the plain thread, a cold reader must scroll back and guess which shelf, which book, and which grievance. The quoted inset carries the book sentence into the answer, so the metaphor lands at once. Bakhtin's dialogic word becomes a visible inset [8].\n\nSpeaker attribution tells a similar story with a sharper edge. Quoted replies score 4.6, the plain thread 3.4, and screenshots 2.9. Table 2 converts the same weakness into counts. Misattributions number 3 of 48 units with anchors, 9 of 48 in the plain thread, and 14 of 48 in screenshots. The screenshot rate of 29.2 percent means nearly three bubbles in ten are first assigned to the wrong friend. In a two-hander epistolary plot, that error is not cosmetic. A confession read as the other character's line reverses who forgives whom. Altman warned that epistolary meaning depends on who writes to whom [1]. The crop deletes exactly that information while preserving the emotional wording.\n\nChronology errors follow the same gradient. They number 4 with quoted replies, 7 in the plain thread, and 12 in screenshots. The six time-bearing units concern a train, a deadline, and a photograph promised for Sunday. Without timestamps, the reconciliation can appear to precede the quarrel it resolves. Readers then invent a colder story, in which an apology is ignored rather than accepted. Context requests rise from 5 with anchors to 11 in the plain thread and 16 in screenshots. Sixteen requests across 48 units means one unit in three begs for an outside explanation. A form built on intimacy should not need a commentator standing beside every third bubble.\n\nIrony detection separates the arrangements most dramatically after context. Quoted replies score 4.0, the plain thread 2.8, and screenshots 2.2. The gap between anchors and screenshots is 1.8 points on a five-point scale. Teasing depends on setup, and the inset preserves the setup. When one friend calls the other a famous poet of excuses, the quoted line above shows the excuse being mocked. In the screenshot, the insult travels alone and reads as contempt. Fan readers are skilled at tone, as studies of fan communities repeatedly show [2][12]. Skill cannot recover a setup that the crop removed. The failure belongs to the frame, not to the reader.\n\nIntimacy is where the audit becomes interesting rather than merely confirmatory. Screenshots score 4.5, the plain thread 4.2, and quoted replies 3.9. The screenshot gain over the plain thread is only 0.3 points, but its direction matters. The image of bubbles, with their colours and rounded corners, simulates holding someone else's phone. That simulation feels like access to a private room. Yet the same arrangement produces the worst attribution and chronology in the model. Felt closeness and actual understanding move in opposite directions. Writers who forward screenshots inside a plot should exploit that gap consciously. A character who screenshots is often performing intimacy for an audience, which is a different act from being intimate.\n\nThe quoted reply pays a small intimacy tax of 0.3 points against the plain thread. The inset reminds readers that the exchange is being managed, quoted, and possibly weaponised. That reminder is not purely a loss. In the quarrel scene, quoting becomes a character trait. One friend quotes precisely, like a lawyer, while the other answers without anchors, like someone speaking from memory. The device thus characterises even as it clarifies. Hutcheon's account of adaptation helps here, because the transposed form gains meanings the letter heading could not carry [10]. A letter could quote a previous letter, but it could not do so with one thumb, mid-argument, in grey.\n\nTone comments in Table 2 need careful reading. They number 13 with quoted replies, 8 in screenshots, and 6 in the plain thread. If tone comments meant confusion, the anchor arrangement would look worst, contradicting its irony score. The coding notes separate the two kinds. With anchors, comments mostly marked noticed play, such as a teasing line recognised as teasing. In screenshots, comments mostly marked uncertainty about whether a line was joke or attack. The same count therefore carries opposite meanings in different arrangements. Reporting the count without that distinction would mislead, which is why the article keeps counts and scales side by side.\n\nRival explanations fare badly against these patterns. The first rival claimed that any added frame helps. Screenshots add the most visible frame, the phone image itself, yet they score lowest on five of six measures. Frame quantity is not the variable. Frame content is, specifically whether the frame carries address, antecedent, and date. The second rival claimed that visible machinery must chill intimacy. Quoted replies do lose 0.3 intimacy points, so the rival is partly right. But they gain far more in context, attribution, and irony, and their intimacy remains near 4 on a five-point scale. A small tax buys a large clarification. Novelty research suggests readers may still resist the device at first contact [7]. The audit answer is that resistance should be priced, not obeyed blindly.\n\nThree practical rules follow for writers. First, quote when the answer twists, denies, or forgives a specific earlier line, because those acts need their antecedent visible. Second, screenshot only when misreading is part of the plot, since the model shows misattribution approaching three units in ten. Third, restore one piece of envelope whenever a screenshot travels, such as a date line or a named header, unless the story wants the theft of context to be felt. These rules translate Altman's functions into chat craft [1]. They also respect fan readers, who already police quotation and context norms in their communities [11][6].\n\nFor teachers, the audit offers a classroom exercise with a clear payoff. Students rewrite one letter scene in the three arrangements, then exchange versions with another group for cold reading. Misattributions and chronology errors can be counted on the spot, with the same denominator logic used here. Brazilian research shows young readers already moving between fanfiction, digitised classics, and school canon [5][3]. The exercise meets that movement instead of scolding it. It also teaches intertextuality as a material practice. A quotation is not only a relation between texts, as Genette described [9]. It is a decision about what travels with the words.\n\nLimitations must be stated without varnish. The model is invented, coded by one author, and built from a single two-character exchange. Group chats, voice notes, and image-heavy threads may behave differently. Scores to one decimal place can fake precision if readers forget they encode judgement. The article therefore treats every decimal as an invitation to recode, not as a measurement. What survives recoding is the ordering and the mechanism. Anchors carry antecedents, screenshots crop envelopes, and intimacy can rise while understanding falls. Those claims are theoretical, and the numbers exist to make them disputable.\n\nA final scene shows why the ordering matters for literature rather than only for information. Near the end, one friend forwards a screenshot of the other's apology to a third person, seeking vindication. The cropped image omits the line in which the apology was accepted. The third person reads cruelty where the thread contained repair. The plot's moral turn depends on the reader knowing more than the screenshot shows. That dramatic irony is available only because the full thread, with its anchors, was established first. The screenshot wounds precisely because the quoted reply had taught us how context should travel. Form, once again, is the argument.\n\nA sensitivity check shows how much recoding the conclusions can survive. Suppose a sceptical reader raises every screenshot score by 0.5 points, arguing that the crop was judged harshly. The screenshot mean would rise from 2.88 to 3.38, still below the quoted-reply mean of 4.22 and roughly level with the plain thread at 3.40. Suppose the same reader lowers every quoted-reply score by 0.5 points. That mean would fall to 3.72, still above both rivals. The ordering therefore survives a uniform half-point dispute in either direction. What would break it is a targeted dispute, for example evidence that real readers recover irony from screenshots far better than the model allows. That is an empirical question the article invites, rather than a flaw it hides."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit set out to compare two framing devices inside an epistolary fanfic of messages. The quoted reply preserved context, attribution, chronology, and irony better than the plain thread. The forwarded screenshot preserved the feeling of intimacy while damaging every measure that depends on sequence and address. Composite means summarise the contrast at 4.22 for quoted replies, 3.40 for the plain thread, and 2.88 for screenshots. Misattribution rates sharpen it, from 6.3 percent with anchors to 29.2 percent in cropped images.\n\nThe theoretical lesson is that epistolary form survives translation when its functions are rehoused. Date, addressee, antecedent, and expectation of reply were once carried by the letter heading [1]. In the chat thread, timestamps carry the date, headers carry the addressee, and quoted insets carry the antecedent. Remove those carriers, as the screenshot crop does, and the words remain while the letter dies. Keep them, and a grey inset can do the work of a salutation. Dialogism, transtextuality, and adaptation theory all point to the same conclusion from different directions [8][9][10]. Meaning travels with its frame or it travels damaged.\n\nFor writers and teachers, the recommendation is practical. Quote the line being answered when forgiveness, denial, or irony depends on it. Treat screenshots as acts of interception, with the misreading they predictably cause. Restore a piece of envelope when a message must travel. Young readers already inhabit these forms through fanfiction and digital reading [5][3][4]. Teaching them to audit frames gives that inhabitation a critical edge. The letter novel, far from being replaced by the chat window, becomes a way to read it.\n\nThree audiences can take different gifts from the same audit. Writers receive a craft rule about when to quote and when to let a screenshot wound. Teachers receive an exercise that turns intertextuality into countable cold-reading errors and repairs. Researchers receive a small framework whose measures can be carried into real corpora, where consent and community norms must govern the work [2][6]. Each gift depends on the same insight. Frames are not packaging. They are part of the sentence, part of the scene, and part of the ethics of forwarding another person's words.\n\nThe epistolary novel taught readers to watch envelopes, dates, and signatures. The chat thread asks for the same attention in new material. A grey inset, a cropped header, and a missing timestamp are the salutations and postmarks of message fiction. Reading them well is a literary skill, continuous with the skills that letter fiction always required. The fanfic that swaps letters for messages does not abandon the old form. It reveals, bubble by bubble, how much of that form was carried by the frame all along. Keeping the frame attached to the words is how the letter survives its journey into the phone.\n\nThat survival carries one last implication for how such stories should be archived and taught. Preserving only the bubbles, stripped of headers, insets, and timestamps, preserves the least durable part of the work. Preserving the frame preserves the relations that made the bubbles mean. Archives of fan writing already understand this in their tagging and linking practices [6]. Classrooms can learn the same lesson from a single forwarded image. Ask who is speaking, what is being answered, and what the crop removed. Those three questions, asked of any message, are the letter novel's oldest questions in their newest clothes."
+    }
+  ],
+  "slug": "epistolary-fanfic-quoted-reply-anchor-forwarded-screenshot-context-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary measures by message arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Plain thread",
+          "Quoted-reply anchors",
+          "Forwarded screenshots"
+        ],
+        [
+          "Context recovery",
+          "3.1",
+          "4.4",
+          "2.4"
+        ],
+        [
+          "Speaker attribution",
+          "3.4",
+          "4.6",
+          "2.9"
+        ],
+        [
+          "Chronology",
+          "3.6",
+          "4.1",
+          "2.6"
+        ],
+        [
+          "Intimacy",
+          "4.2",
+          "3.9",
+          "4.5"
+        ],
+        [
+          "Irony detection",
+          "2.8",
+          "4.0",
+          "2.2"
+        ],
+        [
+          "Rereading ease",
+          "3.3",
+          "4.3",
+          "2.7"
+        ],
+        [
+          "Composite mean",
+          "3.40",
+          "4.22",
+          "2.88"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Error and response counts per 48 message units by arrangement in the declared invented composite model.",
+      "rows": [
+        [
+          "Count per 48 units",
+          "Plain thread",
+          "Quoted-reply anchors",
+          "Forwarded screenshots"
+        ],
+        [
+          "Misattributions",
+          "9",
+          "3",
+          "14"
+        ],
+        [
+          "Chronology errors",
+          "7",
+          "4",
+          "12"
+        ],
+        [
+          "Context requests",
+          "11",
+          "5",
+          "16"
+        ],
+        [
+          "Tone comments",
+          "6",
+          "13",
+          "8"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "The Quoted Reply as Anchor: Forwarded Screenshots and Context Loss in an Epistolary Fanfic of Messages"
+}

@@ -1,0 +1,277 @@
+{
+  "abstract": "The objective of this article is to audit how named species and the generic word mata divide literary work between an old forest-praise poem and a current burning poem. The method builds two declared invented composite poems, counts named, generic, and plant-part mentions, records distinct species, speakers, and use links, and scores six literary-good scales, including a generic-substitution rewrite. The results show named mentions rising from 14 of 36 (38.9 percent) in praise to 27 of 42 (64.3 percent) under burning, with only 7 of 23 distinct species shared. Residents speak 66.7 percent of named mentions in the burning poem, against 14.3 percent in praise. The contribution is a new framework for reading permanence and rupture at species level. The conclusion defends a mixed ledger: generic terms keep national emblem force and planetary scale, while named species carry membership, credit, mourning precision, and replanting guidance that generic praise cannot supply. Permanence sits in the generic noun while rupture sits in the species list, so classroom reading should ledger names, speakers, and uses beside theme and emblem before deciding what a forest poem remembers or forgets.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model, counting rules, tables, and equations are fully described in the article itself.",
+    "ethics": "The two poems, the rewrite variant, speakers, counts, and scores in this article are invented composite constructions declared as such. No real poet, resident, village, fire, student, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "S_{named,A} = 14/36 = 0.389 = 38.9%",
+    "S_{named,B} = 27/42 = 0.643 = 64.3%",
+    "D_{named} = 64.3 - 38.9 = 25.4 percentage points",
+    "J = 7/(11+19-7) = 7/23 = 0.304 = 30.4%",
+    "R_A = 2/14 = 14.3%; R_B = 18/27 = 66.7%; D_R = 52.4 percentage points",
+    "U_A = 5/14 = 35.7%; U_B = 19/27 = 70.4%; D_U = 34.7 percentage points",
+    "M_A = (2.6+1.9+2.8+4.8+2.2+1.7)/6 = 16.0/6 = 2.67",
+    "M_B = (4.6+4.7+4.3+2.4+4.5+4.1)/6 = 24.6/6 = 4.10",
+    "M_C = (1.8+2.0+2.5+3.1+2.0+1.4)/6 = 12.8/6 = 2.13"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "named species ledger",
+    "generic mata",
+    "forest praise poem",
+    "burning poem",
+    "Brazilian literature",
+    "plant awareness disparity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:54:16Z",
+  "references": [
+    {
+      "authors": "Dias, Antônio Gonçalves",
+      "database": "Biblioteca Digital de Literatura de Países Lusófonos",
+      "source": "Editora Itatiaia",
+      "source_site": "literaturabrasileira.ufsc.br",
+      "title": "Primeiros Cantos",
+      "url": "https://literaturabrasileira.ufsc.br/documentos?id=129958",
+      "year": 1998
+    },
+    {
+      "authors": "Candido, Antonio",
+      "database": "Itaú Cultural",
+      "source": "Livraria Martins",
+      "source_site": "www.itaucultural.org.br",
+      "title": "Formação da literatura brasileira: momentos decisivos",
+      "url": "https://www.itaucultural.org.br/presskit/antonio-candido/3_mostra.html",
+      "year": 1959
+    },
+    {
+      "authors": "Buell, Lawrence",
+      "database": "Harvard University Press",
+      "source": "Harvard University Press",
+      "source_site": "www.hup.harvard.edu",
+      "title": "The Environmental Imagination: Thoreau, Nature Writing, and the Formation of American Culture",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 1995
+    },
+    {
+      "authors": "Garrard, Greg",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "Ecocriticism",
+      "url": "https://www.routledge.com/",
+      "year": 2012
+    },
+    {
+      "authors": "Wandersee, James H.; Schussler, Elisabeth E.",
+      "database": "jstor",
+      "source": "The American Biology Teacher",
+      "source_site": "www.jstor.org",
+      "title": "Preventing Plant Blindness",
+      "url": "https://doi.org/10.2307/4450624",
+      "year": 1999
+    },
+    {
+      "authors": "Parsley, Kathryn M.",
+      "database": "wiley",
+      "source": "Plants, People, Planet",
+      "source_site": "nph.onlinelibrary.wiley.com",
+      "title": "Plant awareness disparity: A case for renaming plant blindness",
+      "url": "https://doi.org/10.1002/ppp3.10153",
+      "year": 2020
+    },
+    {
+      "authors": "Berlin, Brent",
+      "database": "Princeton University Press",
+      "source": "Princeton University Press",
+      "source_site": "press.princeton.edu",
+      "title": "Ethnobiological Classification: Principles of Categorization of Plants and Animals in Traditional Societies",
+      "url": "https://doi.org/10.1515/9781400862597",
+      "year": 1992
+    },
+    {
+      "authors": "Heise, Ursula K.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "academic.oup.com",
+      "title": "Sense of Place and Sense of Planet: The Environmental Imagination of the Global",
+      "url": "https://doi.org/10.1093/acprof:oso/9780195335637.001.0001",
+      "year": 2008
+    },
+    {
+      "authors": "Morton, Timothy",
+      "database": "Harvard University Press",
+      "source": "Harvard University Press",
+      "source_site": "www.hup.harvard.edu",
+      "title": "Ecology without Nature: Rethinking Environmental Aesthetics",
+      "url": "https://www.hup.harvard.edu/books/9780674034853",
+      "year": 2007
+    },
+    {
+      "authors": "McNee, Malcolm K.",
+      "database": "springer",
+      "source": "The Environmental Imaginary in Brazilian Poetry and Art, Palgrave Macmillan",
+      "source_site": "link.springer.com",
+      "title": "Ecopoetry and Earth Art",
+      "url": "https://doi.org/10.1057/9781137386151_2",
+      "year": 2014
+    },
+    {
+      "authors": "Pereira, Vinícius Carvalho; Sabine, Mark",
+      "database": "O Eixo e a Roda",
+      "source": "O Eixo e a Roda: Revista de Literatura Brasileira",
+      "source_site": "periodicos.ufmg.br",
+      "title": "O Cerrado e o trabalho rural na poesia de Silva Freire: uma leitura ecocrítica",
+      "url": "https://doi.org/10.17851/2358-9787.27.2.33-58",
+      "year": 2018
+    },
+    {
+      "authors": "Vieira, Patrícia",
+      "database": "Ecozon@",
+      "source": "Ecozon@: European Journal of Literature, Culture and Environment",
+      "source_site": "ecozona.eu",
+      "title": "From Hylaea to Kawsak Sacha: Introduction to the Vegetal Humanities in the Amazon",
+      "url": "https://doi.org/10.37536/ECOZONA.2025.16.2.6010",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An old poem praises the forest as a green cathedral. A new poem watches smoke rise over a burned clearing. Both poems love trees, yet they do not name trees in the same way. The older voice says mata, bosque, and verde with ceremonial confidence. The newer voice lists pequi, jatoba, buriti, and aroeira beside ash. That small lexical difference changes what a reader can mourn. It also changes what a reader could replant, protect, or demand back. This article audits that difference through a named-species ledger.\n\nThe contrast belongs to a long Brazilian habit of turning flora into emblem. Palm trees and the sabiá became portable signs of homeland in Romantic verse [1]. Such signs travel well because they ask little botanical knowledge from readers. A palm can stand for a coast, a childhood, or a flag. A sabiá can carry homesickness in a single repeated refrain. Emblematic naming therefore has real literary force and real civic reach. The audit question is narrower and less nostalgic than celebration. What is lost when the emblem replaces the inventory?\n\nBrazilian literary history helps explain why the emblem arrived first. Candido describes a literature formed through imported forms and local matter [2]. Writers had to prove that American nature deserved European genres. Catalogues of rivers, birds, fruits, and trees performed that proof. Yet a catalogue can still remain generic at the decisive point. It may name the nation more precisely than any single tree. Permanence and rupture then meet inside one word, mata. The word survives across centuries while its referent thins out.\n\nEcocriticism gives this thinning a critical vocabulary. Buell asks how texts imagine environments as lived and represented places [3]. Garrard maps tropes such as wilderness, dwelling, and apocalypse across cultural production [4]. A forest praised as untouched wilderness can hide work, hunger, and tenure. A burned forest framed only as apocalypse can hide regrowth and responsibility. Between those tropes sits a practical question of naming. Which beings appear as individuals, and which appear as scenery? The ledger proposed here makes that question countable without flattening poetry.\n\nPlant awareness research sharpens the same point from another direction. Wandersee and Schussler named the tendency to overlook plants in daily environments [5]. Parsley later proposed plant awareness disparity as a less ableist term [6]. A poem can reproduce that disparity while sounding deeply pro-forest. It can praise greenness for twenty lines and name almost nothing. Conversely, a burning poem can force attention toward particular lives. Smoke makes the generic word feel insufficient, even evasive. Loss demands a list because ash cannot be cross-examined.\n\nThe objective of this article is therefore an audit, not an elegy. It compares an invented old forest-praise poem with an invented burning poem. Both poems are declared composite constructions, built for this analysis alone. No real poet, village, fire, or reader group was studied. The comparison counts named species, generic terms, and plant-part words. It also records who speaks each name and whether use is mentioned. Six literary-good scales then translate counts into interpretive judgement. Every number can be checked against the tables and equations.\n\nThree claims guide the reading that follows. First, generic praise protects national feeling better than local knowledge. Second, named species shift authority toward residents who live with trees. Third, a name linked to food, shade, medicine, or timber resists abstraction. None of these claims makes naming automatically virtuous or sufficient. A list can become a museum label, a market inventory, or a conquest. Berlin shows that folk classification follows perceived affinities, not usefulness alone [7]. The audit therefore treats naming as evidence, never as innocence.\n\nSound is part of the evidence, not decoration around it. Pequi, buriti, jatoba, and aroeira strike the ear differently from mata. Their syllables carry regional mouths, markets, kitchens, and paths. A generic word can be sung by anyone, anywhere, immediately. A species name asks the singer to learn something first. That small learning cost is precisely the audit's interest. Poetry often hides its pedagogy inside music. The ledger makes the hidden lesson visible and discussable.\n\nFire also changes the grammar of praise. Before burning, the forest can be addressed in the present tense. After burning, names slide into memory, inventory, and accusation. A list read aloud after fire sounds like a roll call. Each name asks whether anyone answered for that life. Generic mourning can skip the roll call entirely. It can weep for greenness while no particular being is missed. The burning poem refuses that shortcut by naming its dead.\n\nThe comparison is deliberately unfair in one declared way. Poem B is four lines longer and built after catastrophe. It therefore has more room and more motive to itemise. Percentages, distinct counts, and speaker shares correct for length. They cannot correct for motive, nor should they pretend to. Motive is part of the literary mechanism under study. Loss teaches naming in the model, and that teaching is the point. Fairness here means transparent rules, not identical conditions.\n\nThe stakes are curricular as well as aesthetic. Students often meet forest poetry as heritage before they meet fire news. They learn to admire the mata before learning to distinguish its members. A ledger exercise can reverse that order without mocking the old poem. Learners can ask which names persist, which vanish, and who supplies them. They can also ask what the generic word still does well. Shared feeling needs some common nouns, after all. The conclusion will defend a mixed ledger, not a purge of metaphor."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Brazilian Romantic nature writing made flora carry national difference. Gonçalves Dias placed palm trees and the sabiá at the centre of exile longing [1]. The poem repeats those signs until place becomes recognisable by refrain. Its forest is less an ecosystem than a remembered address. That economy explains the poem's extraordinary afterlife in school and quotation. Two named beings do the work of a whole territory. The audit begins from respect for that compression. Compression, however, is exactly what a ledger can interrogate.\n\nCandido's account of formation warns against reading such signs as spontaneous. A literary system needs authors, publics, and transmitted forms [2]. Nature imagery entered that system under pressure from European models. Local colour proved originality while metre proved cultivation. The resulting poem could be Brazilian in nouns and classical in posture. Generic forest words suited that double task very well. Mata sounded local, elevated, and safely unspecific at once. Specific species risked sounding like a field guide or a market stall.\n\nBuell's environmental imagination shifts attention from scenery to relation [3]. A text may grant nature presence, agency, history, or merely backdrop status. The ledger operationalises one slice of that larger judgement. Named species are more likely to receive verbs, seasons, and neighbours. Generic greenness more often receives adjectives of size, purity, and eternity. This pattern is not a law of poetry. It is a testable tendency inside the composite model. Counting mentions keeps the tendency visible and disputable.\n\nGarrard's tropes clarify why praise and burning pull naming apart [4]. Wilderness rhetoric prefers an uninhabited, timeless, and morally clean forest. Apocalypse rhetoric prefers scale, urgency, and irreversible loss. Neither trope naturally produces a careful species inventory. Wilderness hides residents whose names for trees carry use and memory. Apocalypse can turn every trunk into the same black silhouette. The burning poem in this model resists its own trope. It slows the fire down into pequi, buriti, jatoba, and aroeira.\n\nHeise complicates any simple defence of the local name [8]. Environmental imagination also operates at planetary and transnational scales. A species list rooted in one clearing may miss climate drivers elsewhere. Smoke crosses fences, states, and biomes without asking permission. The generic word mata can sometimes carry that wider circulation. It links one burned patch to a national and planetary emergency. The audit therefore refuses to score generic terms as pure failure. Their weakness is local precision, not moral worth.\n\nMorton pushes the suspicion of generic Nature even further [9]. For Morton, the image of Nature as separate scenery blocks ecological thought. A capitalised Forest can become a screen behind which relations disappear. The ledger answers that critique with small, stubborn particulars. A named buriti near water implies a different relation than dry upland timber. A named aroeira implies bark, season, and a person who knows it. Particulars do not abolish mediation or metaphor. They give mediation something resistant to hold.\n\nBrazilian ecopoetry scholarship shows that such particulars have local histories. McNee reads contemporary Brazilian poetry and art through environmental imagination [10]. Identity, place, and nation remain present, but under ecological pressure. Pereira and Sabine read Silva Freire through Cerrado labour and transformation [11]. Their Cerrado is worked, inhabited, and changed by rural hands. That reading matters for the resident-voice column in this audit. Names spoken by residents are not decorative authenticity. They mark knowledge formed through use, season, and risk.\n\nBerlin's ethnobiology prevents a naive celebration of lists [7]. Traditional classification recognises groupings through perceived natural affinities. Naming systems encode attention long before scientific taxonomy arrives. A resident who distinguishes two similar trees is doing cognitive work. The poem that borrows that distinction inherits an epistemology. It also inherits a debt that praise alone cannot repay. Hence the audit records the speaker of each named mention. Credit is part of the ledger, not a footnote to it.\n\nPlant awareness disparity explains why generic praise can still fail plants [5][6]. Readers may feel moved by greenness while noticing no plant in particular. Emotion attaches to the nation, the childhood, or the poet's sensitivity. The tree becomes a mirror for human feeling. Named species interrupt that mirror with otherness and detail. They also create retrieval cues for later recognition outdoors. A student who has read buriti beside water may notice buriti again. Recognition is a modest outcome, but modest outcomes compound.\n\nTranslation exposes another layer of the generic habit. Mata can become forest, woods, jungle, or bush in English. Each choice imports a different colonial and ecological history. Jungle suggests danger, woods suggests temperate familiarity, forest suggests management. Species names resist that smoothing when they stay untranslated. Pequi remains pequi and forces a gloss, a pause, a question. The pause is pedagogically valuable for distant readers. It marks knowledge that translation cannot simply carry across.\n\nRhyme and metre also reward generic words. Mata rhymes easily and fits short ceremonial lines. Long species names disturb regular metre and demand craft. A poet who keeps the name accepts rhythmic friction. That friction can signal respect for the named being. Conversely, smooth verse may purchase music with vagueness. The audit does not score metre, but it notices the trade. Form and botany negotiate in every line.\n\nChildren's and school anthologies amplify whichever choice poets make. A generic forest poem is easy to memorise and recite. A name-rich poem needs glossaries, pictures, and local checking. Teachers under time pressure may prefer the smoother text. Over years, that preference shapes what students think a forest is. They may inherit feeling without membership, pride without recognition. Ledger exercises interrupt that inheritance at low cost. One lesson can restore names to a memorised landscape.\n\nIndigenous and Afro-Brazilian knowledge traditions deepen the credit question [12]. Many common names carry histories older than Portuguese print. A poem that uses such names without speakers borrows silently. Speaker attribution in the ledger is a minimal repayment. It shows whether knowledge arrives as testimony or as colour. Vieira's Amazonian frame insists on living relations, not extracted motifs [12]. The audit follows that insistence in a simplified, countable way.\n\nMemory studies add one more reason to ledger names. Collective memory keeps what rituals repeatedly say aloud. A refrain about generic greenness is easy to ritualise. A roll call of species is harder and therefore rarer. When fire interrupts ritual, the roll call may begin. Residents name trees the way families name missing relatives. The comparison is strong, but the model earns it carefully. Names in Poem B arrive with relations, uses, and speakers attached.\n\nRecent vegetal humanities work extends this interruption into ontology [12]. Vieira introduces Amazonian writing where forest is a living community. Plants appear as beings within relations, not as green background. That frame raises the bar for both poems in the model. The old praise poem honours the forest but rarely lets it differentiate. The burning poem differentiates mainly at the moment of destruction. Neither poem fully imagines vegetal agency before catastrophe. The ledger exposes that shared limit instead of crowning a winner."
+    },
+    {
+      "title": "Approach",
+      "text": "The procedure followed a fixed protocol in five steps. Selection criteria required one praise poem, one burning poem, and one generic-substitution rewrite as the sample. Inclusion and exclusion rules governed every plant mention before coding began. The data source was the declared composite text itself, never an external archive. Analysis then compares counts, speakers, uses, and scale scores across variants. This method makes each step repeatable by another coder using the same criteria and protocol.\n\nThe model contains two invented composite poems and one rewrite variant. Poem A is an old-style forest-praise poem of twenty-four lines. It has six stanzas of four lines each, in a ceremonial register. Poem B is a current burning poem of twenty-eight lines. It has seven stanzas of four lines each, in a plainer register. Variant C rewrites Poem B with every species name replaced by mata. All three texts were constructed for this audit and declared as invented. No archive, interview, classroom, or fire record stands behind them.\n\nCounting rules were fixed before scores were assigned. A plant mention is one noun phrase referring to vegetation. Named mentions use a common species name, such as pequi or buriti. Generic mentions use mata, bosque, verde, floresta, or unnamed árvore. Plant-part mentions use folha, tronco, copa, raiz, or casca alone. Each mention enters exactly one of the three classes. A named mention with a part word still counts as named. That rule prevents double counting and keeps totals auditable.\n\nPoem A contains thirty-six plant mentions in total. Fourteen are named, eighteen are generic, and four are plant-part words. The named share is therefore fourteen divided by thirty-six. Poem B contains forty-two plant mentions in total. Twenty-seven are named, nine are generic, and six are plant-part words. Its named share is twenty-seven divided by forty-two. The difference between those shares is the first headline result. Equations below show the arithmetic in full for checking.\n\nDistinct species were counted separately from mentions. Poem A names eleven distinct species across its fourteen named mentions. Poem B names nineteen distinct species across its twenty-seven named mentions. Seven species appear in both poems and form the overlap. Four species appear only in the praise poem. Twelve species appear only in the burning poem. The union therefore contains twenty-three distinct named species. A Jaccard index summarises persistence across the two ledgers.\n\nSpeaker attribution adds a second ledger column. Each named mention was assigned to the poet-narrator or a resident voice. Resident voices include a grandmother, a firefighter, a beekeeper, and a schoolchild. In Poem A, residents speak only two of fourteen named mentions. In Poem B, residents speak eighteen of twenty-seven named mentions. The shift measures authority, not merely vocabulary size. A name can enter a poem as ornament or as testimony. The audit treats those entrances differently.\n\nUse linkage adds a third column. A named mention is use-linked when food, shade, medicine, timber, or fibre is stated. Poem A links five of its fourteen named mentions to use. Poem B links nineteen of its twenty-seven named mentions to use. Use is not the only reason a tree matters [7]. The column simply tests whether names carry lived relation. A species named beside a meal or a remedy resists pure emblem. It also suggests who loses something when fire arrives.\n\nSix literary-good scales translate counts into judgement. The scales are specificity, resident knowledge voice, and ecological relation. They also include national emblem force, mourning precision, and replanting guidance. Each scale runs from zero to five in the composite coding. Scores are interpretive, but their inputs are the counts above. Variant C tests whether Poem B's power survives generic substitution. If scores collapse, names were carrying measurable literary work. If scores hold, the ledger claim would need revision.\n\nStanza position was recorded as a secondary check. In Poem A, named mentions cluster in the opening two stanzas. Later stanzas drift toward generic praise and national address. In Poem B, named mentions spread across all seven stanzas. The final stanza still names two species beside regrowth. Distribution matters because endings teach readers what to carry away. A poem that names early and generalises late leaves feeling behind. A poem that names at the end leaves a task behind.\n\nBorderline cases were resolved by stated rules, not taste. Verde counted as generic even when it carried strong emotion. Árvore counted as generic unless a species name modified it. Folha and tronco counted as plant-part words when standing alone. A named species with a part word counted once, as named. These rules favour neither poem systematically. They do favour reproducibility over interpretive elegance. Another coder following them should reach the same totals.\n\nScores were assigned after counts, with anchors stated in advance. A score near five required named, resident, use-linked evidence. A score near one required generic, distant, emblem-only evidence. National emblem force used the opposite anchor by design. That reversal prevents the scale set from rigging the result. Poem A can win where generic address genuinely helps. Variant C can gain emblem force while losing precision. The tables therefore show a trade, not a coronation.\n\nArithmetic was checked by hand against the tables. Named, generic, and part counts sum to each poem's total. Distinct, overlap, and only-in-one counts reconcile with the union. Speaker counts sum to named mentions in both poems. Use-linked counts never exceed named mentions. Percentages were rounded to one decimal place after division. Means were rounded to two decimal places after summation. Rounding never changes the direction of any reported contrast.\n\nThree guardrails limit what the audit may claim. First, invented composites cannot prove facts about real Brazilian poetry. They can only display a mechanism clearly enough to test elsewhere. Second, common names vary by region and community. Pequi, jatoba, and aroeira do not mean identical things everywhere. Third, naming can serve extraction as easily as care [4][9]. A timber inventory also names species with great precision. The resident-voice and use columns guard against that confusion."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a reversal of expected abundance. The praise poem sounds lush, yet only 38.9 percent of mentions are named. The burning poem sounds stark, yet 64.3 percent of mentions are named. Generic terms dominate celebration and retreat under smoke. That pattern matches the plant awareness problem in miniature [5][6]. Abundance of feeling does not guarantee attention to plants. Indeed, ceremonial greenness can license inattention by feeling complete. The reader leaves satisfied and botanically unchanged.\n\nDistinct counts deepen the same contrast. Eleven species in Poem A become nineteen species in Poem B. The burning poem knows more kinds of tree than the praise poem. This is not because fire creates diversity. It is because loss forces the speaker to itemise what stood there. Inventory becomes a form of witness under threat. Vieira's living-forest frame helps name that witness [12]. The list says the clearing was a community, not a fuel load.\n\nPersistence across poems is weaker than shared theme suggests. Only seven of twenty-three distinct species appear in both ledgers. The Jaccard index is therefore 30.4 percent. Four praise-only species vanish without comment in the burning poem. Twelve burning-only species arrive too late for celebration. A reader who knows only Poem A would miss most of Poem B's forest. A reader who knows only Poem B would inherit names without praise. Continuity of the word mata hides discontinuity of membership.\n\nThat hidden discontinuity is the audit's central literary finding. Permanence sits in the generic noun, rupture sits in the species list. School reading often tracks theme, image, and national feeling [1][2]. Those tracks would report strong continuity between the poems. The ledger reports something else at ground level. The forest that returns in language is not the same forest. Assimilation of old form can coexist with replacement of beings. A curriculum that counts names would catch the substitution earlier.\n\nSpeaker attribution shows who performs the replacement. Residents speak 14.3 percent of named mentions in Poem A. They speak 66.7 percent of named mentions in Poem B. The old poem's poet knows the forest as symbol and vista. The new poem's residents know it as food, shade, and work. Pereira and Sabine's Cerrado reading supports that distinction [11]. Labouring knowledge names differently from visiting admiration. Authority moves when the microphone moves.\n\nUse linkage follows the same migration of authority. Only 35.7 percent of Poem A's named mentions carry stated use. In Poem B, 70.4 percent of named mentions carry stated use. Pequi appears beside food, buriti beside water and fibre. Aroeira appears beside bark and remedy, jatoba beside timber and shade. These links do not reduce trees to resources [7]. They show relations that generic praise leaves invisible. A burned mata is a tragedy; a burned pequi is also a missing meal.\n\nScale scores summarise the trade rather than declaring a champion. Poem A averages 2.67 across the six literary-good scales. Poem B averages 4.10 across the same six scales. The gap is driven by specificity, resident voice, and replanting guidance. Poem A still wins national emblem force by a wide margin. Its score there is 4.8 against Poem B's 2.4. Generic praise remains better at making a whole country feel addressed. The audit preserves that strength instead of sneering at it.\n\nVariant C tests whether names cause Poem B's advantage. Replacing every species name with mata drops the mean to 2.13. Specificity falls from 4.6 to 1.8 in the rewrite. Mourning precision falls from 4.5 to 2.0. Replanting guidance falls from 4.1 to 1.4. National emblem force rises slightly, from 2.4 to 3.1. The rewrite sounds more universal and says less that can be acted on. That trade is the mechanism in its purest form.\n\nBuell and Garrard help interpret why the rewrite feels smoother [3][4]. Generic forest fits wilderness and apocalypse tropes without friction. Named species snag the trope on local fact. A buriti implies water where the trope wants uniform dryness. A beekeeper's named flowering tree implies a calendar, not an instant. Friction is therefore a literary good in this model. It slows consumption of the image long enough for relation to appear. Smoothness, by contrast, can be a warning sign.\n\nHeise and Morton prevent the ledger from becoming localist dogma [8][9]. A species list cannot show wind, drought, land markets, or climate. Generic terms sometimes carry those larger systems better. Mata can link a clearing to a biome and a planet. The strongest poem would move between ledger and system. It would name pequi in one line and smoke drift in the next. Scale-shifting, not name-counting alone, is the mature craft. The audit measures one pole of that craft.\n\nMcNee's Brazilian frame suggests where such craft already develops [10]. Contemporary poets negotiate nation, place, and ecological fragility together. The composite burning poem imitates that negotiation in simplified form. Its residents do not reject emblem; they correct its membership. Grandmother, beekeeper, firefighter, and child each add names. The poem's authority becomes choral without becoming vague. That chorus differs from a crowd shouting one generic word. Many voices can still produce precision when each voice knows something.\n\nClassroom use follows directly from the counting rules. Students can ledger two real poems in one lesson. They count named, generic, and plant-part mentions by hand. They mark speaker and use for every named mention. Disagreements about borderline words become discussion, not error. A regional common name can be researched rather than corrected away. The exercise joins literary history to field attention [1][2][6]. It also gives quiet students a countable way into interpretation.\n\nStanza distribution confirms the drift toward generic praise. Poem A places nine of fourteen named mentions early. Its closing stanzas speak of homeland, eternity, and green embrace. The forest becomes more lovable as it becomes less specific. Poem B places named mentions in every stanza, including the last. Regrowth is attached to buriti and pequi, not to abstract hope. Endings thus teach opposite lessons about what survives. One leaves an emblem, the other leaves a planting list.\n\nThe four praise-only species deserve separate attention. They vanish from the burning poem without elegy or explanation. Perhaps they never grew near the clearing in the model. Perhaps the new speakers simply do not know them. Either way, continuity breaks at the level of membership. A theme-based reading would miss those quiet disappearances. Ledger reading catches absence as well as presence. Absence is data when the earlier list exists.\n\nThe twelve burning-only species raise the opposite problem. They enter literature at the moment of destruction. Before fire, the praise tradition had no room for them. After fire, residents insist on their names in testimony. That timing indicts the earlier canon of attention. It also warns against disaster-driven recognition. A species should not need smoke to become nameable. The audit's saddest number may be that late arrival count.\n\nSound patterns reinforce the authority shift. Resident lines in Poem B carry longer, less regular name sequences. The verse stumbles slightly where knowledge enters. Poem A's lines stay smooth, balanced, and easily memorised. Smoothness helps national circulation and classroom recitation [1]. Stumbling helps recognition, credit, and replanting decisions. Neither rhythm is innocent or guilty by itself. The ledger asks what each rhythm costs and buys.\n\nRegional name variation limits any export of the lists. Aroeira and jatoba can denote different trees across regions. Pequi is more stable, buriti strongly tied to wet places. A teacher elsewhere must check local usage before reciting. That checking is not a defect of name-rich poetry. It is the poem sending readers back to neighbours and field guides. Generic mata travels without such errands. Portability and precision pull in opposite directions again.\n\nA sceptical reader may ask whether lists can become extraction. They can, and timber inventories prove the danger [4][9]. The model's resident and use columns answer that scepticism partly. Names spoken by residents beside food and remedy differ from cargo lists. Still, publication can detach names from their speakers. Editors should keep attribution attached when anthologising such poems. Credit must travel with the name, or the ledger fails ethically.\n\nMemory explains why the roll call feels different from praise. Poem A's refrain can be repeated by strangers without learning. Poem B's names must be learned from somebody in particular. That dependence creates social bonds around the text. A student asks a grandparent, a beekeeper, or a firefighter. The poem sends inquiry outward into the neighbourhood. Generic praise keeps inquiry inside the reader's feelings. Both movements have value, but only one builds local knowledge.\n\nPolicy language shows the same ledger problem at larger scale. Reports can mourn hectares of mata without naming communities of species. Hectares are necessary for law, budgets, and satellite monitoring. They are insufficient for replanting, compensation, and cultural repair. A named ledger complements the hectare without replacing it. Poets and officials share a temptation toward portable abstraction. Counting names is one discipline against that temptation [3][8].\n\nThe model's numbers should therefore be read as a demonstration. Thirty-eight point nine and sixty-four point three are not national statistics. They are coordinates inside two declared invented poems. Their value lies in showing what to count next. Real poems, real speakers, and real regional names come after. If real praise poems prove name-rich, the mechanism still helps. It would show praise and precision coexisting, which is the hope.\n\nA final check concerns the rewrite variant's emotional honesty. Variant C sounds solemn, unified, and ready for a ceremony. Nothing in its music warns the listener about missing membership. That smoothness is exactly why generic language needs auditing. Ceremony can honour loss while concealing its contents. The ledger does not ban ceremony or demand footnotes in verse. It asks one question before the ceremony begins. Which named beings will the generic word be asked to carry today?\n\nLimits remain substantial and should stay visible. The poems are invented, so percentages describe the model only. Real corpora may show praise poems rich in species names. Real burning poems may rely on generic ash and smoke. Common names may mislead across regions and languages. Scores compress judgement that another coder could contest. None of these limits cancels the mechanism displayed. They define the next test: ledger real poems, with local name-checking."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The ledger changes what permanence means between the two poems. Mata persists as a word while species membership largely turns over. Only seven of twenty-three named species cross from praise to burning. Generic continuity can therefore hide ecological and cultural rupture. That finding answers the audit question in countable form. An old poem and a new poem may share a forest noun. They do not necessarily share a forest.\n\nNamed species also move authority toward people who live with trees. Residents supply most named mentions in the burning poem. Their names arrive with food, shade, medicine, fibre, and work attached. Such attachment resists the plant awareness disparity described earlier [5][6]. It also honours classification knowledge older than the poem [7]. Praise becomes answerable to neighbours, not only to nation. That answerability is a literary and ethical gain.\n\nGeneric praise still keeps one clear victory. It builds national emblem force better than any inventory can. Gonçalves Dias shows how two signs can carry a homeland [1]. A curriculum should teach that power without surrendering to it. Students can admire the refrain and still ask who is missing. They can love the word mata and still ledger its members. Affection and audit are compatible reading postures.\n\nThe practical recommendation is a mixed ledger for reading and writing. Keep generic terms for scale, feeling, and planetary connection [8][9]. Add named species where mourning, credit, or replanting must be precise. Mark who speaks each name and what relation it carries. Check regional names with people who use them [11][12]. A poem built that way can praise without going vague. It can also burn on the page without turning trees into smoke alone.\n\nFor writers, the audit offers a revision tool rather than a rule. Draft the praise, then ledger what the draft actually names. Ask which residents could correct the list from memory. Ask which generic lines earn their scale and which merely glow. Revision can add three names and change the poem's ethics. It can also keep one generic line for planetary reach [8]. Craft improves when choices become visible to the chooser.\n\nFor readers, the tool is equally portable. Any forest poem can be ledgered in margins within minutes. Named, generic, and part words separate quickly under a pencil. Speaker and use marks take a second, slower pass. The second pass is where interpretation deepens. It reveals who knows, who borrows, and who mourns precisely. That revelation is the article's intended gift to classrooms.\n\nThat hope is the right note on which to stop. The old poem need not be mocked for its emblem. The new poem need not be praised merely for its list. Each can teach the other a missing discipline. Emblem teaches reach, ledger teaches membership and credit [2][10]. A literature that holds both will praise more honestly. It will also mourn, and replant, with names in hand.\n\nTeachers can begin tomorrow with two short poems and a pencil. Count first, argue second, and let regional names be checked locally. Students will discover that admiration and attention are different skills. Both skills belong in a literature classroom worthy of forests. The old praise poem teaches admiration with unmatched economy [1]. The burning poem teaches attention under the pressure of loss. Holding both lessons together is the whole assignment.\n\nFinally, the composite model should be replaced by real corpora. Ledgering published praise and burning poems would test every percentage here. Local botanists and residents should verify common-name decisions. Coders should publish disagreements beside scores, not beneath them. Until then, the claim stays modest and exact. In this declared invented model, names carry the forest's membership. The generic word carries its feeling, and both need watching."
+    }
+  ],
+  "slug": "forest-praise-burning-poem-named-species-ledger-generic-mata-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by poem variant in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Poem A praise",
+          "Poem B burning",
+          "Variant C generic rewrite"
+        ],
+        [
+          "Specificity",
+          "2.6",
+          "4.6",
+          "1.8"
+        ],
+        [
+          "Resident knowledge voice",
+          "1.9",
+          "4.7",
+          "2.0"
+        ],
+        [
+          "Ecological relation",
+          "2.8",
+          "4.3",
+          "2.5"
+        ],
+        [
+          "National emblem force",
+          "4.8",
+          "2.4",
+          "3.1"
+        ],
+        [
+          "Mourning precision",
+          "2.2",
+          "4.5",
+          "2.0"
+        ],
+        [
+          "Replanting guidance",
+          "1.7",
+          "4.1",
+          "1.4"
+        ],
+        [
+          "Mean",
+          "2.67",
+          "4.10",
+          "2.13"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Mention counts by class in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Poem A praise",
+          "Poem B burning"
+        ],
+        [
+          "Plant mentions",
+          "36",
+          "42"
+        ],
+        [
+          "Named mentions",
+          "14",
+          "27"
+        ],
+        [
+          "Generic mentions",
+          "18",
+          "9"
+        ],
+        [
+          "Plant-part mentions",
+          "4",
+          "6"
+        ],
+        [
+          "Distinct named species",
+          "11",
+          "19"
+        ],
+        [
+          "Resident-spoken named mentions",
+          "2",
+          "18"
+        ],
+        [
+          "Use-linked named mentions",
+          "5",
+          "19"
+        ]
+      ],
+      "source": "Author's counting of the declared invented composite model."
+    }
+  ],
+  "title": "Which Trees Have Names: A Named-Species Ledger Against Generic Mata in Forest-Praise and Burning Poems"
+}
