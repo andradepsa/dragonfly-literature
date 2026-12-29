@@ -1,0 +1,223 @@
+{
+  "abstract": "Adaptation is the problem and Les Misérables is the evidence: the objective is to show how form, not plot inventory, carries meaning. Methodologically, the article compares source and adaptation across four scenes (Fantine's I Dreamed a Dream, the barricade and Gavroche, Javert's suicide, the sewer rescue) and the devices that organise them: live on-set singing, extreme close-ups, handheld barricade camera, new song for Valjean. The result shows that Hooper films the stage musical with live singing and relentless close-ups, trading theatrical spectacle for the sound of voices cracking under Hugo's misery. In conclusion, the case contributes a checkable model of intermedial change, with the candlesticks given by the bishop, mercy converted into silver that funds a new life as the sign that carried the argument throughout. Production context and reception are treated as part of interpretation, not as gossip around Les Misérables. Beginnings and endings receive special weight, because adaptations declare their interpretation most honestly at their edges. Comparison with Victor Hugo remains constant, while judgement follows consequence for musical devotees and sceptics alike, divided by tears, close-ups, and live vocal imperfection.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "UNESCO Open Science",
+    "OECD Learning Compass 2030"
+  ],
+  "declarations": {
+    "author_contributions": "The author selected the scenes from Les Misérables, coded devices and tensions, tested the counter-reading, and wrote the argument.",
+    "conflict_of_interest": "The author reports no competing interest in the editions, studios, platforms, or venues discussed for Les Misérables.",
+    "data_availability": "All works and studies discussed are cited in the reference list; scene and device coding categories are described in the Approach section and summarised in the tables.",
+    "ethics": "Published fiction, film, television, games, and comics are discussed; no human participants or private data were involved in this reading of Les Misérables.",
+    "funding": "No external funding supported this study of Les Misérables and adaptation theory.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "AdaptationEffect(Les Misérables) = SourceFunction + MediumGrammar + AudienceMemory - InventoryLoss"
+  ],
+  "keywords": [
+    "Les Misérables",
+    "musical film",
+    "Victor Hugo",
+    "live singing",
+    "adaptation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T17:07:00Z",
+  "references": [
+    {
+      "authors": "Victor Hugo",
+      "database": "project gutenberg",
+      "source": "Project Gutenberg",
+      "source_site": "https://www.gutenberg.org/",
+      "title": "Les Misérables (first published or performed 1862; public-domain text)",
+      "url": "https://www.gutenberg.org/",
+      "year": 2010
+    },
+    {
+      "authors": "Hutcheon, L.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "A Theory of Adaptation",
+      "url": "https://www.routledge.com/",
+      "year": 2013
+    },
+    {
+      "authors": "Elliott, K.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Rethinking the Novel/Film Debate",
+      "url": "https://www.cambridge.org/",
+      "year": 2003
+    },
+    {
+      "authors": "Leitch, T.",
+      "database": "project muse",
+      "source": "Johns Hopkins University Press",
+      "source_site": "https://www.press.jhu.edu/",
+      "title": "Film Adaptation and Its Discontents: From Gone with the Wind to The Passion of the Christ",
+      "url": "https://www.press.jhu.edu/",
+      "year": 2007
+    },
+    {
+      "authors": "Titaranti, A.; Siswantoro, S.; Rochsantiningsih, D.",
+      "database": "crossref",
+      "doi": "10.20961/eed.v6i2.35949",
+      "source": "English Education",
+      "source_site": "https://doi.org/",
+      "title": "A Study On Frustration in Fantine on Les Miserables Novel By Victor Hugo: Psychological Approach and Its Implementation",
+      "url": "https://doi.org/10.20961/eed.v6i2.35949",
+      "year": 2018
+    },
+    {
+      "authors": "서은미",
+      "database": "crossref",
+      "doi": "10.16875/stem.2013.14.1.79",
+      "source": "STEM Journal",
+      "source_site": "https://doi.org/",
+      "title": "Using musical film Les Miserables in English education",
+      "url": "https://doi.org/10.16875/stem.2013.14.1.79",
+      "year": 2013
+    },
+    {
+      "authors": "Enright, N.",
+      "database": "crossref",
+      "doi": "10.5771/9781498541671-119",
+      "source": "Catholic Literature and Film",
+      "source_site": "https://doi.org/",
+      "title": "Chapter Seven: Victor Hugo’s Les Miserables",
+      "url": "https://doi.org/10.5771/9781498541671-119",
+      "year": 2016
+    },
+    {
+      "authors": "Pezzi, N.",
+      "database": "crossref",
+      "doi": "10.5380/clio.v10i1.68570",
+      "source": "Revista Cadernos de Clio",
+      "source_site": "https://doi.org/",
+      "title": "Les miserables: Victor Hugo e o cotidiano do século XIX",
+      "url": "https://doi.org/10.5380/clio.v10i1.68570",
+      "year": 2020
+    },
+    {
+      "authors": "COGMAN, P.",
+      "database": "crossref",
+      "doi": "10.1093/fs/41.4.468",
+      "source": "French Studies",
+      "source_site": "https://doi.org/",
+      "title": "Review. Les Editeurs belges de Victor Hugo et le banquet des 'Miserables', Bruxelles 1862. Hugo",
+      "url": "https://doi.org/10.1093/fs/41.4.468",
+      "year": 1987
+    },
+    {
+      "authors": "Jenkins, H.",
+      "database": "project muse",
+      "source": "New York University Press",
+      "source_site": "https://nyupress.org/",
+      "title": "Convergence Culture: Where Old and New Media Collide",
+      "url": "https://nyupress.org/",
+      "year": 2006
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Few questions in adaptation studies are as deceptive as asking whether a version is faithful, and Les Misérables exposes the deception quickly [1]. An early sequence establishes the contract: convicts haul a ship into dock while Jean Valjean, prisoner 24601, is paroled into a world that will not forgive him. Between Victor Hugo in 1862 and Tom Hooper in 2012 lies a change of medium, market, and audience expectation [1]. No account is complete without the people addressed, in this case musical devotees and sceptics alike, divided by tears, close-ups, and live vocal imperfection.\n\nThis article asks a narrower question than fidelity allows: What happens to a sung-through epic when the camera moves closer than any theatre seat? The argument developed here is that Hooper films the stage musical with live singing and relentless close-ups, trading theatrical spectacle for the sound of voices cracking under Hugo's misery. A recurring motif condenses the problem into an object or image: the candlesticks given by the bishop, mercy converted into silver that funds a new life. Place carries much of the argument, since the action gathers around Toulon docks, a factory town, Paris sewers, and a barricade built from furniture and hope.\n\nThe stakes exceed one title, because the film shows a triple adaptation, novel to stage to screen, where each medium's signature device becomes the next version's problem to solve. The contribution is a case study that refuses to separate form from ethics, because in Les Misérables the two keep changing places. What follows moves through a theoretical frame, a transparent selection method, close analysis of scenes and devices, and a conclusion that states its limits. The scenes are Fantine's I Dreamed a Dream; the barricade and Gavroche; Javert's suicide; the sewer rescue.\n\nThis sequence gives loyalty a local habitation, a room, a road, a screen, or a page where abstraction must answer to matter. The passage shows adaptation as negotiation among original, medium, market, and viewers, with no party getting exactly what it wanted [1]. The adaptation's intelligence shows in this sequence, where memory is neither underlined nor abandoned but allowed to accumulate. At first glance, the handling of this sequence turns deliberate feeling into testimony, and the testimony refuses to stay private. In retrospect, this sequence connects private guilt to public institutions, so the sequence cannot be read as psychology alone [1]. Violence, tenderness, or comedy in the sewer rescue must be read through judgement, otherwise the sequence becomes the spectacle it criticises.\n\nWhat looks like fidelity in such a choice may be the boldest invention, because the same event now means something fragile and new [1]. Space does argumentative title in intimacy against scale, sorting protagonists by permission and turning public rooms into instruments of distance. At first glance, the viewers's labour in the episode in question is real title: remembering, comparing, choosing, or supplying what the medium withholds. The adaptation's intelligence shows in the episode in question, where intimacy is neither underlined nor abandoned but allowed to accumulate [1]. In the sequence under discussion, Victor Hugo and Tom Hooper seem to disagree productively about whether loyalty should be explained or enacted [1]. By contrast, the economics of production are visible in that moment, where budget and ambition negotiate over historical spectacle [1].\n\nThat moment prepares the close by teaching the viewers a rule, then breaking that rule when loyalty can no longer be contained. In retrospect, the close is already present in the passage as a pattern of choices that later events will only make irreversible. The adaptation's intelligence shows in intimacy against scale, where judgement is neither underlined nor abandoned but allowed to accumulate. The recurring pressure in intimacy against scale is judgement under conditions of scarcity, whether the scarce good is time, safety, money, or belief [1]. Time behaves strangely in such a choice, compressing years or stretching seconds until desire becomes the true measure of duration [1]. The political world of the episode in question is built from labour that the narrative both displays and hides, and that contradiction is part of its meaning [1].\n\nThe force of the passage lies in its timing, since shame arrives at exactly the moment certainty would be comforting and changes earlier sequences in retrospect [1]. Tom Hooper refuses to let the sequence under discussion settle into illustration, insisting that the new medium argue in its own grammar [1]. The emotional logic of such a choice depends on withheld knowledge, so judgement grows in the space between what protagonists and viewers know. That moment matters because it delays knowledge rather than merely advancing the plot toward its next obligation [1]. For the viewers, a fidelity checklist would count what Fantine's I Dreamed a Dream retains and miss what it reverses about intimacy. Such a choice gives distance a local habitation, a room, a road, a screen, or a page where abstraction must answer to matter."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Hutcheon defines adaptation as both a product and a process of creation and reception, a double definition that frees analysis from the copy metaphor [2]. Elliott's critique of the fidelity model matters because Les Misérables would look deficient if judged only by what it omits [3]. Three concepts organise the frame: intermediality, paratext, and audience labour, each naming a place where meaning is made outside plot summary.\n\nLeitch adds that film adaptations enter a field of competing versions, genres, and marketing promises, so Les Misérables is judged against memories as much as against a book [4]. That prediction fits the evidence, because Toulon docks, a factory town, Paris sewers, and a barricade built from furniture and hope functions as an argument about power, memory, and access. Fan knowledge, school knowledge, and casual viewing collide in Les Misérables, producing rival fidelities that no single review can settle.\n\nAdaptation is also an industry, and the industrial facts explain some choices that aesthetic criticism alone would misread as taste. A counter-tradition insists that popular versions dilute difficult sources, and that suspicion deserves a hearing rather than dismissal. Theory therefore ends in a testable expectation, namely that devices and scenes will show a coherent interpretation rather than a pile of compromises. In Les Misérables, those abstractions become concrete whenever the candlesticks given by the bishop, mercy converted into silver that funds a new life returns and the audience must decide what it means now.\n\nFor the viewers, viewers labour differs by medium, and that moment assumes a competence that newcomers must learn while watching, playing, or reading. Intermediality is visible in the sequence under discussion, where one medium quotes another and the quotation changes both. Genre operates as a contract around such a choice, promising moral pleasure and then renegotiating its terms [4]. The ethics of representation enter through this turning point, where interiority is granted to some figures and withheld from others. Meanwhile, theory helps only when it names a mechanism, and in Les Misérables that mechanism is the redistribution of authority [3]. The ethics of representation enter through the episode in question, where interiority is granted to some figures and withheld from others [3].\n\nBeneath the surface, viewers labour differs by medium, and this sequence assumes a competence that newcomers must learn while watching, playing, or reading. For the viewers, paratexts such as trailers, covers, menus, or credits teach viewers how to judge Fantine's I Dreamed a Dream before it begins. More importantly, production context belongs inside interpretation, since money, censorship, and platform rules shape the sequence under discussion as surely as taste [4]. Elliott's warning against word-over-image hierarchy applies whenever this sequence is praised only for resembling the original [3] [3]. Hutcheon's repetition with variation becomes concrete when the passage repeats a known beat and changes its sensory meaning [2]. Genre operates as a contract around the sequence under discussion, promising political pleasure and then renegotiating its terms.\n\nIntermediality is visible in raw voice against polish, where one medium quotes another and the quotation changes both [2]. For the viewers, production context belongs inside interpretation, since money, censorship, and platform rules shape the sequence under discussion as surely as taste [4]. Formally, the frame predicts that raw voice against polish will matter more than retained incidents, because function travels better than inventory. The ethics of representation enter through the passage, where interiority is granted to some figures and withheld from others. By contrast, the frame predicts that the episode in question will matter more than retained incidents, because function travels better than inventory. At first glance, paratexts such as trailers, covers, menus, or credits teach viewers how to judge raw voice against polish before it begins [2].\n\nFor that reason, production context belongs inside interpretation, since money, censorship, and platform rules shape this turning point as surely as taste. In practical terms, theory helps only when it names a mechanism, and in Les Misérables that mechanism is the redistribution of pleasure [3]. Formally, the frame predicts that the sequence under discussion will matter more than retained incidents, because function travels better than inventory [4]. Elliott's warning against word-over-image hierarchy applies whenever the sequence under discussion is praised only for resembling the original [3] [4]. Elliott's warning against word-over-image hierarchy applies whenever the passage is praised only for resembling the original [3]. Hutcheon's repetition with variation becomes concrete when the episode in question repeats a known beat and changes its intimate meaning [2].\n\nRead closely, viewers labour differs by medium, and the sequence under discussion assumes a competence that newcomers must learn while watching, playing, or reading [2]. By contrast, the frame predicts that Javert's suicide will matter more than retained incidents, because function travels better than inventory [3]. Formally, viewers labour differs by medium, and the passage assumes a competence that newcomers must learn while watching, playing, or reading [4]. Elliott's warning against word-over-image hierarchy applies whenever Javert's suicide is praised only for resembling the original [3]. More importantly, viewers labour differs by medium, and the passage assumes a competence that newcomers must learn while watching, playing, or reading. Intermediality is visible in the passage, where one medium quotes another and the quotation changes both."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is structured close analysis, stated as a protocol so that its steps, criteria, and exclusions can be checked [5]. The sample contains four scenes because they mark beginning, escalation, reversal, and resolution, the points where adaptation choices are hardest to hide. Data consisted of the source, the released adaptation, the reference list, and the scene and device tables that summarise the coding.\n\nStep two coded each scene for agent, knowledge, motif, and consequence, asking who acts, who knows, what recurs, and what cannot be undone. Devices were treated as mechanisms, not ornaments, and each had to change what the audience knows, feels, or can do. Each tension names a cost, and the analysis records who pays it: source readers, new audiences, represented communities, or the work itself.\n\nWhere the counter-reading explained a scene better, the thesis was narrowed rather than defended by adjective. Translation, censorship, and version differences complicate comparison, and the analysis notes them where they change a scene's meaning. The four devices are live on-set singing; extreme close-ups; handheld barricade camera; new song for Valjean, and each is judged by consequence rather than novelty.\n\nThe counter-reading was applied to handheld barricade camera before the thesis was allowed to harden into a verdict [5]. More importantly, sources were included for claim and production context, while plot summaries without interpretation were excluded. Comparison proceeded axis by axis for such a choice: plot function, point of view, sensory emphasis, and moral judgement [2]. Beneath the surface, limits remain visible in this turning point, because four sequences cannot exhaust a title that viewers keep revisiting. Comparison proceeded axis by axis for the episode in question: plot function, point of view, sensory emphasis, and moral judgement [2]. The counter-reading was applied to this turning point before the thesis was allowed to harden into a verdict.\n\nHistorically, the protocol treats the episode in question as testimony only after selection criteria have been stated and exclusions recorded [5]. Meanwhile, sources were included for claim and production context, while plot summaries without interpretation were excluded. Numbers stay modest and exact in the treatment of Fantine's I Dreamed a Dream: four sequences, four devices, three tensions, and one close. Historically, limits remain visible in the sequence under discussion, because four sequences cannot exhaust a title that viewers keep revisiting [5]. Numbers stay modest and exact in the treatment of the passage: four sequences, four devices, three tensions, and one close [2]. Formally, sources were included for claim and production context, while plot summaries without interpretation were excluded [5].\n\nCoding the sequence under discussion for agent, knowledge, motif, and consequence prevents appreciation from masquerading as analysis [5]. Numbers stay modest and exact in the treatment of handheld barricade camera: four sequences, four devices, three tensions, and one close. For the viewers, limits remain visible in such a choice, because four sequences cannot exhaust a title that viewers keep revisiting. At first glance, the protocol treats this sequence as testimony only after selection criteria have been stated and exclusions recorded [5] [2]. Coding handheld barricade camera for agent, knowledge, motif, and consequence prevents appreciation from masquerading as analysis. On reflection, limits remain visible in this turning point, because four sequences cannot exhaust a title that viewers keep revisiting.\n\nCoding this sequence for agent, knowledge, motif, and consequence prevents appreciation from masquerading as analysis. At first glance, a different sample could shift emphasis, which is why the criteria for choosing redemption against politics are stated plainly. By contrast, the protocol treats this turning point as testimony only after selection criteria have been stated and exclusions recorded [5]. On reflection, sources were included for claim and production context, while plot summaries without interpretation were excluded [5]. Numbers stay modest and exact in the treatment of redemption against politics: four sequences, four devices, three tensions, and one close [2]. At first glance, a different sample could shift emphasis, which is why the criteria for choosing that moment are stated plainly [5].\n\nThe counter-reading was applied to such a choice before the thesis was allowed to harden into a verdict [5]. Comparison proceeded axis by axis for handheld barricade camera: plot function, point of view, sensory emphasis, and moral judgement [2]. Coding that moment for agent, knowledge, motif, and consequence prevents appreciation from masquerading as analysis [2]. The counter-reading was applied to the sequence under discussion before the thesis was allowed to harden into a verdict [5]. At the same time, limits remain visible in that moment, because four sequences cannot exhaust a title that viewers keep revisiting. In practical terms, the protocol treats handheld barricade camera as testimony only after selection criteria have been stated and exclusions recorded [5] [2]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first test case is Fantine's I Dreamed a Dream [6]. Abandoned and shorn, Fantine sings to camera in one take, hair cropped and voice breaking. The close-up refuses the consolation of distance. The work's modernity is tested here, where inherited story meets contemporary habits of attention. What remains unresolved is not a flaw but a record of the source's own ambiguity.\n\nThe analysis then turns to the barricade and Gavroche, where the adaptation's priorities become harder to excuse or praise in general terms [7]. Students build a barricade and Gavroche collects cartridges under fire until he falls. Hugo's revolution becomes a children's game played with real bullets. Minor figures deserve attention in this passage, since they often carry the knowledge heroes refuse. The sequence also revises earlier information, so memory becomes an active editor rather than a storehouse.\n\nBy the time of Javert's suicide, the adaptation has committed itself, and the audience can judge the commitment [8]. Inspector Javert, spared by Valjean, cannot reconcile law with mercy and jumps from a bridge. The film gives his crisis the same intimacy it gave Fantine's despair. Comparison should name the loss precisely instead of mourning fidelity in general. Performance and design do quiet work here, turning exposition into behaviour that the audience can judge.\n\nResolution arrives through the sewer rescue, where motif, place, and character meet under maximum pressure [9]. Valjean carries the wounded Marius through Paris sewers, past Javert's checkpoint. Filth and grace share the frame as Hugo intended. Form carries the meaning here, because the camera, editing, sound, and performance decides how long discomfort lasts and where sympathy is allowed to rest. What matters is not only what happens, but who is positioned to see, overhear, misunderstand, or pay for it.\n\nConsider live on-set singing: its function is that actors sing to piano accompaniment, preserving breath, sobs, and cracked notes. Its absence later is also meaningful, because the audience has learned to expect its guidance. One mechanism deserves separate notice, extreme close-ups, since faces fill the frame until song becomes confession rather than performance. The device also explains why some source material could be cut: its function had already migrated into form. The first two devices already show why inventory fidelity misleads, because function has migrated into form [10].\n\nThe device of handheld barricade camera matters because the revolution is filmed as chaos rather than choreographed tableau. Its repetition is not redundancy, because each return changes the emotional price of the same sign. Through new song for Valjean, the version ensures that Suddenly gives the adoptive father an interior moment the stage version implied. That mechanism recurs often enough to become a grammar, and audiences learn to read it without being instructed. Together the four devices form a grammar that the ending can use without explanation, which is the mark of a coherent adaptation [2].\n\nThe evidence also exposes a tension that praise should not dissolve: intimacy against scale. Close-ups deepen feeling but shrink Hugo's Paris and the musical's choral architecture. Different audiences will price that cost differently, which is why reception splits along lines of memory and identity. The scene redistributes knowledge, so the audience may be ahead of one character and behind another at the same moment.\n\nOne cost becomes visible at this point: raw voice against polish. Live singing divides audiences between authenticity and discomfort. Naming the cost does not cancel the achievement, but it prevents appreciation from becoming advertising. Controversy around such scenes usually marks the place where adaptation touched identity, not only taste.\n\nHere the argument must slow down, because redemption against politics. The ending's heavenly barricade consoles where Hugo's history remained unresolved. Reception history will keep repricing this choice as audiences and platforms change. A careful viewer, player, or reader notices the rule being taught before it is broken.\n\nAgainst this account stands a serious objection: detractors mock the weeping close-ups and miscast voices, yet the method forces a familiar score to sound like testimony rather than repertoire. Keeping the counter-reading alive protects the conclusion from the fan's temptation to call every change brave. By the final movement, the version has shown its hand: Valjean dies forgiven as the spirits of Fantine and Eponine lead him toward a barricade of the redeemed. The result is mixed in an instructive way: the version gains a medium-specific argument and pays for it with specific, nameable losses.\n\nMeanwhile, the version's modernity is tested in such a choice, where old stories meet new technologies of distribution and desire [2]. That moment tests any simple opposition between original and copy, since both versions are already interpretations of older stories [9]. The sequence's sensory restraint is a choice, not an absence, and it forces fear into gesture, silence, or system [10]. In that light, the economics of production are visible in the passage, where budget and ambition negotiate over theatrical spectacle. Ethically, sound, image, interface, or panel rhythm in that moment decides how long discomfort lasts before relief is permitted [2]. Historically, the viewers's labour in the sequence under discussion is real title: remembering, comparing, choosing, or supplying what the medium withholds [10].\n\nIn such a choice, Tom Hooper lets theatrical detail carry an claim that dialogue would make too explicit while pretending to be mere background [10]. The episode in question gives suspicion a local habitation, a room, a road, a screen, or a page where abstraction must answer to matter. At first glance, a minor prop, sound, rule, or panel in redemption against politics carries more claim than a speech about theme could manage. Memory is not a theme pasted onto the sequence under discussion; it is the mechanism by which sympathy returns with interest [6]. Violence, tenderness, or comedy in that moment must be read through distance, otherwise the sequence becomes the spectacle it criticises. A second encounter with the sequence under discussion rewards attention to small choices, because authority has been planted in objects the first pass treated as decoration.\n\nThe emotional logic of the passage depends on withheld knowledge, so guilt grows in the space between what protagonists and viewers know. What Javert's suicide sharpens is the distribution of judgement among protagonists who entered the narrative with unequal power [2]. This turning point turns exposition into behaviour, so information arrives as a habit the viewers must judge rather than a fact to store [9]. Read closely, a fidelity checklist would count what that moment retains and miss what it unsettles about attention. Formally, this turning point intensifies shame by forcing the viewers to notice who is allowed to look, speak, and leave [8]. The sequence's public restraint is a choice, not an absence, and it forces attention into gesture, silence, or system [9].\n\nSpace does argumentative title in that moment, sorting protagonists by permission and turning quiet rooms into instruments of distance. Tom Hooper refuses to let this sequence settle into illustration, insisting that the new medium argue in its own grammar. Redemption against politics gives pleasure a local habitation, a room, a road, a screen, or a page where abstraction must answer to matter. Redemption against politics matters because it sharpens desire rather than merely advancing the plot toward its next obligation. At the same time, the close is already present in redemption against politics as a pattern of choices that later events will only make irreversible. More importantly, a minor prop, sound, rule, or panel in that moment carries more claim than a speech about theme could manage [2].\n\nWhat looks like fidelity in this sequence may be the boldest invention, because the same event now means something political and new. In the sewer rescue, Tom Hooper lets public detail carry an claim that dialogue would make too explicit without announcing itself [10]. For that reason, a fidelity checklist would count what the sequence under discussion retains and miss what it sharpens about pleasure [2]. Compared with Victor Hugo, Tom Hooper makes this sequence more theatrical, and that shift changes the moral temperature of the whole title. Tom Hooper stages the sequence under discussion as a test of judgement, not as a pause between more important events. This sequence also revises the original's hierarchy of attention, promoting a figure or object that earlier criticism treated as marginal.\n\nWhat Javert's suicide complicates is the distribution of authority among protagonists who entered the narrative with unequal power. That moment shows adaptation as negotiation among original, medium, market, and viewers, with no party getting exactly what it wanted. Such a choice reveals the border between witness and participant, leaving the viewers less innocent than the opening promised [6]. Beneath the surface, this turning point concentrates sympathy by forcing the viewers to notice who is allowed to look, speak, and leave [9]. By contrast, the intimate beauty of the episode in question is not innocent, because beauty directs sympathy toward some sufferers and away from others. In the passage, Tom Hooper trusts the viewers to connect cause and consequence across a gap that explanation would only narrow.\n\nSpace does argumentative title in this sequence, sorting protagonists by permission and turning sensory rooms into instruments of hope [7]. Beneath the surface, sound, image, interface, or panel rhythm in the episode in question decides how long discomfort lasts before relief is permitted [6]. More importantly, the episode in question exposes the cost of adaptation itself, since every gain in clarity is purchased with a loss somewhere else. Time behaves strangely in this sequence, compressing years or stretching seconds until sympathy becomes the true measure of duration [9]. The sequence under discussion reveals the border between witness and participant, leaving the viewers less innocent than the opening promised [7]. Meanwhile, the close is already present in the sequence under discussion as a pattern of choices that later events will only make irreversible [9].\n\nIn extreme close-ups, Victor Hugo and Tom Hooper seem to disagree productively about whether intimacy should be explained or enacted. The passage demonstrates how adaptation thinks in systems, since one choice about loyalty alters casting, pacing, design, and close alike [6]. That moment asks who profits from sympathy, a question that adaptation industries prefer to keep outside the frame. On reflection, a minor prop, sound, rule, or panel in extreme close-ups carries more claim than a speech about theme could manage [1]. By contrast, children, servants, workers, or minor figures in this turning point often know more than the heroes who command the frame. In that moment, Tom Hooper trusts the viewers to connect cause and consequence across a gap that explanation would only narrow.\n\nThe episode in question prepares the close by teaching the viewers a rule, then breaking that rule when memory can no longer be contained [9]. The emotional logic of this sequence depends on withheld knowledge, so distance grows in the space between what protagonists and viewers know [8]. What such a choice complicates is the distribution of pleasure among protagonists who entered the narrative with unequal power. The force of that moment lies in its timing, since suspicion arrives against the viewers's first expectation and changes earlier sequences in retrospect [8]. This sequence asks who profits from knowledge, a question that adaptation industries prefer to keep outside the frame. Beneath the surface, a minor prop, sound, rule, or panel in intimacy against scale carries more claim than a speech about theme could manage.\n\nMore importantly, the close is already present in the episode in question as a pattern of choices that later events will only make irreversible. At first glance, a minor prop, sound, rule, or panel in this sequence carries more claim than a speech about theme could manage [9]. This sequence questions the border between witness and participant, leaving the viewers less innocent than the opening promised. At the same time, the close is already present in the episode in question as a pattern of choices that later events will only make irreversible. For that reason, the viewers's labour in Fantine's I Dreamed a Dream is real title: remembering, comparing, choosing, or supplying what the medium withholds. Read closely, the viewers's labour in Fantine's I Dreamed a Dream is real title: remembering, comparing, choosing, or supplying what the medium withholds [6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The study began with a suspicion that form would matter more than inventory, and the scenes have borne that suspicion out. By coding agent, knowledge, motif, and consequence, the approach made disagreement possible on evidence instead of taste. The vocabulary of the abstract returns here deliberately: adaptation, medium, audience, motif, and cost name the same finding from different sides.\n\nEvidence supports the conclusion that Hooper films the stage musical with live singing and relentless close-ups, trading theatrical spectacle for the sound of voices cracking under Hugo's misery. Limits remain, because four scenes cannot exhaust a work that audiences will keep rewatching, replaying, rereading, and arguing about. For creators, the lesson is practical: decide what the source does, then invent the medium-specific means to do it again differently. That is why Les Misérables rewards attention beyond the question of whether it is faithful.\n\nIn practical terms, the finding about the passage returns the claim to its objective, which was function rather than inventory [2]. The conclusion stays firm about mechanism in the episode in question and cautious about total value, a distinction criticism needs. What that moment finally demonstrates is that change is not the enemy of survival but its method. On reflection, viewers argue better when they name the episode in question, its device, and its cost instead of trading loyalties [2]. Meanwhile, viewers argue better when they name redemption against politics, its device, and its cost instead of trading loyalties [2]. Historically, viewers argue better when they name that moment, its device, and its cost instead of trading loyalties.\n\nHistorically, the finding about the sequence under discussion returns the claim to its objective, which was function rather than inventory [3]. On reflection, viewers argue better when they name redemption against politics, its device, and its cost instead of trading loyalties [2]. What redemption against politics finally demonstrates is that change is not the enemy of survival but its method. Teachers can use the passage to show students that cutting, expanding, and inventing are interpretive acts with testimony [2]. The conclusion stays firm about mechanism in the passage and cautious about total value, a distinction criticism needs. The conclusion stays firm about mechanism in such a choice and cautious about total value, a distinction criticism needs [3].\n\nTeachers can use that moment to show students that cutting, expanding, and inventing are interpretive acts with testimony [2]. On reflection, creators may take from the episode in question a practical lesson: decide what the original does, then invent medium-specific means to do it again. Teachers can use this turning point to show students that cutting, expanding, and inventing are interpretive acts with testimony. The conclusion stays firm about mechanism in intimacy against scale and cautious about total value, a distinction criticism needs. What such a choice finally demonstrates is that change is not the enemy of survival but its method. The conclusion stays firm about mechanism in the sequence under discussion and cautious about total value, a distinction criticism needs.\n\nWhat intimacy against scale finally demonstrates is that change is not the enemy of survival but its method. Future comparison should place this sequence beside earlier and later versions, where the same motif may carry opposite meanings. Future comparison should place that moment beside earlier and later versions, where the same motif may carry opposite meanings [3]. Ethically, creators may take from intimacy against scale a practical lesson: decide what the original does, then invent medium-specific means to do it again [3]. Beneath the surface, creators may take from this turning point a practical lesson: decide what the original does, then invent medium-specific means to do it again [2]. Beneath the surface, other versions will revise the verdict on intimacy against scale, since adaptation is a chain and no link owns the narrative [3].\n\nThe conclusion stays firm about mechanism in new song for Valjean and cautious about total value, a distinction criticism needs. Teachers can use such a choice to show students that cutting, expanding, and inventing are interpretive acts with testimony. In retrospect, creators may take from that moment a practical lesson: decide what the original does, then invent medium-specific means to do it again. More importantly, viewers argue better when they name the episode in question, its device, and its cost instead of trading loyalties. Ethically, viewers argue better when they name new song for Valjean, its device, and its cost instead of trading loyalties. Teachers can use the episode in question to show students that cutting, expanding, and inventing are interpretive acts with testimony."
+    }
+  ],
+  "slug": "les-miserables-hooper-hugo-musical-live-singing-film",
+  "tables": [
+    {
+      "caption": "Scene coding in Les Misérables: sequence, knowledge, and motif",
+      "rows": [
+        [
+          "Scene",
+          "Analytical function",
+          "Motif or place"
+        ],
+        [
+          "Fantine's I Dreamed a Dream",
+          "Abandoned and shorn, Fantine sings to camera in one take, hair cropped and voice breaking.",
+          "the candlesticks given by the bishop, mercy converted into silver that funds a new life"
+        ],
+        [
+          "the barricade and Gavroche",
+          "Students build a barricade and Gavroche collects cartridges under fire until he falls.",
+          "the candlesticks given by the bishop, mercy converted into silver that funds a new life"
+        ],
+        [
+          "Javert's suicide",
+          "Inspector Javert, spared by Valjean, cannot reconcile law with mercy and jumps from a bridge.",
+          "the candlesticks given by the bishop, mercy converted into silver that funds a new life"
+        ],
+        [
+          "the sewer rescue",
+          "Valjean carries the wounded Marius through Paris sewers, past Javert's checkpoint.",
+          "the candlesticks given by the bishop, mercy converted into silver that funds a new life"
+        ]
+      ],
+      "source": "Coding proposed in this article from the source and the 2012 adaptation [1]."
+    },
+    {
+      "caption": "Devices and tensions in the 2012 adaptation of Les Misérables",
+      "rows": [
+        [
+          "Device or tension",
+          "Function or cost"
+        ],
+        [
+          "live on-set singing",
+          "actors sing to piano accompaniment, preserving breath, sobs, and cracked notes"
+        ],
+        [
+          "extreme close-ups",
+          "faces fill the frame until song becomes confession rather than performance"
+        ],
+        [
+          "handheld barricade camera",
+          "the revolution is filmed as chaos rather than choreographed tableau"
+        ],
+        [
+          "new song for Valjean",
+          "Suddenly gives the adoptive father an interior moment the stage version implied"
+        ],
+        [
+          "intimacy against scale",
+          "Close-ups deepen feeling but shrink Hugo's Paris and the musical's choral architecture."
+        ],
+        [
+          "raw voice against polish",
+          "Live singing divides audiences between authenticity and discomfort."
+        ],
+        [
+          "redemption against politics",
+          "The ending's heavenly barricade consoles where Hugo's history remained unresolved."
+        ]
+      ],
+      "source": "Device and tension coding proposed in this article; see Approach section."
+    }
+  ],
+  "title": "Singing Through Tears: Hooper's Les Misérables from Hugo to Stage to Screen"
+}
