@@ -1,42 +1,94 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "baal-cycle-ugarit-storm-death-mot",
+      "title": "The Baal Cycle: Storm, Palace and the Jaws of Mot",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:23:00Z",
+      "published_long": "21 December 2026, 15:23 UTC (GMT)",
+      "abstract": "Readers meet Baal here through The Baal Cycle: Storm, Palace and the Jaws of Mot, a tradition rooted in the Late Bronze Age city of Ugarit on the Syrian coast, whose clay tablets preserve Baal's battles and palace. The aim is to assess a specific proposition, that Baal's kingship remains seasonal and contested, because the storm that brings rain must still enter the throat of Death and return. Methodologically, the article combines close reading, reception history and comparison with the Greek Persephone's return and the Egyptian Osiris, where fertility follows a negotiated relation with death, drawing on recognised folklore and oral-literature scholarship. Results across six episodes involving Baal reveal redistribution of food, honour, risk and kin obligation beneath the marvellous surface. That pattern is inseparable from performance, since scribes wrote the cycle on tablets for temple and palace archives, preserving songs whose performance settings remain debated. Contested questions, above all whether Baal's death and return encode an annual seasonal ritual or a one-time mythic crisis retold without yearly enactment near Ugarit, are mapped instead of wished away. The conclusion credits endurance of Yam to repeated usefulness, contributing a transferable reading of myth respecting named practice and audience judgement.",
+      "keywords": [
+        "Baal Cycle",
+        "Ugarit",
+        "storm god",
+        "Mot",
+        "Canaanite myth"
+      ],
+      "code": "1iwCJPtA9y80",
+      "republished": true
+    },
+    {
+      "slug": "ballet-shoes-petrova-stage-names",
+      "title": "Three Sisters, Three Stage Names: Work and Ambition in Ballet Shoes",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:49:00Z",
+      "published_long": "21 December 2026, 16:49 UTC (GMT)",
+      "abstract": "Centred on Ballet Shoes, this study follows Pauline, Petrova and Posy Fossil through a London house, stage school and theatres to ask what career narrative, budgets and rehearsal discipline makes possible for young readers. The purpose is to move discussion of ballet beyond moral summary toward craft, address and use. Methodologically, five scenes are read against research on picturebooks, young adult fiction, comics and classroom mediation. Results show an arc from exposure toward judgement, in which early vulnerability is neither erased nor converted into a simple triumph. Pacing, objects, dialogue and silence keep one question open: whether professional training frees girls or commodifies them? The conclusion contributes a novel account of career narrative, budgets and rehearsal discipline as aesthetic design and ethical practice for mediators of ballet. Teachers, librarians and caregivers gain questions for pausing, comparing scenes and protecting disagreement. Attention to repetition and variation shows how the book teaches its own way of being read. Attention to work clarifies how pleasure and difficulty cooperate instead of cancelling each other during reading. The argument keeps Pauline, Petrova and Posy Fossil at the centre while refusing to isolate childhood from family, school, neighbourhood or history.",
+      "keywords": [
+        "ballet",
+        "sisters",
+        "work",
+        "London",
+        "ambition"
+      ],
+      "code": "G0mpD2AQkpJ2",
+      "republished": true
+    },
+    {
+      "slug": "nicolas-behr-brasilia-yoghurt-flour-poetry",
+      "title": "Nicolas Behr: Brasilia, Yoghurt with Flour and the Planned City",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:49:00Z",
+      "published_long": "21 December 2026, 15:49 UTC (GMT)",
+      "abstract": "This article examines Nicolas Behr and the poetry of planned city, poverty, humour in contemporary Brazilian writing. Its objective is to explain how the monumental capital is read from the stomach, where planning meets snack and rent. The method combines close reading of Iogurte com farinha (1977), Brasileia desvairada (1979) and Laranja seleta (2007) with analysis of form, circulation and reception. The approach compares slang lyric and parody across the corpus, using yoghurt, superblocks and oranges as evidence. Results show that planned city and poverty are organised by poster poem, producing a distinctive ethics of attention. The findings also reveal a productive tension between humour and ecology, mediated by place, body and memory. This study contributes a novel framework for reading Behr beside city poetry that answers architecture with appetite. In conclusion, the article argues that Behr renews Brazilian poetry by making yoghurt carry historical and intimate weight at once. The conclusion therefore links form, planned city, poverty, humour and public reading in one account. Attention to buses and poverty keeps the argument grounded in textual detail.",
+      "keywords": [
+        "Nicolas Behr",
+        "Brasilia",
+        "poetry",
+        "city",
+        "humour"
+      ],
+      "code": "3VUa4vkUtVog"
+    }
+  ],
   "rejected": [
     {
-      "file": "literature-symbolism-romance-museums-theory-and-application-356818.json",
+      "file": "bandeira-estrela-da-tarde-late-poems.json",
       "reasons": [
-        "theme already published or too similar to published 'literature-reception-narrative-public-libraries-theory-and-application-613' title 'Reception and Narrative in Public Libraries: Theory And Application' (title word overlap 40%/22%, must be under 40%; shared words: ['application', 'theory']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'literature-reception-narrative-public-libraries-theory-and-application-613' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "theme already published or too similar to published 'bandeira-estrela-da-manha-dawn-lyric' title 'Estrela da Manhã: Bandeira and the Dawn After Libertinage' (title word overlap 43%/23%, must be under 40%; shared words: ['bandeira', 'da', 'estrela']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-symbolism-romance-museums-theory-and-application-356818 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'literature-reception-narrative-public-libraries-theory-and-application-613' title 'Reception and Narrative in Public Libraries: Theory And Application' (title word overlap 40%/22%, must be under 40%; shared words: ['application', 'theory']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'literature-reception-narrative-public-libraries-theory-and-application-613' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: bandeira-estrela-da-tarde-late-poems | discipline: Literature | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'bandeira-estrela-da-manha-dawn-lyric' title 'Estrela da Manhã: Bandeira and the Dawn After Libertinage' (title word overlap 43%/23%, must be under 40%; shared words: ['bandeira', 'da', 'estrela']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "nibelungenlied-kriemhild-revenge-honour.json",
+      "file": "nicolau-tolentino-satires-lisbon-ridicule.json",
       "reasons": [
-        "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+        "PDF must be 10-15 pages: 9"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nibelungenlied-kriemhild-revenge-honour | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "nick-joaquin-woman-two-navels-manila-myth.json",
-      "reasons": [
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nick-joaquin-woman-two-navels-manila-myth | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "nickel-boys-ross-whitehead-pov-camera-film.json",
-      "reasons": [
-        "PDF missing title: expected text \"Through Elwood's Eyes: Nickel Boys, Whitehead, and the Ethics of Point of View\" not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nickel-boys-ross-whitehead-pov-camera-film | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Through Elwood's Eyes: Nickel Boys, Whitehead, and the Ethics of Point of View\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nicolau-tolentino-satires-lisbon-ridicule | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 165540,
+  "batch_inbox_bytes": 210766,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-1iwCJPtA9y80",
+    "Dragonfly-G0mpD2AQkpJ2",
+    "Dragonfly-3VUa4vkUtVog"
+  ]
 }
