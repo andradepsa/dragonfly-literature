@@ -1,43 +1,28 @@
 {
-  "approved": [
-    {
-      "slug": "ah-q-turning-a-beating-into-a-spiritual-victory-in-a-novella-by-lu-xun",
-      "title": "Ah Q turning a beating into a spiritual victory in a novella by Lu Xun",
-      "discipline": "Literature",
-      "bncc": "EM13LGG501",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine ah Q turning a beating into a spiritual victory in a novella by Lu Xun, where the spiritual victory as self deception under humiliation and a reading of the village fool as simple comedy compete for interpretive authority. Its method is comparative analysis of declared scenarios in the village of Weizhuang in revolutionary times, coded against a reading of the village fool as simple comedy and weighed against published criticism. Attention falls on the beaten head, on the ancestral temple, and on their contrast under pressure. The result is a finding of uneven pressure, with the spiritual victory as self deception under humiliation holding in most coded scenarios and weakening where the wine shop dominates the scene. Evidence from the queue of hair shows that timing, audience and local knowledge reshape the pattern in ways a purely formal account cannot predict. The conclusion is that the spiritual victory as self deception under humiliation rewards slow reading, that a reading of the village fool as simple comedy remains a necessary partner rather than a defeated rival, and that teaching should name the looted Zhao house explicitly. This original contribution offers a novel framework for readers meeting the pattern in the village of Weizhuang in revolutionary times and beyond it.",
-      "keywords": [
-        "ah q",
-        "spiritual victory",
-        "village",
-        "lu xun"
-      ],
-      "code": "hqKohcr0E38p",
-      "republished": true
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "antonio-jose-silva-puppet-opera-inquisition.json",
+      "file": "antonio-prata-nu-botas-childhood-chronicle-humour.json",
       "reasons": [
-        "PDF must be 10-15 pages: 9"
+        "page/JSON missing reference [8]: expected 'Foley, K. (1999). \"Comparaison n\\'est pas raison\": humour and simile in San-Anton'"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: antonio-jose-silva-puppet-opera-inquisition | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: antonio-prata-nu-botas-childhood-chronicle-humour | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [8]: expected 'Foley, K. (1999). \"Comparaison n\\'est pas raison\": humour and simile in San-Anton'\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "asylum-satire-and-diagnostic-certainty-in-the-alienist-by-machado-de-assis.json",
+      "reasons": [
+        "page/JSON missing reference [6]: expected 'ATHAYDE, A.; DIEGO, M. (2020). \"MACHADO DE ASSIS, HOMEM DE AÇÃO\", \"A HUMANIDADE '",
+        "page/JSON missing reference [8]: expected 'DIXON, P. (2024). OS \"EXTRAS\" SUBALTERNOS DE MACHADO DE ASSIS. Machado de Assis '"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: asylum-satire-and-diagnostic-certainty-in-the-alienist-by-machado-de-assis | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [6]: expected 'ATHAYDE, A.; DIEGO, M. (2020). \"MACHADO DE ASSIS, HOMEM DE AÇÃO\", \"A HUMANIDADE '\n2. page/JSON missing reference [8]: expected 'DIXON, P. (2024). OS \"EXTRAS\" SUBALTERNOS DE MACHADO DE ASSIS. Machado de Assis '\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 87857,
+  "batch_inbox_bytes": 92941,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-hqKohcr0E38p"
-  ]
+  "code_check": []
 }
