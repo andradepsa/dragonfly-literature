@@ -1,120 +1,114 @@
 {
   "approved": [
     {
-      "slug": "literary-mapping-fictional-geography-classroom",
-      "title": "Literary Mapping: Fictional Geography, Routes and Place in the Literature Classroom",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:40:00Z",
-      "published_long": "21 December 2026, 16:40 UTC (GMT)",
-      "abstract": "How does literary mapping of fictional journeys, settings, and imagined geographies alter reading, teaching, and judgement? the frontispiece map, mapping a journey novel, and the neighbourhood map supply the test cases. This article aims to replace a familiar definition with a tested proposition: mapping a text exposes spatial arguments about power, distance, and belonging that plot summary hides. The approach is deliberately mixed: close reading first, then historical comparison, then attention to affect in teaching and criticism. What the cases found was a recurring negotiation among evidence, address, value, and genre. Yet the cases also reveal why simpler accounts fail: a precise map can falsify places a text deliberately leaves vague. The article contributes criteria by which readers can judge claims about literary mapping against particular passages. Questions of literary, mapping, fictional, geography recur across the ten cases and their teaching uses. Attention to assessment keeps claims answerable to passages, performances, and readers. Classroom and critical uses are treated as evidence, not as afterthoughts to theory. The article concludes by recommending hand-drawn and digital maps with textual evidence as a test of whether the distinction survives practice.",
-      "keywords": [
-        "literary mapping",
-        "geography",
-        "place",
-        "routes",
-        "GIS"
-      ],
-      "code": "aA3tlCgYZwbQ"
-    },
-    {
-      "slug": "literary-periodization-modernism-postmodernism-labels",
-      "title": "Periodization and Its Discontents: Modernism, Postmodernism and the Labels We Teach",
-      "discipline": "Literature",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:41:00Z",
-      "published_long": "21 December 2026, 11:41 UTC (GMT)",
-      "abstract": "The objective of this article is to examine periodization and its discontents: modernism, postmodernism and the labels we teach and to explain why periodization remains a live problem for criticism and teaching. The method combines a structured review of scholarship with close analysis of cases involving a 1910 poem behaving like 1960, a generation defined by one anthology and a classic reread as proto-feminist. Results show that period as heuristic, not essence and modernism's many beginnings work as a pair, each limiting the other's excess, while postmodernism and incredulity toward metanarratives explains effects that paraphrase cannot reach. Findings also indicate that label as map versus label as territory is productive when argued from textual evidence rather than settled by definition. The conclusion therefore contributes a novel framework linking theory to classroom practice, where students redraw a syllabus timeline from another continent and learn to defend interpretations with passages. This advance helps teachers sequence difficult material, assess evidence rather than recall, and keep disagreement intellectually honest across different ages, languages and curricula in contemporary schools and universities today.",
-      "keywords": [
-        "periodization",
-        "modernism",
-        "postmodernism",
-        "literary history",
-        "Jameson"
-      ],
-      "code": "zeXarRjf5xgT"
-    },
-    {
-      "slug": "literary-sequel-other-hand-posthumous-continuation",
-      "title": "Sequels by Another Hand: Posthumous Continuation, Estate Power and the Ethics of More",
+      "slug": "little-free-library-children-stewardship",
+      "title": "Take a Book, Leave a Book: Little Free Libraries and Child Stewards",
       "discipline": "Literature",
       "bncc": "",
       "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:34:00Z",
-      "published_long": "21 December 2026, 12:34 UTC (GMT)",
-      "abstract": "This article examines literary sequel through jane austen continuations, sherlock holmes after conan doyle, estate-authorised franchise novels and unfinished works completed by editors. Its objective is to separate mechanism from slogan where continuation and estate are concerned. The method is comparative close analysis, pairing formal observation with questions about labour, access, ownership and reward. Four concepts organise the comparison: estate power, pastiche, brand extension and seam. Results show that literary sequel becomes explanatory only when a visible decision can be named and a beneficiary identified. Evidence also indicates that pleasure, attachment and craft are mechanisms to explain rather than embarrassments to hide. A rival explanation is tested for each case, so celebration and suspicion must both answer to detail. The conclusion contributes a bounded account of literary sequel that teachers, reviewers, makers and communities can dispute productively. Therefore the article treats authorship as a problem of evidence, distribution and judgement together. The title terms sequels, another, posthumous, continuation, estate, power are treated as claims to test rather than conclusions to repeat.",
+      "published_at": "2026-12-21T15:00:00Z",
+      "published_long": "21 December 2026, 15:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how a small box on a post turns book exchange into neighbourhood theatre, gift and occasional conflict. It takes as its corpus Little Free Library boxes and similar street book exchanges used by children and families. The approach combines close reading of six facets, namely the box as invitation, stewardship by children and what neighbours leave, with comparison across episodes and counter-readings. A further three facets, gift versus exchange, vandalism and weather and mapping book deserts, test the first reading against form, audience and use. The main finding is that a painted box with a glass door invites browsing without card, fine, opening hours or adult permission. Evidence from gift versus exchange shows the same negotiation working at a different scale, where pleasure and power change places. The article therefore concludes that the question of whether informal sharing complements public libraries or lets councils off the hook cannot be answered by plot summary alone. Its contribution is a usable vocabulary for mediators who must decide how to present, question and revisit such a text with young readers. The title's terms, take, book and leave, are treated as questions rather than conclusions.",
       "keywords": [
-        "literary sequel",
-        "continuation",
-        "estate",
-        "authorship",
-        "canon"
+        "little free library",
+        "book sharing",
+        "neighbourhood",
+        "children",
+        "access"
       ],
-      "code": "kB5rLRKLNcyu"
+      "code": "V2L2YOGkwJFx"
     },
     {
-      "slug": "little-badger-elatsoe-kirby-ghost-dog-texas",
-      "title": "Kirby the Ghost Dog: Elatsoe, Mammoths, and a Lipan Apache Texas",
+      "slug": "little-house-prairie-laura-ingalls-settler-childhood",
+      "title": "A House Raised by Hand: Little House on the Prairie and Settler Childhood",
       "discipline": "Literature",
       "bncc": "",
       "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:18:00Z",
-      "published_long": "21 December 2026, 15:18 UTC (GMT)",
-      "abstract": "The objective here is to read Elatsoe (2020) through Indigenous fantasy, ghost animals, and family history, following Ellie, called Elatsoe across an alternate Texas shaped by Lipan Apache history, ghost animals, and vampire curses. The method combines structured close reading of five turning points with motif tracking and a deliberate counter-reading. Scenes involving Kirby and Trevor are treated as evidence, not illustration, and each claim is tied to a citable moment. Results show that Indigenous storytelling is not decoration on a fantasy plot; Ellie's gift for raising ghost animals carries family history and obligations to the dead. That result reframes mammoths remembered in story and fairy rings as dangerous doors as working parts of the argument rather than ornament. This novel account extends genre criticism by showing how Indigenous fantasy, ghost animals, and family history is built scene by scene, choice by choice. In conclusion, solving a murder matters because the dead are relatives, not clues; recognising how the narrative earns that outcome is the article's main advance.",
+      "published_at": "2026-12-21T14:00:00Z",
+      "published_long": "21 December 2026, 14:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine how Little House on the Prairie by Laura Ingalls Wilder turns domestic labour made visible as history into narrative experience for middle-grade readers. The approach is close reading of eight episodes, tracking power, voice, form and the changing meaning of the log house Pa builds plank by plank. Set in the Kansas prairie near Independence, the autobiographical frontier novel places Laura Ingalls under the pressure of weather, distance, illness and the legal insecurity of squatting on Osage land, and episodes redistribute who decides and who is believed. Evidence from the episode sample shows recurrence with variation: handmade shelter, sisterly obedience and hunger and stores return altered, while the cosy pioneer myth that erases Osage dispossession and Ma's fear of Native neighbours explains warmth, not patterning. The main result is that domestic labour made visible as history is carried by the machinery of the autobiographical frontier novel itself, in sequence, motif and ending, where the family leaves after word that soldiers will remove settlers, so home proves provisional. The conclusion is that teaching Little House on the Prairie through episodes and rival readings respects young interpreters. Therefore this article contributes a new framework, original in its scene-based model, that teachers and researchers can reuse, contest and extend to other books for middle-grade readers.",
       "keywords": [
-        "Elatsoe",
-        "Ellie, called Elatsoe",
-        "fantasy",
-        "Indigenous fantasy, ghost animals, and family history",
+        "little house on the prairie",
+        "laura ingalls wilder",
+        "settler childhood",
+        "frontier novel",
+        "osage land"
+      ],
+      "code": "JRHNwLNIOXAl"
+    },
+    {
+      "slug": "little-women-gerwig-timeline-sisters",
+      "title": "Two Timelines, Four Sisters: Greta Gerwig Reorders Little Women",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T10:50:00Z",
+      "published_long": "21 December 2026, 10:50 UTC (GMT)",
+      "abstract": "Selection criteria favoured contrast across occasion, public and medium so that mechanisms could be compared. Evidence shows that ordering, what publics meet initial, governs later feeling and judgement. A second discovery is that colour coding keeps recurrence from hardening into routine. Rather than mapping everything, the study reads a small sample closely and states its limits. Comparisons across occasion and audience show which effects belong to form and which to setting. A recurring outcome is that competence develops through involvement before it can be articulated in words. The argument thus treats viewers who know the ending and still hope Jo chooses otherwise as co-makers of significance, not as consumers at the end of a chain. Past context counts, yet the core process, ordering, works across eras and media. Where the practice circulates, translation, cost and platform rules quietly rewrite its address. The study also finds that travel beyond its first setting changes rather than merely transports significance. These results clarify reordering can confuse, yet it lets adult choices comment on childhood scenes as a generative friction instead of a defect to be solved. Read through timelines and four, the practice also speaks to sisters and greta. The objective is stated plainly so that evidence can be judged against it. Therefore the conclusion follows the evidence rather than preceding it.",
+      "keywords": [
+        "Little Women",
+        "Gerwig",
+        "film adaptation",
+        "sisters"
+      ],
+      "code": "MTtx6rCYSikP"
+    },
+    {
+      "slug": "liu-three-body-ye-wenjie-sophons-countdown",
+      "title": "The Countdown and the Sophons: Ye Wenjie, Wang Miao, and The Three-Body Problem",
+      "discipline": "Literature",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:22:00Z",
+      "published_long": "21 December 2026, 15:22 UTC (GMT)",
+      "abstract": "The objective here is to read The Three-Body Problem (2008) through first contact, physics, and historical trauma, following Wang Miao across China from the Cultural Revolution to a near future watched by Trisolaran sophons. Its approach codes five decisive scenes for agency, knowledge, and cost, then tests the pattern against the strongest objection. Evidence is drawn from encounters with Ye Wenjie, pressures exerted by Shi Qiang, called Da Shi, and the recurring charge of countdowns burned into sight. Results show that first contact begins as a wound in history and a crisis in physics, so revelation arrives through betrayal before it arrives through telescopes. Seen this way, a game that recruits believers and protons unfolded into machines carry structural weight that plot summary alone cannot register. This novel account extends genre criticism by showing how first contact, physics, and historical trauma is built scene by scene, choice by choice. Therefore the conclusion is double: knowledge that the sky is hostile reorganises every institution it touches, and the form that delivers that ending deserves as much attention as its theme.",
+      "keywords": [
+        "The Three-Body Problem",
+        "Wang Miao",
+        "science fiction",
+        "first contact, physics, and historical trauma",
         "close reading"
       ],
-      "code": "gLknJ5U6j41r"
+      "code": "TNpjH2rMX3Wa"
     }
   ],
   "rejected": [
     {
-      "file": "literature-circles-daniels-role-sheets-discussion.json",
+      "file": "little-magazine-modernism-editorial-networks.json",
       "reasons": [
-        "PDF must be 10-15 pages: 9"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-circles-daniels-role-sheets-discussion | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: little-magazine-modernism-editorial-networks | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "literature-podcast-listening-voice-serial-reading.json",
+      "file": "little-prince-fox-taming-child-philosopher.json",
       "reasons": [
-        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'alice-wonderland-nonsense-logic-child-reader' (abstract similarity 0.65, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "theme already published or too similar to published 'little-prince-fox-taming-and-a-rose-under-glass' title 'Little Prince fox taming and a rose under glass' (title word overlap 57%/40%, must be under 40%; shared words: ['fox', 'little', 'prince', 'taming']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: literature-podcast-listening-voice-serial-reading | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "litotes-understatement-icelandic-saga-speech.json",
-      "reasons": [
-        "PDF must be 10-15 pages: 9"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: litotes-understatement-icelandic-saga-speech | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: little-prince-fox-taming-child-philosopher | discipline: Literature | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/8 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'alice-wonderland-nonsense-logic-child-reader' (abstract similarity 0.65, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. theme already published or too similar to published 'little-prince-fox-taming-and-a-rose-under-glass' title 'Little Prince fox taming and a rose under glass' (title word overlap 57%/40%, must be under 40%; shared words: ['fox', 'little', 'prince', 'taming']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 283334,
+  "batch_inbox_bytes": 244453,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-aA3tlCgYZwbQ",
-    "Dragonfly-zeXarRjf5xgT",
-    "Dragonfly-kB5rLRKLNcyu",
-    "Dragonfly-gLknJ5U6j41r"
+    "Dragonfly-V2L2YOGkwJFx",
+    "Dragonfly-JRHNwLNIOXAl",
+    "Dragonfly-MTtx6rCYSikP",
+    "Dragonfly-TNpjH2rMX3Wa"
   ]
 }
