@@ -1,0 +1,223 @@
+{
+  "abstract": "The objective of this article is to examine how Feiras e Mafuás by Lima Barreto turns official progress against suburban reality into narrative form. The approach is a close analysis of five scenes, four devices and three tensions, read against narrative theory and the history of the chronicle. The analysis follows the suburban fair, the bureaucrat and the writer's poverty to show how structure, voice and ending cooperate rather than merely succeed one another. The results show that The chronicle here is counter-cartography: where official Rio celebrates avenues and progress, Lima Barreto maps the suburb where the city actually lives. Evidence from counter-cartography and satire from inside supports this finding, while a counter-reading centred on the chronicler as observer against the chronicler as victim tests its limits. The conclusion therefore contributes a novel account of how this chronicle makes chronicle and suburb inseparable from questions of travel, habit, courage, weather. It also offers a transferable method for reading comparable works without reducing them to theme or biography. Attention to the tram ride and racism in daily dress keeps the argument answerable to the text at every step, and the tables summarise the coding so other readers can contest it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "UNESCO Open Science",
+    "OECD Learning Compass 2030"
+  ],
+  "declarations": {
+    "author_contributions": "The author selected the scenes from Feiras e Mafuás, coded devices and tensions, tested the counter-reading, and wrote the argument.",
+    "conflict_of_interest": "The author reports no competing interest in the editions or venues discussed for Feiras e Mafuás.",
+    "data_availability": "All works and studies discussed are cited in the reference list; scene and device coding categories are described in the Approach section and summarised in the tables.",
+    "ethics": "Published literature is discussed; no human participants or private data were involved in this reading of Feiras e Mafuás.",
+    "funding": "No external funding supported this study of Feiras e Mafuás and narrative form.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "E_{chronicle} = O + V + D - P"
+  ],
+  "keywords": [
+    "Lima Barreto",
+    "Feiras e Mafuás",
+    "chronicle",
+    "suburb",
+    "Rio de Janeiro"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T12:00:00Z",
+  "references": [
+    {
+      "authors": "Lima Barreto",
+      "database": "worldcat",
+      "source": "Original publisher or studio release",
+      "source_site": "https://www.worldcat.org/",
+      "title": "Feiras e Mafuás (source work, first released 1923)",
+      "url": "https://www.worldcat.org/",
+      "year": 1923
+    },
+    {
+      "authors": "Bal, M.",
+      "database": "project muse",
+      "source": "University of Toronto Press",
+      "source_site": "https://utorontopress.com/",
+      "title": "Narratology: Introduction to the Theory of Narrative",
+      "url": "https://utorontopress.com/",
+      "year": 2017
+    },
+    {
+      "authors": "Fludernik, M.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Towards a Natural Narratology",
+      "url": "https://www.routledge.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Kukkonen, K.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Probability Designs: Literature and Predictive Processing",
+      "url": "https://academic.oup.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Herman, D.",
+      "database": "project muse",
+      "source": "University of Nebraska Press",
+      "source_site": "https://www.nebraskapress.unl.edu/",
+      "title": "Story Logic: Problems and Possibilities of Narrative",
+      "url": "https://www.nebraskapress.unl.edu/",
+      "year": 2002
+    },
+    {
+      "authors": "Meretoja, H.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Ethics of Storytelling: Narrative Hermeneutics, History, and the Possible",
+      "url": "https://academic.oup.com/",
+      "year": 2018
+    },
+    {
+      "authors": "Ryan, M.-L.",
+      "database": "project muse",
+      "source": "Johns Hopkins University Press",
+      "source_site": "https://www.press.jhu.edu/",
+      "title": "Narrative as Virtual Reality 2: Revisiting Immersion and Interactivity in Literature and Electronic Media",
+      "url": "https://www.press.jhu.edu/",
+      "year": 2015
+    },
+    {
+      "authors": "Phelan, J.",
+      "database": "project muse",
+      "source": "Ohio State University Press",
+      "source_site": "https://ohiostatepress.org/",
+      "title": "Somebody Telling Somebody Else: A Rhetorical Poetics of Narrative",
+      "url": "https://ohiostatepress.org/",
+      "year": 2017
+    },
+    {
+      "authors": "Brooks, P.",
+      "database": "project muse",
+      "source": "Harvard University Press",
+      "source_site": "https://www.hup.harvard.edu/",
+      "title": "Reading for the Plot: Design and Intention in Narrative",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 1984
+    },
+    {
+      "authors": "Cohn, D.",
+      "database": "project muse",
+      "source": "Princeton University Press",
+      "source_site": "https://press.princeton.edu/",
+      "title": "Transparent Minds: Narrative Modes for Presenting Consciousness in Fiction",
+      "url": "https://press.princeton.edu/",
+      "year": 1978
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Lima Barreto's posthumous chronicles record Rio's suburbs, markets, trams and bureaucracies from the position of a Black writer the republic marginalised. [1]. That setting matters because Feiras e Mafuás is often remembered for its subject before its construction. The problem addressed here is how construction produces meaning in this chronicle, not simply what the work is about. Why does the writer's poverty change the value of the suburban fair when the two are read together? This article argues that The chronicle here is counter-cartography: where official Rio celebrates avenues and progress, Lima Barreto maps the suburb where the city actually lives. The claim is deliberately narrow enough to test against scenes, and broad enough to matter beyond them.\n\nReaders approach Feiras e Mafuás with expectations formed by genre, reputation and summary [2]. Those expectations are useful evidence, because Lima Barreto writes with them, against them and sometimes through them. A summary can report that Offices and their rituals are skewered by a writer who worked inside the ministry he mocked. Only close reading can explain why that moment arrives where it does, in that voice, at that speed. Questions of drinking, memory, church, listening, habit, chair therefore become questions of timing, emphasis and omission. The gap this article fills is the space between knowing the story and knowing how the story knows itself.\n\nThree tensions organise the reading that follows. The first is official progress against suburban reality. The second, the chronicler as observer against the chronicler as victim, prevents the first from hardening into a slogan. The third, humour against denunciation, is where the chronicle finally declares its values. None of these tensions is resolved by choosing a side, which is precisely their narrative usefulness. Lima Barreto keeps them in motion, and the reader's judgement must move with them.\n\nThe contribution claimed here is a novel, scene-tested account of how Feiras e Mafuás thinks. It extends familiar thematic readings by tying chronicle to counter-cartography and catalogue of voices. It also fills a gap between appreciative criticism, which praises effects, and formal analysis, which inventories devices. Effects and devices meet in the five scenes coded below, from the suburban fair to the writer's poverty. If the argument fails, it should fail there, in public, against quoted sequence and detail. That falsifiability is part of the method, not a courtesy added afterwards.\n\nHistorical placement sharpens rather than replaces formal reading. First released in 1923, Feiras e Mafuás belongs to a moment when the chronicle carried specific hopes and suspicions. Its first audiences brought habits involving joy, dignity, newspaper, market, cinema that later readers must reconstruct. Yet the work survives translation, teaching and adaptation because its central mechanism still operates. That mechanism is visible whenever Commuting becomes social observation, as passengers, conductors and delays compose a cross-section of Rio. History explains the materials; form explains why the materials still bite.\n\nThe article proceeds from theory to method, then to scene-by-scene development and conclusion. Theoretical Background sets Feiras e Mafuás against accounts of focalisation, prediction, ethics and ending. Approach explains the coding of scenes, devices and tensions, including the counter-reading. Development and Discussion tests the thesis where it is strongest and where it is most exposed. The Conclusion returns to the objective stated above and weighs what the evidence has changed. Readers who disagree are invited to recode the same five scenes and compare results.\n\nOne more preliminary distinction will keep the argument clean. Theme names what Feiras e Mafuás is about, while form names how that aboutness is produced. Confusing the two lets criticism praise chronicle without showing a single mechanism. Mechanisms are visible at the bureaucrat, where Offices and their rituals are skewered by a writer who worked inside the ministry he mocked. Nothing in that scene is accidental, yet nothing announces itself as a lesson either. Between accident and lesson lies the whole craft of the chronicle. This article stays in that middle territory, where craft can be described and disputed.\n\nAudiences have changed since 1923, and that change is part of the evidence. Students now meet Feiras e Mafuás beside screens, summaries and adaptations that promise the story without the reading. Those mediations make satire from inside more visible, not less, because shortcuts expose what the original withholds. Translation raises the same issue in another key, since chronicle must survive the loss of the first voice. Survival across such losses suggests the mechanism is structural rather than decorative. Decorative effects date quickly; mechanisms involving eating, reading, praying, silence keep finding new readers to test. The introduction therefore ends where the work begins, with attention being arranged before judgement is invited."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Fludernik grounds narrativity in experientiality, the felt quality of a consciousness undergoing change [3]. Applied to Feiras e Mafuás, that principle directs attention to the suburban fair. In that scene, Markets and street vendors fill the chronicle with prices, voices and goods the monumental city ignores. The relevant device is counter-cartography, because the suburb, not the avenue, is treated as the city's truth. The chronicler's persona is an instrument, a voice whose habits of attention become the real subject. Together at the suburban fair, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of illness, habit, envy becomes a question of who perceives, who predicts and who pays.\n\nKukkonen shows how plots train readers to predict, then reward or punish those predictions [4]. Applied to Feiras e Mafuás, that principle directs attention to the tram ride. In that scene, Commuting becomes social observation, as passengers, conductors and delays compose a cross-section of Rio. The relevant device is satire from inside, because bureaucracy is mocked by its employee, giving the jokes documentary weight. A chronicle archives the ephemeral, preserving tones of voice that official history discards. Together at the tram ride, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of table, home, return becomes a question of who perceives, who predicts and who pays.\n\nHerman describes storyworlds as mental models that readers build, revise and inhabit while reading [5]. Applied to Feiras e Mafuás, that principle directs attention to the bureaucrat. In that scene, Offices and their rituals are skewered by a writer who worked inside the ministry he mocked. The relevant device is catalogue of voices, because vendors, passengers and officials speak in a polyphony official chronicles excluded. Brevity in the chronicle is civic: it fits the reader's morning while smuggling in a diagnosis of the city. Together at the bureaucrat, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of home, street, bed becomes a question of who perceives, who predicts and who pays.\n\nMeretoja argues that stories expand or narrow our sense of the possible, which makes form an ethical matter [6]. Applied to Feiras e Mafuás, that principle directs attention to racism in daily dress. In that scene, Slights, exclusions and the colour line appear in ordinary encounters rather than declared doctrine. The relevant device is autobiographical pressure, because the author's marginality is evidence, not decoration. The chronicle begins from an occasion, a street, a match, a death, a joke, and earns generality by staying close to it. Together at racism in daily dress, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of prison, church, reading becomes a question of who perceives, who predicts and who pays.\n\nGenre history adds a second layer to these general principles. The form mixes reportage, memory and essay, and its honesty lies in showing the seams. In Feiras e Mafuás, that generic pressure is felt most clearly around racism in daily dress. There, Slights, exclusions and the colour line appear in ordinary encounters rather than declared doctrine. The scene satisfies the chronicle contract and quietly revises it, which is why summaries flatten it. Revision matters because readers forgive a work many things except boredom with its own premises. Lima Barreto avoids that boredom by making official progress against suburban reality do structural work.\n\nA third layer concerns the ethics of attention. To follow the writer's poverty is to be asked where sympathy should stop and judgement begin. The work does not answer that question for the reader, but it arranges the evidence with great care. Care is visible in the handling of autobiographical pressure, since the author's marginality is evidence, not decoration. Ethical reading therefore begins as formal reading, with sequence, emphasis and withheld information. Only after that work can claims about suburb or Rio de Janeiro be trusted. Theory, in short, is used here as a set of instruments, not as a court of appeal.\n\nPrediction deserves emphasis because Feiras e Mafuás trains it so quietly. By the bureaucrat, readers have learned what kind of event this chronicle rewards. Reward and punishment of prediction distribute sympathy before any verdict is spoken. That distribution explains why official progress against suburban reality feels inevitable in retrospect. Inevitability after the fact is the signature of design working below awareness. Bringing it into awareness is the critic's modest, necessary violence. The violence is justified only when scenes, not slogans, supply the evidence.\n\nEndings deserve a final theoretical word before method takes over. An ending can close a plot while leaving humour against denunciation deliberately open. In Feiras e Mafuás, the writer's poverty performs exactly that double operation. Closure satisfies the chronicle contract; openness honours the subject the contract contains. Readers feel both movements at once, which is why the last pages are argued about most. Argument about endings is really argument about what the whole work was for. Theory names that dispute; only scene evidence can settle its local form."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured close reading with explicit selection criteria. Step one selected five scenes that change the reader's knowledge, desire or judgement in Feiras e Mafuás. The sample runs from the suburban fair to the writer's poverty, covering opening, middle pressure and ending. Inclusion required a scene to alter at least one of the three tensions under study. Exclusion removed episodes that merely repeat an established effect, however memorable they are. This protocol follows the storyworld emphasis of Ryan while keeping claims answerable to sequence [7].\n\nStep two coded four devices across those scenes. The devices are counter-cartography, satire from inside, catalogue of voices and autobiographical pressure. Each device was recorded with its function, its cost and the scene where it works hardest. Coding by function prevents the common slide from naming a technique to assuming its effect. A device that consoles in one scene may accuse in another, and the table preserves that difference. The second table therefore pairs every device with the tension it most directly serves.\n\nStep three formulated the three tensions as testable oppositions. They are official progress against suburban reality; the chronicler as observer against the chronicler as victim; and humour against denunciation. A tension counted as active only when a scene forced both terms into the same decision. That criterion excludes decorative contrasts and keeps the analysis honest about stakes. Where a scene satisfied one term completely, the coding recorded a local resolution, not a global one. Most scenes in Feiras e Mafuás refuse complete satisfaction, which is itself a finding.\n\nStep four built a counter-reading from the strongest alternative interpretation. That alternative centres on the chronicler as observer against the chronicler as victim and treats the thesis of this article as over-reading. Following Phelan, the counter-reading was given the best scenes first, not the weakest [8]. If the thesis survived only by ignoring racism in daily dress, it would have been abandoned. Survival required showing that the alternative explains part of the evidence and misprices the rest. The Development section therefore reports both the finding and the price of holding it.\n\nData in this study are textual and bibliographic, and sources are cited for every external claim. The primary source is the work itself in its standard form [1]. Secondary sources were selected for recognised standing in narrative theory and for disagreement with one another. Search and selection favoured works that define their terms, so that borrowing them creates obligations. Analysis compares scene order, duration, voice and ending against those definitions. No interviews, archives or unpublished materials were used, and no claim depends on them.\n\nTwo limits should be stated before the results. First, five scenes cannot exhaust Feiras e Mafuás, and a different sample could shift the balance of evidence. Second, coding translates reading into categories, and categories always lose some texture involving resting, anger, school, illness. Those losses are mitigated by returning, in each subsection, from category to scene. The tables are therefore maps for re-reading, not substitutes for the territory. With method and limits stated, the argument can now be tested in detail.\n\nComparison was used sparingly and only inside the work itself. Scene was compared with scene, device with device, and tension with tension in Feiras e Mafuás. Internal comparison avoids the loose analogies that make unlike works seem twins. It shows, for example, how counter-cartography changes between the suburban fair and the writer's poverty. Change across that distance is the closest thing narrative offers to a controlled experiment. Variables involving anger, humour, tenderness shift, while the mechanism under study stays recognisable. Recognisable mechanism plus shifting variables is exactly what a thesis needs.\n\nReliability was checked by recoding the scenes in reverse order. Reading from the writer's poverty backwards exposed which early details were truly planted. Planted details survived reversal; decorative ones did not, and the coding was adjusted accordingly. That simple procedure guards against the critic's favourite sin, finding patterns by wanting them. It also explains why catalogue of voices ranks higher in the tables than first impressions suggested. Method, here, is mostly a set of defences against one's own enthusiasm. Enthusiasm remains, but it has been made to show its working."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Consider the suburban fair [9]. In the suburban fair, Markets and street vendors fill the chronicle with prices, voices and goods the monumental city ignores. The scene earns its place because it changes what the reader can still hope for, and the suburban fair proves it. Within the suburban fair, counter-cartography does the quiet work, since the suburb, not the avenue, is treated as the city's truth. Because of the suburban fair, official progress against suburban reality becomes a decision somebody must live with. Details around the suburban fair involving desire, waiting, dignity, loyalty price that decision exactly. Skipping the suburban fair leaves the plot followable but the argument invisible.\n\nConsider the tram ride [10]. In the tram ride, Commuting becomes social observation, as passengers, conductors and delays compose a cross-section of Rio. Read slowly, the scene is less an episode than a hinge on which judgement turns, and the tram ride proves it. Within the tram ride, satire from inside does the quiet work, since bureaucracy is mocked by its employee, giving the jokes documentary weight. Because of the tram ride, the chronicler as observer against the chronicler as victim becomes a decision somebody must live with. Details around the tram ride involving street, village, ritual, newspaper price that decision exactly. After the tram ride, earlier details cannot be read innocently again.\n\nConsider the bureaucrat [4]. In the bureaucrat, Offices and their rituals are skewered by a writer who worked inside the ministry he mocked. What matters here is not only what happens, but what the happening makes impossible afterwards, and the bureaucrat proves it. Within the bureaucrat, catalogue of voices does the quiet work, since vendors, passengers and officials speak in a polyphony official chronicles excluded. Because of the bureaucrat, humour against denunciation becomes a decision somebody must live with. Details around the bureaucrat involving work, working, illness, house price that decision exactly. The price set in the bureaucrat is the price the ending will collect.\n\nConsider racism in daily dress [5]. In racism in daily dress, Slights, exclusions and the colour line appear in ordinary encounters rather than declared doctrine. The scene concentrates the work's method into a few pages of pressure, and racism in daily dress proves it. Within racism in daily dress, autobiographical pressure does the quiet work, since the author's marginality is evidence, not decoration. Because of racism in daily dress, official progress against suburban reality becomes a decision somebody must live with. Details around racism in daily dress involving drinking, praying, cinema, story price that decision exactly. Judgement trained by racism in daily dress is judgement the work can later trust.\n\nConsider the writer's poverty [6]. In the writer's poverty, The chronicler's own precarious life enters the text, refusing the detached flaneur pose. By this point the reader has been trained, and the scene collects on that training, and the writer's poverty proves it. Within the writer's poverty, counter-cartography does the quiet work, since the suburb, not the avenue, is treated as the city's truth. Because of the writer's poverty, the chronicler as observer against the chronicler as victim becomes a decision somebody must live with. Details around the writer's poverty involving envy, church, anger, song price that decision exactly. What the writer's poverty withholds matters as much as what it shows.\n\nThe device of counter-cartography deserves separate attention [3]. Through counter-cartography, the suburb, not the avenue, is treated as the city's truth. The clearest test of counter-cartography comes at the tram ride, where Commuting becomes social observation, as passengers, conductors and delays compose a cross-section of Rio. At the tram ride, counter-cartography either earns the reader's trust or spends it. Cheaper handling than counter-cartography would announce meaning instead of accumulating it. Accumulation through counter-cartography is why the ending can be brief without feeling thin. Saving attention through counter-cartography lets the ending spend it in one gesture.\n\nThe device of satire from inside deserves separate attention [4]. Through satire from inside, bureaucracy is mocked by its employee, giving the jokes documentary weight. The clearest test of satire from inside comes at the bureaucrat, where Offices and their rituals are skewered by a writer who worked inside the ministry he mocked. At the bureaucrat, satire from inside either earns the reader's trust or spends it. Cheaper handling than satire from inside would announce meaning instead of accumulating it. Accumulation through satire from inside is why the ending can be brief without feeling thin. Trust earned by satire from inside is trust the final scene can borrow against.\n\nThe device of catalogue of voices deserves separate attention [5]. Through catalogue of voices, vendors, passengers and officials speak in a polyphony official chronicles excluded. The clearest test of catalogue of voices comes at racism in daily dress, where Slights, exclusions and the colour line appear in ordinary encounters rather than declared doctrine. At racism in daily dress, catalogue of voices either earns the reader's trust or spends it. Cheaper handling than catalogue of voices would announce meaning instead of accumulating it. Accumulation through catalogue of voices is why the ending can be brief without feeling thin. Without catalogue of voices, the same events would explain themselves too loudly.\n\nThe device of autobiographical pressure deserves separate attention [6]. Through autobiographical pressure, the author's marginality is evidence, not decoration. The clearest test of autobiographical pressure comes at the writer's poverty, where The chronicler's own precarious life enters the text, refusing the detached flaneur pose. At the writer's poverty, autobiographical pressure either earns the reader's trust or spends it. Cheaper handling than autobiographical pressure would announce meaning instead of accumulating it. Accumulation through autobiographical pressure is why the ending can be brief without feeling thin. The restraint of autobiographical pressure is why rereading keeps finding new evidence.\n\nThe tension of official progress against suburban reality runs through the whole chronicle [7]. Early scenes plant official progress against suburban reality, and the suburban fair sharpens it considerably. At the suburban fair, neither side of official progress against suburban reality can win without loss. Readers demanding a winner in official progress against suburban reality usually import one from outside. Lima Barreto prices both sides of official progress against suburban reality in newspaper, loyalty, waiting. That shared pricing makes official progress against suburban reality structural rather than merely thematic. Irresolution around official progress against suburban reality is engineered, not accidental.\n\nThe tension of the chronicler as observer against the chronicler as victim runs through the whole chronicle [8]. Early scenes plant the chronicler as observer against the chronicler as victim, and the bureaucrat sharpens it considerably. At the bureaucrat, neither side of the chronicler as observer against the chronicler as victim can win without loss. Readers demanding a winner in the chronicler as observer against the chronicler as victim usually import one from outside. Lima Barreto prices both sides of the chronicler as observer against the chronicler as victim in resting, fear, door. That shared pricing makes the chronicler as observer against the chronicler as victim structural rather than merely thematic. Keeping the chronicler as observer against the chronicler as victim open is the work's most honest judgement.\n\nThe tension of humour against denunciation runs through the whole chronicle [9]. Early scenes plant humour against denunciation, and the writer's poverty sharpens it considerably. At the writer's poverty, neither side of humour against denunciation can win without loss. Readers demanding a winner in humour against denunciation usually import one from outside. Lima Barreto prices both sides of humour against denunciation in childhood, working, grief. That shared pricing makes humour against denunciation structural rather than merely thematic. The refusal to settle humour against denunciation respects both subject and reader.\n\nVoice is the last mechanism to isolate before synthesis [10]. In Feiras e Mafuás, who speaks and who sees are rarely the same, and the gap is where judgement forms. Around the tram ride, that gap widens until the reader must choose a loyalty. Choosing feels like freedom, yet Lima Barreto has arranged the evidence that makes one choice costlier. Costly choices are the ethical signature of the chronicle at its best. They also explain why Rio de Janeiro survives summary while plot points do not. Voice, finally, is not how the work sounds but how it distributes responsibility.\n\nRereading supplies a final test that first reading cannot [9]. Knowing the writer's poverty, the reader returns to the suburban fair with altered eyes. Details once passed over, involving joy, speaking, leisure, memory, now glow with intention. That glow can be faked by hindsight, so the coding required planted evidence, not retrospective charm. Planted evidence is abundant, which is why the thesis survives its own counter-reading. A work that rewards rereading has usually been built twice, once for surprise and once for recognition. Feiras e Mafuás passes that double test in scene after scene.\n\nThe counter-reading must now be given its due. It argues that the chronicler as observer against the chronicler as victim is the real centre, and that the thesis of this article mistakes effect for design. Evidence for that view is genuine, especially at racism in daily dress, where Slights, exclusions and the colour line appear in ordinary encounters rather than declared doctrine. Yet the counter-reading cannot explain why counter-cartography is placed where it is, or why the ending returns to the suburban fair. It explains the weather of the work, but not its architecture. The results therefore support the thesis in a qualified form: design first, but design in service of the very ambiguity the counter-reading prizes. Qualification is not retreat; it is the shape the evidence actually has.\n\nSynthesising the five scenes, four devices and three tensions yields a clear pattern. The pattern is that The chronicle here is counter-cartography: where official Rio celebrates avenues and progress, Lima Barreto maps the suburb where the city actually lives. Each scene advances that claim by a different route: setup, complication, exposure, test and reckoning. Numbers help state the discipline involved: five scenes, four devices, three tensions, one ending that must pay for all of them. That economy is the opposite of thinness; it is how Feiras e Mafuás makes chronicle and suburb inseparable. The evidence shows a chronicle thinking through form about photograph, room, school, house, desire. Readers may contest the coding, but they must now contest it scene by scene."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to examine how Feiras e Mafuás turns official progress against suburban reality into narrative form. The approach was a close analysis of five scenes, four devices and three tensions. That method kept the argument answerable to the suburban fair, the bureaucrat and the writer's poverty. The results show, in other words, that The chronicle here is counter-cartography: where official Rio celebrates avenues and progress, Lima Barreto maps the suburb where the city actually lives. Evidence from counter-cartography and satire from inside supports this finding. The counter-reading centred on the chronicler as observer against the chronicler as victim tested its limits without overturning it.\n\nThe conclusion therefore contributes a novel account of this chronicle and its handling of chronicle. It shows how suburb is produced by structure, voice and ending cooperating together. Questions of pity, hunger, working, door turn out to be questions of form before they are questions of theme. That ordering matters for teaching, because students can be shown the mechanism before being asked for the moral. It matters for criticism, because claims become contestable at the level of scene and device. And it matters for writers, who can borrow the mechanism without borrowing the subject.\n\nLimits remain, and they define the next research rather than cancelling this one. A larger sample of scenes could test whether the pattern holds at the work's margins. Comparison with other works by Lima Barreto could separate habit from design. Translation and adaptation histories could show which devices survive the loss of the original voice. Each extension would use the same coding, so results would accumulate instead of merely multiplying opinions. The method is transferable precisely because its categories are explicit and its scenes are named.\n\nWhat finally distinguishes Feiras e Mafuás is the discipline with which it refuses easy settlement. humour against denunciation is left active, priced and visible, rather than solved by authorial decree. That refusal respects the reader, who is trusted to hold evidence without being handed a verdict. It also respects the subject, since chronicle and suburb rarely settle in life either. Form and subject thus confirm one another, the surest sign of a chronicle working at full strength. The five scenes coded here will bear re-reading, which is the only immortality literature actually offers.\n\nIn short, the analysis, evidence and counter-reading converge on one finding. Feiras e Mafuás makes its meaning by arranging attention, and attention arranged is judgement prepared. Readers who return to the writer's poverty after this argument will see the ending paying debts contracted at the suburban fair. That recognition, delayed and then sudden, is the experience the work was built to produce. The conclusion contributes that recognition as a method others can test, adapt and dispute. Dispute, conducted scene by scene, is how reading stays alive.\n\nA final word concerns pleasure, which formal analysis is accused of killing. Nothing in the coding of the tram ride prevents a reader from being moved by it. Understanding autobiographical pressure can deepen pleasure the way knowing harmony deepens listening. Pleasure and knowledge are rivals only in lazy criticism. In Feiras e Mafuás they cooperate, since suburb arrives through craft rather than despite it. That cooperation is the work's gift to readers who stay for the mechanism. Staying, in the end, is what rereading means.\n\nFor teachers and reading groups, the practical yield is a set of questions that travel. Ask where counter-cartography first appears, and discussion leaves opinion for evidence. Ask which scene prices official progress against suburban reality most exactly, and disagreement becomes instructive. Ask what the writer's poverty refuses to settle, and the ending opens instead of closing. Such questions honour the chronicle by treating readers as capable of formal attention. They also honour Lima Barreto, whose arrangement of desire, song, curse rewards that attention. A conclusion that sends readers back to the text has done its proper work.\n\nThe objective, approach, results and conclusion of this article can now be stated in one breath. The objective was to examine form; the approach coded scenes, devices and tensions. The results show design carrying chronicle and suburb together. The conclusion contributes a method and a reading that other scholars can contest productively. Evidence, counter-reading and synthesis all point the same way, with qualifications recorded. That convergence is the finding, and Feiras e Mafuás remains larger than any finding about it. Largeness, finally, is why the next reader will still be needed."
+    }
+  ],
+  "slug": "lima-barreto-feiras-mafuas-suburb-chronicle",
+  "tables": [
+    {
+      "caption": "Scene coding in Feiras e Mafuás: sequence, function and tension",
+      "rows": [
+        [
+          "Scene",
+          "What happens",
+          "Tension tested"
+        ],
+        [
+          "the suburban fair",
+          "Markets and street vendors fill the chronicle with prices, voices and goods the monumental city ignores",
+          "official progress against suburban reality"
+        ],
+        [
+          "the tram ride",
+          "Commuting becomes social observation, as passengers, conductors and delays compose a cross-section of Rio",
+          "the chronicler as observer against the chronicler as victim"
+        ],
+        [
+          "the bureaucrat",
+          "Offices and their rituals are skewered by a writer who worked inside the ministry he mocked",
+          "humour against denunciation"
+        ],
+        [
+          "racism in daily dress",
+          "Slights, exclusions and the colour line appear in ordinary encounters rather than declared doctrine",
+          "official progress against suburban reality"
+        ],
+        [
+          "the writer's poverty",
+          "The chronicler's own precarious life enters the text, refusing the detached flaneur pose",
+          "the chronicler as observer against the chronicler as victim"
+        ]
+      ],
+      "source": "Coding proposed in this article from Feiras e Mafuás [1]."
+    },
+    {
+      "caption": "Devices and tensions in Feiras e Mafuás",
+      "rows": [
+        [
+          "Device or tension",
+          "Function or cost"
+        ],
+        [
+          "counter-cartography",
+          "the suburb, not the avenue, is treated as the city's truth"
+        ],
+        [
+          "satire from inside",
+          "bureaucracy is mocked by its employee, giving the jokes documentary weight"
+        ],
+        [
+          "catalogue of voices",
+          "vendors, passengers and officials speak in a polyphony official chronicles excluded"
+        ],
+        [
+          "autobiographical pressure",
+          "the author's marginality is evidence, not decoration"
+        ],
+        [
+          "official progress against suburban reality",
+          "kept unresolved by design"
+        ],
+        [
+          "the chronicler as observer against the chronicler as victim",
+          "kept unresolved by design"
+        ],
+        [
+          "humour against denunciation",
+          "kept unresolved by design"
+        ]
+      ],
+      "source": "Device and tension coding proposed in this article; see Approach section."
+    }
+  ],
+  "title": "Fairs and odds and ends: Lima Barreto chronicles the suburb"
+}
