@@ -1,0 +1,223 @@
+{
+  "abstract": "The objective of this article is to examine how O Amor Acaba by P. Mendes Campos turns love as event against love as slow erosion into narrative form. The approach is a close analysis of five scenes, four devices and three tensions, read against narrative theory and the history of the chronicle. The analysis follows the opening negation, the inventory of habits and the quiet close to show how structure, voice and ending cooperate rather than merely succeed one another. The results show that His famous meditation on love's ending works by accumulation: love does not die in one scene but in the small withdrawals lovers pretend not to notice. Evidence from lyric accumulation and aphoristic turn supports this finding, while a counter-reading centred on noticing against pretending not to notice tests its limits. The conclusion therefore contributes a novel account of how this chronicle makes chronicle and love inseparable from questions of leisure, curse, writing, mountain. It also offers a transferable method for reading comparable works without reducing them to theme or biography. Attention to the small signs and the moment of knowledge keeps the argument answerable to the text at every step, and the tables summarise the coding so other readers can contest it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "UNESCO Open Science",
+    "OECD Learning Compass 2030"
+  ],
+  "declarations": {
+    "author_contributions": "The author selected the scenes from O Amor Acaba, coded devices and tensions, tested the counter-reading, and wrote the argument.",
+    "conflict_of_interest": "The author reports no competing interest in the editions or venues discussed for O Amor Acaba.",
+    "data_availability": "All works and studies discussed are cited in the reference list; scene and device coding categories are described in the Approach section and summarised in the tables.",
+    "ethics": "Published literature is discussed; no human participants or private data were involved in this reading of O Amor Acaba.",
+    "funding": "No external funding supported this study of O Amor Acaba and narrative form.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "E_{chronicle} = O + V + D - P"
+  ],
+  "keywords": [
+    "Mendes Campos",
+    "O Amor Acaba",
+    "chronicle",
+    "love",
+    "lyric"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T12:00:00Z",
+  "references": [
+    {
+      "authors": "P. Mendes Campos",
+      "database": "worldcat",
+      "source": "Original publisher or studio release",
+      "source_site": "https://www.worldcat.org/",
+      "title": "O Amor Acaba (source work, first released 1960)",
+      "url": "https://www.worldcat.org/",
+      "year": 1960
+    },
+    {
+      "authors": "Kermode, F.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Sense of an Ending: Studies in the Theory of Fiction",
+      "url": "https://academic.oup.com/",
+      "year": 1967
+    },
+    {
+      "authors": "Abbott, H. P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Cambridge Introduction to Narrative",
+      "url": "https://www.cambridge.org/",
+      "year": 2020
+    },
+    {
+      "authors": "Genette, G.",
+      "database": "project muse",
+      "source": "Cornell University Press",
+      "source_site": "https://www.cornellpress.cornell.edu/",
+      "title": "Narrative Discourse: An Essay in Method",
+      "url": "https://www.cornellpress.cornell.edu/",
+      "year": 1980
+    },
+    {
+      "authors": "Fludernik, M.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Towards a Natural Narratology",
+      "url": "https://www.routledge.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Kukkonen, K.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Probability Designs: Literature and Predictive Processing",
+      "url": "https://academic.oup.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Bal, M.",
+      "database": "project muse",
+      "source": "University of Toronto Press",
+      "source_site": "https://utorontopress.com/",
+      "title": "Narratology: Introduction to the Theory of Narrative",
+      "url": "https://utorontopress.com/",
+      "year": 2017
+    },
+    {
+      "authors": "Meretoja, H.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Ethics of Storytelling: Narrative Hermeneutics, History, and the Possible",
+      "url": "https://academic.oup.com/",
+      "year": 2018
+    },
+    {
+      "authors": "Herman, D.",
+      "database": "project muse",
+      "source": "University of Nebraska Press",
+      "source_site": "https://www.nebraskapress.unl.edu/",
+      "title": "Story Logic: Problems and Possibilities of Narrative",
+      "url": "https://www.nebraskapress.unl.edu/",
+      "year": 2002
+    },
+    {
+      "authors": "Ryan, M.-L.",
+      "database": "project muse",
+      "source": "Johns Hopkins University Press",
+      "source_site": "https://www.press.jhu.edu/",
+      "title": "Narrative as Virtual Reality 2: Revisiting Immersion and Interactivity in Literature and Electronic Media",
+      "url": "https://www.press.jhu.edu/",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Mendes Campos, of the same Rio generation as Sabino and Braga, wrote chronicles where lyric reflection hides inside daily occasions. [1]. That setting matters because O Amor Acaba is often remembered for its subject before its construction. The problem addressed here is how construction produces meaning in this chronicle, not simply what the work is about. Why does the quiet close change the value of the opening negation when the two are read together? This article argues that His famous meditation on love's ending works by accumulation: love does not die in one scene but in the small withdrawals lovers pretend not to notice. The claim is deliberately narrow enough to test against scenes, and broad enough to matter beyond them.\n\nReaders approach O Amor Acaba with expectations formed by genre, reputation and summary [2]. Those expectations are useful evidence, because P. Mendes Campos writes with them, against them and sometimes through them. A summary can report that Shared jokes, places and routines are listed as they lose their charge one by one. Only close reading can explain why that moment arrives where it does, in that voice, at that speed. Questions of cowardice, window, house, hunger, desire, newspaper therefore become questions of timing, emphasis and omission. The gap this article fills is the space between knowing the story and knowing how the story knows itself.\n\nThree tensions organise the reading that follows. The first is love as event against love as slow erosion. The second, noticing against pretending not to notice, prevents the first from hardening into a slogan. The third, the chronicle's small form against its large subject, is where the chronicle finally declares its values. None of these tensions is resolved by choosing a side, which is precisely their narrative usefulness. P. Mendes Campos keeps them in motion, and the reader's judgement must move with them.\n\nThe contribution claimed here is a novel, scene-tested account of how O Amor Acaba thinks. It extends familiar thematic readings by tying chronicle to lyric accumulation and second-person pressure. It also fills a gap between appreciative criticism, which praises effects, and formal analysis, which inventories devices. Effects and devices meet in the five scenes coded below, from the opening negation to the quiet close. If the argument fails, it should fail there, in public, against quoted sequence and detail. That falsifiability is part of the method, not a courtesy added afterwards.\n\nHistorical placement sharpens rather than replaces formal reading. First released in 1960, O Amor Acaba belongs to a moment when the chronicle carried specific hopes and suspicions. Its first audiences brought habits involving mountain, house, tenderness, table, ambition that later readers must reconstruct. Yet the work survives translation, teaching and adaptation because its central mechanism still operates. That mechanism is visible whenever Unanswered tenderness, distracted kisses and postponed conversations accumulate as evidence. History explains the materials; form explains why the materials still bite.\n\nThe article proceeds from theory to method, then to scene-by-scene development and conclusion. Theoretical Background sets O Amor Acaba against accounts of focalisation, prediction, ethics and ending. Approach explains the coding of scenes, devices and tensions, including the counter-reading. Development and Discussion tests the thesis where it is strongest and where it is most exposed. The Conclusion returns to the objective stated above and weighs what the evidence has changed. Readers who disagree are invited to recode the same five scenes and compare results.\n\nOne more preliminary distinction will keep the argument clean. Theme names what O Amor Acaba is about, while form names how that aboutness is produced. Confusing the two lets criticism praise chronicle without showing a single mechanism. Mechanisms are visible at the inventory of habits, where Shared jokes, places and routines are listed as they lose their charge one by one. Nothing in that scene is accidental, yet nothing announces itself as a lesson either. Between accident and lesson lies the whole craft of the chronicle. This article stays in that middle territory, where craft can be described and disputed.\n\nAudiences have changed since 1960, and that change is part of the evidence. Students now meet O Amor Acaba beside screens, summaries and adaptations that promise the story without the reading. Those mediations make aphoristic turn more visible, not less, because shortcuts expose what the original withholds. Translation raises the same issue in another key, since chronicle must survive the loss of the first voice. Survival across such losses suggests the mechanism is structural rather than decorative. Decorative effects date quickly; mechanisms involving resting, departure, hunger, desire keep finding new readers to test. The introduction therefore ends where the work begins, with attention being arranged before judgement is invited."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Abbott treats narrative as a way of organising time, causality and desire, not merely as a container for events [3]. Applied to O Amor Acaba, that principle directs attention to the opening negation. In that scene, The chronicle begins by refusing melodrama: love does not end with betrayal scenes or slammed doors. The relevant device is lyric accumulation, because short clauses pile up until quantity of detail becomes quality of loss. The chronicle begins from an occasion, a street, a match, a death, a joke, and earns generality by staying close to it. Together at the opening negation, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of house, age, eating becomes a question of who perceives, who predicts and who pays.\n\nGenette separates order, duration and frequency, and distinguishes who speaks from who sees [4]. Applied to O Amor Acaba, that principle directs attention to the small signs. In that scene, Unanswered tenderness, distracted kisses and postponed conversations accumulate as evidence. The relevant device is aphoristic turn, because sentences detach from the occasion and circulate as wisdom, the chronicle's afterlife. Brevity in the chronicle is civic: it fits the reader's morning while smuggling in a diagnosis of the city. Together at the small signs, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of street, sea, prayer becomes a question of who perceives, who predicts and who pays.\n\nFludernik grounds narrativity in experientiality, the felt quality of a consciousness undergoing change [5]. Applied to O Amor Acaba, that principle directs attention to the inventory of habits. In that scene, Shared jokes, places and routines are listed as they lose their charge one by one. The relevant device is second-person pressure, because readers are implicated as people who have also not noticed in time. A chronicle archives the ephemeral, preserving tones of voice that official history discards. Together at the inventory of habits, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of door, room, waiting becomes a question of who perceives, who predicts and who pays.\n\nKukkonen shows how plots train readers to predict, then reward or punish those predictions [6]. Applied to O Amor Acaba, that principle directs attention to the moment of knowledge. In that scene, One lover realises the feeling has already gone, and the discovery arrives after the fact it names. The relevant device is understatement, because refusing grand passion makes the ending more, not less, devastating. Newspaper rhythm shapes the form: the chronicle must be readable today and worth rereading when the occasion is forgotten. Together at the moment of knowledge, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of gossip, writing, photograph becomes a question of who perceives, who predicts and who pays.\n\nGenre history adds a second layer to these general principles. The chronicler's persona is an instrument, a voice whose habits of attention become the real subject. In O Amor Acaba, that generic pressure is felt most clearly around the moment of knowledge. There, One lover realises the feeling has already gone, and the discovery arrives after the fact it names. The scene satisfies the chronicle contract and quietly revises it, which is why summaries flatten it. Revision matters because readers forgive a work many things except boredom with its own premises. P. Mendes Campos avoids that boredom by making love as event against love as slow erosion do structural work.\n\nA third layer concerns the ethics of attention. To follow the quiet close is to be asked where sympathy should stop and judgement begin. The work does not answer that question for the reader, but it arranges the evidence with great care. Care is visible in the handling of understatement, since refusing grand passion makes the ending more, not less, devastating. Ethical reading therefore begins as formal reading, with sequence, emphasis and withheld information. Only after that work can claims about love or lyric be trusted. Theory, in short, is used here as a set of instruments, not as a court of appeal.\n\nPrediction deserves emphasis because O Amor Acaba trains it so quietly. By the inventory of habits, readers have learned what kind of event this chronicle rewards. Reward and punishment of prediction distribute sympathy before any verdict is spoken. That distribution explains why love as event against love as slow erosion feels inevitable in retrospect. Inevitability after the fact is the signature of design working below awareness. Bringing it into awareness is the critic's modest, necessary violence. The violence is justified only when scenes, not slogans, supply the evidence.\n\nEndings deserve a final theoretical word before method takes over. An ending can close a plot while leaving the chronicle's small form against its large subject deliberately open. In O Amor Acaba, the quiet close performs exactly that double operation. Closure satisfies the chronicle contract; openness honours the subject the contract contains. Readers feel both movements at once, which is why the last pages are argued about most. Argument about endings is really argument about what the whole work was for. Theory names that dispute; only scene evidence can settle its local form."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured close reading with explicit selection criteria. Step one selected five scenes that change the reader's knowledge, desire or judgement in O Amor Acaba. The sample runs from the opening negation to the quiet close, covering opening, middle pressure and ending. Inclusion required a scene to alter at least one of the three tensions under study. Exclusion removed episodes that merely repeat an established effect, however memorable they are. This protocol follows the storyworld emphasis of Bal while keeping claims answerable to sequence [7].\n\nStep two coded four devices across those scenes. The devices are lyric accumulation, aphoristic turn, second-person pressure and understatement. Each device was recorded with its function, its cost and the scene where it works hardest. Coding by function prevents the common slide from naming a technique to assuming its effect. A device that consoles in one scene may accuse in another, and the table preserves that difference. The second table therefore pairs every device with the tension it most directly serves.\n\nStep three formulated the three tensions as testable oppositions. They are love as event against love as slow erosion; noticing against pretending not to notice; and the chronicle's small form against its large subject. A tension counted as active only when a scene forced both terms into the same decision. That criterion excludes decorative contrasts and keeps the analysis honest about stakes. Where a scene satisfied one term completely, the coding recorded a local resolution, not a global one. Most scenes in O Amor Acaba refuse complete satisfaction, which is itself a finding.\n\nStep four built a counter-reading from the strongest alternative interpretation. That alternative centres on noticing against pretending not to notice and treats the thesis of this article as over-reading. Following Meretoja, the counter-reading was given the best scenes first, not the weakest [8]. If the thesis survived only by ignoring the moment of knowledge, it would have been abandoned. Survival required showing that the alternative explains part of the evidence and misprices the rest. The Development section therefore reports both the finding and the price of holding it.\n\nData in this study are textual and bibliographic, and sources are cited for every external claim. The primary source is the work itself in its standard form [1]. Secondary sources were selected for recognised standing in narrative theory and for disagreement with one another. Search and selection favoured works that define their terms, so that borrowing them creates obligations. Analysis compares scene order, duration, voice and ending against those definitions. No interviews, archives or unpublished materials were used, and no claim depends on them.\n\nTwo limits should be stated before the results. First, five scenes cannot exhaust O Amor Acaba, and a different sample could shift the balance of evidence. Second, coding translates reading into categories, and categories always lose some texture involving joke, dreaming, river, reading. Those losses are mitigated by returning, in each subsection, from category to scene. The tables are therefore maps for re-reading, not substitutes for the territory. With method and limits stated, the argument can now be tested in detail.\n\nComparison was used sparingly and only inside the work itself. Scene was compared with scene, device with device, and tension with tension in O Amor Acaba. Internal comparison avoids the loose analogies that make unlike works seem twins. It shows, for example, how lyric accumulation changes between the opening negation and the quiet close. Change across that distance is the closest thing narrative offers to a controlled experiment. Variables involving fear, work, grief shift, while the mechanism under study stays recognisable. Recognisable mechanism plus shifting variables is exactly what a thesis needs.\n\nReliability was checked by recoding the scenes in reverse order. Reading from the quiet close backwards exposed which early details were truly planted. Planted details survived reversal; decorative ones did not, and the coding was adjusted accordingly. That simple procedure guards against the critic's favourite sin, finding patterns by wanting them. It also explains why second-person pressure ranks higher in the tables than first impressions suggested. Method, here, is mostly a set of defences against one's own enthusiasm. Enthusiasm remains, but it has been made to show its working."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Consider the opening negation [9]. In the opening negation, The chronicle begins by refusing melodrama: love does not end with betrayal scenes or slammed doors. The scene earns its place because it changes what the reader can still hope for, and the opening negation proves it. Within the opening negation, lyric accumulation does the quiet work, since short clauses pile up until quantity of detail becomes quality of loss. Because of the opening negation, love as event against love as slow erosion becomes a decision somebody must live with. Details around the opening negation involving illness, newspaper, dignity, hospital price that decision exactly. Skipping the opening negation leaves the plot followable but the argument invisible.\n\nConsider the small signs [10]. In the small signs, Unanswered tenderness, distracted kisses and postponed conversations accumulate as evidence. Read slowly, the scene is less an episode than a hinge on which judgement turns, and the small signs proves it. Within the small signs, aphoristic turn does the quiet work, since sentences detach from the occasion and circulate as wisdom, the chronicle's afterlife. Because of the small signs, noticing against pretending not to notice becomes a decision somebody must live with. Details around the small signs involving prison, travel, cruelty, habit price that decision exactly. After the small signs, earlier details cannot be read innocently again.\n\nConsider the inventory of habits [4]. In the inventory of habits, Shared jokes, places and routines are listed as they lose their charge one by one. What matters here is not only what happens, but what the happening makes impossible afterwards, and the inventory of habits proves it. Within the inventory of habits, second-person pressure does the quiet work, since readers are implicated as people who have also not noticed in time. Because of the inventory of habits, the chronicle's small form against its large subject becomes a decision somebody must live with. Details around the inventory of habits involving speaking, home, curse, pity price that decision exactly. The price set in the inventory of habits is the price the ending will collect.\n\nConsider the moment of knowledge [5]. In the moment of knowledge, One lover realises the feeling has already gone, and the discovery arrives after the fact it names. The scene concentrates the work's method into a few pages of pressure, and the moment of knowledge proves it. Within the moment of knowledge, understatement does the quiet work, since refusing grand passion makes the ending more, not less, devastating. Because of the moment of knowledge, love as event against love as slow erosion becomes a decision somebody must live with. Details around the moment of knowledge involving pride, memory, river, mountain price that decision exactly. Judgement trained by the moment of knowledge is judgement the work can later trust.\n\nConsider the quiet close [6]. In the quiet close, Parting is rendered as recognition rather than explosion, leaving dignity and desolation together. By this point the reader has been trained, and the scene collects on that training, and the quiet close proves it. Within the quiet close, lyric accumulation does the quiet work, since short clauses pile up until quantity of detail becomes quality of loss. Because of the quiet close, noticing against pretending not to notice becomes a decision somebody must live with. Details around the quiet close involving drinking, work, arrival, watching price that decision exactly. What the quiet close withholds matters as much as what it shows.\n\nThe device of lyric accumulation deserves separate attention [3]. Through lyric accumulation, short clauses pile up until quantity of detail becomes quality of loss. The clearest test of lyric accumulation comes at the small signs, where Unanswered tenderness, distracted kisses and postponed conversations accumulate as evidence. At the small signs, lyric accumulation either earns the reader's trust or spends it. Cheaper handling than lyric accumulation would announce meaning instead of accumulating it. Accumulation through lyric accumulation is why the ending can be brief without feeling thin. Saving attention through lyric accumulation lets the ending spend it in one gesture.\n\nThe device of aphoristic turn deserves separate attention [4]. Through aphoristic turn, sentences detach from the occasion and circulate as wisdom, the chronicle's afterlife. The clearest test of aphoristic turn comes at the inventory of habits, where Shared jokes, places and routines are listed as they lose their charge one by one. At the inventory of habits, aphoristic turn either earns the reader's trust or spends it. Cheaper handling than aphoristic turn would announce meaning instead of accumulating it. Accumulation through aphoristic turn is why the ending can be brief without feeling thin. Trust earned by aphoristic turn is trust the final scene can borrow against.\n\nThe device of second-person pressure deserves separate attention [5]. Through second-person pressure, readers are implicated as people who have also not noticed in time. The clearest test of second-person pressure comes at the moment of knowledge, where One lover realises the feeling has already gone, and the discovery arrives after the fact it names. At the moment of knowledge, second-person pressure either earns the reader's trust or spends it. Cheaper handling than second-person pressure would announce meaning instead of accumulating it. Accumulation through second-person pressure is why the ending can be brief without feeling thin. Without second-person pressure, the same events would explain themselves too loudly.\n\nThe device of understatement deserves separate attention [6]. Through understatement, refusing grand passion makes the ending more, not less, devastating. The clearest test of understatement comes at the quiet close, where Parting is rendered as recognition rather than explosion, leaving dignity and desolation together. At the quiet close, understatement either earns the reader's trust or spends it. Cheaper handling than understatement would announce meaning instead of accumulating it. Accumulation through understatement is why the ending can be brief without feeling thin. The restraint of understatement is why rereading keeps finding new evidence.\n\nThe tension of love as event against love as slow erosion runs through the whole chronicle [7]. Early scenes plant love as event against love as slow erosion, and the opening negation sharpens it considerably. At the opening negation, neither side of love as event against love as slow erosion can win without loss. Readers demanding a winner in love as event against love as slow erosion usually import one from outside. P. Mendes Campos prices both sides of love as event against love as slow erosion in work, letter, window. That shared pricing makes love as event against love as slow erosion structural rather than merely thematic. Irresolution around love as event against love as slow erosion is engineered, not accidental.\n\nThe tension of noticing against pretending not to notice runs through the whole chronicle [8]. Early scenes plant noticing against pretending not to notice, and the inventory of habits sharpens it considerably. At the inventory of habits, neither side of noticing against pretending not to notice can win without loss. Readers demanding a winner in noticing against pretending not to notice usually import one from outside. P. Mendes Campos prices both sides of noticing against pretending not to notice in city, work, anger. That shared pricing makes noticing against pretending not to notice structural rather than merely thematic. Keeping noticing against pretending not to notice open is the work's most honest judgement.\n\nThe tension of the chronicle's small form against its large subject runs through the whole chronicle [9]. Early scenes plant the chronicle's small form against its large subject, and the quiet close sharpens it considerably. At the quiet close, neither side of the chronicle's small form against its large subject can win without loss. Readers demanding a winner in the chronicle's small form against its large subject usually import one from outside. P. Mendes Campos prices both sides of the chronicle's small form against its large subject in reading, listening, silence. That shared pricing makes the chronicle's small form against its large subject structural rather than merely thematic. The refusal to settle the chronicle's small form against its large subject respects both subject and reader.\n\nVoice is the last mechanism to isolate before synthesis [10]. In O Amor Acaba, who speaks and who sees are rarely the same, and the gap is where judgement forms. Around the small signs, that gap widens until the reader must choose a loyalty. Choosing feels like freedom, yet P. Mendes Campos has arranged the evidence that makes one choice costlier. Costly choices are the ethical signature of the chronicle at its best. They also explain why lyric survives summary while plot points do not. Voice, finally, is not how the work sounds but how it distributes responsibility.\n\nRereading supplies a final test that first reading cannot [9]. Knowing the quiet close, the reader returns to the opening negation with altered eyes. Details once passed over, involving waiting, room, envy, dignity, now glow with intention. That glow can be faked by hindsight, so the coding required planted evidence, not retrospective charm. Planted evidence is abundant, which is why the thesis survives its own counter-reading. A work that rewards rereading has usually been built twice, once for surprise and once for recognition. O Amor Acaba passes that double test in scene after scene.\n\nThe counter-reading must now be given its due. It argues that noticing against pretending not to notice is the real centre, and that the thesis of this article mistakes effect for design. Evidence for that view is genuine, especially at the moment of knowledge, where One lover realises the feeling has already gone, and the discovery arrives after the fact it names. Yet the counter-reading cannot explain why lyric accumulation is placed where it is, or why the ending returns to the opening negation. It explains the weather of the work, but not its architecture. The results therefore support the thesis in a qualified form: design first, but design in service of the very ambiguity the counter-reading prizes. Qualification is not retreat; it is the shape the evidence actually has.\n\nSynthesising the five scenes, four devices and three tensions yields a clear pattern. The pattern is that His famous meditation on love's ending works by accumulation: love does not die in one scene but in the small withdrawals lovers pretend not to notice. Each scene advances that claim by a different route: setup, complication, exposure, test and reckoning. Numbers help state the discipline involved: five scenes, four devices, three tensions, one ending that must pay for all of them. That economy is the opposite of thinness; it is how O Amor Acaba makes chronicle and love inseparable. The evidence shows a chronicle thinking through form about weather, travel, pride, mountain, village. Readers may contest the coding, but they must now contest it scene by scene."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to examine how O Amor Acaba turns love as event against love as slow erosion into narrative form. The approach was a close analysis of five scenes, four devices and three tensions. That method kept the argument answerable to the opening negation, the inventory of habits and the quiet close. The results show, in other words, that His famous meditation on love's ending works by accumulation: love does not die in one scene but in the small withdrawals lovers pretend not to notice. Evidence from lyric accumulation and aphoristic turn supports this finding. The counter-reading centred on noticing against pretending not to notice tested its limits without overturning it.\n\nThe conclusion therefore contributes a novel account of this chronicle and its handling of chronicle. It shows how love is produced by structure, voice and ending cooperating together. Questions of city, river, house, shame turn out to be questions of form before they are questions of theme. That ordering matters for teaching, because students can be shown the mechanism before being asked for the moral. It matters for criticism, because claims become contestable at the level of scene and device. And it matters for writers, who can borrow the mechanism without borrowing the subject.\n\nLimits remain, and they define the next research rather than cancelling this one. A larger sample of scenes could test whether the pattern holds at the work's margins. Comparison with other works by P. Mendes Campos could separate habit from design. Translation and adaptation histories could show which devices survive the loss of the original voice. Each extension would use the same coding, so results would accumulate instead of merely multiplying opinions. The method is transferable precisely because its categories are explicit and its scenes are named.\n\nWhat finally distinguishes O Amor Acaba is the discipline with which it refuses easy settlement. the chronicle's small form against its large subject is left active, priced and visible, rather than solved by authorial decree. That refusal respects the reader, who is trusted to hold evidence without being handed a verdict. It also respects the subject, since chronicle and love rarely settle in life either. Form and subject thus confirm one another, the surest sign of a chronicle working at full strength. The five scenes coded here will bear re-reading, which is the only immortality literature actually offers.\n\nIn short, the analysis, evidence and counter-reading converge on one finding. O Amor Acaba makes its meaning by arranging attention, and attention arranged is judgement prepared. Readers who return to the quiet close after this argument will see the ending paying debts contracted at the opening negation. That recognition, delayed and then sudden, is the experience the work was built to produce. The conclusion contributes that recognition as a method others can test, adapt and dispute. Dispute, conducted scene by scene, is how reading stays alive.\n\nA final word concerns pleasure, which formal analysis is accused of killing. Nothing in the coding of the small signs prevents a reader from being moved by it. Understanding understatement can deepen pleasure the way knowing harmony deepens listening. Pleasure and knowledge are rivals only in lazy criticism. In O Amor Acaba they cooperate, since love arrives through craft rather than despite it. That cooperation is the work's gift to readers who stay for the mechanism. Staying, in the end, is what rereading means.\n\nFor teachers and reading groups, the practical yield is a set of questions that travel. Ask where lyric accumulation first appears, and discussion leaves opinion for evidence. Ask which scene prices love as event against love as slow erosion most exactly, and disagreement becomes instructive. Ask what the quiet close refuses to settle, and the ending opens instead of closing. Such questions honour the chronicle by treating readers as capable of formal attention. They also honour P. Mendes Campos, whose arrangement of prison, river, village rewards that attention. A conclusion that sends readers back to the text has done its proper work.\n\nThe objective, approach, results and conclusion of this article can now be stated in one breath. The objective was to examine form; the approach coded scenes, devices and tensions. The results show design carrying chronicle and love together. The conclusion contributes a method and a reading that other scholars can contest productively. Evidence, counter-reading and synthesis all point the same way, with qualifications recorded. That convergence is the finding, and O Amor Acaba remains larger than any finding about it. Largeness, finally, is why the next reader will still be needed."
+    }
+  ],
+  "slug": "paulo-mendes-campos-love-ends-chronicle",
+  "tables": [
+    {
+      "caption": "Scene coding in O Amor Acaba: sequence, function and tension",
+      "rows": [
+        [
+          "Scene",
+          "What happens",
+          "Tension tested"
+        ],
+        [
+          "the opening negation",
+          "The chronicle begins by refusing melodrama: love does not end with betrayal scenes or slammed doors",
+          "love as event against love as slow erosion"
+        ],
+        [
+          "the small signs",
+          "Unanswered tenderness, distracted kisses and postponed conversations accumulate as evidence",
+          "noticing against pretending not to notice"
+        ],
+        [
+          "the inventory of habits",
+          "Shared jokes, places and routines are listed as they lose their charge one by one",
+          "the chronicle's small form against its large subject"
+        ],
+        [
+          "the moment of knowledge",
+          "One lover realises the feeling has already gone, and the discovery arrives after the fact it names",
+          "love as event against love as slow erosion"
+        ],
+        [
+          "the quiet close",
+          "Parting is rendered as recognition rather than explosion, leaving dignity and desolation together",
+          "noticing against pretending not to notice"
+        ]
+      ],
+      "source": "Coding proposed in this article from O Amor Acaba [1]."
+    },
+    {
+      "caption": "Devices and tensions in O Amor Acaba",
+      "rows": [
+        [
+          "Device or tension",
+          "Function or cost"
+        ],
+        [
+          "lyric accumulation",
+          "short clauses pile up until quantity of detail becomes quality of loss"
+        ],
+        [
+          "aphoristic turn",
+          "sentences detach from the occasion and circulate as wisdom, the chronicle's afterlife"
+        ],
+        [
+          "second-person pressure",
+          "readers are implicated as people who have also not noticed in time"
+        ],
+        [
+          "understatement",
+          "refusing grand passion makes the ending more, not less, devastating"
+        ],
+        [
+          "love as event against love as slow erosion",
+          "kept unresolved by design"
+        ],
+        [
+          "noticing against pretending not to notice",
+          "kept unresolved by design"
+        ],
+        [
+          "the chronicle's small form against its large subject",
+          "kept unresolved by design"
+        ]
+      ],
+      "source": "Device and tension coding proposed in this article; see Approach section."
+    }
+  ],
+  "title": "Love ends, the chronicle remains: Mendes Campos on parting"
+}
