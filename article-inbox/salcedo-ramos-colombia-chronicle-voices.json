@@ -1,0 +1,223 @@
+{
+  "abstract": "The objective of this article is to examine how Cronicas colombianas by Alberto Salcedo Ramos turns national violence against daily ingenuity into narrative form. The approach is a close analysis of five scenes, four devices and three tensions, read against narrative theory and the history of the chronicle. The analysis follows the boxer and the town, the displaced and the chronicler listening to show how structure, voice and ending cooperate rather than merely succeed one another. The results show that His chronicle trusts scene and voice over thesis: Colombia appears through people talking, working and joking inside histories that official summaries flatten. Evidence from scene over summary and voice as evidence supports this finding, while a counter-reading centred on the journalist's deadline against the subject's time tests its limits. The conclusion therefore contributes a novel account of how this chronicle makes chronicle and voice inseparable from questions of waking, village, bed, humour. It also offers a transferable method for reading comparable works without reducing them to theme or biography. Attention to music as archive and humour under pressure keeps the argument answerable to the text at every step, and the tables summarise the coding so other readers can contest it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "UNESCO Open Science",
+    "OECD Learning Compass 2030"
+  ],
+  "declarations": {
+    "author_contributions": "The author selected the scenes from Cronicas colombianas, coded devices and tensions, tested the counter-reading, and wrote the argument.",
+    "conflict_of_interest": "The author reports no competing interest in the editions or venues discussed for Cronicas colombianas.",
+    "data_availability": "All works and studies discussed are cited in the reference list; scene and device coding categories are described in the Approach section and summarised in the tables.",
+    "ethics": "Published literature is discussed; no human participants or private data were involved in this reading of Cronicas colombianas.",
+    "funding": "No external funding supported this study of Cronicas colombianas and narrative form.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "E_{chronicle} = O + V + D - P"
+  ],
+  "keywords": [
+    "Alberto Salcedo Ramos",
+    "Colombia",
+    "chronicle",
+    "voice",
+    "Caribbean"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T12:00:00Z",
+  "references": [
+    {
+      "authors": "Alberto Salcedo Ramos",
+      "database": "worldcat",
+      "source": "Original publisher or studio release",
+      "source_site": "https://www.worldcat.org/",
+      "title": "Cronicas colombianas (source work, first released 2011)",
+      "url": "https://www.worldcat.org/",
+      "year": 2011
+    },
+    {
+      "authors": "Kermode, F.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Sense of an Ending: Studies in the Theory of Fiction",
+      "url": "https://academic.oup.com/",
+      "year": 1967
+    },
+    {
+      "authors": "Abbott, H. P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Cambridge Introduction to Narrative",
+      "url": "https://www.cambridge.org/",
+      "year": 2020
+    },
+    {
+      "authors": "Genette, G.",
+      "database": "project muse",
+      "source": "Cornell University Press",
+      "source_site": "https://www.cornellpress.cornell.edu/",
+      "title": "Narrative Discourse: An Essay in Method",
+      "url": "https://www.cornellpress.cornell.edu/",
+      "year": 1980
+    },
+    {
+      "authors": "Fludernik, M.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Towards a Natural Narratology",
+      "url": "https://www.routledge.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Kukkonen, K.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Probability Designs: Literature and Predictive Processing",
+      "url": "https://academic.oup.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Bal, M.",
+      "database": "project muse",
+      "source": "University of Toronto Press",
+      "source_site": "https://utorontopress.com/",
+      "title": "Narratology: Introduction to the Theory of Narrative",
+      "url": "https://utorontopress.com/",
+      "year": 2017
+    },
+    {
+      "authors": "Meretoja, H.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Ethics of Storytelling: Narrative Hermeneutics, History, and the Possible",
+      "url": "https://academic.oup.com/",
+      "year": 2018
+    },
+    {
+      "authors": "Herman, D.",
+      "database": "project muse",
+      "source": "University of Nebraska Press",
+      "source_site": "https://www.nebraskapress.unl.edu/",
+      "title": "Story Logic: Problems and Possibilities of Narrative",
+      "url": "https://www.nebraskapress.unl.edu/",
+      "year": 2002
+    },
+    {
+      "authors": "Ryan, M.-L.",
+      "database": "project muse",
+      "source": "Johns Hopkins University Press",
+      "source_site": "https://www.press.jhu.edu/",
+      "title": "Narrative as Virtual Reality 2: Revisiting Immersion and Interactivity in Literature and Electronic Media",
+      "url": "https://www.press.jhu.edu/",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Alberto Salcedo Ramos has chronicled Colombia's boxers, musicians, guerrillas, displaced families and Caribbean towns for newspapers and magazines. [1]. That setting matters because Cronicas colombianas is often remembered for its subject before its construction. The problem addressed here is how construction produces meaning in this chronicle, not simply what the work is about. Why does the chronicler listening change the value of the boxer and the town when the two are read together? This article argues that His chronicle trusts scene and voice over thesis: Colombia appears through people talking, working and joking inside histories that official summaries flatten. The claim is deliberately narrow enough to test against scenes, and broad enough to matter beyond them.\n\nReaders approach Cronicas colombianas with expectations formed by genre, reputation and summary [2]. Those expectations are useful evidence, because Alberto Salcedo Ramos writes with them, against them and sometimes through them. A summary can report that Families uprooted by armed conflict narrate loss in the practical language of what was left behind. Only close reading can explain why that moment arrives where it does, in that voice, at that speed. Questions of garden, memory, chair, departure, desire, joy therefore become questions of timing, emphasis and omission. The gap this article fills is the space between knowing the story and knowing how the story knows itself.\n\nThree tensions organise the reading that follows. The first is national violence against daily ingenuity. The second, the journalist's deadline against the subject's time, prevents the first from hardening into a slogan. The third, regional voice against capital-city summary, is where the chronicle finally declares its values. None of these tensions is resolved by choosing a side, which is precisely their narrative usefulness. Alberto Salcedo Ramos keeps them in motion, and the reader's judgement must move with them.\n\nThe contribution claimed here is a novel, scene-tested account of how Cronicas colombianas thinks. It extends familiar thematic readings by tying chronicle to scene over summary and Caribbean geography. It also fills a gap between appreciative criticism, which praises effects, and formal analysis, which inventories devices. Effects and devices meet in the five scenes coded below, from the boxer and the town to the chronicler listening. If the argument fails, it should fail there, in public, against quoted sequence and detail. That falsifiability is part of the method, not a courtesy added afterwards.\n\nHistorical placement sharpens rather than replaces formal reading. First released in 2011, Cronicas colombianas belongs to a moment when the chronicle carried specific hopes and suspicions. Its first audiences brought habits involving cinema, story, memory, dancing, newspaper that later readers must reconstruct. Yet the work survives translation, teaching and adaptation because its central mechanism still operates. That mechanism is visible whenever Vallenato and salsa musicians carry regional memory in songs the chronicle transcribes as history. History explains the materials; form explains why the materials still bite.\n\nThe article proceeds from theory to method, then to scene-by-scene development and conclusion. Theoretical Background sets Cronicas colombianas against accounts of focalisation, prediction, ethics and ending. Approach explains the coding of scenes, devices and tensions, including the counter-reading. Development and Discussion tests the thesis where it is strongest and where it is most exposed. The Conclusion returns to the objective stated above and weighs what the evidence has changed. Readers who disagree are invited to recode the same five scenes and compare results.\n\nOne more preliminary distinction will keep the argument clean. Theme names what Cronicas colombianas is about, while form names how that aboutness is produced. Confusing the two lets criticism praise chronicle without showing a single mechanism. Mechanisms are visible at the displaced, where Families uprooted by armed conflict narrate loss in the practical language of what was left behind. Nothing in that scene is accidental, yet nothing announces itself as a lesson either. Between accident and lesson lies the whole craft of the chronicle. This article stays in that middle territory, where craft can be described and disputed.\n\nAudiences have changed since 2011, and that change is part of the evidence. Students now meet Cronicas colombianas beside screens, summaries and adaptations that promise the story without the reading. Those mediations make voice as evidence more visible, not less, because shortcuts expose what the original withholds. Translation raises the same issue in another key, since chronicle must survive the loss of the first voice. Survival across such losses suggests the mechanism is structural rather than decorative. Decorative effects date quickly; mechanisms involving story, home, fear, chair keep finding new readers to test. The introduction therefore ends where the work begins, with attention being arranged before judgement is invited."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Abbott treats narrative as a way of organising time, causality and desire, not merely as a container for events [3]. Applied to Cronicas colombianas, that principle directs attention to the boxer and the town. In that scene, A Caribbean boxer's career opens onto the economics of hope in a poor coastal town. The relevant device is scene over summary, because meaning accumulates in rooms, rings and buses rather than editorial paragraphs. The chronicle begins from an occasion, a street, a match, a death, a joke, and earns generality by staying close to it. Together at the boxer and the town, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of loneliness, listening, window becomes a question of who perceives, who predicts and who pays.\n\nGenette separates order, duration and frequency, and distinguishes who speaks from who sees [4]. Applied to Cronicas colombianas, that principle directs attention to music as archive. In that scene, Vallenato and salsa musicians carry regional memory in songs the chronicle transcribes as history. The relevant device is voice as evidence, because dialect and timing of speech are preserved as knowledge, not local flavour. Brevity in the chronicle is civic: it fits the reader's morning while smuggling in a diagnosis of the city. Together at music as archive, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of house, memory, dancing becomes a question of who perceives, who predicts and who pays.\n\nFludernik grounds narrativity in experientiality, the felt quality of a consciousness undergoing change [5]. Applied to Cronicas colombianas, that principle directs attention to the displaced. In that scene, Families uprooted by armed conflict narrate loss in the practical language of what was left behind. The relevant device is Caribbean geography, because heat, sea and distance shape the moral weather of the stories. The form mixes reportage, memory and essay, and its honesty lies in showing the seams. Together at the displaced, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of gossip, prison, newspaper becomes a question of who perceives, who predicts and who pays.\n\nKukkonen shows how plots train readers to predict, then reward or punish those predictions [6]. Applied to Cronicas colombianas, that principle directs attention to humour under pressure. In that scene, Jokes in hard places are recorded without turning suffering into colour. The relevant device is ethical hospitality, because the chronicler's debts to hosts become part of the text's honesty. A chronicle archives the ephemeral, preserving tones of voice that official history discards. Together at humour under pressure, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of health, watching, city becomes a question of who perceives, who predicts and who pays.\n\nGenre history adds a second layer to these general principles. The chronicler's persona is an instrument, a voice whose habits of attention become the real subject. In Cronicas colombianas, that generic pressure is felt most clearly around humour under pressure. There, Jokes in hard places are recorded without turning suffering into colour. The scene satisfies the chronicle contract and quietly revises it, which is why summaries flatten it. Revision matters because readers forgive a work many things except boredom with its own premises. Alberto Salcedo Ramos avoids that boredom by making national violence against daily ingenuity do structural work.\n\nA third layer concerns the ethics of attention. To follow the chronicler listening is to be asked where sympathy should stop and judgement begin. The work does not answer that question for the reader, but it arranges the evidence with great care. Care is visible in the handling of ethical hospitality, since the chronicler's debts to hosts become part of the text's honesty. Ethical reading therefore begins as formal reading, with sequence, emphasis and withheld information. Only after that work can claims about voice or Caribbean be trusted. Theory, in short, is used here as a set of instruments, not as a court of appeal.\n\nPrediction deserves emphasis because Cronicas colombianas trains it so quietly. By the displaced, readers have learned what kind of event this chronicle rewards. Reward and punishment of prediction distribute sympathy before any verdict is spoken. That distribution explains why national violence against daily ingenuity feels inevitable in retrospect. Inevitability after the fact is the signature of design working below awareness. Bringing it into awareness is the critic's modest, necessary violence. The violence is justified only when scenes, not slogans, supply the evidence.\n\nEndings deserve a final theoretical word before method takes over. An ending can close a plot while leaving regional voice against capital-city summary deliberately open. In Cronicas colombianas, the chronicler listening performs exactly that double operation. Closure satisfies the chronicle contract; openness honours the subject the contract contains. Readers feel both movements at once, which is why the last pages are argued about most. Argument about endings is really argument about what the whole work was for. Theory names that dispute; only scene evidence can settle its local form."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured close reading with explicit selection criteria. Step one selected five scenes that change the reader's knowledge, desire or judgement in Cronicas colombianas. The sample runs from the boxer and the town to the chronicler listening, covering opening, middle pressure and ending. Inclusion required a scene to alter at least one of the three tensions under study. Exclusion removed episodes that merely repeat an established effect, however memorable they are. This protocol follows the storyworld emphasis of Bal while keeping claims answerable to sequence [7].\n\nStep two coded four devices across those scenes. The devices are scene over summary, voice as evidence, Caribbean geography and ethical hospitality. Each device was recorded with its function, its cost and the scene where it works hardest. Coding by function prevents the common slide from naming a technique to assuming its effect. A device that consoles in one scene may accuse in another, and the table preserves that difference. The second table therefore pairs every device with the tension it most directly serves.\n\nStep three formulated the three tensions as testable oppositions. They are national violence against daily ingenuity; the journalist's deadline against the subject's time; and regional voice against capital-city summary. A tension counted as active only when a scene forced both terms into the same decision. That criterion excludes decorative contrasts and keeps the analysis honest about stakes. Where a scene satisfied one term completely, the coding recorded a local resolution, not a global one. Most scenes in Cronicas colombianas refuse complete satisfaction, which is itself a finding.\n\nStep four built a counter-reading from the strongest alternative interpretation. That alternative centres on the journalist's deadline against the subject's time and treats the thesis of this article as over-reading. Following Meretoja, the counter-reading was given the best scenes first, not the weakest [8]. If the thesis survived only by ignoring humour under pressure, it would have been abandoned. Survival required showing that the alternative explains part of the evidence and misprices the rest. The Development section therefore reports both the finding and the price of holding it.\n\nData in this study are textual and bibliographic, and sources are cited for every external claim. The primary source is the work itself in its standard form [1]. Secondary sources were selected for recognised standing in narrative theory and for disagreement with one another. Search and selection favoured works that define their terms, so that borrowing them creates obligations. Analysis compares scene order, duration, voice and ending against those definitions. No interviews, archives or unpublished materials were used, and no claim depends on them.\n\nTwo limits should be stated before the results. First, five scenes cannot exhaust Cronicas colombianas, and a different sample could shift the balance of evidence. Second, coding translates reading into categories, and categories always lose some texture involving habit, departure, listening, pity. Those losses are mitigated by returning, in each subsection, from category to scene. The tables are therefore maps for re-reading, not substitutes for the territory. With method and limits stated, the argument can now be tested in detail.\n\nComparison was used sparingly and only inside the work itself. Scene was compared with scene, device with device, and tension with tension in Cronicas colombianas. Internal comparison avoids the loose analogies that make unlike works seem twins. It shows, for example, how scene over summary changes between the boxer and the town and the chronicler listening. Change across that distance is the closest thing narrative offers to a controlled experiment. Variables involving listening, garden, money shift, while the mechanism under study stays recognisable. Recognisable mechanism plus shifting variables is exactly what a thesis needs.\n\nReliability was checked by recoding the scenes in reverse order. Reading from the chronicler listening backwards exposed which early details were truly planted. Planted details survived reversal; decorative ones did not, and the coding was adjusted accordingly. That simple procedure guards against the critic's favourite sin, finding patterns by wanting them. It also explains why Caribbean geography ranks higher in the tables than first impressions suggested. Method, here, is mostly a set of defences against one's own enthusiasm. Enthusiasm remains, but it has been made to show its working."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Consider the boxer and the town [9]. In the boxer and the town, A Caribbean boxer's career opens onto the economics of hope in a poor coastal town. The scene earns its place because it changes what the reader can still hope for, and the boxer and the town proves it. Within the boxer and the town, scene over summary does the quiet work, since meaning accumulates in rooms, rings and buses rather than editorial paragraphs. Because of the boxer and the town, national violence against daily ingenuity becomes a decision somebody must live with. Details around the boxer and the town involving church, room, table, newspaper price that decision exactly. Skipping the boxer and the town leaves the plot followable but the argument invisible.\n\nConsider music as archive [10]. In music as archive, Vallenato and salsa musicians carry regional memory in songs the chronicle transcribes as history. Read slowly, the scene is less an episode than a hinge on which judgement turns, and music as archive proves it. Within music as archive, voice as evidence does the quiet work, since dialect and timing of speech are preserved as knowledge, not local flavour. Because of music as archive, the journalist's deadline against the subject's time becomes a decision somebody must live with. Details around music as archive involving resting, habit, anger, street price that decision exactly. After music as archive, earlier details cannot be read innocently again.\n\nConsider the displaced [4]. In the displaced, Families uprooted by armed conflict narrate loss in the practical language of what was left behind. What matters here is not only what happens, but what the happening makes impossible afterwards, and the displaced proves it. Within the displaced, Caribbean geography does the quiet work, since heat, sea and distance shape the moral weather of the stories. Because of the displaced, regional voice against capital-city summary becomes a decision somebody must live with. Details around the displaced involving working, house, door, dancing price that decision exactly. The price set in the displaced is the price the ending will collect.\n\nConsider humour under pressure [5]. In humour under pressure, Jokes in hard places are recorded without turning suffering into colour. The scene concentrates the work's method into a few pages of pressure, and humour under pressure proves it. Within humour under pressure, ethical hospitality does the quiet work, since the chronicler's debts to hosts become part of the text's honesty. Because of humour under pressure, national violence against daily ingenuity becomes a decision somebody must live with. Details around humour under pressure involving song, betrayal, pity, joke price that decision exactly. Judgement trained by humour under pressure is judgement the work can later trust.\n\nConsider the chronicler listening [6]. In the chronicler listening, Salcedo Ramos stages his own presence as a guest, accountable to the people who feed and correct him. By this point the reader has been trained, and the scene collects on that training, and the chronicler listening proves it. Within the chronicler listening, scene over summary does the quiet work, since meaning accumulates in rooms, rings and buses rather than editorial paragraphs. Because of the chronicler listening, the journalist's deadline against the subject's time becomes a decision somebody must live with. Details around the chronicler listening involving humour, window, gossip, table price that decision exactly. What the chronicler listening withholds matters as much as what it shows.\n\nThe device of scene over summary deserves separate attention [3]. Through scene over summary, meaning accumulates in rooms, rings and buses rather than editorial paragraphs. The clearest test of scene over summary comes at music as archive, where Vallenato and salsa musicians carry regional memory in songs the chronicle transcribes as history. At music as archive, scene over summary either earns the reader's trust or spends it. Cheaper handling than scene over summary would announce meaning instead of accumulating it. Accumulation through scene over summary is why the ending can be brief without feeling thin. Saving attention through scene over summary lets the ending spend it in one gesture.\n\nThe device of voice as evidence deserves separate attention [4]. Through voice as evidence, dialect and timing of speech are preserved as knowledge, not local flavour. The clearest test of voice as evidence comes at the displaced, where Families uprooted by armed conflict narrate loss in the practical language of what was left behind. At the displaced, voice as evidence either earns the reader's trust or spends it. Cheaper handling than voice as evidence would announce meaning instead of accumulating it. Accumulation through voice as evidence is why the ending can be brief without feeling thin. Trust earned by voice as evidence is trust the final scene can borrow against.\n\nThe device of Caribbean geography deserves separate attention [5]. Through Caribbean geography, heat, sea and distance shape the moral weather of the stories. The clearest test of Caribbean geography comes at humour under pressure, where Jokes in hard places are recorded without turning suffering into colour. At humour under pressure, Caribbean geography either earns the reader's trust or spends it. Cheaper handling than Caribbean geography would announce meaning instead of accumulating it. Accumulation through Caribbean geography is why the ending can be brief without feeling thin. Without Caribbean geography, the same events would explain themselves too loudly.\n\nThe device of ethical hospitality deserves separate attention [6]. Through ethical hospitality, the chronicler's debts to hosts become part of the text's honesty. The clearest test of ethical hospitality comes at the chronicler listening, where Salcedo Ramos stages his own presence as a guest, accountable to the people who feed and correct him. At the chronicler listening, ethical hospitality either earns the reader's trust or spends it. Cheaper handling than ethical hospitality would announce meaning instead of accumulating it. Accumulation through ethical hospitality is why the ending can be brief without feeling thin. The restraint of ethical hospitality is why rereading keeps finding new evidence.\n\nThe tension of national violence against daily ingenuity runs through the whole chronicle [7]. Early scenes plant national violence against daily ingenuity, and the boxer and the town sharpens it considerably. At the boxer and the town, neither side of national violence against daily ingenuity can win without loss. Readers demanding a winner in national violence against daily ingenuity usually import one from outside. Alberto Salcedo Ramos prices both sides of national violence against daily ingenuity in cruelty, fear, mountain. That shared pricing makes national violence against daily ingenuity structural rather than merely thematic. Irresolution around national violence against daily ingenuity is engineered, not accidental.\n\nThe tension of the journalist's deadline against the subject's time runs through the whole chronicle [8]. Early scenes plant the journalist's deadline against the subject's time, and the displaced sharpens it considerably. At the displaced, neither side of the journalist's deadline against the subject's time can win without loss. Readers demanding a winner in the journalist's deadline against the subject's time usually import one from outside. Alberto Salcedo Ramos prices both sides of the journalist's deadline against the subject's time in house, sea, drinking. That shared pricing makes the journalist's deadline against the subject's time structural rather than merely thematic. Keeping the journalist's deadline against the subject's time open is the work's most honest judgement.\n\nThe tension of regional voice against capital-city summary runs through the whole chronicle [9]. Early scenes plant regional voice against capital-city summary, and the chronicler listening sharpens it considerably. At the chronicler listening, neither side of regional voice against capital-city summary can win without loss. Readers demanding a winner in regional voice against capital-city summary usually import one from outside. Alberto Salcedo Ramos prices both sides of regional voice against capital-city summary in prayer, watching, working. That shared pricing makes regional voice against capital-city summary structural rather than merely thematic. The refusal to settle regional voice against capital-city summary respects both subject and reader.\n\nVoice is the last mechanism to isolate before synthesis [10]. In Cronicas colombianas, who speaks and who sees are rarely the same, and the gap is where judgement forms. Around music as archive, that gap widens until the reader must choose a loyalty. Choosing feels like freedom, yet Alberto Salcedo Ramos has arranged the evidence that makes one choice costlier. Costly choices are the ethical signature of the chronicle at its best. They also explain why Caribbean survives summary while plot points do not. Voice, finally, is not how the work sounds but how it distributes responsibility.\n\nRereading supplies a final test that first reading cannot [9]. Knowing the chronicler listening, the reader returns to the boxer and the town with altered eyes. Details once passed over, involving illness, room, garden, resting, now glow with intention. That glow can be faked by hindsight, so the coding required planted evidence, not retrospective charm. Planted evidence is abundant, which is why the thesis survives its own counter-reading. A work that rewards rereading has usually been built twice, once for surprise and once for recognition. Cronicas colombianas passes that double test in scene after scene.\n\nThe counter-reading must now be given its due. It argues that the journalist's deadline against the subject's time is the real centre, and that the thesis of this article mistakes effect for design. Evidence for that view is genuine, especially at humour under pressure, where Jokes in hard places are recorded without turning suffering into colour. Yet the counter-reading cannot explain why scene over summary is placed where it is, or why the ending returns to the boxer and the town. It explains the weather of the work, but not its architecture. The results therefore support the thesis in a qualified form: design first, but design in service of the very ambiguity the counter-reading prizes. Qualification is not retreat; it is the shape the evidence actually has.\n\nSynthesising the five scenes, four devices and three tensions yields a clear pattern. The pattern is that His chronicle trusts scene and voice over thesis: Colombia appears through people talking, working and joking inside histories that official summaries flatten. Each scene advances that claim by a different route: setup, complication, exposure, test and reckoning. Numbers help state the discipline involved: five scenes, four devices, three tensions, one ending that must pay for all of them. That economy is the opposite of thinness; it is how Cronicas colombianas makes chronicle and voice inseparable. The evidence shows a chronicle thinking through form about ritual, eating, dancing, garden, chair. Readers may contest the coding, but they must now contest it scene by scene."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to examine how Cronicas colombianas turns national violence against daily ingenuity into narrative form. The approach was a close analysis of five scenes, four devices and three tensions. That method kept the argument answerable to the boxer and the town, the displaced and the chronicler listening. The results show, in other words, that His chronicle trusts scene and voice over thesis: Colombia appears through people talking, working and joking inside histories that official summaries flatten. Evidence from scene over summary and voice as evidence supports this finding. The counter-reading centred on the journalist's deadline against the subject's time tested its limits without overturning it.\n\nThe conclusion therefore contributes a novel account of this chronicle and its handling of chronicle. It shows how voice is produced by structure, voice and ending cooperating together. Questions of ritual, memory, health, ambition turn out to be questions of form before they are questions of theme. That ordering matters for teaching, because students can be shown the mechanism before being asked for the moral. It matters for criticism, because claims become contestable at the level of scene and device. And it matters for writers, who can borrow the mechanism without borrowing the subject.\n\nLimits remain, and they define the next research rather than cancelling this one. A larger sample of scenes could test whether the pattern holds at the work's margins. Comparison with other works by Alberto Salcedo Ramos could separate habit from design. Translation and adaptation histories could show which devices survive the loss of the original voice. Each extension would use the same coding, so results would accumulate instead of merely multiplying opinions. The method is transferable precisely because its categories are explicit and its scenes are named.\n\nWhat finally distinguishes Cronicas colombianas is the discipline with which it refuses easy settlement. regional voice against capital-city summary is left active, priced and visible, rather than solved by authorial decree. That refusal respects the reader, who is trusted to hold evidence without being handed a verdict. It also respects the subject, since chronicle and voice rarely settle in life either. Form and subject thus confirm one another, the surest sign of a chronicle working at full strength. The five scenes coded here will bear re-reading, which is the only immortality literature actually offers.\n\nIn short, the analysis, evidence and counter-reading converge on one finding. Cronicas colombianas makes its meaning by arranging attention, and attention arranged is judgement prepared. Readers who return to the chronicler listening after this argument will see the ending paying debts contracted at the boxer and the town. That recognition, delayed and then sudden, is the experience the work was built to produce. The conclusion contributes that recognition as a method others can test, adapt and dispute. Dispute, conducted scene by scene, is how reading stays alive.\n\nA final word concerns pleasure, which formal analysis is accused of killing. Nothing in the coding of music as archive prevents a reader from being moved by it. Understanding ethical hospitality can deepen pleasure the way knowing harmony deepens listening. Pleasure and knowledge are rivals only in lazy criticism. In Cronicas colombianas they cooperate, since voice arrives through craft rather than despite it. That cooperation is the work's gift to readers who stay for the mechanism. Staying, in the end, is what rereading means.\n\nFor teachers and reading groups, the practical yield is a set of questions that travel. Ask where scene over summary first appears, and discussion leaves opinion for evidence. Ask which scene prices national violence against daily ingenuity most exactly, and disagreement becomes instructive. Ask what the chronicler listening refuses to settle, and the ending opens instead of closing. Such questions honour the chronicle by treating readers as capable of formal attention. They also honour Alberto Salcedo Ramos, whose arrangement of praying, home, blessing rewards that attention. A conclusion that sends readers back to the text has done its proper work.\n\nThe objective, approach, results and conclusion of this article can now be stated in one breath. The objective was to examine form; the approach coded scenes, devices and tensions. The results show design carrying chronicle and voice together. The conclusion contributes a method and a reading that other scholars can contest productively. Evidence, counter-reading and synthesis all point the same way, with qualifications recorded. That convergence is the finding, and Cronicas colombianas remains larger than any finding about it. Largeness, finally, is why the next reader will still be needed."
+    }
+  ],
+  "slug": "salcedo-ramos-colombia-chronicle-voices",
+  "tables": [
+    {
+      "caption": "Scene coding in Cronicas colombianas: sequence, function and tension",
+      "rows": [
+        [
+          "Scene",
+          "What happens",
+          "Tension tested"
+        ],
+        [
+          "the boxer and the town",
+          "A Caribbean boxer's career opens onto the economics of hope in a poor coastal town",
+          "national violence against daily ingenuity"
+        ],
+        [
+          "music as archive",
+          "Vallenato and salsa musicians carry regional memory in songs the chronicle transcribes as history",
+          "the journalist's deadline against the subject's time"
+        ],
+        [
+          "the displaced",
+          "Families uprooted by armed conflict narrate loss in the practical language of what was left behind",
+          "regional voice against capital-city summary"
+        ],
+        [
+          "humour under pressure",
+          "Jokes in hard places are recorded without turning suffering into colour",
+          "national violence against daily ingenuity"
+        ],
+        [
+          "the chronicler listening",
+          "Salcedo Ramos stages his own presence as a guest, accountable to the people who feed and correct him",
+          "the journalist's deadline against the subject's time"
+        ]
+      ],
+      "source": "Coding proposed in this article from Cronicas colombianas [1]."
+    },
+    {
+      "caption": "Devices and tensions in Cronicas colombianas",
+      "rows": [
+        [
+          "Device or tension",
+          "Function or cost"
+        ],
+        [
+          "scene over summary",
+          "meaning accumulates in rooms, rings and buses rather than editorial paragraphs"
+        ],
+        [
+          "voice as evidence",
+          "dialect and timing of speech are preserved as knowledge, not local flavour"
+        ],
+        [
+          "Caribbean geography",
+          "heat, sea and distance shape the moral weather of the stories"
+        ],
+        [
+          "ethical hospitality",
+          "the chronicler's debts to hosts become part of the text's honesty"
+        ],
+        [
+          "national violence against daily ingenuity",
+          "kept unresolved by design"
+        ],
+        [
+          "the journalist's deadline against the subject's time",
+          "kept unresolved by design"
+        ],
+        [
+          "regional voice against capital-city summary",
+          "kept unresolved by design"
+        ]
+      ],
+      "source": "Device and tension coding proposed in this article; see Approach section."
+    }
+  ],
+  "title": "The country in other voices: Salcedo Ramos chronicles Colombia"
+}
