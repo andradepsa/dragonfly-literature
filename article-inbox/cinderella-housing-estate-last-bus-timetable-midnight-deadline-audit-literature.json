@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to examine what happens when a Cinderella retelling set in a housing estate replaces the magic midnight deadline with the last bus at 23:42. The method is a theoretical audit of a declared invented model comparing three versions of one departure scene: enchantment ending at midnight, an estate gate locking at 23:00, and a photographed bus timetable whose final departure the heroine must catch. Six literary scales and modelled-reading counts code deadline clarity, heroine agency, class legibility, suspense, intertextual recognition, and closing resonance. The result is that the last-bus version leads with a composite mean of 4.55, against 4.03 for the locking gate and 3.73 for magic midnight, conceding some recognition while gaining agency and class legibility. The conclusion is that a timetable can do the narrative work of a spell when the story shows who prints the schedule, who can ignore it, and what missing the bus would cost a girl without money for a taxi.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP050",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented housing-estate Cinderella last-bus model and its coding rules are fully described in the article itself.",
+    "ethics": "The novel, heroine, neighbours, housing estate, party, bus route, timetable, versions, scores, and counts in this article are invented constructions declared as such. No real author, reader, resident, passenger, or transport authority was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{magic} = (3.2+2.9+3.0+4.8+4.9+3.6)/6 = 22.4/6 = 3.73",
+    "M_{gate} = (4.1+3.8+4.4+4.2+3.7+4.0)/6 = 24.2/6 = 4.03",
+    "M_{bus} = (4.8+4.7+4.6+4.4+4.1+4.7)/6 = 27.3/6 = 4.55",
+    "D_{bus-magic} = 4.55 - 3.73 = 0.82",
+    "D_{bus-gate} = 4.55 - 4.03 = 0.52",
+    "D_{agency} = 4.7 - 2.9 = 1.8",
+    "D_{recognition} = 4.9 - 4.1 = 0.8"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "Cinderella retelling",
+    "fairy tale adaptation",
+    "intertextuality",
+    "housing estate",
+    "last bus timetable",
+    "nighttime mobility"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:08:00Z",
+  "references": [
+    {
+      "authors": "Bacchilega, Cristina",
+      "database": "taylor francis",
+      "source": "The Routledge Companion to Media and Fairy-Tale Cultures",
+      "source_site": "routledge.com",
+      "title": "Adaptation and the Fairy-Tale Web",
+      "url": "https://doi.org/10.4324/9781315670997-16",
+      "year": 2018
+    },
+    {
+      "authors": "Shippey, Tom",
+      "database": "cambridge university press",
+      "source": "A Companion to the Fairy Tale",
+      "source_site": "cambridge.org",
+      "title": "Rewriting the Core: Transformations of the Fairy Tale in Contemporary Writing",
+      "url": "https://doi.org/10.1017/9781846150470.018",
+      "year": 2002
+    },
+    {
+      "authors": "Amaral, Veronica Sobral Almeida; Alves, José Hélder Pinheiro",
+      "database": "crossref",
+      "source": "Revista Letras Raras",
+      "source_site": "doi.org",
+      "title": "Cinderella – from reign to hinterland: a comparative approach between fairy tales and cordel narrative",
+      "url": "https://doi.org/10.5281/zenodo.14542505",
+      "year": 2024
+    },
+    {
+      "authors": "Hennard Dutheil de la Rochère, Martine",
+      "database": "crossref",
+      "source": "Przekładaniec. A Journal of Literary Translation",
+      "source_site": "doi.org",
+      "title": "Cinderella's Metamorphoses: A Comparative Study of Two English Translations of Perrault's Tales",
+      "url": "https://doi.org/10.4467/16891864ePC.13.044.1461",
+      "year": 2010
+    },
+    {
+      "authors": "Elkins, Katherine",
+      "database": "crossref",
+      "source": "Humanities",
+      "source_site": "doi.org",
+      "title": "The Shapes of Cinderella: Emotional Architecture and the Language of Moral Difference",
+      "url": "https://doi.org/10.3390/h14100198",
+      "year": 2025
+    },
+    {
+      "authors": "Oancea, Ana",
+      "database": "oxford academic",
+      "source": "Forum for Modern Language Studies",
+      "source_site": "academic.oup.com",
+      "title": "Contemporary Values Encounter Classic Illustrations in Rebecca Solnit's Cinderella Liberator (2019)",
+      "url": "https://doi.org/10.1093/fmls/cqac068",
+      "year": 2022
+    },
+    {
+      "authors": "Aliyev, Javid; Abed, Rasheed Ghassan",
+      "database": "crossref",
+      "source": "International Journal of Languages' Education and Teaching",
+      "source_site": "doi.org",
+      "title": "Cinderella Goes Cyborg: Post-human Re-Imagining of Fairy Tale in Marissa Meyer's Cinder",
+      "url": "https://doi.org/10.29228/ijlet.41446",
+      "year": 2020
+    },
+    {
+      "authors": "Aishwarya, B.; Sylus, Raichel M.",
+      "database": "crossref",
+      "source": "Translation Today",
+      "source_site": "doi.org",
+      "title": "Transcending Cultural Boundaries: Transcreation in Maria Tatar's Cinderella Narratives",
+      "url": "https://doi.org/10.46623/tt/2024.18.2.ar2",
+      "year": 2024
+    },
+    {
+      "authors": "Jorgensen, Jeana",
+      "database": "crossref",
+      "source": "New Approaches to Teaching Folk and Fairy Tales",
+      "source_site": "doi.org",
+      "title": "Intertextuality, Creativity, and Sexuality",
+      "url": "https://doi.org/10.7330/9781607324812.c014",
+      "year": 2016
+    },
+    {
+      "authors": "Jorgensen, Jeana",
+      "database": "taylor francis",
+      "source": "The Fairy Tale World",
+      "source_site": "routledge.com",
+      "title": "Gender, Sexuality and the Fairy Tale in Contemporary American Literature",
+      "url": "https://doi.org/10.4324/9781315108407-22",
+      "year": 2019
+    },
+    {
+      "authors": "Pan, Meiyu; Patwary, A. Latif; Uddin, Majbah",
+      "database": "elsevier",
+      "source": "Journal of Transport Geography",
+      "source_site": "sciencedirect.com",
+      "title": "Unlocking nighttime mobility: Land use and accessibility in public transit for night commuters",
+      "url": "https://doi.org/10.1016/j.jtrangeo.2025.104290",
+      "year": 2025
+    },
+    {
+      "authors": "Asatryan, Hayk; Gaul, Daniela; Gottschalk, Hanno; Klamroth, Kathrin; Stiglmayr, Michael",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "arxiv.org",
+      "title": "Ridepooling and public bus services: A comparative case-study",
+      "url": "https://arxiv.org/abs/2302.01709",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Midnight is the most portable piece of machinery in the Cinderella story. A dress, a coach, and a pair of shining shoes can change their materials from century to century, yet the deadline still gathers the whole plot into one audible stroke. When a contemporary novel moves the tale into a housing estate, the problem becomes sharper than costume. The heroine may borrow a dress from a neighbour, cross the city by bus, and dance in a hall she could never rent, but she still needs a reason to run. If magic simply expires at midnight, the estate becomes scenery around an unchanged spell. If nothing expires, the departure loses its pressure and the lost shoe loses its cause. The research question of this article is therefore precise: what replaces midnight when enchantment must answer to rent, gates, fares, and the last bus home?\n\nFairy-tale adaptation rarely moves in a straight line from an original to a copy. Bacchilega describes adaptation as a web in which versions answer one another across media, periods, and audiences [1]. That web matters here because the housing-estate heroine is read against several Cinderellas at once. Readers remember a pumpkin coach, a glass slipper, a curfew imposed by a helper, and a recognition scene built from a single shoe. They also know the social facts of the new setting: a locked pedestrian gate, a caretaker with keys, a bus stop without shelter, and a phone battery falling toward zero. A successful retelling must let both scripts remain visible. Shippey argues that contemporary transformations of fairy tales rewrite a recognisable core rather than merely decorating it [2]. The deadline belongs to that core, so changing its mechanism is a structural decision, not a local joke about public transport.\n\nBrazilian and other local relocations show how much social meaning a change of setting can carry. A comparative reading of Perrault, the Grimms, and a cordel Cinderella demonstrates that the tale changes when its heroine is placed inside another popular form and another geography of poverty and aspiration [3]. The housing estate offers a comparable relocation, although its materials are concrete stairwells, residents' associations, and municipal timetables. In such a place, time is not an abstract river. Time is printed by a transport authority, enforced by a gate, sold through a fare card, and unevenly available to people who own cars. A rich guest can leave the party whenever she wishes. A poor guest must calculate the walk to the stop, the reliability of the route, and the price of failure. That inequality is exactly what a Cinderella plot has always dramatised, even when earlier versions disguised it as magic.\n\nThis article makes an original contribution by isolating the deadline as the variable under audit. Many discussions of retelling compare helpers, villains, endings, or the heroine's voice, while treating midnight as a fixed inheritance. Here the helper, the borrowed clothes, the party, the dance, the flight, and the lost shoe remain constant across three invented versions. Only the clock changes. In the first version, borrowed finery reverts to ordinary clothes at midnight. In the second, the estate gate locks at 23:00 and latecomers must wake the caretaker. In the third, the last bus leaves the party district at 23:42, and the heroine has photographed its timetable before entering the hall. Holding the surrounding scene steady lets the audit ask what each deadline does to agency, class, suspense, recognition, and resonance.\n\nThe stakes extend beyond one invented novel. Writers who relocate fairy tales often reach for modern props while leaving the old distribution of power untouched. A phone replaces a mirror, a motorbike replaces a horse, and a shopping centre replaces a palace, yet the heroine still waits for permission from a magical authority. The last bus proposes a different test. It asks whether a public, printed, and contestable schedule can generate the same narrative necessity as a spell while exposing the institutions that govern a poor girl's evening. The answer developed below is affirmative, with a cost. The timetable version is less instantly recognisable than midnight and slightly less absolute in suspense, because a missed bus can be imagined around. Its gain is that the heroine reads, plans, chooses, and runs inside a world whose rules other characters also inhabit, although not on equal terms.\n\nConsider the scene at the level of a single minute. At 23:31 Lia is still inside the music, holding a glass she did not pay for, in a dress that makes strangers treat her as somebody else's daughter. At 23:42 a bus she cannot summon, delay, or charm will leave a stop eleven minutes away. Between those minutes lies the whole ethics of the retelling. Magic would make the interval a countdown to exposure. The gate would make it a countdown to punishment. The timetable makes it a budget, and budgets reveal character. Lia must decide which part of the evening to spend on dancing, which on farewell, and which on the walk that keeps her free. That is why the deadline deserves an audit of its own rather than a passing mention in a discussion of setting [1].\n\nThe housing estate also changes what home means at the end of the flight. In older versions, home is the place of ashes from which the heroine escapes and to which she must return unrecognised. In the estate version, home is cramped and loving at once: a mother asleep before an early shift, brothers sharing a room, a neighbour who will ask about the dress in the morning. Returning on the last bus is therefore not a fall from palace to ashes. It is a return to people who know her name, by a route that other residents also use after late shifts, hospital visits, and parties of their own. The deadline protects that return. It also limits it, and the tension between protection and limitation gives the final chapters their argument about whether the estate is a prison, a shelter, or both on the same night."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Perrault's Cinderella already joins wonder to a strict temporal contract. The helper gives splendour, names the hour, and withdraws both gifts when the contract expires. Hennard Dutheil de la Rochère shows that English translations of Perrault redirected the tale for different readers, with Angela Carter's retranslation giving the heroine a more emancipatory charge [4]. That history warns against treating midnight as innocent. A deadline can discipline a girl into gratitude and punctuality, or it can become the point where she measures the price of borrowed status. Translation and retelling both decide which of those meanings survives. When the estate heroine checks a timetable herself, she inherits Carter's question in a municipal form: who set the hour, and what obedience does the hour demand?\n\nComparative work on Cinderella variants also shows that a stable outline can carry different moral architectures. Elkins compares Ye Xian, Perrault's Cendrillon, and Grimm versions, finding that emotional shape and moral difference vary even where unrecognised virtue is eventually revealed [5]. The deadline participates in that moral architecture. In a magic version, obedience to the helper's warning proves the heroine's worthiness, and lateness would expose ingratitude. In a gate version, obedience is owed to a residents' rule and to the caretaker who enforces it. In a bus version, punctuality is neither virtue nor submission by itself. It is a practical response to scarce night transport. The same run down the stairs can therefore signify obedience, fear of shame, or competent planning, depending on the clock that sends her running.\n\nModern retellings often announce their values by altering what the heroine is allowed to want. Oancea's reading of Rebecca Solnit's Cinderella Liberator shows contemporary ideas entering the tale through both text and reused illustration, so that the old images argue with the new story [6]. A timetable can perform a similar argument without illustration. The printed grid is an image of the city as an administered system, and the heroine's photograph of it is an image of her literacy within that system. She does not merely receive a warning from a godmother figure. She consults a public document, compares departure times, and decides how much of the dance she can afford. The object that governs her is reproducible, inspectable, and shared with strangers at the stop. That public quality changes the politics of the scene.\n\nTechnological retellings make the same point through bodies and machines. Aliyev and Abed read Marissa Meyer's Cinder as a posthuman reimagining in which the traditional tale is rebuilt inside science fiction [7]. Their example matters because a changed mechanism is never only a prop swap. A cyborg foot, a borrowed dress, and a bus timetable each redistribute ability and dependence. The estate heroine with a fare card is not enhanced, but she is equipped. Her competence lies in reading the route, keeping enough credit for the return journey, and knowing which stop is lit. Such knowledge is ordinary, and its ordinariness is the point. The tale stops asking whether magic will choose her and starts asking whether the city has made her evening possible.\n\nTranscreation across cultures offers another lens for the deadline. Aishwarya and Sylus examine how Cinderella narratives change as translators and retellers carry them across languages and regions, from Rhodopis to Chinese variants [8]. A housing estate is a cultural destination in the same sense, even when the language remains the same. Its idioms include the intercom that never works, the neighbour who lends shoes two sizes too large, and the last bus that everyone on the block can recite. To move midnight into that idiom is to translate a courtly spell into the vernacular of shift work and public services. The translation succeeds when local detail carries structural weight. It fails when the estate is only a picturesque backdrop for a palace plot wearing trainers.\n\nIntertextuality explains why the reader can feel both familiarity and estrangement in the bus scene. Jorgensen treats intertextuality as a creative resource in folk and fairy tales, where recognition invites new combinations rather than passive repetition [9]. The reader who knows midnight hears its ghost inside 23:42. The oddly specific minute is funnier and sadder than a round hour, because it belongs to a schedule rather than a cosmos. Gender and sexuality scholarship adds a necessary caution: fairy tales have often rewarded female patience, beauty, and restraint while punishing desire that speaks too loudly [10]. A heroine who leaves because she has planned her route is not simply more modern. She refuses the idea that wanting to stay, dance, and be seen must be corrected by a supernatural curfew. Her departure becomes an act of self-possession under constraint, which is a more demanding and more honest form of agency.\n\nA deadline is also a theory of causation. Magic midnight says that transformation is lent by a higher power and recalled when the loan expires, so the plot's deepest cause sits outside the heroine. The locking gate says that institutions cause the flight by threatening record and shame. The timetable says that causation is distributed among a transport authority, a fare system, a walking body, and a girl who has read the schedule in advance. Distributed causation suits the fairy-tale web described by Bacchilega, because no single source text or helper owns the meaning of the departure [1]. It also suits a novel, whose longer form can follow consequences into hearings, lost-property offices, and neighbours' kitchens long after the dance has ended.\n\nRecognition scenes reveal the same distribution. A prince who searches with a shoe concentrates knowledge in one powerful man and one fitting foot. A driver who remembers a running passenger, a camera above a bus door, and a clerk who logs a silver shoe spread knowledge across workers and records. That spread matters for gender as well as class. Scholarship on fairy tales and sexuality warns that heroines are often recognised only when a male authority certifies their desirability [10]. In the bus version, Lia can be recognised first by people who share her route: the driver, the neighbour who lent the shoes, and the women waiting at the stop. The organiser's son may still arrive with the shoe, but he arrives late to a recognition that the estate has already performed without him.\n\nThere is a further distinction between a curfew and a schedule. A curfew is addressed to a category of person and usually carries a moral judgement about where that person should be. A schedule is addressed to everyone and carries, at least in principle, a promise that the service will appear. When the final bus is threatened with removal, the promise itself becomes contestable. Nighttime mobility research shows that access after dark depends on land use and on the needs of commuters whose work does not end at office hours [11]. A retelling that uses the timetable can therefore move from private longing to public reasoning without changing genre. The heroine's evening becomes evidence about whose nights the city considers worth serving."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented model. No real novel, author, reader, housing estate, bus route, or transport authority was studied. The invented heroine, Lia, is seventeen, lives with her mother and two younger brothers in a peripheral housing estate, and cleans offices after school. A neighbour who sews for weddings lends her a blue dress and silver dance shoes. Another neighbour drives her to a charity ball in a wealthy district, where she dances with the organiser's son and is mistaken for a guest from a private school. At the climax she runs, loses one silver shoe, and reaches home before her family understands where she has been. Those elements remain fixed so that the deadline mechanism is the only designed difference among versions.\n\nThe first version, called magic midnight, preserves the inherited spell in contemporary dress. The sewing neighbour warns Lia that the borrowed clothes will return to their ordinary state at midnight, although no one explains the rule. The second version, called locking gate, removes magic and gives the estate a pedestrian gate that locks at 23:00. Lia must return before the lock or wake the caretaker, who keeps a notebook of late arrivals and tells her mother. The third version, called last bus, removes both spell and gate. Lia photographs the timetable at the stop near the hall, notes the final departure at 23:42, keeps her fare card in the dress pocket, and leaves the dance at 23:31 to walk eleven minutes to the stop. She loses the shoe on the bus steps as the doors close.\n\nSelection criteria for the three versions were explicit. Each deadline had to be knowable before the party, visible during the dance, and costly if missed. Each had to produce a flight, a lost shoe, and a plausible recognition scene. Each also had to differ in who controls time: a magical helper, a local gatekeeper, or a public transport system. Versions based on a dying phone battery, a mother's text message, or a boyfriend's car were excluded because they made the deadline private, accidental, or dependent on male rescue. The sample is therefore a designed comparison of three mechanisms, not a survey of published retellings. Its purpose is to make trade-offs visible enough for argument and revision.\n\nSix literary scales, each scored from 0 to 5, structure the analysis. Deadline clarity asks whether a reader can state the hour, its source, and the consequence of missing it. Heroine agency asks whether Lia reads, decides, negotiates, or merely obeys. Class legibility asks whether the mechanism reveals unequal access to time, transport, privacy, and money. Suspense asks whether the scene tightens as the minute approaches. Intertextual recognition asks whether a reader familiar with Cinderella feels the old tale inside the new scene. Closing resonance asks whether the deadline continues to mean something after the flight, in the recognition scene and the final pages. Scores are the author's coding of the invented model, declared as such, and composite means are simple averages of the six scales.\n\nModelled-reading counts supplement the scales. For each version, twenty imagined readings are coded for six tasks: ordering five scenes correctly, stating who controls the deadline, explaining why Lia leaves, identifying what missing the deadline would cost, predicting how the shoe will be used, and articulating an objection to the rule that sends her home. These counts are not survey data and must not be read as evidence about real readers. They are a disciplined way to test whether the scene gives a reader enough material to perform each task. The protocol follows the audit logic used throughout this article: define the mechanism, compare versions under shared criteria, report numbers with their limits, and let the discussion challenge the scores where the prose could be written otherwise.\n\nTwo transport studies inform the realism of the last-bus version without turning the article into transport research. Pan and colleagues show that nighttime mobility depends on land use, accessibility, and the circumstances of night commuters, including gendered patterns of public transport use [11]. Asatryan and colleagues examine late-night bus services whose low passenger density makes fixed routes fragile and replacement services attractive to planners [12]. Those findings support two narrative premises. First, a final departure is a social fact, not a private inconvenience. Second, the scarcity of night service can be contested, because routes are planned, funded, and withdrawn by institutions. A spell cannot be lobbied. A timetable can, and that difference becomes part of the tale's closing meaning.\n\nThe coding rules were kept deliberately plain so that another writer could repeat the audit on a different tale. A scale score of 5 required the mechanism itself, without extra exposition, to supply the quality being judged. A score of 3 meant the quality appeared only when the narrator explained it. A score of 1 meant the mechanism worked against the quality and the prose had to rescue it. Under those rules, magic midnight earns 4.9 for recognition because the hour alone summons the source tale, while the bus earns 4.8 for clarity because the photographed grid states minute, route, and consequence together. The rules also prevent a common cheat in retelling criticism, where a gifted narrator's commentary is credited to a device that did no work inside the scene.\n\nSensitivity checks were built into the model. If the walk to the stop were shortened to three minutes, suspense in the bus version fell because the dance could continue almost to departure. If the fare were free, class legibility fell because one barrier between Lia and the guests disappeared. If the driver were written as a kindly rescuer who waits beyond the scheduled minute, agency fell because the system bent for her in the manner of a spell. Those checks confirm that the scores belong to the mechanism as specified: an eleven-minute walk, a fare card with limited credit, and a bus that leaves on time whether or not a girl in silver shoes is running toward it [12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clear in composite terms and more interesting in its concessions. Magic midnight scores 3.73, the locking gate 4.03, and the last bus 4.55. The bus version does not win every scale. It trails magic on intertextual recognition, 4.1 against 4.9, and on suspense it scores 4.4 against the spell's 4.8. Those losses are real, and a writer who needs instant recognition in a short children's text may reasonably keep midnight. In a novel for older readers, however, the bus gains more than it surrenders. Deadline clarity rises from 3.2 to 4.8 because the timetable states the minute, the route, and the consequence in one photographed grid. Agency rises from 2.9 to 4.7 because Lia consults the schedule and chooses her leaving time. Class legibility rises from 3.0 to 4.6 because other guests can ignore the hour that governs her.\n\nThe locking gate is the strongest rival, and its score deserves respect. A gate that locks at 23:00 makes the estate itself into the palace wall reversed: the heroine must get back inside the place that confines her. The caretaker's notebook gives the deadline a witness, and shame gives it teeth. Class legibility reaches 4.4 because residents are sorted by keys, cars, and relationships with the caretaker. Yet agency remains lower at 3.8, since Lia's main skill is avoidance. She runs to escape being recorded, not to execute a plan she has made. Closing resonance is 4.0, strong but narrow, because the gate can only repeat its lesson about surveillance. The gate tells her where she belongs. The bus tells her how far the city will let her go, which is a larger question for a Cinderella plot.\n\nModelled-reading counts sharpen the same contrast. In the magic version, 19 of 20 readings order the scenes correctly and 18 predict the shoe's use, but only 7 identify who controls the deadline beyond naming the neighbour's warning, and only 6 articulate an objection to the rule. In the gate version, 17 state the cost of lateness and 14 object to the caretaker's notebook, while 15 explain why Lia leaves. In the bus version, 19 state who controls the deadline, 18 explain the cost of missing it, and 17 articulate an objection, usually aimed at the transport authority or at guests who assume a taxi is always available. Recognition of the shoe falls to 16, confirming the scale score. The finding is not that readers dislike magic. It is that a public mechanism gives them more to reason with after the run is over.\n\nSuspense changes its texture rather than disappearing. Midnight suspense is vertical: a cosmic rule descends and cuts the scene in two. Bus suspense is horizontal: minutes are spent across a dance floor, a cloakroom queue, a wet pavement, and a stop where the bus may arrive early. The eleven-minute walk lets the novelist distribute fear through ordinary obstacles. A heel catches on a drain cover. The fare card is in the wrong pocket. A drunk guest asks for one more dance. Each delay is small, legible, and unfair in a recognisable way. The spell version can generate awe, but it cannot generate the specific dread of watching tail lights leave a stop. For readers who have waited for night transport, that dread needs no explanation. For readers who have not, the scene teaches the feeling through action.\n\nClass becomes visible in the party scene itself once the timetable is introduced. Lia knows the final departure because she has to know it. The organiser's son does not know whether buses still run, and his ignorance is a form of wealth. When he offers to call a car, the offer sounds kind and lands as a threat, because accepting it would reveal her address, her estate, and the distance between their evenings. Her refusal can then be written as pride, caution, or desire to keep one part of the night unobserved. In the magic version, refusal is obedience to a warning. In the gate version, refusal is fear of the notebook. In the bus version, refusal is a decision about what she will disclose and to whom. That decision gives the romance a moral weight that the recognition scene can later repay.\n\nThe lost shoe also changes meaning. A shoe left on palace steps is a token dropped by fate. A shoe left on bus steps is evidence inside a public system: the driver remembers the girl who ran, the camera above the door holds an image, and the lost-property office becomes an unlikely court. Recognition no longer depends only on a foot fitting a shoe. It depends on whether institutions record poor passengers as carefully as they record fares. That shift lets the ending criticise the same system that made the flight necessary. If the transport authority proposes cutting the final departure, Lia and her neighbours can attend the hearing with the timetable she photographed. The object that limited her evening becomes evidence in a collective claim. No spell can be taken to a public hearing, and no gate notebook can be turned so easily into a demand for better service.\n\nThere are risks in the bus version, and the audit should name them plainly. The first risk is bathos: a timetable can shrink wonder into logistics if the prose lists stops without desire. The second risk is moralising, where the heroine becomes a lesson about transport policy and stops being a girl who wanted to dance. The third risk is false realism, in which the author invents a route so convenient that the deadline feels rigged. The scores assume the scene avoids those failures by keeping the dress beautiful, the dance joyful, and the walk frightening. Intertextual recognition at 4.1 also assumes the novel signals the tale early through the borrowed shoes, the sewing neighbour, and a chapter title that echoes midnight. Without those signals, recognition could fall below the level a retelling needs.\n\nThe comparison therefore supports a conditional recommendation rather than a universal rule. Keep magic midnight when the work's chief aim is ritual recognition, especially for young readers meeting Cinderella for the first time. Choose the locking gate when the theme is surveillance, respectability, and the policing of girls inside their own neighbourhood. Choose the last bus when the novel wants agency, class legibility, and a closing movement from private escape to public claim. In the invented model, that third aim is the richest because it lets the heroine's competence and the city's inequality occupy the same minute. The evidence of the audit indicates that 23:42 can carry the structural load of midnight, provided the story shows the schedule, the fare, the walk, and the unequal freedom of those who never need to check the time.\n\nThe numbers also expose a weakness in how retellings are often praised. Novelty of setting is easy to claim and hard to prove, whereas a changed deadline leaves fingerprints on every later chapter. Shippey's account of rewriting the core implies that transformation should reach the tale's load-bearing structures [2]. By that standard, an estate novel that keeps magic midnight has changed the wallpaper and kept the architecture. The bus version rebuilds one wall: the helper no longer owns the hour, the palace no longer owns the recognition, and the journey home becomes a public act rather than a vanishing trick. Intertextual recognition survives at 4.1 precisely because the old architecture remains visible behind the new wall, like a demolished staircase outlined on brick [9].\n\nA classroom reading of the three versions would find the same trade-off from another direction. Students asked to defend Lia's departure must cite a rule, and each rule invites a different kind of argument. The spell invites argument about gratitude and obedience. The gate invites argument about safety, surveillance, and who may record a girl's movements. The timetable invites argument about budgets, routes, shift work, and the price of a taxi, which means the literary discussion can use evidence from the students' own city without leaving the text. That portability is part of closing resonance. A deadline that readers can check against their own last bus continues to work after the book is closed, in the practical form of a question about their own neighbourhood [11].\n\nThe romance plot benefits in a specific and measurable way. In the magic version, the organiser's son learns only that the mysterious guest vanished, so desire attaches to absence. In the gate version, he learns that she feared being recorded, so desire attaches to rescue from the caretaker. In the bus version, he learns that she refused his car, protected her address, and still reached home by her own planning. Desire must then attach to competence and boundary-setting, qualities the recognition scene can honour rather than dissolve. Agency at 4.7 is not an abstract feminist badge in this reading. It is the reason the final meeting can be a negotiation between two people instead of a reward ceremony for the girl whose foot fits [10].\n\nOne more objection should be answered directly. A timetable is mundane, and some readers will miss the shiver of a spell expiring over a ballroom. The audit concedes that loss in recognition and suspense, and a short retelling may not recover it. A novel, however, has room to make mundanity shiver by accumulation: the photographed grid, the fare card, the eleven-minute walk, the closing doors, the shoe on the step, the lost-property log, and the hearing where the final departure is defended. Wonder migrates from the impossible to the improbable fact that a whole city agrees, most nights, to send one more bus. Asatryan and colleagues show how fragile that agreement becomes when late-night demand is thin [12]. Fragility, in this tale, is not the opposite of magic. It is the reason the last bus can carry the emotional charge that midnight once carried alone."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to examine what happens when a Cinderella retelling set in a housing estate replaces the magic midnight deadline with the last bus at 23:42. The method compared three invented versions of one departure scene under six literary scales and modelled-reading counts. The result was a composite mean of 4.55 for the last-bus version, against 4.03 for the locking gate and 3.73 for magic midnight. The bus conceded intertextual recognition and a measure of suspense. It gained deadline clarity, heroine agency, class legibility, and closing resonance, because the timetable showed who prints the schedule, who can ignore it, and what missing the bus would cost a girl without money for a taxi [1][11].\n\nThat conclusion matters for how retellings are judged. A modern prop earns its place only when it changes the distribution of power in the scene. The photographed timetable does that work: Lia reads it, plans around it, refuses a car that would expose her address, loses her shoe inside a public system, and can later carry the schedule into a hearing about night service. The gate version remains a serious alternative where surveillance is the theme, and magic midnight remains strongest where ritual recognition is the aim. The audit does not banish enchantment from the estate. It relocates wonder from a spell that expires to a girl who knows the city well enough to dance, run, and still catch the final departure home.\n\nFor writers and teachers, the practical contribution is a test that can be applied to any relocated fairy tale. Name the deadline, name who controls it, name who can ignore it, and name the cost of missing it. If those four answers expose inequality and enlarge the heroine's choices, the new mechanism is doing structural work. If they only update the scenery, the old spell is still running the story in modern clothes. In this invented housing-estate Cinderella, the last bus at 23:42 passes that test. Midnight said that borrowed splendour must end. The timetable says something harder and more useful: the city decides when the evening ends, and the people who depend on its final bus have standing to argue with the decision.\n\nThe wider lesson reaches beyond Cinderella. Any relocated tale can be audited by asking what its deadline, helper, villain, gift, and recognition scene now distribute among people and institutions. When those distributions change, adaptation becomes argument. When they do not, the new setting is costume. The housing-estate model shows a timetable doing the work of a spell while exposing class, enlarging agency, and leaving the heroine with a public claim after the music ends. That is the contribution this article offers to readers of fairy tale adaptation and intertextuality: judge the clock first. The clock decides whose time the story believes is precious and whose journey home the city must serve. It also decides whether the girl who runs is obeying a warning or executing her own plan [1][2].\n\nA final image can hold the whole audit in one frame. Lia stands at the stop in a borrowed blue dress, one silver shoe in her hand, watching the route number approach through wet streets. She is not waiting to be chosen, rescued, or forgiven for wanting an evening beyond her assigned place. She is waiting for a public promise to arrive on time, and she has done her part by reading the timetable, keeping the fare, and running when running was required. If the bus comes, the tale ends in competence. If it does not, the tale ends in a claim. Either ending belongs to her city, and either one gives the old story a reason to be told again."
+    }
+  ],
+  "slug": "cinderella-housing-estate-last-bus-timetable-midnight-deadline-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by deadline version in the declared invented housing-estate Cinderella model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Magic midnight version",
+          "Locking gate version",
+          "Last bus version"
+        ],
+        [
+          "Deadline clarity",
+          "3.2",
+          "4.1",
+          "4.8"
+        ],
+        [
+          "Heroine agency",
+          "2.9",
+          "3.8",
+          "4.7"
+        ],
+        [
+          "Class legibility",
+          "3.0",
+          "4.4",
+          "4.6"
+        ],
+        [
+          "Suspense",
+          "4.8",
+          "4.2",
+          "4.4"
+        ],
+        [
+          "Intertextual recognition",
+          "4.9",
+          "3.7",
+          "4.1"
+        ],
+        [
+          "Closing resonance",
+          "3.6",
+          "4.0",
+          "4.7"
+        ],
+        [
+          "Composite mean",
+          "3.73",
+          "4.03",
+          "4.55"
+        ]
+      ],
+      "source": "Author's coding of the declared invented housing-estate Cinderella last-bus model."
+    },
+    {
+      "caption": "Table 2. Modelled-reading counts per 20 readings by deadline version in the declared invented housing-estate Cinderella model.",
+      "rows": [
+        [
+          "Count",
+          "Magic midnight version",
+          "Locking gate version",
+          "Last bus version"
+        ],
+        [
+          "Reader orders five scenes correctly",
+          "19",
+          "18",
+          "18"
+        ],
+        [
+          "Reader states who controls the deadline",
+          "7",
+          "16",
+          "19"
+        ],
+        [
+          "Reader explains why Lia leaves",
+          "18",
+          "15",
+          "19"
+        ],
+        [
+          "Reader states cost of missing deadline",
+          "11",
+          "17",
+          "18"
+        ],
+        [
+          "Reader predicts use of lost shoe",
+          "18",
+          "15",
+          "16"
+        ],
+        [
+          "Reader articulates objection to the rule",
+          "6",
+          "14",
+          "17"
+        ]
+      ],
+      "source": "Author's coding of the declared invented housing-estate Cinderella last-bus model."
+    }
+  ],
+  "title": "The Last Bus at 23:42: Replacing Midnight in a Cinderella Retelling Set in a Housing Estate"
+}
