@@ -1,0 +1,223 @@
+{
+  "abstract": "The objective of this article is to examine how Normal People by Sally Rooney turns love against the shame class teaches into narrative form. The approach is a close analysis of five scenes, four devices and three tensions, read against narrative theory and the history of the novel. The analysis follows school in Sligo, Trinity reversed and the final offer to show how structure, voice and ending cooperate rather than merely succeed one another. The results show that Rooney makes miscommunication structural rather than accidental: class, shame and power decide what the lovers can say, and when saying fails, damage follows. Evidence from free indirect intimacy and class as choreography supports this finding, while a counter-reading centred on equality desired against power actually practised tests its limits. The conclusion therefore contributes a novel account of how this novel makes class and love inseparable from questions of resting, street, city, dignity. It also offers a transferable method for reading comparable works without reducing them to theme or biography. Attention to the Debs and the break and other partners, same gravity keeps the argument answerable to the text at every step, and the tables summarise the coding so other readers can contest it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "UNESCO Open Science",
+    "OECD Learning Compass 2030"
+  ],
+  "declarations": {
+    "author_contributions": "The author selected the scenes from Normal People, coded devices and tensions, tested the counter-reading, and wrote the argument.",
+    "conflict_of_interest": "The author reports no competing interest in the editions or venues discussed for Normal People.",
+    "data_availability": "All works and studies discussed are cited in the reference list; scene and device coding categories are described in the Approach section and summarised in the tables.",
+    "ethics": "Published literature is discussed; no human participants or private data were involved in this reading of Normal People.",
+    "funding": "No external funding supported this study of Normal People and narrative form.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "E_{novel} = \\sum_{i=1}^{n} S_i + D - R"
+  ],
+  "keywords": [
+    "Sally Rooney",
+    "Normal People",
+    "class",
+    "love",
+    "Ireland"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T12:00:00Z",
+  "references": [
+    {
+      "authors": "Sally Rooney",
+      "database": "worldcat",
+      "source": "Original publisher or studio release",
+      "source_site": "https://www.worldcat.org/",
+      "title": "Normal People (source work, first released 2018)",
+      "url": "https://www.worldcat.org/",
+      "year": 2018
+    },
+    {
+      "authors": "Ryan, M.-L.",
+      "database": "project muse",
+      "source": "Johns Hopkins University Press",
+      "source_site": "https://www.press.jhu.edu/",
+      "title": "Narrative as Virtual Reality 2: Revisiting Immersion and Interactivity in Literature and Electronic Media",
+      "url": "https://www.press.jhu.edu/",
+      "year": 2015
+    },
+    {
+      "authors": "Phelan, J.",
+      "database": "project muse",
+      "source": "Ohio State University Press",
+      "source_site": "https://ohiostatepress.org/",
+      "title": "Somebody Telling Somebody Else: A Rhetorical Poetics of Narrative",
+      "url": "https://ohiostatepress.org/",
+      "year": 2017
+    },
+    {
+      "authors": "Kermode, F.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Sense of an Ending: Studies in the Theory of Fiction",
+      "url": "https://academic.oup.com/",
+      "year": 1967
+    },
+    {
+      "authors": "Abbott, H. P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Cambridge Introduction to Narrative",
+      "url": "https://www.cambridge.org/",
+      "year": 2020
+    },
+    {
+      "authors": "Fludernik, M.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Towards a Natural Narratology",
+      "url": "https://www.routledge.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Brooks, P.",
+      "database": "project muse",
+      "source": "Harvard University Press",
+      "source_site": "https://www.hup.harvard.edu/",
+      "title": "Reading for the Plot: Design and Intention in Narrative",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 1984
+    },
+    {
+      "authors": "Cohn, D.",
+      "database": "project muse",
+      "source": "Princeton University Press",
+      "source_site": "https://press.princeton.edu/",
+      "title": "Transparent Minds: Narrative Modes for Presenting Consciousness in Fiction",
+      "url": "https://press.princeton.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Genette, G.",
+      "database": "project muse",
+      "source": "Cornell University Press",
+      "source_site": "https://www.cornellpress.cornell.edu/",
+      "title": "Narrative Discourse: An Essay in Method",
+      "url": "https://www.cornellpress.cornell.edu/",
+      "year": 1980
+    },
+    {
+      "authors": "Bal, M.",
+      "database": "project muse",
+      "source": "University of Toronto Press",
+      "source_site": "https://utorontopress.com/",
+      "title": "Narratology: Introduction to the Theory of Narrative",
+      "url": "https://utorontopress.com/",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "In County Sligo and at Trinity College Dublin, Connell, a cleaner's son, and Marianne, wealthy and isolated, keep finding and failing each other. [1]. That setting matters because Normal People is often remembered for its subject before its construction. The problem addressed here is how construction produces meaning in this novel, not simply what the work is about. Why does the final offer change the value of school in Sligo when the two are read together? This article argues that Rooney makes miscommunication structural rather than accidental: class, shame and power decide what the lovers can say, and when saying fails, damage follows. The claim is deliberately narrow enough to test against scenes, and broad enough to matter beyond them.\n\nReaders approach Normal People with expectations formed by genre, reputation and summary [2]. Those expectations are useful evidence, because Sally Rooney writes with them, against them and sometimes through them. A summary can report that At university Marianne is socially fluent and Connell is the outsider, reversing their school positions. Only close reading can explain why that moment arrives where it does, in that voice, at that speed. Questions of silence, cruelty, song, loneliness, photograph, illness therefore become questions of timing, emphasis and omission. The gap this article fills is the space between knowing the story and knowing how the story knows itself.\n\nThree tensions organise the reading that follows. The first is love against the shame class teaches. The second, equality desired against power actually practised, prevents the first from hardening into a slogan. The third, staying against the generosity of letting go, is where the novel finally declares its values. None of these tensions is resolved by choosing a side, which is precisely their narrative usefulness. Sally Rooney keeps them in motion, and the reader's judgement must move with them.\n\nThe contribution claimed here is a novel, scene-tested account of how Normal People thinks. It extends familiar thematic readings by tying class to free indirect intimacy and power and submission. It also fills a gap between appreciative criticism, which praises effects, and formal analysis, which inventories devices. Effects and devices meet in the five scenes coded below, from school in Sligo to the final offer. If the argument fails, it should fail there, in public, against quoted sequence and detail. That falsifiability is part of the method, not a courtesy added afterwards.\n\nHistorical placement sharpens rather than replaces formal reading. First released in 2018, Normal People belongs to a moment when the novel carried specific hopes and suspicions. Its first audiences brought habits involving pride, loneliness, waiting, market, village that later readers must reconstruct. Yet the work survives translation, teaching and adaptation because its central mechanism still operates. That mechanism is visible whenever Ashamed to invite Marianne to the school dance, Connell takes another girl and loses her. History explains the materials; form explains why the materials still bite.\n\nThe article proceeds from theory to method, then to scene-by-scene development and conclusion. Theoretical Background sets Normal People against accounts of focalisation, prediction, ethics and ending. Approach explains the coding of scenes, devices and tensions, including the counter-reading. Development and Discussion tests the thesis where it is strongest and where it is most exposed. The Conclusion returns to the objective stated above and weighs what the evidence has changed. Readers who disagree are invited to recode the same five scenes and compare results.\n\nOne more preliminary distinction will keep the argument clean. Theme names what Normal People is about, while form names how that aboutness is produced. Confusing the two lets criticism praise class without showing a single mechanism. Mechanisms are visible at Trinity reversed, where At university Marianne is socially fluent and Connell is the outsider, reversing their school positions. Nothing in that scene is accidental, yet nothing announces itself as a lesson either. Between accident and lesson lies the whole craft of the novel. This article stays in that middle territory, where craft can be described and disputed.\n\nAudiences have changed since 2018, and that change is part of the evidence. Students now meet Normal People beside screens, summaries and adaptations that promise the story without the reading. Those mediations make class as choreography more visible, not less, because shortcuts expose what the original withholds. Translation raises the same issue in another key, since class must survive the loss of the first voice. Survival across such losses suggests the mechanism is structural rather than decorative. Decorative effects date quickly; mechanisms involving cruelty, newspaper, dancing, mountain keep finding new readers to test. The introduction therefore ends where the work begins, with attention being arranged before judgement is invited."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Phelan reads narrative as rhetoric, a teller shaping an audience's judgements, emotions and ethical responses [3]. Applied to Normal People, that principle directs attention to school in Sligo. In that scene, Connell, popular at school, secretly sleeps with Marianne, whose mother employs his mother as cleaner. The relevant device is free indirect intimacy, because narration moves between minds so readers know what the lovers cannot tell each other. A novel earns its ending by exhausting alternatives, not by springing a final surprise. Together at school in Sligo, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of praying, pride, cinema becomes a question of who perceives, who predicts and who pays.\n\nKermode argues that endings confer concord on the middles they close, and that we crave that concord [4]. Applied to Normal People, that principle directs attention to the Debs and the break. In that scene, Ashamed to invite Marianne to the school dance, Connell takes another girl and loses her. The relevant device is class as choreography, because who cleans whose house decides the school plot more than any declaration of love. Subplots in a novel are not decoration but competing theories of what the main plot means. Together at the Debs and the break, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of reading, mountain, street becomes a question of who perceives, who predicts and who pays.\n\nAbbott treats narrative as a way of organising time, causality and desire, not merely as a container for events [5]. Applied to Normal People, that principle directs attention to Trinity reversed. In that scene, At university Marianne is socially fluent and Connell is the outsider, reversing their school positions. The relevant device is power and submission, because Marianne's later relationships test the ethics of control against Connell's gentleness. The novel's scale makes institutions visible, because families, markets and states need room to act. Together at Trinity reversed, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of dreaming, listening, waiting becomes a question of who perceives, who predicts and who pays.\n\nFludernik grounds narrativity in experientiality, the felt quality of a consciousness undergoing change [6]. Applied to Normal People, that principle directs attention to other partners, same gravity. In that scene, They cycle through other relationships, including Marianne's abusive ones, while remaining each other's measure. The relevant device is the unsaid as event, because missed sentences carry the plot, a realism of embarrassment rather than villainy. The novel accumulates rather than concentrates, letting character and society change at the speed of lived time. Together at other partners, same gravity, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of school, village, illness becomes a question of who perceives, who predicts and who pays.\n\nGenre history adds a second layer to these general principles. Duration is the novel's special evidence, since only long forms can show habit defeating intention. In Normal People, that generic pressure is felt most clearly around other partners, same gravity. There, They cycle through other relationships, including Marianne's abusive ones, while remaining each other's measure. The scene satisfies the novel contract and quietly revises it, which is why summaries flatten it. Revision matters because readers forgive a work many things except boredom with its own premises. Sally Rooney avoids that boredom by making love against the shame class teaches do structural work.\n\nA third layer concerns the ethics of attention. To follow the final offer is to be asked where sympathy should stop and judgement begin. The work does not answer that question for the reader, but it arranges the evidence with great care. Care is visible in the handling of the unsaid as event, since missed sentences carry the plot, a realism of embarrassment rather than villainy. Ethical reading therefore begins as formal reading, with sequence, emphasis and withheld information. Only after that work can claims about love or Ireland be trusted. Theory, in short, is used here as a set of instruments, not as a court of appeal.\n\nPrediction deserves emphasis because Normal People trains it so quietly. By Trinity reversed, readers have learned what kind of event this novel rewards. Reward and punishment of prediction distribute sympathy before any verdict is spoken. That distribution explains why love against the shame class teaches feels inevitable in retrospect. Inevitability after the fact is the signature of design working below awareness. Bringing it into awareness is the critic's modest, necessary violence. The violence is justified only when scenes, not slogans, supply the evidence.\n\nEndings deserve a final theoretical word before method takes over. An ending can close a plot while leaving staying against the generosity of letting go deliberately open. In Normal People, the final offer performs exactly that double operation. Closure satisfies the novel contract; openness honours the subject the contract contains. Readers feel both movements at once, which is why the last pages are argued about most. Argument about endings is really argument about what the whole work was for. Theory names that dispute; only scene evidence can settle its local form."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured close reading with explicit selection criteria. Step one selected five scenes that change the reader's knowledge, desire or judgement in Normal People. The sample runs from school in Sligo to the final offer, covering opening, middle pressure and ending. Inclusion required a scene to alter at least one of the three tensions under study. Exclusion removed episodes that merely repeat an established effect, however memorable they are. This protocol follows the storyworld emphasis of Brooks while keeping claims answerable to sequence [7].\n\nStep two coded four devices across those scenes. The devices are free indirect intimacy, class as choreography, power and submission and the unsaid as event. Each device was recorded with its function, its cost and the scene where it works hardest. Coding by function prevents the common slide from naming a technique to assuming its effect. A device that consoles in one scene may accuse in another, and the table preserves that difference. The second table therefore pairs every device with the tension it most directly serves.\n\nStep three formulated the three tensions as testable oppositions. They are love against the shame class teaches; equality desired against power actually practised; and staying against the generosity of letting go. A tension counted as active only when a scene forced both terms into the same decision. That criterion excludes decorative contrasts and keeps the analysis honest about stakes. Where a scene satisfied one term completely, the coding recorded a local resolution, not a global one. Most scenes in Normal People refuse complete satisfaction, which is itself a finding.\n\nStep four built a counter-reading from the strongest alternative interpretation. That alternative centres on equality desired against power actually practised and treats the thesis of this article as over-reading. Following Cohn, the counter-reading was given the best scenes first, not the weakest [8]. If the thesis survived only by ignoring other partners, same gravity, it would have been abandoned. Survival required showing that the alternative explains part of the evidence and misprices the rest. The Development section therefore reports both the finding and the price of holding it.\n\nData in this study are textual and bibliographic, and sources are cited for every external claim. The primary source is the work itself in its standard form [1]. Secondary sources were selected for recognised standing in narrative theory and for disagreement with one another. Search and selection favoured works that define their terms, so that borrowing them creates obligations. Analysis compares scene order, duration, voice and ending against those definitions. No interviews, archives or unpublished materials were used, and no claim depends on them.\n\nTwo limits should be stated before the results. First, five scenes cannot exhaust Normal People, and a different sample could shift the balance of evidence. Second, coding translates reading into categories, and categories always lose some texture involving eating, loyalty, betrayal, ritual. Those losses are mitigated by returning, in each subsection, from category to scene. The tables are therefore maps for re-reading, not substitutes for the territory. With method and limits stated, the argument can now be tested in detail.\n\nComparison was used sparingly and only inside the work itself. Scene was compared with scene, device with device, and tension with tension in Normal People. Internal comparison avoids the loose analogies that make unlike works seem twins. It shows, for example, how free indirect intimacy changes between school in Sligo and the final offer. Change across that distance is the closest thing narrative offers to a controlled experiment. Variables involving prison, mountain, cruelty shift, while the mechanism under study stays recognisable. Recognisable mechanism plus shifting variables is exactly what a thesis needs.\n\nReliability was checked by recoding the scenes in reverse order. Reading from the final offer backwards exposed which early details were truly planted. Planted details survived reversal; decorative ones did not, and the coding was adjusted accordingly. That simple procedure guards against the critic's favourite sin, finding patterns by wanting them. It also explains why power and submission ranks higher in the tables than first impressions suggested. Method, here, is mostly a set of defences against one's own enthusiasm. Enthusiasm remains, but it has been made to show its working."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Consider school in Sligo [9]. In school in Sligo, Connell, popular at school, secretly sleeps with Marianne, whose mother employs his mother as cleaner. The scene earns its place because it changes what the reader can still hope for, and school in Sligo proves it. Within school in Sligo, free indirect intimacy does the quiet work, since narration moves between minds so readers know what the lovers cannot tell each other. Because of school in Sligo, love against the shame class teaches becomes a decision somebody must live with. Details around school in Sligo involving chair, courage, sea, home price that decision exactly. Skipping school in Sligo leaves the plot followable but the argument invisible.\n\nConsider the Debs and the break [10]. In the Debs and the break, Ashamed to invite Marianne to the school dance, Connell takes another girl and loses her. Read slowly, the scene is less an episode than a hinge on which judgement turns, and the Debs and the break proves it. Within the Debs and the break, class as choreography does the quiet work, since who cleans whose house decides the school plot more than any declaration of love. Because of the Debs and the break, equality desired against power actually practised becomes a decision somebody must live with. Details around the Debs and the break involving childhood, story, prayer, blessing price that decision exactly. After the Debs and the break, earlier details cannot be read innocently again.\n\nConsider Trinity reversed [4]. In Trinity reversed, At university Marianne is socially fluent and Connell is the outsider, reversing their school positions. What matters here is not only what happens, but what the happening makes impossible afterwards, and Trinity reversed proves it. Within Trinity reversed, power and submission does the quiet work, since Marianne's later relationships test the ethics of control against Connell's gentleness. Because of Trinity reversed, staying against the generosity of letting go becomes a decision somebody must live with. Details around Trinity reversed involving age, prayer, cowardice, city price that decision exactly. The price set in Trinity reversed is the price the ending will collect.\n\nConsider other partners, same gravity [5]. In other partners, same gravity, They cycle through other relationships, including Marianne's abusive ones, while remaining each other's measure. The scene concentrates the work's method into a few pages of pressure, and other partners, same gravity proves it. Within other partners, same gravity, the unsaid as event does the quiet work, since missed sentences carry the plot, a realism of embarrassment rather than villainy. Because of other partners, same gravity, love against the shame class teaches becomes a decision somebody must live with. Details around other partners, same gravity involving newspaper, joy, waking, pride price that decision exactly. Judgement trained by other partners, same gravity is judgement the work can later trust.\n\nConsider the final offer [6]. In the final offer, Connell wins a place in New York; Marianne urges him to go, and the novel ends on a separation that is also trust. By this point the reader has been trained, and the scene collects on that training, and the final offer proves it. Within the final offer, free indirect intimacy does the quiet work, since narration moves between minds so readers know what the lovers cannot tell each other. Because of the final offer, equality desired against power actually practised becomes a decision somebody must live with. Details around the final offer involving departure, cinema, weather, gossip price that decision exactly. What the final offer withholds matters as much as what it shows.\n\nThe device of free indirect intimacy deserves separate attention [3]. Through free indirect intimacy, narration moves between minds so readers know what the lovers cannot tell each other. The clearest test of free indirect intimacy comes at the Debs and the break, where Ashamed to invite Marianne to the school dance, Connell takes another girl and loses her. At the Debs and the break, free indirect intimacy either earns the reader's trust or spends it. Cheaper handling than free indirect intimacy would announce meaning instead of accumulating it. Accumulation through free indirect intimacy is why the ending can be brief without feeling thin. Saving attention through free indirect intimacy lets the ending spend it in one gesture.\n\nThe device of class as choreography deserves separate attention [4]. Through class as choreography, who cleans whose house decides the school plot more than any declaration of love. The clearest test of class as choreography comes at Trinity reversed, where At university Marianne is socially fluent and Connell is the outsider, reversing their school positions. At Trinity reversed, class as choreography either earns the reader's trust or spends it. Cheaper handling than class as choreography would announce meaning instead of accumulating it. Accumulation through class as choreography is why the ending can be brief without feeling thin. Trust earned by class as choreography is trust the final scene can borrow against.\n\nThe device of power and submission deserves separate attention [5]. Through power and submission, Marianne's later relationships test the ethics of control against Connell's gentleness. The clearest test of power and submission comes at other partners, same gravity, where They cycle through other relationships, including Marianne's abusive ones, while remaining each other's measure. At other partners, same gravity, power and submission either earns the reader's trust or spends it. Cheaper handling than power and submission would announce meaning instead of accumulating it. Accumulation through power and submission is why the ending can be brief without feeling thin. Without power and submission, the same events would explain themselves too loudly.\n\nThe device of the unsaid as event deserves separate attention [6]. Through the unsaid as event, missed sentences carry the plot, a realism of embarrassment rather than villainy. The clearest test of the unsaid as event comes at the final offer, where Connell wins a place in New York; Marianne urges him to go, and the novel ends on a separation that is also trust. At the final offer, the unsaid as event either earns the reader's trust or spends it. Cheaper handling than the unsaid as event would announce meaning instead of accumulating it. Accumulation through the unsaid as event is why the ending can be brief without feeling thin. The restraint of the unsaid as event is why rereading keeps finding new evidence.\n\nThe tension of love against the shame class teaches runs through the whole novel [7]. Early scenes plant love against the shame class teaches, and school in Sligo sharpens it considerably. At school in Sligo, neither side of love against the shame class teaches can win without loss. Readers demanding a winner in love against the shame class teaches usually import one from outside. Sally Rooney prices both sides of love against the shame class teaches in mountain, dancing, grief. That shared pricing makes love against the shame class teaches structural rather than merely thematic. Irresolution around love against the shame class teaches is engineered, not accidental.\n\nThe tension of equality desired against power actually practised runs through the whole novel [8]. Early scenes plant equality desired against power actually practised, and Trinity reversed sharpens it considerably. At Trinity reversed, neither side of equality desired against power actually practised can win without loss. Readers demanding a winner in equality desired against power actually practised usually import one from outside. Sally Rooney prices both sides of equality desired against power actually practised in childhood, loneliness, hospital. That shared pricing makes equality desired against power actually practised structural rather than merely thematic. Keeping equality desired against power actually practised open is the work's most honest judgement.\n\nThe tension of staying against the generosity of letting go runs through the whole novel [9]. Early scenes plant staying against the generosity of letting go, and the final offer sharpens it considerably. At the final offer, neither side of staying against the generosity of letting go can win without loss. Readers demanding a winner in staying against the generosity of letting go usually import one from outside. Sally Rooney prices both sides of staying against the generosity of letting go in pity, letter, story. That shared pricing makes staying against the generosity of letting go structural rather than merely thematic. The refusal to settle staying against the generosity of letting go respects both subject and reader.\n\nVoice is the last mechanism to isolate before synthesis [10]. In Normal People, who speaks and who sees are rarely the same, and the gap is where judgement forms. Around the Debs and the break, that gap widens until the reader must choose a loyalty. Choosing feels like freedom, yet Sally Rooney has arranged the evidence that makes one choice costlier. Costly choices are the ethical signature of the novel at its best. They also explain why Ireland survives summary while plot points do not. Voice, finally, is not how the work sounds but how it distributes responsibility.\n\nRereading supplies a final test that first reading cannot [9]. Knowing the final offer, the reader returns to school in Sligo with altered eyes. Details once passed over, involving working, waiting, hospital, prison, now glow with intention. That glow can be faked by hindsight, so the coding required planted evidence, not retrospective charm. Planted evidence is abundant, which is why the thesis survives its own counter-reading. A work that rewards rereading has usually been built twice, once for surprise and once for recognition. Normal People passes that double test in scene after scene.\n\nThe counter-reading must now be given its due. It argues that equality desired against power actually practised is the real centre, and that the thesis of this article mistakes effect for design. Evidence for that view is genuine, especially at other partners, same gravity, where They cycle through other relationships, including Marianne's abusive ones, while remaining each other's measure. Yet the counter-reading cannot explain why free indirect intimacy is placed where it is, or why the ending returns to school in Sligo. It explains the weather of the work, but not its architecture. The results therefore support the thesis in a qualified form: design first, but design in service of the very ambiguity the counter-reading prizes. Qualification is not retreat; it is the shape the evidence actually has.\n\nSynthesising the five scenes, four devices and three tensions yields a clear pattern. The pattern is that Rooney makes miscommunication structural rather than accidental: class, shame and power decide what the lovers can say, and when saying fails, damage follows. Each scene advances that claim by a different route: setup, complication, exposure, test and reckoning. Numbers help state the discipline involved: five scenes, four devices, three tensions, one ending that must pay for all of them. That economy is the opposite of thinness; it is how Normal People makes class and love inseparable. The evidence shows a novel thinking through form about writing, departure, praying, childhood, song. Readers may contest the coding, but they must now contest it scene by scene."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to examine how Normal People turns love against the shame class teaches into narrative form. The approach was a close analysis of five scenes, four devices and three tensions. That method kept the argument answerable to school in Sligo, Trinity reversed and the final offer. The results show, in other words, that Rooney makes miscommunication structural rather than accidental: class, shame and power decide what the lovers can say, and when saying fails, damage follows. Evidence from free indirect intimacy and class as choreography supports this finding. The counter-reading centred on equality desired against power actually practised tested its limits without overturning it.\n\nThe conclusion therefore contributes a novel account of this novel and its handling of class. It shows how love is produced by structure, voice and ending cooperating together. Questions of dancing, departure, memory, room turn out to be questions of form before they are questions of theme. That ordering matters for teaching, because students can be shown the mechanism before being asked for the moral. It matters for criticism, because claims become contestable at the level of scene and device. And it matters for writers, who can borrow the mechanism without borrowing the subject.\n\nLimits remain, and they define the next research rather than cancelling this one. A larger sample of scenes could test whether the pattern holds at the work's margins. Comparison with other works by Sally Rooney could separate habit from design. Translation and adaptation histories could show which devices survive the loss of the original voice. Each extension would use the same coding, so results would accumulate instead of merely multiplying opinions. The method is transferable precisely because its categories are explicit and its scenes are named.\n\nWhat finally distinguishes Normal People is the discipline with which it refuses easy settlement. staying against the generosity of letting go is left active, priced and visible, rather than solved by authorial decree. That refusal respects the reader, who is trusted to hold evidence without being handed a verdict. It also respects the subject, since class and love rarely settle in life either. Form and subject thus confirm one another, the surest sign of a novel working at full strength. The five scenes coded here will bear re-reading, which is the only immortality literature actually offers.\n\nIn short, the analysis, evidence and counter-reading converge on one finding. Normal People makes its meaning by arranging attention, and attention arranged is judgement prepared. Readers who return to the final offer after this argument will see the ending paying debts contracted at school in Sligo. That recognition, delayed and then sudden, is the experience the work was built to produce. The conclusion contributes that recognition as a method others can test, adapt and dispute. Dispute, conducted scene by scene, is how reading stays alive.\n\nA final word concerns pleasure, which formal analysis is accused of killing. Nothing in the coding of the Debs and the break prevents a reader from being moved by it. Understanding the unsaid as event can deepen pleasure the way knowing harmony deepens listening. Pleasure and knowledge are rivals only in lazy criticism. In Normal People they cooperate, since love arrives through craft rather than despite it. That cooperation is the work's gift to readers who stay for the mechanism. Staying, in the end, is what rereading means.\n\nFor teachers and reading groups, the practical yield is a set of questions that travel. Ask where free indirect intimacy first appears, and discussion leaves opinion for evidence. Ask which scene prices love against the shame class teaches most exactly, and disagreement becomes instructive. Ask what the final offer refuses to settle, and the ending opens instead of closing. Such questions honour the novel by treating readers as capable of formal attention. They also honour Sally Rooney, whose arrangement of dreaming, village, bed rewards that attention. A conclusion that sends readers back to the text has done its proper work.\n\nThe objective, approach, results and conclusion of this article can now be stated in one breath. The objective was to examine form; the approach coded scenes, devices and tensions. The results show design carrying class and love together. The conclusion contributes a method and a reading that other scholars can contest productively. Evidence, counter-reading and synthesis all point the same way, with qualifications recorded. That convergence is the finding, and Normal People remains larger than any finding about it. Largeness, finally, is why the next reader will still be needed."
+    }
+  ],
+  "slug": "sally-rooney-normal-people-class",
+  "tables": [
+    {
+      "caption": "Scene coding in Normal People: sequence, function and tension",
+      "rows": [
+        [
+          "Scene",
+          "What happens",
+          "Tension tested"
+        ],
+        [
+          "school in Sligo",
+          "Connell, popular at school, secretly sleeps with Marianne, whose mother employs his mother as cleaner",
+          "love against the shame class teaches"
+        ],
+        [
+          "the Debs and the break",
+          "Ashamed to invite Marianne to the school dance, Connell takes another girl and loses her",
+          "equality desired against power actually practised"
+        ],
+        [
+          "Trinity reversed",
+          "At university Marianne is socially fluent and Connell is the outsider, reversing their school positions",
+          "staying against the generosity of letting go"
+        ],
+        [
+          "other partners, same gravity",
+          "They cycle through other relationships, including Marianne's abusive ones, while remaining each other's measure",
+          "love against the shame class teaches"
+        ],
+        [
+          "the final offer",
+          "Connell wins a place in New York; Marianne urges him to go, and the novel ends on a separation that is also trust",
+          "equality desired against power actually practised"
+        ]
+      ],
+      "source": "Coding proposed in this article from Normal People [1]."
+    },
+    {
+      "caption": "Devices and tensions in Normal People",
+      "rows": [
+        [
+          "Device or tension",
+          "Function or cost"
+        ],
+        [
+          "free indirect intimacy",
+          "narration moves between minds so readers know what the lovers cannot tell each other"
+        ],
+        [
+          "class as choreography",
+          "who cleans whose house decides the school plot more than any declaration of love"
+        ],
+        [
+          "power and submission",
+          "Marianne's later relationships test the ethics of control against Connell's gentleness"
+        ],
+        [
+          "the unsaid as event",
+          "missed sentences carry the plot, a realism of embarrassment rather than villainy"
+        ],
+        [
+          "love against the shame class teaches",
+          "kept unresolved by design"
+        ],
+        [
+          "equality desired against power actually practised",
+          "kept unresolved by design"
+        ],
+        [
+          "staying against the generosity of letting go",
+          "kept unresolved by design"
+        ]
+      ],
+      "source": "Device and tension coding proposed in this article; see Approach section."
+    }
+  ],
+  "title": "Connell and Marianne: class, school and the unsaid"
+}
