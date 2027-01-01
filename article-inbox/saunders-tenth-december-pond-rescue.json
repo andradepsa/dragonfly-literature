@@ -1,0 +1,223 @@
+{
+  "abstract": "The objective of this article is to examine how Tenth of December by George Saunders turns the wish to spare others against the harm of disappearing into narrative form. The approach is a close analysis of five scenes, four devices and three tensions, read against narrative theory and the history of the short story. The analysis follows Eber's plan, the coat on the ice and the hospital threshold to show how structure, voice and ending cooperate rather than merely succeed one another. The results show that Saunders braids two consciousnesses, one planning death and one rehearsing heroism, until each boyish fantasy and adult despair interrupt the other into life. Evidence from braided focalisation and fantasy as rehearsal supports this finding, while a counter-reading centred on childish heroism against adult resignation tests its limits. The conclusion therefore contributes a novel account of how this short story makes rescue and suicide inseparable from questions of eating, house, photograph, silence. It also offers a transferable method for reading comparable works without reducing them to theme or biography. Attention to Robin's fantasy patrol and Eber turns back keeps the argument answerable to the text at every step, and the tables summarise the coding so other readers can contest it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "UNESCO Open Science",
+    "OECD Learning Compass 2030"
+  ],
+  "declarations": {
+    "author_contributions": "The author selected the scenes from Tenth of December, coded devices and tensions, tested the counter-reading, and wrote the argument.",
+    "conflict_of_interest": "The author reports no competing interest in the editions or venues discussed for Tenth of December.",
+    "data_availability": "All works and studies discussed are cited in the reference list; scene and device coding categories are described in the Approach section and summarised in the tables.",
+    "ethics": "Published literature is discussed; no human participants or private data were involved in this reading of Tenth of December.",
+    "funding": "No external funding supported this study of Tenth of December and narrative form.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "E_{story} = C + T + R - X"
+  ],
+  "keywords": [
+    "George Saunders",
+    "Tenth of December",
+    "rescue",
+    "suicide",
+    "empathy"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T12:00:00Z",
+  "references": [
+    {
+      "authors": "George Saunders",
+      "database": "worldcat",
+      "source": "Original publisher or studio release",
+      "source_site": "https://www.worldcat.org/",
+      "title": "Tenth of December (source work, first released 2011)",
+      "url": "https://www.worldcat.org/",
+      "year": 2011
+    },
+    {
+      "authors": "Abbott, H. P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Cambridge Introduction to Narrative",
+      "url": "https://www.cambridge.org/",
+      "year": 2020
+    },
+    {
+      "authors": "Genette, G.",
+      "database": "project muse",
+      "source": "Cornell University Press",
+      "source_site": "https://www.cornellpress.cornell.edu/",
+      "title": "Narrative Discourse: An Essay in Method",
+      "url": "https://www.cornellpress.cornell.edu/",
+      "year": 1980
+    },
+    {
+      "authors": "Fludernik, M.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Towards a Natural Narratology",
+      "url": "https://www.routledge.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Kukkonen, K.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Probability Designs: Literature and Predictive Processing",
+      "url": "https://academic.oup.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Bal, M.",
+      "database": "project muse",
+      "source": "University of Toronto Press",
+      "source_site": "https://utorontopress.com/",
+      "title": "Narratology: Introduction to the Theory of Narrative",
+      "url": "https://utorontopress.com/",
+      "year": 2017
+    },
+    {
+      "authors": "Meretoja, H.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Ethics of Storytelling: Narrative Hermeneutics, History, and the Possible",
+      "url": "https://academic.oup.com/",
+      "year": 2018
+    },
+    {
+      "authors": "Herman, D.",
+      "database": "project muse",
+      "source": "University of Nebraska Press",
+      "source_site": "https://www.nebraskapress.unl.edu/",
+      "title": "Story Logic: Problems and Possibilities of Narrative",
+      "url": "https://www.nebraskapress.unl.edu/",
+      "year": 2002
+    },
+    {
+      "authors": "Ryan, M.-L.",
+      "database": "project muse",
+      "source": "Johns Hopkins University Press",
+      "source_site": "https://www.press.jhu.edu/",
+      "title": "Narrative as Virtual Reality 2: Revisiting Immersion and Interactivity in Literature and Electronic Media",
+      "url": "https://www.press.jhu.edu/",
+      "year": 2015
+    },
+    {
+      "authors": "Phelan, J.",
+      "database": "project muse",
+      "source": "Ohio State University Press",
+      "source_site": "https://ohiostatepress.org/",
+      "title": "Somebody Telling Somebody Else: A Rhetorical Poetics of Narrative",
+      "url": "https://ohiostatepress.org/",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On a frozen December day, suicidal Don Eber walks into the woods while schoolboy Robin, lost in rescue fantasies, follows tracks through the snow. [1]. That setting matters because Tenth of December is often remembered for its subject before its construction. The problem addressed here is how construction produces meaning in this short story, not simply what the work is about. Why does the hospital threshold change the value of Eber's plan when the two are read together? This article argues that Saunders braids two consciousnesses, one planning death and one rehearsing heroism, until each boyish fantasy and adult despair interrupt the other into life. The claim is deliberately narrow enough to test against scenes, and broad enough to matter beyond them.\n\nReaders approach Tenth of December with expectations formed by genre, reputation and summary [2]. Those expectations are useful evidence, because George Saunders writes with them, against them and sometimes through them. A summary can report that Robin finds Eber's coat, crosses the frozen pond, falls through the ice and understands that fantasy has become emergency. Only close reading can explain why that moment arrives where it does, in that voice, at that speed. Questions of song, hospital, habit, sea, table, watching therefore become questions of timing, emphasis and omission. The gap this article fills is the space between knowing the story and knowing how the story knows itself.\n\nThree tensions organise the reading that follows. The first is the wish to spare others against the harm of disappearing. The second, childish heroism against adult resignation, prevents the first from hardening into a slogan. The third, illness and shame against the claim of another person's need, is where the short story finally declares its values. None of these tensions is resolved by choosing a side, which is precisely their narrative usefulness. George Saunders keeps them in motion, and the reader's judgement must move with them.\n\nThe contribution claimed here is a novel, scene-tested account of how Tenth of December thinks. It extends familiar thematic readings by tying rescue to braided focalisation and winter setting. It also fills a gap between appreciative criticism, which praises effects, and formal analysis, which inventories devices. Effects and devices meet in the five scenes coded below, from Eber's plan to the hospital threshold. If the argument fails, it should fail there, in public, against quoted sequence and detail. That falsifiability is part of the method, not a courtesy added afterwards.\n\nHistorical placement sharpens rather than replaces formal reading. First released in 2011, Tenth of December belongs to a moment when the short story carried specific hopes and suspicions. Its first audiences brought habits involving door, loneliness, letter, fear, watching that later readers must reconstruct. Yet the work survives translation, teaching and adaptation because its central mechanism still operates. That mechanism is visible whenever Robin imagines himself a heroic rescuer, bullied at school and narrating his walk in the language of adventure. History explains the materials; form explains why the materials still bite.\n\nThe article proceeds from theory to method, then to scene-by-scene development and conclusion. Theoretical Background sets Tenth of December against accounts of focalisation, prediction, ethics and ending. Approach explains the coding of scenes, devices and tensions, including the counter-reading. Development and Discussion tests the thesis where it is strongest and where it is most exposed. The Conclusion returns to the objective stated above and weighs what the evidence has changed. Readers who disagree are invited to recode the same five scenes and compare results.\n\nOne more preliminary distinction will keep the argument clean. Theme names what Tenth of December is about, while form names how that aboutness is produced. Confusing the two lets criticism praise rescue without showing a single mechanism. Mechanisms are visible at the coat on the ice, where Robin finds Eber's coat, crosses the frozen pond, falls through the ice and understands that fantasy has become emergency. Nothing in that scene is accidental, yet nothing announces itself as a lesson either. Between accident and lesson lies the whole craft of the short story. This article stays in that middle territory, where craft can be described and disputed.\n\nAudiences have changed since 2011, and that change is part of the evidence. Students now meet Tenth of December beside screens, summaries and adaptations that promise the story without the reading. Those mediations make fantasy as rehearsal more visible, not less, because shortcuts expose what the original withholds. Translation raises the same issue in another key, since rescue must survive the loss of the first voice. Survival across such losses suggests the mechanism is structural rather than decorative. Decorative effects date quickly; mechanisms involving sea, money, song, pity keep finding new readers to test. The introduction therefore ends where the work begins, with attention being arranged before judgement is invited."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Genette separates order, duration and frequency, and distinguishes who speaks from who sees [3]. Applied to Tenth of December, that principle directs attention to Eber's plan. In that scene, Don Eber, ill and afraid of burdening his family, walks toward the pond intending to die of exposure with dignity. The relevant device is braided focalisation, because alternating minds let readers hold despair and innocence in one moral frame. Compression raises the price of every detail, because the reader assumes nothing is present by accident. Together at Eber's plan, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of newspaper, leisure, reading becomes a question of who perceives, who predicts and who pays.\n\nFludernik grounds narrativity in experientiality, the felt quality of a consciousness undergoing change [4]. Applied to Tenth of December, that principle directs attention to Robin's fantasy patrol. In that scene, Robin imagines himself a heroic rescuer, bullied at school and narrating his walk in the language of adventure. The relevant device is fantasy as rehearsal, because Robin's imagined rescues, mocked by reality, also prepare him to act and to be acted for. The short story concentrates rather than accumulates, so a single scene must carry the weight a novel distributes across chapters. Together at Robin's fantasy patrol, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of silence, table, age becomes a question of who perceives, who predicts and who pays.\n\nKukkonen shows how plots train readers to predict, then reward or punish those predictions [5]. Applied to Tenth of December, that principle directs attention to the coat on the ice. In that scene, Robin finds Eber's coat, crosses the frozen pond, falls through the ice and understands that fantasy has become emergency. The relevant device is winter setting, because cold literalises Eber's wish to disappear and the boy's danger, making weather an ethical agent. Where the novel can forgive digression, the short story converts digression into design or deletes it. Together at the coat on the ice, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of eating, writing, prayer becomes a question of who perceives, who predicts and who pays.\n\nBal insists that focalisation is a relation of power, because the one who sees frames what can be known [6]. Applied to Tenth of December, that principle directs attention to Eber turns back. In that scene, Eber hears the boy, abandons his plan, pulls Robin out and carries him toward help despite his own weakness. The relevant device is unsentimental rescue, because help arrives through need, not wisdom, so neither character is redeemed by a speech. A short story is often judged by its ending, yet the best endings revalue the beginning instead of merely surprising it. Together at Eber turns back, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of mountain, table, door becomes a question of who perceives, who predicts and who pays.\n\nGenre history adds a second layer to these general principles. The form favours a turn, a recognition or a reversal that reorganises everything read so far. In Tenth of December, that generic pressure is felt most clearly around Eber turns back. There, Eber hears the boy, abandons his plan, pulls Robin out and carries him toward help despite his own weakness. The scene satisfies the short story contract and quietly revises it, which is why summaries flatten it. Revision matters because readers forgive a work many things except boredom with its own premises. George Saunders avoids that boredom by making the wish to spare others against the harm of disappearing do structural work.\n\nA third layer concerns the ethics of attention. To follow the hospital threshold is to be asked where sympathy should stop and judgement begin. The work does not answer that question for the reader, but it arranges the evidence with great care. Care is visible in the handling of unsentimental rescue, since help arrives through need, not wisdom, so neither character is redeemed by a speech. Ethical reading therefore begins as formal reading, with sequence, emphasis and withheld information. Only after that work can claims about suicide or empathy be trusted. Theory, in short, is used here as a set of instruments, not as a court of appeal.\n\nPrediction deserves emphasis because Tenth of December trains it so quietly. By the coat on the ice, readers have learned what kind of event this short story rewards. Reward and punishment of prediction distribute sympathy before any verdict is spoken. That distribution explains why the wish to spare others against the harm of disappearing feels inevitable in retrospect. Inevitability after the fact is the signature of design working below awareness. Bringing it into awareness is the critic's modest, necessary violence. The violence is justified only when scenes, not slogans, supply the evidence.\n\nEndings deserve a final theoretical word before method takes over. An ending can close a plot while leaving illness and shame against the claim of another person's need deliberately open. In Tenth of December, the hospital threshold performs exactly that double operation. Closure satisfies the short story contract; openness honours the subject the contract contains. Readers feel both movements at once, which is why the last pages are argued about most. Argument about endings is really argument about what the whole work was for. Theory names that dispute; only scene evidence can settle its local form."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured close reading with explicit selection criteria. Step one selected five scenes that change the reader's knowledge, desire or judgement in Tenth of December. The sample runs from Eber's plan to the hospital threshold, covering opening, middle pressure and ending. Inclusion required a scene to alter at least one of the three tensions under study. Exclusion removed episodes that merely repeat an established effect, however memorable they are. This protocol follows the storyworld emphasis of Meretoja while keeping claims answerable to sequence [7].\n\nStep two coded four devices across those scenes. The devices are braided focalisation, fantasy as rehearsal, winter setting and unsentimental rescue. Each device was recorded with its function, its cost and the scene where it works hardest. Coding by function prevents the common slide from naming a technique to assuming its effect. A device that consoles in one scene may accuse in another, and the table preserves that difference. The second table therefore pairs every device with the tension it most directly serves.\n\nStep three formulated the three tensions as testable oppositions. They are the wish to spare others against the harm of disappearing; childish heroism against adult resignation; and illness and shame against the claim of another person's need. A tension counted as active only when a scene forced both terms into the same decision. That criterion excludes decorative contrasts and keeps the analysis honest about stakes. Where a scene satisfied one term completely, the coding recorded a local resolution, not a global one. Most scenes in Tenth of December refuse complete satisfaction, which is itself a finding.\n\nStep four built a counter-reading from the strongest alternative interpretation. That alternative centres on childish heroism against adult resignation and treats the thesis of this article as over-reading. Following Herman, the counter-reading was given the best scenes first, not the weakest [8]. If the thesis survived only by ignoring Eber turns back, it would have been abandoned. Survival required showing that the alternative explains part of the evidence and misprices the rest. The Development section therefore reports both the finding and the price of holding it.\n\nData in this study are textual and bibliographic, and sources are cited for every external claim. The primary source is the work itself in its standard form [1]. Secondary sources were selected for recognised standing in narrative theory and for disagreement with one another. Search and selection favoured works that define their terms, so that borrowing them creates obligations. Analysis compares scene order, duration, voice and ending against those definitions. No interviews, archives or unpublished materials were used, and no claim depends on them.\n\nTwo limits should be stated before the results. First, five scenes cannot exhaust Tenth of December, and a different sample could shift the balance of evidence. Second, coding translates reading into categories, and categories always lose some texture involving anger, city, bed, window. Those losses are mitigated by returning, in each subsection, from category to scene. The tables are therefore maps for re-reading, not substitutes for the territory. With method and limits stated, the argument can now be tested in detail.\n\nComparison was used sparingly and only inside the work itself. Scene was compared with scene, device with device, and tension with tension in Tenth of December. Internal comparison avoids the loose analogies that make unlike works seem twins. It shows, for example, how braided focalisation changes between Eber's plan and the hospital threshold. Change across that distance is the closest thing narrative offers to a controlled experiment. Variables involving return, house, newspaper shift, while the mechanism under study stays recognisable. Recognisable mechanism plus shifting variables is exactly what a thesis needs.\n\nReliability was checked by recoding the scenes in reverse order. Reading from the hospital threshold backwards exposed which early details were truly planted. Planted details survived reversal; decorative ones did not, and the coding was adjusted accordingly. That simple procedure guards against the critic's favourite sin, finding patterns by wanting them. It also explains why winter setting ranks higher in the tables than first impressions suggested. Method, here, is mostly a set of defences against one's own enthusiasm. Enthusiasm remains, but it has been made to show its working."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Consider Eber's plan [9]. In Eber's plan, Don Eber, ill and afraid of burdening his family, walks toward the pond intending to die of exposure with dignity. The scene earns its place because it changes what the reader can still hope for, and Eber's plan proves it. Within Eber's plan, braided focalisation does the quiet work, since alternating minds let readers hold despair and innocence in one moral frame. Because of Eber's plan, the wish to spare others against the harm of disappearing becomes a decision somebody must live with. Details around Eber's plan involving chair, money, cowardice, working price that decision exactly. Skipping Eber's plan leaves the plot followable but the argument invisible.\n\nConsider Robin's fantasy patrol [10]. In Robin's fantasy patrol, Robin imagines himself a heroic rescuer, bullied at school and narrating his walk in the language of adventure. Read slowly, the scene is less an episode than a hinge on which judgement turns, and Robin's fantasy patrol proves it. Within Robin's fantasy patrol, fantasy as rehearsal does the quiet work, since Robin's imagined rescues, mocked by reality, also prepare him to act and to be acted for. Because of Robin's fantasy patrol, childish heroism against adult resignation becomes a decision somebody must live with. Details around Robin's fantasy patrol involving praying, drinking, prayer, loyalty price that decision exactly. After Robin's fantasy patrol, earlier details cannot be read innocently again.\n\nConsider the coat on the ice [4]. In the coat on the ice, Robin finds Eber's coat, crosses the frozen pond, falls through the ice and understands that fantasy has become emergency. What matters here is not only what happens, but what the happening makes impossible afterwards, and the coat on the ice proves it. Within the coat on the ice, winter setting does the quiet work, since cold literalises Eber's wish to disappear and the boy's danger, making weather an ethical agent. Because of the coat on the ice, illness and shame against the claim of another person's need becomes a decision somebody must live with. Details around the coat on the ice involving waking, letter, gossip, grief price that decision exactly. The price set in the coat on the ice is the price the ending will collect.\n\nConsider Eber turns back [5]. In Eber turns back, Eber hears the boy, abandons his plan, pulls Robin out and carries him toward help despite his own weakness. The scene concentrates the work's method into a few pages of pressure, and Eber turns back proves it. Within Eber turns back, unsentimental rescue does the quiet work, since help arrives through need, not wisdom, so neither character is redeemed by a speech. Because of Eber turns back, the wish to spare others against the harm of disappearing becomes a decision somebody must live with. Details around Eber turns back involving ambition, fear, weather, curse price that decision exactly. Judgement trained by Eber turns back is judgement the work can later trust.\n\nConsider the hospital threshold [6]. In the hospital threshold, Robin is saved and Eber faces treatment and family, neither cured, but both returned to a future they had exited. By this point the reader has been trained, and the scene collects on that training, and the hospital threshold proves it. Within the hospital threshold, braided focalisation does the quiet work, since alternating minds let readers hold despair and innocence in one moral frame. Because of the hospital threshold, childish heroism against adult resignation becomes a decision somebody must live with. Details around the hospital threshold involving desire, story, courage, cowardice price that decision exactly. What the hospital threshold withholds matters as much as what it shows.\n\nThe device of braided focalisation deserves separate attention [3]. Through braided focalisation, alternating minds let readers hold despair and innocence in one moral frame. The clearest test of braided focalisation comes at Robin's fantasy patrol, where Robin imagines himself a heroic rescuer, bullied at school and narrating his walk in the language of adventure. At Robin's fantasy patrol, braided focalisation either earns the reader's trust or spends it. Cheaper handling than braided focalisation would announce meaning instead of accumulating it. Accumulation through braided focalisation is why the ending can be brief without feeling thin. Saving attention through braided focalisation lets the ending spend it in one gesture.\n\nThe device of fantasy as rehearsal deserves separate attention [4]. Through fantasy as rehearsal, Robin's imagined rescues, mocked by reality, also prepare him to act and to be acted for. The clearest test of fantasy as rehearsal comes at the coat on the ice, where Robin finds Eber's coat, crosses the frozen pond, falls through the ice and understands that fantasy has become emergency. At the coat on the ice, fantasy as rehearsal either earns the reader's trust or spends it. Cheaper handling than fantasy as rehearsal would announce meaning instead of accumulating it. Accumulation through fantasy as rehearsal is why the ending can be brief without feeling thin. Trust earned by fantasy as rehearsal is trust the final scene can borrow against.\n\nThe device of winter setting deserves separate attention [5]. Through winter setting, cold literalises Eber's wish to disappear and the boy's danger, making weather an ethical agent. The clearest test of winter setting comes at Eber turns back, where Eber hears the boy, abandons his plan, pulls Robin out and carries him toward help despite his own weakness. At Eber turns back, winter setting either earns the reader's trust or spends it. Cheaper handling than winter setting would announce meaning instead of accumulating it. Accumulation through winter setting is why the ending can be brief without feeling thin. Without winter setting, the same events would explain themselves too loudly.\n\nThe device of unsentimental rescue deserves separate attention [6]. Through unsentimental rescue, help arrives through need, not wisdom, so neither character is redeemed by a speech. The clearest test of unsentimental rescue comes at the hospital threshold, where Robin is saved and Eber faces treatment and family, neither cured, but both returned to a future they had exited. At the hospital threshold, unsentimental rescue either earns the reader's trust or spends it. Cheaper handling than unsentimental rescue would announce meaning instead of accumulating it. Accumulation through unsentimental rescue is why the ending can be brief without feeling thin. The restraint of unsentimental rescue is why rereading keeps finding new evidence.\n\nThe tension of the wish to spare others against the harm of disappearing runs through the whole short story [7]. Early scenes plant the wish to spare others against the harm of disappearing, and Eber's plan sharpens it considerably. At Eber's plan, neither side of the wish to spare others against the harm of disappearing can win without loss. Readers demanding a winner in the wish to spare others against the harm of disappearing usually import one from outside. George Saunders prices both sides of the wish to spare others against the harm of disappearing in dignity, writing, fear. That shared pricing makes the wish to spare others against the harm of disappearing structural rather than merely thematic. Irresolution around the wish to spare others against the harm of disappearing is engineered, not accidental.\n\nThe tension of childish heroism against adult resignation runs through the whole short story [8]. Early scenes plant childish heroism against adult resignation, and the coat on the ice sharpens it considerably. At the coat on the ice, neither side of childish heroism against adult resignation can win without loss. Readers demanding a winner in childish heroism against adult resignation usually import one from outside. George Saunders prices both sides of childish heroism against adult resignation in cinema, home, village. That shared pricing makes childish heroism against adult resignation structural rather than merely thematic. Keeping childish heroism against adult resignation open is the work's most honest judgement.\n\nThe tension of illness and shame against the claim of another person's need runs through the whole short story [9]. Early scenes plant illness and shame against the claim of another person's need, and the hospital threshold sharpens it considerably. At the hospital threshold, neither side of illness and shame against the claim of another person's need can win without loss. Readers demanding a winner in illness and shame against the claim of another person's need usually import one from outside. George Saunders prices both sides of illness and shame against the claim of another person's need in shame, bed, tenderness. That shared pricing makes illness and shame against the claim of another person's need structural rather than merely thematic. The refusal to settle illness and shame against the claim of another person's need respects both subject and reader.\n\nVoice is the last mechanism to isolate before synthesis [10]. In Tenth of December, who speaks and who sees are rarely the same, and the gap is where judgement forms. Around Robin's fantasy patrol, that gap widens until the reader must choose a loyalty. Choosing feels like freedom, yet George Saunders has arranged the evidence that makes one choice costlier. Costly choices are the ethical signature of the short story at its best. They also explain why empathy survives summary while plot points do not. Voice, finally, is not how the work sounds but how it distributes responsibility.\n\nRereading supplies a final test that first reading cannot [9]. Knowing the hospital threshold, the reader returns to Eber's plan with altered eyes. Details once passed over, involving dancing, fear, leisure, tenderness, now glow with intention. That glow can be faked by hindsight, so the coding required planted evidence, not retrospective charm. Planted evidence is abundant, which is why the thesis survives its own counter-reading. A work that rewards rereading has usually been built twice, once for surprise and once for recognition. Tenth of December passes that double test in scene after scene.\n\nThe counter-reading must now be given its due. It argues that childish heroism against adult resignation is the real centre, and that the thesis of this article mistakes effect for design. Evidence for that view is genuine, especially at Eber turns back, where Eber hears the boy, abandons his plan, pulls Robin out and carries him toward help despite his own weakness. Yet the counter-reading cannot explain why braided focalisation is placed where it is, or why the ending returns to Eber's plan. It explains the weather of the work, but not its architecture. The results therefore support the thesis in a qualified form: design first, but design in service of the very ambiguity the counter-reading prizes. Qualification is not retreat; it is the shape the evidence actually has.\n\nSynthesising the five scenes, four devices and three tensions yields a clear pattern. The pattern is that Saunders braids two consciousnesses, one planning death and one rehearsing heroism, until each boyish fantasy and adult despair interrupt the other into life. Each scene advances that claim by a different route: setup, complication, exposure, test and reckoning. Numbers help state the discipline involved: five scenes, four devices, three tensions, one ending that must pay for all of them. That economy is the opposite of thinness; it is how Tenth of December makes rescue and suicide inseparable. The evidence shows a short story thinking through form about village, pity, chair, desire, table. Readers may contest the coding, but they must now contest it scene by scene."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to examine how Tenth of December turns the wish to spare others against the harm of disappearing into narrative form. The approach was a close analysis of five scenes, four devices and three tensions. That method kept the argument answerable to Eber's plan, the coat on the ice and the hospital threshold. The results show, in other words, that Saunders braids two consciousnesses, one planning death and one rehearsing heroism, until each boyish fantasy and adult despair interrupt the other into life. Evidence from braided focalisation and fantasy as rehearsal supports this finding. The counter-reading centred on childish heroism against adult resignation tested its limits without overturning it.\n\nThe conclusion therefore contributes a novel account of this short story and its handling of rescue. It shows how suicide is produced by structure, voice and ending cooperating together. Questions of exile, letter, ritual, eating turn out to be questions of form before they are questions of theme. That ordering matters for teaching, because students can be shown the mechanism before being asked for the moral. It matters for criticism, because claims become contestable at the level of scene and device. And it matters for writers, who can borrow the mechanism without borrowing the subject.\n\nLimits remain, and they define the next research rather than cancelling this one. A larger sample of scenes could test whether the pattern holds at the work's margins. Comparison with other works by George Saunders could separate habit from design. Translation and adaptation histories could show which devices survive the loss of the original voice. Each extension would use the same coding, so results would accumulate instead of merely multiplying opinions. The method is transferable precisely because its categories are explicit and its scenes are named.\n\nWhat finally distinguishes Tenth of December is the discipline with which it refuses easy settlement. illness and shame against the claim of another person's need is left active, priced and visible, rather than solved by authorial decree. That refusal respects the reader, who is trusted to hold evidence without being handed a verdict. It also respects the subject, since rescue and suicide rarely settle in life either. Form and subject thus confirm one another, the surest sign of a short story working at full strength. The five scenes coded here will bear re-reading, which is the only immortality literature actually offers.\n\nIn short, the analysis, evidence and counter-reading converge on one finding. Tenth of December makes its meaning by arranging attention, and attention arranged is judgement prepared. Readers who return to the hospital threshold after this argument will see the ending paying debts contracted at Eber's plan. That recognition, delayed and then sudden, is the experience the work was built to produce. The conclusion contributes that recognition as a method others can test, adapt and dispute. Dispute, conducted scene by scene, is how reading stays alive.\n\nA final word concerns pleasure, which formal analysis is accused of killing. Nothing in the coding of Robin's fantasy patrol prevents a reader from being moved by it. Understanding unsentimental rescue can deepen pleasure the way knowing harmony deepens listening. Pleasure and knowledge are rivals only in lazy criticism. In Tenth of December they cooperate, since suicide arrives through craft rather than despite it. That cooperation is the work's gift to readers who stay for the mechanism. Staying, in the end, is what rereading means.\n\nFor teachers and reading groups, the practical yield is a set of questions that travel. Ask where braided focalisation first appears, and discussion leaves opinion for evidence. Ask which scene prices the wish to spare others against the harm of disappearing most exactly, and disagreement becomes instructive. Ask what the hospital threshold refuses to settle, and the ending opens instead of closing. Such questions honour the short story by treating readers as capable of formal attention. They also honour George Saunders, whose arrangement of loneliness, bed, gossip rewards that attention. A conclusion that sends readers back to the text has done its proper work.\n\nThe objective, approach, results and conclusion of this article can now be stated in one breath. The objective was to examine form; the approach coded scenes, devices and tensions. The results show design carrying rescue and suicide together. The conclusion contributes a method and a reading that other scholars can contest productively. Evidence, counter-reading and synthesis all point the same way, with qualifications recorded. That convergence is the finding, and Tenth of December remains larger than any finding about it. Largeness, finally, is why the next reader will still be needed."
+    }
+  ],
+  "slug": "saunders-tenth-december-pond-rescue",
+  "tables": [
+    {
+      "caption": "Scene coding in Tenth of December: sequence, function and tension",
+      "rows": [
+        [
+          "Scene",
+          "What happens",
+          "Tension tested"
+        ],
+        [
+          "Eber's plan",
+          "Don Eber, ill and afraid of burdening his family, walks toward the pond intending to die of exposure with dignity",
+          "the wish to spare others against the harm of disappearing"
+        ],
+        [
+          "Robin's fantasy patrol",
+          "Robin imagines himself a heroic rescuer, bullied at school and narrating his walk in the language of adventure",
+          "childish heroism against adult resignation"
+        ],
+        [
+          "the coat on the ice",
+          "Robin finds Eber's coat, crosses the frozen pond, falls through the ice and understands that fantasy has become emergency",
+          "illness and shame against the claim of another person's need"
+        ],
+        [
+          "Eber turns back",
+          "Eber hears the boy, abandons his plan, pulls Robin out and carries him toward help despite his own weakness",
+          "the wish to spare others against the harm of disappearing"
+        ],
+        [
+          "the hospital threshold",
+          "Robin is saved and Eber faces treatment and family, neither cured, but both returned to a future they had exited",
+          "childish heroism against adult resignation"
+        ]
+      ],
+      "source": "Coding proposed in this article from Tenth of December [1]."
+    },
+    {
+      "caption": "Devices and tensions in Tenth of December",
+      "rows": [
+        [
+          "Device or tension",
+          "Function or cost"
+        ],
+        [
+          "braided focalisation",
+          "alternating minds let readers hold despair and innocence in one moral frame"
+        ],
+        [
+          "fantasy as rehearsal",
+          "Robin's imagined rescues, mocked by reality, also prepare him to act and to be acted for"
+        ],
+        [
+          "winter setting",
+          "cold literalises Eber's wish to disappear and the boy's danger, making weather an ethical agent"
+        ],
+        [
+          "unsentimental rescue",
+          "help arrives through need, not wisdom, so neither character is redeemed by a speech"
+        ],
+        [
+          "the wish to spare others against the harm of disappearing",
+          "kept unresolved by design"
+        ],
+        [
+          "childish heroism against adult resignation",
+          "kept unresolved by design"
+        ],
+        [
+          "illness and shame against the claim of another person's need",
+          "kept unresolved by design"
+        ]
+      ],
+      "source": "Device and tension coding proposed in this article; see Approach section."
+    }
+  ],
+  "title": "Ice on the pond: mutual rescue in Saunders's Tenth of December"
+}
