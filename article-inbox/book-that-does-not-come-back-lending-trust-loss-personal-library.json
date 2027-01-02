@@ -1,0 +1,275 @@
+{
+  "abstract": "Objective: this theoretical article examines what happens when a reader lends a valued book to another person, and why a book that never returns can hurt out of proportion to its price. Method: the article synthesises research on possessions and the extended self, the endowment effect, sharing, gift behaviour, social capital, collaborative consumption, neighbourhood book exchange, little free libraries, public libraries, environmental costs of books, shared reading and book clubs. It compares lending to a friend, lending inside a family, lending at work, giving a book away, and placing a book in a public exchange box. Results: a loan joins three things that a purchase separates: a text, a particular copy with a history, and a relationship tested by return. Clear terms, a chosen copy and a kind reminder protect both book and friendship. Conclusion: lending well means deciding in advance which books are ambassadors, which are gifts in disguise, and which should stay home, so that generosity survives the occasional empty place on the shelf.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Book lending",
+    "Social reading",
+    "Personal libraries"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the article, selected the sources, wrote the text and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources discussed are published works cited in the reference list. No new dataset was created.",
+    "ethics": "This theoretical article analyses published scholarship and a general reading practice. No human participants, personal data or unpublished private material were involved.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "A good loan = a chosen copy, clear terms and a borrower free to read without fear.",
+    "Resentment = a gift in disguise, minus the honesty to call it a gift."
+  ],
+  "keywords": [
+    "book lending",
+    "personal library",
+    "trust",
+    "sharing",
+    "social reading",
+    "loss"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2027-01-02T20:50:00Z",
+  "references": [
+    {
+      "authors": "Belk, Russell W.",
+      "database": "oxford university press",
+      "doi": "10.1086/209154",
+      "source": "Journal of Consumer Research",
+      "source_site": "https://doi.org/10.1086/209154",
+      "title": "Possessions and the Extended Self",
+      "year": 1988
+    },
+    {
+      "authors": "Kahneman, Daniel; Knetsch, Jack L.; Thaler, Richard H.",
+      "database": "university of chicago press",
+      "doi": "10.1086/261737",
+      "source": "Journal of Political Economy",
+      "source_site": "https://doi.org/10.1086/261737",
+      "title": "Experimental Tests of the Endowment Effect and the Coase Theorem",
+      "year": 1990
+    },
+    {
+      "authors": "Belk, Russell W.",
+      "database": "oxford university press",
+      "doi": "10.1086/612649",
+      "source": "Journal of Consumer Research",
+      "source_site": "https://doi.org/10.1086/612649",
+      "title": "Sharing",
+      "year": 2010
+    },
+    {
+      "authors": "Cheal, David J.",
+      "database": "sage journals",
+      "doi": "10.1177/0265407586034002",
+      "source": "Journal of Social and Personal Relationships",
+      "source_site": "https://doi.org/10.1177/0265407586034002",
+      "title": "The Social Dimensions of Gift Behaviour",
+      "year": 1986
+    },
+    {
+      "authors": "Coleman, James S.",
+      "database": "university of chicago press",
+      "doi": "10.1086/228943",
+      "source": "American Journal of Sociology",
+      "source_site": "https://doi.org/10.1086/228943",
+      "title": "Social Capital in the Creation of Human Capital",
+      "year": 1988
+    },
+    {
+      "authors": "Hamari, Juho; Sjöklint, Mimmi; Ukkonen, Antti",
+      "database": "wiley",
+      "doi": "10.1002/asi.23552",
+      "source": "Journal of the Association for Information Science and Technology",
+      "source_site": "https://doi.org/10.1002/asi.23552",
+      "title": "The Sharing Economy: Why People Participate in Collaborative Consumption",
+      "year": 2016
+    },
+    {
+      "authors": "Schippers, Anouk L.; Soetevent, Adriaan R.",
+      "database": "elsevier",
+      "doi": "10.1016/j.euroecorev.2023.104639",
+      "source": "European Economic Review",
+      "source_site": "https://doi.org/10.1016/j.euroecorev.2023.104639",
+      "title": "Sharing with Minimal Regulation? Evidence from Neighborhood Book Exchange",
+      "year": 2024
+    },
+    {
+      "authors": "Kozak, Nadine Irène",
+      "database": "m/c journal",
+      "doi": "10.5204/mcj.1220",
+      "source": "M/C Journal",
+      "source_site": "https://doi.org/10.5204/mcj.1220",
+      "title": "Building Community, Breaking Barriers: Little Free Libraries and Local Action in the United States",
+      "year": 2017
+    },
+    {
+      "authors": "Kozak, Nadine Irène",
+      "database": "university of chicago press",
+      "doi": "10.1086/703466",
+      "source": "The Library Quarterly",
+      "source_site": "https://doi.org/10.1086/703466",
+      "title": "I Can't Have That in There: Little Free Library Stewards and Intellectual Freedom",
+      "year": 2019
+    },
+    {
+      "authors": "Vårheim, Andreas; Steinmo, Sven; Ide, Eisaku",
+      "database": "emerald",
+      "doi": "10.1108/00220410810912433",
+      "source": "Journal of Documentation",
+      "source_site": "https://doi.org/10.1108/00220410810912433",
+      "title": "Do Libraries Matter? Public Libraries and the Creation of Social Capital",
+      "year": 2008
+    },
+    {
+      "authors": "Audunson, Ragnar; Aabø, Svanhild; Blomgren, Roger; Hobohm, Hans Christoph; Jochumsen, Henrik; Khosrowjerdi, Mahmood; Mumenthaler, Rudolf; Schuldt, Karsten; Rasmussen, Casper Hvenegaard; Rydbeck, Kerstin; Tóth, Máté; Vårheim, Andreas",
+      "database": "emerald",
+      "doi": "10.1108/JD-02-2019-0015",
+      "source": "Journal of Documentation",
+      "source_site": "https://doi.org/10.1108/JD-02-2019-0015",
+      "title": "Public Libraries as Public Sphere Institutions: A Comparative Study of Perceptions of the Public Library's Role in Six European Countries",
+      "year": 2019
+    },
+    {
+      "authors": "Borggren, C.; Moberg, Å.; Finnveden, G.",
+      "database": "springer",
+      "doi": "10.1007/s11367-011-0254-1",
+      "source": "The International Journal of Life Cycle Assessment",
+      "source_site": "https://doi.org/10.1007/s11367-011-0254-1",
+      "title": "Books from an Environmental Perspective, Part 1: Environmental Impacts of Paper Books Sold in Traditional and Internet Bookshops",
+      "year": 2011
+    },
+    {
+      "authors": "Longden, Eleanor; Davis, Philip; Billington, Josie; Lampropoulou, Sofia; Farrington, Grace; Magee, Fiona; Walsh, Erin; Corcoran, Rhiannon",
+      "database": "bmj",
+      "doi": "10.1136/medhum-2015-010704",
+      "source": "Medical Humanities",
+      "source_site": "https://doi.org/10.1136/medhum-2015-010704",
+      "title": "Shared Reading: Assessing the Intrinsic Value of a Literature-Based Health Intervention",
+      "year": 2015
+    },
+    {
+      "authors": "Dowrick, Christopher; Billington, Josie; Robinson, Jude; Hamer, Andrew; Williams, Clare",
+      "database": "bmj",
+      "doi": "10.1136/medhum-2011-010083",
+      "source": "Medical Humanities",
+      "source_site": "https://doi.org/10.1136/medhum-2011-010083",
+      "title": "Get into Reading as an Intervention for Common Mental Health Problems: Exploring Catalysts for Change",
+      "year": 2012
+    },
+    {
+      "authors": "Tijms, Jurgen; Stoop, Marjolein A.; Polleck, Jody N.",
+      "database": "wiley",
+      "doi": "10.1111/1467-9817.12123",
+      "source": "Journal of Research in Reading",
+      "source_site": "https://doi.org/10.1111/1467-9817.12123",
+      "title": "Bibliotherapeutic Book Club Intervention to Promote Reading Skills and Social Emotional Competencies in Low SES Community Based High Schools: A Randomised Controlled Trial",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Every personal library has an empty place that has a name. The novel lent to a cousin before a move and never seen again. The book of poems handed to a friend in a hard year, with the words keep it as long as you need, spoken by someone who needed it back within the month. The textbook borrowed by a colleague who changed jobs, cities and telephone numbers in one quiet sequence. The text can usually be bought again. The copy cannot. Inside that copy were the train ticket used as a marker, the pencil line beside a sentence read at nineteen, the inscription from a person now dead, and the exact weight of a book that had been present at a particular period of a life.\n\nLending a book looks simple because the object is small and the words are reproducible. In practice it is one of the most delicate transactions in ordinary literary life. A recommendation costs nothing and risks only taste. A gift costs the price of the book and ends the matter cleanly. A loan sits between the two and keeps the matter open. The lender retains ownership while surrendering possession, the borrower gains use while accepting an obligation, and both people agree, usually without saying so, that the book will travel out into another life and then come home carrying a story.\n\nThat openness is the value and the danger. While the book is away, it creates a reason to meet, a subject for conversation, and a small test of trust that most friendships pass without noticing. When the book does not come back, the same openness curdles. The lender begins to keep accounts. The borrower, sensing the account, avoids the lender, which makes return still less likely. A paperback worth less than lunch can stand between two people for years, not because either person is petty, but because the object has become the visible form of a question neither wants to ask: did what I entrusted to you matter to you at all?\n\nThis article asks why lending books carries such charge, and how it can be done well. Three distinctions organise the argument. The first is between a text and a copy. Texts are abundant and replaceable; copies gather history and become singular. The second is between sharing, giving and lending. Sharing keeps access open, giving transfers ownership, and lending creates a temporary transfer with an expected return, and confusing the three is the source of much quiet resentment. The third is between the book as property and the book as ambassador. Some books should travel because their work is to find readers. Some should stay home because their work is to remember.\n\nThe subject matters beyond private shelves. Neighbourhood exchange boxes, little free libraries, public libraries, school book clubs and shared reading groups all rest on versions of the same wager: that books do more good moving between people than sitting still, and that trust, norms and gentle structure can keep them moving without turning every reader into a suspect. The private loan is the smallest form of that wager.\n\nFour questions follow. Why does losing a lent book hurt more than losing its price? What do studies of sharing, gifts and social capital say about the obligations a loan creates? What happens when lending is scaled up to a street, a neighbourhood or a public institution? And what practical rules let a reader lend generously without either hoarding every book or slowly emptying the shelf into other people's houses?\n\nThe claim is measured. Nobody is obliged to lend a beloved book, and a library kept entirely at home is not a moral failure. The claim is that lending, done with open eyes about which copy is travelling and on what terms, is a distinct literary good. It turns a private reading history into an invitation, gives another reader a book chosen by a person rather than an algorithm, and creates the return conversation in which two readings of the same book can meet. The empty place on the shelf is sometimes the price. The argument here is that the price can be chosen in advance, kept small, and paid gladly."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The starting point is that possessions can become part of the self. Russell Belk argued that possessions are an important part of the sense of self, that people incorporate objects into an extended self through having, doing and being, and that attachment, contamination and loss of such objects are experienced as events in the life of the person and not only in the life of the thing (Belk, 1988)[1]. A much read book is a clear case. It has been carried, marked, lent, recovered, shelved in several homes and associated with particular years. Its loss is therefore not measured well by the price of a fresh copy. The fresh copy restores the text. It does not restore the evidence that this reader was there.\n\nBehavioural economics adds a second mechanism. In classic experiments, people given an ordinary object such as a mug demanded roughly twice as much to give it up as others would pay to acquire the same object, a pattern named the endowment effect and explained through loss aversion (Kahneman, Knetsch and Thaler, 1990)[2]. Ownership moves the reference point, so surrender is coded as a loss and losses weigh more than equivalent gains. A lender lives inside this asymmetry. Before the loan, the book was one object among hundreds. After months of absence, its return is imagined as recovery and its continued absence as an ongoing loss, while the borrower, who never owned it, may experience the same book as a pleasant object waiting for a convenient moment. The two people are not disagreeing about the book. They are standing on opposite sides of ownership.\n\nSharing is the wider practice to which lending belongs, and it is not the same as giving or selling. Belk later distinguished sharing from gift giving and market exchange, treating it as a form of distribution in which access and use are opened to others, often within relationships, without a full transfer of ownership (Belk, 2010)[3]. Lending a book is sharing with a return ticket. The lender says, in effect, my library is partly yours, for a while. That sentence is generous, and it is also a claim. Because ownership is retained, the borrower holds something that still points back to the lender, which is why a returned book can feel like a small renewal of the relationship and an unreturned one like a small refusal.\n\nGift research shows why the boundary matters. David Cheal studied the social dimensions of gift behaviour and found that valuable gifts are structured by interaction within personal relationships, economic resources and social status, with reciprocal giving a prominent feature of the transactions (Cheal, 1986)[4]. A gift creates a bond and an expectation of some return in kind, though rarely an exact repayment. A loan that is secretly a gift, or a gift that is secretly a loan, breaks the shared understanding of which bond has been created. The borrower who thinks a book was given feels free. The lender who thinks it was lent feels forgotten. Both can be sincere, and the book sits between them carrying two incompatible stories.\n\nSocial capital theory names what is at stake in such small exchanges. James Coleman described social capital as resources created by relationships, including obligations, expectations, trustworthiness, information channels and norms that make action possible (Coleman, 1988)[5]. A book loan runs on exactly this capital. The lender extends trust without a contract. The borrower accepts an obligation without a due date. The return, when it happens, confirms that the norm held and slightly increases the stock of trust for the next exchange. When it does not happen, the loss is also capital, not only paper. This is why people remember who returned books and who did not, long after they forget the titles involved.\n\nResearch on collaborative consumption explains why people enter such arrangements at all. Juho Hamari, Mimmi Sjöklint and Antti Ukkonen found that participation in sharing is shaped by sustainability, enjoyment of the activity and economic benefits, with attitudes and behavioural intentions not always moving together (Hamari, Sjöklint and Ukkonen, 2016)[6]. Book lending fits the pattern in a quieter key. Lenders enjoy the pleasure of matching a book to a reader, value the waste avoided when one copy serves two readers, and save the borrower a purchase. Yet enjoyment at the moment of lending does not guarantee patience in month six. Good intentions need a structure light enough to preserve generosity and clear enough to prevent drift.\n\nThe strongest evidence about books specifically comes from neighbourhood exchange. Anouk Schippers and Adriaan Soetevent collected quantitative data on privately owned public bookcases, often called little free libraries, and found surprisingly limited free riding: users returned nine books for every ten taken, with strong social norms and cooperative preferences among owners and users helping to explain the stable exchange (Schippers and Soetevent, 2024)[7]. The finding corrects the cynical story that any unguarded book will vanish. Most people, in a setting where the norm is visible and the cost of honesty is one book, behave as neighbours. The private lender can borrow the lesson. Norms work best when they are visible, simple and easy to keep.\n\nLittle free libraries also show the community meaning of a travelling book. Nadine Kozak examined how these small structures build urban community in the United States, giving people a reason to stop, exchange books and act locally, while also facing barriers such as municipal rules (Kozak, 2017)[8]. A bookcase on a pavement turns private surplus into a public invitation. It also changes the emotional arithmetic of loss. A book placed there is meant to leave. Its non return is success, not betrayal, because the terms were honest from the start. Much private lending pain comes from placing a book under one set of terms in speech and another in the heart.\n\nStewardship brings a further caution. Kozak later studied little free library stewards and intellectual freedom, finding that those who maintain the boxes also make choices about what belongs inside them (Kozak, 2019)[9]. Every act of lending involves a similar quiet curation. The lender chooses which book represents a taste, a hope or a warning for the borrower. That choice can be an act of care, matching a difficult book to the one reader ready for it. It can also be an act of control, pressing a book on someone as homework for becoming a better person. Borrowers can tell the difference, and a book received as an assignment is the book most likely to sit unread and unreturned.\n\nPublic libraries show lending with institutional memory. Andreas Vårheim, Sven Steinmo and Eisaku Ide asked whether public libraries matter in the creation of social capital and reported a strong association between public library provision and generalised trust across OECD countries (Vårheim, Steinmo and Ide, 2008)[10]. A public library can lend without personal hurt because the copy belongs to everyone, the due date is impersonal, and the reminder arrives from a system rather than a friend. The private lender has none of these protections, which is precisely why private lending is warmer and riskier. The institution absorbs the friction that friendship must otherwise absorb itself.\n\nThe public role of libraries has been studied comparatively as well. Ragnar Audunson and colleagues examined perceptions of the public library as a public sphere institution in six European countries, treating libraries as arenas that support democratic life, meeting and access (Audunson et al., 2019)[11]. For the present argument, the point is scale. At public scale, a lost book is a budget line and a replacement order. At private scale, a lost book is a story about a relationship. Neither scale is superior. They solve different problems, and a healthy reading culture needs both the institution that lends to strangers and the friend who lends to one known reader with a particular book in mind.\n\nEnvironmental accounting adds a material reason to circulate books. Life cycle research on paper books sold through traditional and internet bookshops shows that production, distribution and disposal all carry environmental costs that depend on how books are made, moved and used (Borggren, Moberg and Finnveden, 2011)[12]. A copy read by three people spreads its material cost across three readings. A copy bought, read once and shelved for decades carries the same cost for one. This does not make every purchase wasteful, since some books are kept for rereading, reference and memory. It does mean that the travelling copy is doing quiet environmental work, and that a lender who loses an ambassador copy to a reader who loved it has not simply lost.\n\nShared reading research shows what the return conversation can become. Eleanor Longden and colleagues assessed a literature based shared reading intervention and identified intrinsic benefits including liveness, emotional and personal engagement, and a sense of group identity (Longden et al., 2015)[13]. A private loan is not a facilitated group, but it creates a two person version of the same possibility. The book goes out, is read in another life, and comes back with a second reading attached. The lender who asks what the borrower made of the ending is not checking a homework assignment. That lender is collecting the interest on the loan, which is another mind meeting the same pages.\n\nEarlier work on reading groups points in the same direction. Christopher Dowrick and colleagues explored a shared reading intervention for common mental health problems and identified catalysts including literary form and content, group facilitation and group processes (Dowrick et al., 2012)[14]. The private case lacks facilitation, yet form and content still do work between two readers. A poem lent at the right moment, a novel whose ending needs arguing about, a memoir that resembles the borrower situation: these choices start conversations that small talk cannot. The book is a third presence in the friendship, giving both people something exact to talk about besides themselves.\n\nBook clubs in schools complete the picture. Jurgen Tijms, Marjolein Stoop and Jody Polleck evaluated a book club intervention with young adolescents and found greater gains in reading attitude, reading comprehension and social emotional competencies than in a control group (Tijms, Stoop and Polleck, 2018)[15]. The result matters here because it shows that books moving between readers, with discussion attached, build both literacy and social capacity. A loan without any conversation is only half the practice. The full practice is lend, read, return, talk, and sometimes lend again in the other direction. Reciprocity over time, not exact repayment, is the sign that the system is alive."
+    },
+    {
+      "title": "Approach",
+      "text": "This article uses a theoretical and interpretive approach. It does not report a survey of lenders, a count of unreturned books, or interviews with borrowers. It synthesises research on possessions, loss, sharing, gifts, social capital, book exchange, libraries and shared reading, and reads that research against five ordinary situations: lending to a close friend, lending inside a family, lending to a colleague, giving a book while calling it a loan, and placing a book in a neighbourhood exchange box. The method is comparative and normative. It asks what each situation reveals, where each one breaks, and what rules would protect both the book and the relationship.\n\nThe first step is definition. Lending a book means transferring a particular copy to a known borrower for a period, with ownership retained and return expected, however loosely the period is stated. The definition excludes selling, giving, donating to a charity shop, and leaving a book in a public box where return is not expected. It includes the common case in which no date is named and both parties rely on goodwill. That case is not a defect to be mocked. It is the normal form of the practice, and any rule proposed here must work inside it, with language a friend could actually say at a door without sounding like a rental company.\n\nThe second step separates three values that a single copy can carry. The first is textual value: the words, available in other copies and formats. The second is biographical value: the history of this copy in this life, including inscriptions, marks, damage and association. The third is relational value: what the movement of the book does between lender and borrower. A loan risks the second value in order to create the third, while the first is barely at risk at all. Most lending mistakes come from pricing the risk by textual value alone. The book was cheap, so lending it felt safe, until the cheap book turned out to be the one read on a honeymoon, in a hospital, or in the last summer before a move.\n\nThe third step separates kinds of books before any borrower appears. Table 1 sets out the working distinction used in this article: ambassadors that can travel freely, gifts in disguise that the owner secretly wants the borrower to keep, stay at home books whose copy matters more than their text, and working books needed again soon. The distinction is made in calm, at the shelf, rather than in the doorway under the pressure of a request and a watching friend. A reader who has decided in advance can answer quickly and kindly. A reader who decides in the doorway will often lend the wrong copy and resent the right person.\n\nThe fourth step applies limiting cases. What if the borrower is a child, a student with no money, a person in crisis, or a friend who has already lost two books? What if the book is needed for an examination, a job, or a journey next week? What if the lender is moving house, settling an estate, or lending from a dead parent shelf where every copy is biographical? What if the borrower lives abroad and return would cost more than the book? These cases test whether the rules depend on ideal borrowers and replaceable copies. They should not. In several of them the honest answer is a gift, a different copy, a library reservation, or a refusal spoken warmly with an alternative attached.\n\nFinally, the article adopts a restrained normative position. Readers should be encouraged, never shamed, to let some books travel. No one owes a friend the annotated copy, the inherited copy, or the copy that holds a period of life together. Generosity is measured by the quality of the match between book and reader, not by willingness to surrender the most precious object on the shelf. The aim is a personal library with a door in it: some books that stay, some that go out and come back with conversation, and some that go out and do not come back because they found their reader. A shelf with no empty places may be complete. It may also be a shelf where nothing has been risked for anyone."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result of the synthesis is that the pain of the unreturned book is real, structured and predictable. Possessions incorporated into the extended self are mourned as parts of a life (Belk, 1988)[1], and ownership makes surrender feel like loss rather than neutral transfer (Kahneman, Knetsch and Thaler, 1990)[2]. Telling a lender that the book was only a paperback therefore misses the point twice. It prices the text instead of the copy, and it treats a loss coded by ownership as if it were a shopping decision. The practical consequence is not that lenders should suffer in silence. It is that the decision about which copy travels deserves the same care as the decision about which book to recommend, because the copy is where the risk lives.\n\nThe second result is that most lending trouble is a terms problem disguised as a character problem. Sharing, giving and market exchange create different expectations (Belk, 2010)[3], and gift behaviour is governed by relational obligations that both parties must recognise for the exchange to work (Cheal, 1986)[4]. When a lender says take your time while meaning this month, or says keep it while meaning bring it back when finished, the borrower is set up to fail a test whose rules were never shared. Table 2 sets out practices for each moment of a loan. None of them requires a contract. All of them require saying the true term in a kind voice at the moment of handing over, when saying it is easy, instead of in month nine, when it sounds like an accusation.\n\nA named rough return time deserves emphasis because it feels unromantic and works anyway. Bring it back when we next meet, or I will want it again in the autumn, or no hurry at all, this one is yours to pass on: each sentence gives the borrower a map. The map protects the borrower as much as the lender. Many unreturned books are not kept from selfishness. They are kept because the borrower has not finished, feels guilty, and avoids the lender, so the book becomes harder to return with every month of silence. A light term agreed at the start gives both people a future meeting that is about the book rather than about the debt. Social capital grows through such kept small expectations (Coleman, 1988)[5]. It also grows when a reminder is warm, singular and tied to a real occasion, rather than repeated as a campaign.\n\nThe third result concerns motivation. People share because the activity is enjoyable, because it avoids waste, and because it helps others, yet attitudes and intentions do not always move together (Hamari, Sjöklint and Ukkonen, 2016)[6]. The lender who enjoys matching books to readers should therefore design for the predictable gap between doorway generosity and later patience. Buying a second copy of a much lent book is not defeat. It is the mature form of the practice, separating the ambassador from the archive. Many generous readers already do this without naming it: one copy lives on the shelf with the marks and memories, and one copy lives near the door, ready to travel. The door copy can be lost without grief, which means it can be lent without fear, which means it actually gets lent.\n\nThe fourth result is that trust, at book scale, is usually repaid. Neighbourhood book exchange with minimal regulation returned nine books for every ten taken in the setting studied, sustained by norms and cooperative preferences (Schippers and Soetevent, 2024)[7]. The private lender who imagines that every borrower is a thief will lend nothing and learn nothing. The lender who notices the base rate can relax about most loans and reserve care for the few copies that truly matter. There is also a lesson about visibility. Exchange boxes work partly because the norm is written on the box and the next reader is imagined as a neighbour. Private lending can make its norm visible in one sentence: this one comes back, that one travels onward. Clarity is not the opposite of trust. Clarity is what trust looks like when it wants to survive.\n\nLittle free libraries show the happiest version of non return. A book placed in a public box is meant to be taken, and the box builds community by giving strangers a reason to stop and exchange what they love (Kozak, 2017)[8]. Readers who find private lending painful can use the box as an honest outlet for surplus books, keeping friendship out of the transaction entirely. The box also teaches a useful emotional skill: watching a book leave without a story about betrayal. Some private loans become easier after that skill is learned, because the lender has practised distinguishing books that must return from books that must move. Stewardship still involves choice about what belongs in the box (Kozak, 2019)[9], just as lending involves choice about what belongs in a borrower hands. Curation is care, provided it serves the reader rather than controlling the reader.\n\nThe fifth result is that institutions and friendships lend differently, and both are needed. Public libraries are associated with generalised trust and social capital at population scale (Vårheim, Steinmo and Ide, 2008)[10], and they function as public sphere institutions supporting access and meeting (Audunson et al., 2019)[11]. A reader who wants a book back on a date, with reminders handled by a system, should use the library and recommend that the borrower do the same. A reader who wants to say this book, from my shelf, because I thought of you, is doing something the library cannot do. The personal loan carries a signature. That signature is why it delights when it works and stings when it fails, and why replacing all private lending with library reservations would lose something real even while saving every copy.\n\nThe environmental result supports circulation with the same moderation. Paper books carry life cycle costs in production, distribution and disposal (Borggren, Moberg and Finnveden, 2011)[12], so a copy read by several people spreads those costs across several readings. The ambassador copy is therefore a small piece of material wisdom. It also follows that buying a duplicate solely to lend is not automatically wasteful if the duplicate travels for years, while buying a pristine copy that no one may touch is the least defensible object in the house. The question is never only how many books a reader owns. The question is how much reading each owned book makes possible, including reading by other people.\n\nThe sixth result concerns what the loan is for. Shared reading creates liveness, emotional engagement and collective identity among participants (Longden et al., 2015)[13], and reading groups can catalyse change through literary form, facilitation and group process (Dowrick et al., 2012)[14]. The private version is smaller and less formal, yet the return conversation remains the interest on the loan. A lender who only wants the object back has made a storage arrangement. A lender who asks what the borrower thought, where the book bored or surprised, and whether the ending worked, has made a reading friendship. Book club evidence with adolescents, showing gains in attitude, comprehension and social emotional competence (Tijms, Stoop and Polleck, 2018)[15], suggests that such talk is not decoration on reading. Talk is one of the mechanisms by which reading changes people.\n\nThis has a consequence for choosing what to lend. The best loan is not always the lender favourite book. It is the book that fits this borrower at this moment and can bear discussion afterwards: short enough to finish, strong enough to argue about, and connected to something the borrower already cares about. Lending a vast masterpiece to a tired new parent is a way of manufacturing an unreturned book and a guilty friend. Lending a slim novel with a discussable ending is a way of manufacturing a return visit. Generosity in lending is therefore partly editorial judgement. The lender is choosing not only a text but a future conversation, and should choose one the borrower can actually join.\n\nDamage and loss need a rule before they happen. Books come back with bent covers, coffee rings, a child drawing on the flyleaf, or not at all after a house move. The proportionate responses are repair, replacement with another copy, a different book in exchange, or forgiveness stated plainly so the borrower stops carrying the debt. What corrodes friendship is not the damage. It is the trial, in which the borrower character is weighed against a paperback and found wanting. A lender who cannot forgive the loss of a particular copy should not lend that copy. That sentence, applied at the shelf, prevents most of the trials. It also protects borrowers from discovering, too late, that they were holding a relic disguised as a casual loan.\n\nFamily lending has its own weather. Inside a family, books move along lines of love, rivalry, inheritance and old permission. A sibling who keeps a book may be continuing a childhood pattern in which everything was shared, while the lender experiences the same act as the latest in a series of takings. Parents lend books that children absorb into new homes, and the absorption can be a form of succession rather than theft. The rules still help, but they must be spoken with knowledge of the history. In families, the gift in disguise is often the honest category: the book was always going to migrate to the younger household, and calling the migration a loan only postpones a farewell that could have been warm.\n\nWorkplace lending is the opposite case. Colleagues are not intimates, jobs change, and desks are cleared by other people. A working book lent at work needs a date, a note, and ideally a copy whose loss the owner can absorb, because the institution will not remember the loan when the borrower leaves. Onward lending should be agreed in advance or not happen, since confusing those permissions is how a book disappears into a third house whose address nobody knows.\n\nDigital books change the object but not the whole problem. An ebook licence often cannot be lent freely, a file can be copied without loss, and a reading application can share highlights without surrendering anything. Something is gained in safety and something is lost in signature. Sending a link is easy and forgettable. Handing over a copy that has lived on a shelf says that the lender thought about the borrower in particular. Recommendation systems are excellent at similarity. Friends are excellent at timing, which is knowing that this reader needs this book this winter.\n\nLimits should be stated plainly. Lending will not repair a friendship that is failing for larger reasons, and an unreturned book is sometimes only the smallest visible sign of a distance that already existed. Some readers keep libraries as archives, workshops or memorials, and their refusal to lend is a form of care rather than selfishness. Some borrowers should not be lent to again, and learning that from one lost ambassador is cheap tuition. The claim here is specific. For copies chosen to travel, on terms spoken kindly and clearly, lending creates trust, conversation and new readers at a price the lender has agreed in advance to pay.\n\nThe final obstacle is embarrassment, on both sides of the loan. Lenders fear sounding petty for asking. Borrowers fear sounding careless for admitting delay, damage or loss. The embarrassment keeps books in limbo for years, too guilty to return and too loved to forget. One honest sentence dissolves most of it. From the lender: I would love that one back when you are done, it lives on my shelf. From the borrower: I still have your book, I have not finished it, and I have not forgotten. Either sentence turns a silent account back into a relationship. The book can then do what travelling books do best, which is give two readers a reason to meet and something worth talking about when they do."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The book that does not come back hurts because a loan is never only about a text. It joins a singular copy, with a history in one life, to a relationship tested by return. Possessions become part of the extended self (Belk, 1988)[1], ownership makes surrender feel like loss (Kahneman, Knetsch and Thaler, 1990)[2], and sharing differs from giving in the expectations it creates (Belk, 2010)[3]. Gift obligations must be recognised by both parties to work (Cheal, 1986)[4], and small kept expectations build the social capital on which further trust depends (Coleman, 1988)[5]. People share for enjoyment, sustainability and benefit, though intention and patience do not always move together (Hamari, Sjöklint and Ukkonen, 2016)[6].\n\nAt larger scale, the evidence is reassuring. Neighbourhood book exchange returned nine books for every ten taken in the setting studied (Schippers and Soetevent, 2024)[7], little free libraries build community by letting books leave on honest terms (Kozak, 2017)[8], and their stewards show that curation is part of care (Kozak, 2019)[9]. Public libraries support trust and social capital (Vårheim, Steinmo and Ide, 2008)[10] and serve as public sphere institutions (Audunson et al., 2019)[11], while circulating copies spread the material costs of paper books across more readings (Borggren, Moberg and Finnveden, 2011)[12]. Shared reading creates engagement and collective identity (Longden et al., 2015)[13], reading groups catalyse change through form and group process (Dowrick et al., 2012)[14], and book clubs build reading attitude, comprehension and social emotional competence together (Tijms, Stoop and Polleck, 2018)[15].\n\nThe practical lesson fits on one shelf. Decide which books are ambassadors, which are gifts in disguise, which stay home, and which are working tools needed soon. Lend the copy whose loss could be borne. Say the true term kindly at the door. Send one warm reminder rather than keeping a silent account. Forgive damage in proportion, and ask about the reading before checking the cover. Buy the duplicate of the book everyone borrows, and keep one copy near the door ready to travel.\n\nA personal library is not diminished by every empty place. Some empty places are theft, some are forgetfulness, and some are evidence that a book found its next reader. The reader who chooses in advance which losses are acceptable can lend without fear and refuse without guilt. That is the whole art: keep the relics, give the gifts honestly, and let the ambassadors go out into other lives, carrying a signature, and come back, most of the time, with a conversation."
+    }
+  ],
+  "slug": "book-that-does-not-come-back-lending-trust-loss-personal-library",
+  "tables": [
+    {
+      "caption": "Table 1. Three kinds of book in a personal library, and the loan each can bear.",
+      "rows": [
+        [
+          "Kind of book",
+          "How to recognise it",
+          "Loan that fits",
+          "Risk when handled badly"
+        ],
+        [
+          "Ambassador",
+          "A spare, sturdy or easily replaced copy that represents the owner well",
+          "Lend freely, with a light word about return",
+          "None serious; loss is a small price for a new reader"
+        ],
+        [
+          "Gift in disguise",
+          "A book the owner wants the borrower to keep, reread or pass on",
+          "Give it, or lend it while truly accepting that it may stay away",
+          "Silent resentment when a gift was secretly a loan"
+        ],
+        [
+          "Stay at home",
+          "Signed, inherited, annotated, rare or bound to a period of life",
+          "Show it, read from it together, or lend a different copy",
+          "A replaceable text with an irreplaceable copy lost"
+        ],
+        [
+          "Working book",
+          "A reference, textbook or tool needed again soon",
+          "Lend for a named short period and note the date",
+          "The owner needs it while it sits unread elsewhere"
+        ]
+      ],
+      "source": "Author analysis based on the synthesis developed in this article."
+    },
+    {
+      "caption": "Table 2. Practices that protect both the book and the friendship.",
+      "rows": [
+        [
+          "Moment",
+          "Weak practice",
+          "Stronger practice",
+          "What it protects"
+        ],
+        [
+          "Handing over",
+          "Take it, whenever, said while hoping for next week",
+          "Name a rough return time and mean it kindly",
+          "The borrower from guessing"
+        ],
+        [
+          "Choosing the copy",
+          "Lending the annotated copy because it was nearest",
+          "Lend the copy whose loss could be borne",
+          "Memory attached to one object"
+        ],
+        [
+          "Waiting",
+          "Counting months in silence and cooling toward the borrower",
+          "One warm reminder tied to a real reason or meeting",
+          "The friendship from a quiet debt"
+        ],
+        [
+          "Damage or loss",
+          "A trial about carelessness and worth",
+          "Accept replacement, repair or a different book in return",
+          "Proportion between object and person"
+        ],
+        [
+          "Return",
+          "Checking the book like a customs officer",
+          "Ask what the borrower made of it before shelving it",
+          "The conversation the loan was for"
+        ]
+      ],
+      "source": "Author analysis of the lending situations discussed in this article."
+    }
+  ],
+  "title": "The Book That Does Not Come Back: Lending, Trust, Loss and the Social Life of a Personal Library"
+}
