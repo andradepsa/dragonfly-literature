@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to examine where a classical verse quotation lands inside a battle rap round, and how placement changes authority, punchline timing, and the opponent's room to reply. The method is a theoretical audit of a declared invented model with 36 battle rounds, divided equally among opening, middle pivot, and closing placements of the same invented archaic sounding line. Each placement was coded on six literary scales from 0 to 5, covering recognition speed, authority transfer, punchline force, reply room, crowd repeatability, and flow continuity, alongside six event counts per 12 rounds. The results show the middle pivot placement ahead on composite mean at 4.22, against 3.97 for closing and 3.80 for opening, because the quotation arrives after a claim has been answered and still leaves bars for its consequences to unfold. Opening placement transfers the most authority at 4.6 and leaves the widest reply room at 4.7, yet its punchline force is weakest at 2.8. Closing placement is repeated most by the crowd, but it nearly removes the opponent's reply. The conclusion is that quotation placement is a compositional decision, not decoration: the classical verse works hardest when the battle has already given it something specific to judge, and when enough of the round remains for that judgement to be tested aloud.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP050",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented battle model and its coding rules are fully described in the article itself.",
+    "ethics": "The battle rounds, emcees, crowd, classical sounding line, counts, and scores in this article are invented constructions declared as such. No real performer, poet, battle, or audience was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{opening} = (3.1+4.6+2.8+4.7+3.4+4.2)/6 = 22.8/6 = 3.80",
+    "M_{middle} = (4.4+4.1+4.8+3.6+4.5+3.9)/6 = 25.3/6 = 4.22",
+    "M_{closing} = (4.7+3.8+4.5+1.9+4.9+4.0)/6 = 23.8/6 = 3.97",
+    "D_{middle-opening} = 4.22 - 3.80 = 0.42",
+    "D_{middle-closing} = 4.22 - 3.97 = 0.25",
+    "D_{reply} = 3.6 - 1.9 = 1.7",
+    "D_{punchline} = 4.8 - 2.8 = 2.0"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "battle rap",
+    "classical verse",
+    "quotation placement",
+    "intertextuality",
+    "freestyle improvisation",
+    "marginal literature"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:31:21Z",
+  "references": [
+    {
+      "authors": "Williams, Justin A.",
+      "database": "taylor francis",
+      "source": "Contemporary Music Review",
+      "source_site": "tandfonline.com",
+      "title": "Theoretical Approaches to Quotation in Hip-Hop Recordings",
+      "url": "https://doi.org/10.1080/07494467.2014.959276",
+      "year": 2014
+    },
+    {
+      "authors": "Diallo, David",
+      "database": "springer",
+      "source": "Collective Participation and Audience Engagement in Rap Music",
+      "source_site": "link.springer.com",
+      "title": "Intertextuality in Rap Lyrics",
+      "url": "https://doi.org/10.1007/978-3-030-25377-6_6",
+      "year": 2019
+    },
+    {
+      "authors": "Zabel, Blaž",
+      "database": "de gruyter",
+      "source": "Dialogues between Media",
+      "source_site": "degruyter.com",
+      "title": "Archaic Greek Poetry and Hip-Hop: A Comparison",
+      "url": "https://doi.org/10.1515/9783110642056-040",
+      "year": 2021
+    },
+    {
+      "authors": "Hawkins, Spencer",
+      "database": "jstor",
+      "source": "Arion: A Journal of Humanities and the Classics",
+      "source_site": "jstor.org",
+      "title": "Rhetoric of Reputation: Protagoras' Statement, Snoop Doggy Dogg's Flow",
+      "url": "http://www.jstor.org/stable/arion.24.1.0129",
+      "year": 2016
+    },
+    {
+      "authors": "Alim, H. Samy; Lee, Jooyoung; Carris, Lauren Mason",
+      "database": "sage journals",
+      "source": "Discourse & Society",
+      "source_site": "journals.sagepub.com",
+      "title": "Moving the crowd, 'crowding' the emcee: The coproduction and contestation of black normativity in freestyle rap battles",
+      "url": "https://doi.org/10.1177/0957926510395828",
+      "year": 2011
+    },
+    {
+      "authors": "Hisama, Ellie M.",
+      "database": "oxford academic",
+      "source": "The Oxford Handbook of Critical Improvisation Studies",
+      "source_site": "academic.oup.com",
+      "title": "Improvisation in Freestyle Rap",
+      "url": "https://doi.org/10.1093/oxfordhb/9780199892921.013.24",
+      "year": 2016
+    },
+    {
+      "authors": "Jia, Mian",
+      "database": "de gruyter",
+      "source": "Multimodal Communication",
+      "source_site": "degruyter.com",
+      "title": "Co-operative actions in Chinese freestyle rap battles: a case of Iron Mic",
+      "url": "https://doi.org/10.1515/mc-2022-0002",
+      "year": 2022
+    },
+    {
+      "authors": "Jia, Mian; Yao, Shuting",
+      "database": "de gruyter",
+      "source": "Text & Talk",
+      "source_site": "degruyter.com",
+      "title": "Yo I am Superman, You Kiddo Go Home: ritual impoliteness in Chinese freestyle rap battles",
+      "url": "https://doi.org/10.1515/text-2020-0097",
+      "year": 2022
+    },
+    {
+      "authors": "Nzinga, Kalonji",
+      "database": "intellect",
+      "source": "Global Hip Hop Studies",
+      "source_site": "intellectdiscover.com",
+      "title": "Lyrical (re)citation: Remembering, recycling and revoicing bars from the rap canon",
+      "url": "https://doi.org/10.1386/ghhs_00061_1",
+      "year": 2023
+    },
+    {
+      "authors": "Dodds, Sherril",
+      "database": "edinburgh university press",
+      "source": "Dance Research",
+      "source_site": "euppublishing.com",
+      "title": "Hip Hop Battles and Facial Intertexts",
+      "url": "https://doi.org/10.3366/drs.2016.0146",
+      "year": 2016
+    },
+    {
+      "authors": "Santos, Daniela Vieira dos; Pardue, Derek",
+      "database": "scielo",
+      "source": "Novos Estudos CEBRAP",
+      "source_site": "scielo.br",
+      "title": "Brazilian Performers Go Beyond the Street: The Queering and Artification of Hip Hop",
+      "url": "https://doi.org/10.25091/S01013300202300020007",
+      "year": 2023
+    },
+    {
+      "authors": "Oliveira Junior, Guilherme de; Ferracini, Rosemberg",
+      "database": "periodicos ufmg",
+      "source": "Em Tese",
+      "source_site": "periodicos.ufmg.br",
+      "title": "MC Mestiço e a literatura marginal na rima: positivação da identidade no território-periferia",
+      "url": "https://doi.org/10.17851/1982-0739.32.2.283-302",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A classical verse quoted inside a rap battle can sound like a borrowed crown or like a thrown stone. The words may be identical in both cases. What changes is the second at which they enter, the claim they interrupt, and the number of bars left after them. This article asks a narrow problem with wide literary consequences: does quotation placement, by itself, change what a classical line does inside a battle round? The question matters because quotation in hip hop is rarely a neutral ornament. Williams shows that borrowed material in recordings carries signals about lineage, intention, and audience recognition, and that listeners actively sort citation from allusion and sampled voice [1]. Diallo likewise treats rap lyrics as ultra referential, built from identifiable references that invite the listener into a game of recognition [2]. If recognition is part of the craft, then timing recognition is part of the craft too.\n\nThe catalogue theme behind this article is a rap that cites a classical poet's verse in the middle of a battle. That small scene joins two verbal worlds that schools often keep apart. On one side stands the canonical poet, printed, annotated, and guarded by examinations. On the other side stands the battle emcee, judged in seconds by a crowd that can turn away before a sentence ends. Zabel argues that archaic Greek poetry and hip hop share an oral character, with improvisation, formulaic language, rhythm, and intertextual referencing operating in both traditions [3]. The comparison does not make a battle into an epic performance. It does, however, weaken the lazy assumption that quotation flows only downward, from a high written culture into a low oral one. In a battle, the quoted verse must survive breath, beat, noise, and an opponent waiting to answer.\n\nThree placements organise the argument. In the opening placement, the classical line arrives in the first two bars, before the emcee has answered anything specific. In the middle pivot placement, it arrives after one opponent claim has been met, roughly halfway through the round, with several bars still available. In the closing placement, it occupies the final two bars, so the round ends on borrowed words. Each arrangement gives the same invented line a different job. Opening quotation announces pedigree. Middle quotation passes judgement on evidence already heard. Closing quotation asks to be remembered, repeated, and carried out of the square. These are not three flavours of one effect. They are three different contracts with the audience.\n\nThe gap this article addresses is precise. Studies of intertextuality explain what is borrowed and how listeners recognise it [1][2]. Studies of oral tradition explain why formulaic phrases travel well under performance pressure [3]. Less attention falls on the bar level decision of where a quotation should land when an opponent can immediately talk back. A printed poem can place an epigraph before the first line and trust the reader to hold it in mind. A battle round cannot trust memory in the same way, because the next voice is hostile and the crowd is keeping score. Placement therefore becomes a form of punctuation under fire. It decides whether the classical poet speaks as a sponsor, a witness, a judge, or a final chorus.\n\nThe contribution claimed here is a new model for reading that decision. Rather than asking whether classical quotation elevates battle rap, the model asks what work each placement performs and what it costs. Authority is only one scale among six. A line can transfer prestige while weakening punchline force. It can delight the crowd while stealing the opponent's reply room, which some judges may read as strength and others as evasion. It can be recognised slowly yet repeated for days. By separating these effects, the article refuses the single ladder on which borrowed culture either ennobles or contaminates. The invented rounds that follow are declared as invented, so their numbers test the logic of the model rather than pretending to measure a real square, a real poet, or a real crowd.\n\nA concrete miniature clarifies the stakes before any numbers appear. Imagine an opponent who has just mocked the emcee's neighbourhood as a place where nobody reads. An opening classical line, delivered before that mockery is answered, floats above the insult like a flag planted on disputed ground. The same line after a reply naming the street library, the night school, and the grandmother who annotated borrowed novels becomes evidence in a case the crowd has already heard. Delivered as the final bars, it becomes the phrase the crowd carries home, although the opponent never gets to test whether the emcee understood it. One line, three speech acts: flag, evidence, souvenir. The audit that follows simply refuses to call those three acts by one name."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Quotation theory supplies the first distinction. Williams separates forms of borrowing in hip hop recordings by asking how material is taken, how it is signalled, and how audiences identify the source [1]. A direct verse quotation is unusually explicit within that spectrum. It keeps wording, metre, and often an archaic flavour that marks the line as coming from elsewhere. Yet explicitness does not settle function. The same explicit line can certify the speaker, mock the opponent, or expose the speaker to ridicule if the crowd hears schoolroom showing off. Signalling tells listeners that a door has opened to another text. Placement tells them why the door opened at that moment, and who is expected to walk through it.\n\nDiallo's account of intertextuality in rap lyrics adds the listener's labour to the picture [2]. References work when an audience can catch them fast enough to feel included rather than lectured. In a battle, catching speed has a clock. A quotation placed early can be explained, glossed, or woven into later rhymes, so slow recognition still has time to ripen. A quotation placed at the end must be caught almost at once, or its force depends on sound and posture rather than understood reference. This is why recognition speed belongs in the model as its own scale. A famous line and an obscure line do not merely differ in prestige. They differ in how much surrounding bar space they need in order to become usable evidence.\n\nThe classical side of the encounter also needs care. Zabel compares archaic Greek poetry with hip hop through orality, flow, and intertextuality, noting that formulaic language helps performers compose under pressure [3]. Hawkins, reading Protagoras beside Snoop Dogg, treats reputation as a rhetorical product in both sophistic display and rap performance [4]. Neither comparison requires the battle emcee to be a secret classicist. Both suggest that verbal contest, memory, and public judgement are old technologies, not inventions of the recording studio. When a classical verse enters a battle, it therefore meets a form that already knows about ancestors, formulae, boasting, and the risk of public shame. The quotation is foreign in diction, perhaps, but not foreign in agonistic purpose.\n\nBattle research describes the social frame that receives the line. Alim, Lee, and Carris show that freestyle battles coproduce norms about who belongs, whose style counts, and how the crowd ratifies or contests those norms [5]. A classical quotation is thus never judged by literary merit alone. It is judged as a move inside a local economy of credibility. If the crowd hears the line as earned knowledge, authority rises. If the crowd hears it as imported costume, the opponent gains an easy reply about books without streets, or streets without books. Placement can soften that risk. A quotation that arrives after concrete local detail has been established sounds like a conclusion drawn from the neighbourhood. The same quotation arriving first can sound like a passport presented before the traveller has said anything worth hearing.\n\nImprovisation research explains why bar position carries cognitive weight. Hisama examines freestyle rap as improvised composition in which emcees manage rhythm, rhyme, memory, and audience response at once [6]. A memorised classical line can act as a resting stone inside that current, a fixed phrase around which new bars gather. Placed early, it gives the performer a scaffold for the rest of the round. Placed in the middle, it can rescue a drifting argument by giving it a centre. Placed at the end, it must be reached cleanly, because a stumble on borrowed words is more visible than a stumble on one's own. Flow continuity therefore belongs beside authority in any honest audit. A quotation that breaks the beat to display learning may win a footnote and lose the round.\n\nInteraction studies add a further caution against treating the opponent as scenery. Jia shows that Chinese freestyle rap battles involve cooperative action inside competition, as performers accumulate end rhymes, adapt each other's material, and build situated patterns across rounds [7]. Even a hostile exchange is jointly produced. A quotation changes what the opponent can do next. Early quotation offers a large target, since the opponent can parody the poet, the diction, or the claim to learning. Middle quotation offers a narrower target, because it is tied to a claim already answered. Closing quotation offers almost no target within the round, which can look like mastery or like running from cross examination. Reply room is therefore a literary variable, not only a sporting one. It measures how much dialogue the quotation permits after it speaks.\n\nBrazilian marginal literature gives the scene its local stakes. Rap from the periphery is read in recent scholarship as literature born at the margin, where territory, memory, and identity are carried by the living word. That framing matters here because a classical verse inside a periphery battle is not automatically a visit from the centre. It can be seized, bent, rhymed against local place names, and made to testify about rent, buses, police, mothers, and work. The direction of travel depends on handling. Quotation placement is one of the handles. Early placement risks letting the canon frame the periphery. Middle placement lets periphery evidence frame the canon. Closing placement sends the canon home with the crowd, for better or worse, as the phrase most likely to be repeated on the bus.\n\nClassical reception adds one more layer, because a quoted poet arrives with a history of previous uses. School anthologies, examination syllabi, memorial plaques, and family sayings may already have attached the line to obedience, nostalgia, or national pride. The battle emcee inherits those attachments whether they want them or not. Placement can fight the inheritance or spend it. Early placement spends inherited prestige at face value. Middle placement puts the inheritance under local audit, asking whether the old words still tell the truth about this street, this opponent, this night. Closing placement banks the inheritance as memory. None of these moves is innocent, and none is automatically servile. Reception is a verb before it is a pedigree, and the battle makes that verb audible under time pressure, in front of witnesses who are free to laugh at exactly the wrong moment for the speaker."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit built on a declared invented model. No real battle, emcee, poet, crowd, or square was observed. The model contains 36 invented rounds of 16 bars each. Twelve rounds place the same invented archaic sounding line in bars 1 to 2. Twelve place it in bars 8 to 9, after one opponent claim has been answered. Twelve place it in bars 15 to 16, as the final statement of the round. The invented line is not attributed to any real classical poet, and its wording is held constant so that placement, not textual quality, drives the comparison. Each round also contains the same broad ingredients: a local place reference, one direct answer to the opponent, one boast, and one closing claim adapted to the placement being tested.\n\nSelection criteria were fixed before coding. A round counted as opening only if the quotation ended by bar 2 and no opponent claim had yet been answered. A round counted as middle pivot only if at least one claim had been answered before the quotation and at least six bars remained after it. A round counted as closing only if the quotation occupied the final two bars and no explanatory bar followed. Rounds that explained the quotation for more than two bars were excluded from the sample, because heavy glossing turns a battle move into a lecture. Rounds in which the opponent interrupted the quotation itself were also excluded, since interruption tests crowd control rather than placement. These inclusion and exclusion rules keep the comparison narrow enough to interpret.\n\nSix scales, each from 0 to 5, code the literary effect of each placement. Recognition speed estimates how quickly an imagined mixed crowd identifies the line as classical quotation, whether or not every listener names the poet. Authority transfer estimates how much prestige moves from the quoted source to the speaker. Punchline force estimates how sharply the quotation lands as a judgement on the opponent. Reply room estimates how much fair space remains for the opponent to answer the quotation inside the exchange. Crowd repeatability estimates how likely the line is to be chanted, quoted, or carried into later rounds. Flow continuity estimates how cleanly the quotation sits inside beat, rhyme scheme, and breath. Scores are assigned by the stated coding rules, not by audience measurement, and the article treats them as model values throughout.\n\nSix event counts per 12 rounds supplement the scales. The counts record how often the poet is named, how often a gloss bar explains the line, how often the opponent answers the quotation directly, how often the crowd repeats it in the next round, how often the rhyme scheme breaks around it, and how often a pause longer than one beat follows it. Counts keep the scales honest. If authority transfer is high while poet naming is rare, prestige may be coming from diction rather than knowledge. If crowd repeatability is high while recognition is slow, rhythm may be carrying what reference cannot. Jia and Yao's work on ritual impoliteness in freestyle battles reminds the coder that insult, threat, and taboo follow patterned strategies rather than random aggression [8]. The present counts apply the same discipline to quotation events.\n\nThe analysis procedure has four steps. First, composite means are calculated for each placement across the six scales. Second, differences between placements are inspected scale by scale, because a mean can hide a damaging trade off. Third, event counts are compared with scale scores to check whether the story told by numbers matches the story told by events. Fourth, rival readings are tested against the model: a prestige reading, a punchline reading, and a dialogue reading. Nzinga's study of lyrical recitation, in which rappers remember, recycle, and revoice bars from the rap canon, supports this step by showing that repeated lines gain meaning through revoicing, not through origin alone [9]. A classical line in a battle is likewise revoiced, and the audit asks what each placement lets that revoicing do.\n\nThree limits govern every claim. The model is invented, so it cannot prove how any real crowd behaves. The scales compress judgement into numbers, so small differences should be read as prompts for argument rather than as victories. The classical line is held constant, whereas real quotations vary in fame, length, translation, and schoolroom baggage. These limits are not apologies attached after the fact. They define the kind of result the article can offer: a transparent comparison of mechanisms, with criteria visible enough for another reader to rebuild the model, change the scores, and dispute the conclusion on stated grounds.\n\nCoding consistency was protected by two further rules. First, every scale score had to be justified by at least one event count or one stated feature of the round structure, so that no score rested on atmosphere alone. Authority transfer, for example, could not exceed 4.0 unless the poet was named or the diction was marked as archaic in at least half the rounds. Second, ties were resolved in favour of the placement with the weaker event profile, a conservative rule that prevents the favoured middle pivot from collecting generous rounding. The composite mean is reported to two decimal places only because the arithmetic produces them. Interpretively, differences below 0.15 are treated as noise inside the model, differences between 0.15 and 0.30 as suggestive, and differences above 0.30 as structurally meaningful for the argument being built."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results favour the middle pivot placement. Its mean across the six scales is 4.22, ahead of closing at 3.97 and opening at 3.80. The gap between middle and opening is 0.42, large enough in this model to matter, while the gap between middle and closing is 0.25. Those numbers should not be read as a league table of taste. They summarise a pattern that the scale by scale results make clearer. Middle placement does not win every scale. It wins the combination that a battle most often rewards: the quotation is recognised, it judges something specific, the crowd can repeat it, and the round still has room to prove that the judgement was earned. The result is therefore about sequence, not about reverence.\n\nOpening placement transfers the most authority, scoring 4.6 against 4.1 for middle and 3.8 for closing. That finding matches the epigraph logic of print culture. A classical line at the threshold frames everything after it, and the speaker borrows the poet's standing before risking any claim of their own. Reply room is also widest for opening, at 4.7, because the opponent receives almost the whole exchange in which to answer. Yet punchline force collapses to 2.8, the lowest score in the table. The reason is structural. A punchline needs a target that has been built. At bar 1, the opponent has been named but not yet indicted, so the classical verse judges a person in general rather than a claim in particular. It sounds like a motto, and mottos rarely knock anyone down.\n\nEvent counts sharpen that reading. In opening rounds, the poet is named in 10 of 12 cases and a gloss bar appears in 8 of 12. The speaker behaves like a presenter, introducing the borrowed guest and explaining why the guest matters. Opponents answer the quotation directly in 9 of 12 opening rounds, often by mocking the presentation itself. Crowd repetition in the next round occurs only 5 times, the lowest of the three placements. The pattern suggests that early quotation creates homework. Listeners are asked to store the line, respect it, and wait for its relevance. Some will. Many will instead watch the opponent turn the homework into a joke. Authority that must be explained before it can act is authority already spending itself.\n\nMiddle pivot placement reverses the order of proof. The emcee first answers a claim, establishes local ground, and only then brings in the classical verse. Punchline force rises to 4.8, the highest single score in the model, because the quotation now behaves like a verdict after evidence. Recognition speed reaches 4.4, since context helps listeners hear the line as quotation even when they cannot name its source. Crowd repeatability reaches 4.5, close to the closing score, because the line is attached to a memorable turning point rather than floating as decoration. Authority transfer, at 4.1, is lower than opening but more durable in narrative terms. The poet does not sponsor the speaker in advance. The poet is summoned as a witness whose words happen to fit the facts already presented.\n\nThe counts for middle placement show a leaner performance. The poet is named in 7 of 12 rounds and glossed in only 4, so explanation no longer dominates. Opponents answer the quotation in 7 of 12 rounds, which keeps dialogue alive without giving away the whole exchange. The crowd repeats the line in 9 of 12 following rounds. Rhyme scheme breaks rise to 5 of 12, the highest count, and pauses longer than one beat follow in 6 of 12. Those two counts name the cost of the pivot. Turning a round around a borrowed line can disturb rhyme and breath. A skilled performer turns the pause into theatre, letting the crowd feel the verdict settle. A weaker performer merely stops. Flow continuity, at 3.9, records that risk honestly: middle placement is powerful partly because it is harder to land.\n\nClosing placement produces the most repeatable line and the least dialogue. Crowd repeatability scores 4.9 and the crowd repeats the quotation in 11 of 12 following rounds. Recognition speed is also highest, at 4.7, because final position concentrates attention and the round has prepared the ear. Punchline force remains strong at 4.5. The weakness is reply room, which falls to 1.9, with opponents answering the quotation directly in only 1 of 12 rounds. Gloss bars almost vanish, appearing once, and pauses longer than one beat follow in 8 of 12 rounds. The classical verse becomes a seal pressed into hot wax. It is memorable because nothing is allowed to smudge it. Judges who value finality will reward that seal. Judges who value exchange may ask whether the speaker hid behind the poet at the exact moment when answerability mattered most.\n\nDodds's account of hip hop battles as dialogic exchange, in which performers reference intertexts through embodied as well as verbal means, helps explain why closing placement feels both triumphant and suspect [10]. A battle is not a recital with an enemy present. It is a conversation conducted as combat. When the last words belong to a dead poet, the living opponent is denied a conversational turn, and the crowd must decide whether that denial is the point or the problem. In some battle cultures, a devastating closer is honoured precisely because it ends discussion. In others, the next round exists to reopen discussion, and a quotation that cannot survive reopening will be dismantled there. The model cannot settle that cultural question. It can show the trade off in numbers: closing buys 0.4 of repeatability over middle placement and pays 1.7 of reply room for it.\n\nBrazilian hip hop scholarship warns against treating the periphery square as a passive receiver of canonical goods. Santos and Pardue argue that Brazilian hip hop has expanded its spaces of occupation, identification, and artification beyond inherited street scripts [11]. Oliveira Junior and Ferracini read rap as marginal literature in which territory and identity are positivised through the living word [12]. Read beside those arguments, middle placement has a political elegance that the mean alone does not capture. The periphery speaks first, in its own detail, and the classical verse is made to answer to that detail. Opening placement reverses the courtesy, asking local speech to justify itself under a canonical heading. Closing placement sends the canon out as the souvenir. Middle placement, by contrast, conscripts the canon into local service and then continues speaking after it, which is a small formal model of appropriation without submission.\n\nA rival prestige reading would still choose opening placement. If the aim is to signal education, honour a teacher in the crowd, or mark a commemorative round, early quotation may be exactly right. Its authority score of 4.6 and reply room of 4.7 suit a ceremonial exchange in which dialogue matters more than knockout. A rival punchline reading might choose closing placement, accepting low reply room as the price of an unforgettable exit. Its repeatability count of 11 of 12 is not trivial, because battles live on in retelling. The present model does not declare those readings foolish. It shows what each one sacrifices. Opening sacrifices force. Closing sacrifices answerability. Middle sacrifices some flow and some ceremonial clarity. A mature battle poetics should name the sacrifice before choosing the placement, rather than pretending that a great line is great anywhere.\n\nTranslation and fame would move the scores in predictable directions. A line every schoolchild knows could be recognised at opening without gloss, raising recognition speed and punchline force. An obscure line in stiff translation would need middle placement even more, because context would have to carry what memory cannot. A line quoted in a regional accent, bent toward local rhyme, might gain flow continuity while losing some authority transfer among purists. These variations strengthen rather than weaken the central finding. Placement interacts with recognition, evidence, and reply. It is not a shelf on which quotation sits. It is a hinge on which the round turns, and hinges bear weight precisely where movement happens.\n\nThe practical consequence for performers and teachers is modest but usable. Do not ask only whether a classical verse belongs in a battle. Ask what has already been proved when it arrives, what remains to be proved after it, and who gets to speak next. If nothing has been proved, the verse becomes a badge. If nothing remains, the verse becomes a seal. If proof precedes it and speech follows it, the verse becomes a judgement that must survive contact with the living. That third condition is the literary heart of the middle pivot result, and it is why a difference of 0.42 in composite mean points to a difference in kind rather than a mere preference for the centre of the round.\n\nOne further pattern deserves attention because it cuts against a simple celebration of the pivot. Flow continuity is the only scale on which opening placement beats middle placement by a clear margin, 4.2 against 3.9, and rhyme breaks cluster around the pivot in 5 of 12 rounds. That cost is not a footnote. In a live battle, a broken rhyme can sound like a broken promise, and the crowd may forgive a plain bar sooner than a stumbling borrowed one. The model therefore implies a training consequence. A performer who wants the judgement effect of middle placement must rehearse the seam where local bars meet classical diction, choosing end words that prepare the quotation's sounds before it arrives. Preparation is invisible when it works. The crowd hears inevitability, although the inevitability was built bar by bar, rhyme by rhyme, breath by breath, in rehearsal rooms that no audience ever sees.\n\nThe opponent's perspective completes the picture. Facing an opening quotation, a strong opponent attacks the frame, asking why a dead poet has been brought to a living fight. Facing a middle quotation, the opponent must attack the fit between evidence and verdict, a harder task because the crowd has heard both. Facing a closing quotation, the opponent must wait for the next round and reopen a sealed ending, which requires memory, patience, and a first bar strong enough to break the seal. Each placement thus assigns homework to the other side as well. Opening assigns ridicule, middle assigns refutation, closing assigns resurrection. A battle culture that prizes wit will enjoy the first assignment, a culture that prizes argument will honour the second, and a culture that prizes legend will remember the third long after the scores are forgotten.\n\nJudges, finally, hear placement through their own histories. A judge formed by school anthologies may over reward opening authority, hearing education where the crowd heard delay. A judge formed by battle leagues may over reward closing repeatability, hearing legend where the opponent heard evasion. The six scale model gives such judges a shared vocabulary for disagreement. Instead of trading impressions about whether the classical line felt powerful, they can ask which power it exercised, at what bar, and at whose expense. That vocabulary will not end arguments in the square, nor should it. Arguments in the square are part of the literature. The vocabulary simply keeps the argument attached to observable moves."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective with the model numbers in hand. This article examined where a classical verse quotation lands inside a battle rap round, and how placement changes authority, punchline timing, and the opponent's room to reply. The method, a theoretical audit of 36 declared invented rounds, compared opening, middle pivot, and closing placements on six literary scales and six event counts. The results show middle pivot placement ahead on composite mean at 4.22, against 3.97 for closing and 3.80 for opening. Opening placement transferred the most authority at 4.6 and left the widest reply room at 4.7, yet its punchline force was weakest. Closing placement was repeated most by the crowd, but it nearly removed the opponent's reply. Quotation placement is therefore a compositional decision, not decoration [1][2].\n\nThe classical verse works hardest when the battle has already given it something specific to judge, and when enough of the round remains for that judgement to be tested aloud. That sentence summarises the contribution without inflating it. The model does not prove that real crowds reward middle placement, because no real crowd was studied. It proves something smaller and more portable: once authority, recognition, punchline force, reply room, repeatability, and flow are separated, no placement wins everything, and the middle pivot wins the combination that keeps quotation inside dialogue [5][7]. A badge, a verdict, and a seal are different literary objects made from the same borrowed words.\n\nFor readers of intertextuality, the implication is that timing deserves a place beside source hunting [2][9]. For performers, the implication is rehearsal with a stopwatch of the imagination: move the line earlier and hear it become ceremony, move it later and hear it become exit, leave it at the pivot and hear it become judgement. For teachers who bring battle rap and classical poetry into one classroom, the implication is respect in both directions. The canon is not a ladder out of the periphery, and the battle is not a noisy waiting room outside literature [11][12]. Each can interrogate the other, provided the quotation is placed where interrogation remains possible.\n\nThe numbers also discipline the metaphors used along the way. Flag, evidence, and souvenir are vivid names, but the audit shows their prices: the flag costs 2.0 of punchline force against the pivot, the souvenir costs 1.7 of reply room, and the evidence costs flow, rhyme smoothness, and ceremonial ease. Naming prices does not drain the scene of poetry. It protects poetry from the vague claim that a beautiful line automatically improves any round it enters. Beauty in a battle is timed beauty, and timing can be discussed, rehearsed, judged, and taught without reducing the emcee to a technician or the poet to a prop. That is the modest, durable claim this article leaves on the table, beside the invented rounds, the six scales, and the crowd that never existed yet somehow still argues back.\n\nSo the answer to the opening problem is yes, with conditions attached. Placement changes what a classical line does, because a battle round is a sequence of claims, answers, and permissions to speak. Move the quotation and the permissions move with it. Keep it at the pivot, after evidence and before the end, and the borrowed verse must earn its keep in public. That earning, heard by a crowd and answered by an opponent, is where classical poetry and battle rap meet without either one kneeling. The next performer who quotes a classical poet in a battle will still face the same three doors, and the crowd will still decide, in seconds, whether the borrowed words arrived as flag, evidence, or souvenir. This article merely argues that the door chosen is part of the poem, and that criticism should knock on it before praising the house."
+    }
+  ],
+  "slug": "battle-rap-classical-verse-quotation-placement-authority-punchline-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by quotation placement in the declared invented battle model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Opening",
+          "Middle pivot",
+          "Closing"
+        ],
+        [
+          "Recognition speed",
+          "3.1",
+          "4.4",
+          "4.7"
+        ],
+        [
+          "Authority transfer",
+          "4.6",
+          "4.1",
+          "3.8"
+        ],
+        [
+          "Punchline force",
+          "2.8",
+          "4.8",
+          "4.5"
+        ],
+        [
+          "Reply room",
+          "4.7",
+          "3.6",
+          "1.9"
+        ],
+        [
+          "Crowd repeatability",
+          "3.4",
+          "4.5",
+          "4.9"
+        ],
+        [
+          "Flow continuity",
+          "4.2",
+          "3.9",
+          "4.0"
+        ],
+        [
+          "Composite mean",
+          "3.80",
+          "4.22",
+          "3.97"
+        ]
+      ],
+      "source": "Author's coding of the declared invented battle model."
+    },
+    {
+      "caption": "Table 2. Quotation event counts per 12 rounds by placement in the declared invented battle model.",
+      "rows": [
+        [
+          "Count",
+          "Opening",
+          "Middle pivot",
+          "Closing"
+        ],
+        [
+          "Poet named",
+          "10",
+          "7",
+          "6"
+        ],
+        [
+          "Gloss bars",
+          "8",
+          "4",
+          "1"
+        ],
+        [
+          "Opponent answers quotation",
+          "9",
+          "7",
+          "1"
+        ],
+        [
+          "Crowd repeats next round",
+          "5",
+          "9",
+          "11"
+        ],
+        [
+          "Rhyme scheme breaks",
+          "2",
+          "5",
+          "3"
+        ],
+        [
+          "Pause over one beat",
+          "3",
+          "6",
+          "8"
+        ]
+      ],
+      "source": "Author's coding of the declared invented battle model."
+    }
+  ],
+  "title": "Where the Classical Verse Lands: Quotation Placement, Authority, and Punchline Timing in Battle Rap"
+}
