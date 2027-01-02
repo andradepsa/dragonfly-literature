@@ -1,0 +1,267 @@
+{
+  "abstract": "A rhyme battle in a periphery square looks like pure verbal courage. Yet the beat quietly sets the price of every syllable before the first verse begins. The objective of this article is to audit how beat tempo changes syllable density, rhyme spacing and breath room in the marginal literature rhyme battle. The method is exact counting under a declared composite model, crossing four tempos with four densities per bar. Results show that holding sixteen syllables per bar while the beat rises from 80 to 110 beats per minute lifts delivery from 5.33 to 7.33 syllables per second. That rise is 37.5 percent, although the written bar never changes. A fixed forty-five-second round also grows from fifteen whole bars to twenty whole bars across the same tempo range. The conclusion is therefore that tempo is a hidden difficulty lever, not neutral background music. This novel contribution offers an original new framework for fairer battles in the periphery square. Organisers should announce the tempo, share one beat between rivals, and judge density against the clock. Freestyle rap then rewards invention rather than silent compression.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP049",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the TOP 17 pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every tempo, density, bar, breath and rate figure is fully derived in the text, tables and equations from the declared model inputs.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the rhyme battle, verses, tempos and densities are a declared composite teaching model stated as such in the text, and no real battle or observation was used or claimed.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Bar duration in seconds: bar = 240 / tempo, so 240 / 80 = 3.00 and 240 / 110 = 2.18",
+    "Syllables per second: rate = density x tempo / 240, so 16 x 110 / 240 = 7.33",
+    "Tempo squeeze at fixed density: (7.33 - 5.33) / 5.33 = 0.375, about 37.5 percent",
+    "Whole bars in a 45-second round: floor(45 x tempo / 240), giving 15, 16, 18 and 20 bars",
+    "Constant-rate density at 4.50 syllables per second: density = 1080 / tempo, giving 13.5, 12.0, 10.8 and 9.8",
+    "Clock rate with one breath beat in sixteen: clock rate = delivery rate x 15 / 16"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "rhyme battle rhymes",
+    "beat tempo rhythm",
+    "syllable density corpus",
+    "marginal literature poetry",
+    "freestyle rap music language",
+    "periphery square verse"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:21:00Z",
+  "references": [
+    {
+      "authors": "Tennina, L.",
+      "database": "scielo",
+      "source": "Zouk",
+      "source_site": "https://www.scielo.br/",
+      "title": "Cuidado com os poetas! Literatura e periferia na cidade de São Paulo",
+      "url": "https://www.scielo.br/j/elbc/a/dFQyVhxp7whVkKmNLNFWKrR/?lang=pt",
+      "year": 2017
+    },
+    {
+      "authors": "Rose, T.",
+      "database": "crossref",
+      "source": "Wesleyan University Press",
+      "source_site": "https://www.wesleyan.edu/",
+      "title": "Black Noise: Rap Music and Black Culture in Contemporary America",
+      "url": "https://www.wesleyan.edu/wespress/",
+      "year": 1994
+    },
+    {
+      "authors": "Bradley, A.",
+      "database": "crossref",
+      "source": "Basic Civitas Books",
+      "source_site": "https://www.hachettebookgroup.com/",
+      "title": "Book of Rhymes: The Poetics of Hip Hop",
+      "url": "https://www.hachettebookgroup.com/",
+      "year": 2009
+    },
+    {
+      "authors": "Walser, R.",
+      "database": "jstor",
+      "source": "Ethnomusicology",
+      "source_site": "https://www.jstor.org/",
+      "title": "Rhythm, Rhyme, and Rhetoric in the Music of Public Enemy",
+      "url": "https://doi.org/10.2307/924425",
+      "year": 1995
+    },
+    {
+      "authors": "Krims, A.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Rap Music and the Poetics of Identity",
+      "url": "https://www.cambridge.org/",
+      "year": 2000
+    },
+    {
+      "authors": "Ohriner, M.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Flow: The Rhythmic Voice in Rap Music",
+      "url": "https://doi.org/10.1093/oso/9780190670412.001.0001",
+      "year": 2019
+    },
+    {
+      "authors": "Alim, H. S.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Roc the Mic Right: The Language of Hip Hop Culture",
+      "url": "https://www.routledge.com/",
+      "year": 2006
+    },
+    {
+      "authors": "Liu, S.; Chow, H. M.; Xu, Y.; Erkkinen, M. G.; Swett, K. E.; Eagle, M. W.; Rizik-Baer, D. A.; Braun, A. R.",
+      "database": "nature",
+      "source": "Scientific Reports",
+      "source_site": "https://www.nature.com/",
+      "title": "Neural Correlates of Lyrical Improvisation: An fMRI Study of Freestyle Rap",
+      "url": "https://doi.org/10.1038/srep00834",
+      "year": 2012
+    },
+    {
+      "authors": "Condit-Schultz, N.",
+      "database": "crossref",
+      "source": "Empirical Musicology Review",
+      "source_site": "https://emusicology.org/",
+      "title": "MCFlow: A Digital Corpus of Rap Transcriptions",
+      "url": "https://doi.org/10.18061/emr.v11i2.4961",
+      "year": 2016
+    },
+    {
+      "authors": "Komaniecki, R.",
+      "database": "crossref",
+      "source": "Music Theory Online",
+      "source_site": "https://mtosmt.org/",
+      "title": "Analyzing Collaborative Flow in Rap Music",
+      "url": "https://mtosmt.org/issues/mto.17.23.4/mto.17.23.4.komaniecki.html",
+      "year": 2017
+    },
+    {
+      "authors": "Hill, M. L.",
+      "database": "crossref",
+      "source": "Teachers College Press",
+      "source_site": "https://www.tcpress.com/",
+      "title": "Beats, Rhymes, and Classroom Life: Hip-Hop Pedagogy and the Politics of Identity",
+      "url": "https://www.tcpress.com/",
+      "year": 2009
+    },
+    {
+      "authors": "Weinstein, S.",
+      "database": "crossref",
+      "source": "State University of New York Press",
+      "source_site": "https://sunypress.edu/",
+      "title": "The Room Is on Fire: The History, Pedagogy, and Practice of Youth Spoken Word Poetry",
+      "url": "https://sunypress.edu/Books/T/The-Room-Is-on-Fire",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is a rhyme battle of marginal literature in a periphery square. Two performers face each other inside a circle of neighbours. A beat loops from a speaker at the edge of the pavement. Each rival answers the other in rhymed bars, under time pressure.\n\nThat scene belongs to a wider literary territory, not to entertainment alone. Scholarship on peripheral literature in Brazilian cities shows poetry gatherings turning bars, streets and squares into places of authorship [1]. The square is therefore a page, a stage and a jury at once. Whoever holds the microphone holds all three.\n\nRap scholarship has long treated the voice over a beat as a crafted literary act. Black Noise placed rap music inside Black cultural expression and public argument [2]. A book of rhymes later read rap verses with the close attention usually reserved for printed poetry [3]. The battle verse deserves the same serious reading.\n\nYet one element of the battle usually escapes literary judgement. The beat tempo is chosen before the rivals speak, often by a disc jockey or a phone. Nobody in the circle votes on that number. Still, the number decides how much time each syllable may occupy.\n\nThis article asks a precise question about that hidden decision. What happens to syllable density, rhyme spacing and breath room when only the tempo changes? The verses stay identical on paper. The difficulty of delivering them does not stay identical at all.\n\nThe problem is a fairness problem disguised as a music problem. A faster beat gives more bars inside a fixed round. It also squeezes every bar into fewer seconds. Both effects reward and punish the same performer simultaneously, in opposite directions.\n\nA judge who counts only clever rhymes may miss that squeeze. A crowd that cheers only speed may reward compression rather than invention. A rival who sounds breathless may simply have received a harsher clock. Without an audit, those readings remain guesswork dressed as taste.\n\nThe contribution of this article is a novel tempo and syllable-density audit for the rhyme battle. It is an original contribution because it prices the beat itself, not only the words. The new framework separates three quantities that battle talk usually mixes together. Those quantities are bars per round, syllables per bar and syllables per second.\n\nThe audit uses a declared composite model, stated openly from the start. No real battle was recorded, timed or judged for this article. Four tempos and four densities are crossed in a complete grid. Every number follows from arithmetic that any reader can repeat.\n\nThat modesty is deliberate and protective. Invented composite verses cannot embarrass a real performer or a real neighbourhood. They also cannot smuggle in a favourite champion under the cover of data. The model tests the clock, and only the clock, with clean hands.\n\nThree findings organise the argument that follows. First, density per bar and density per second are different measures. Second, a fixed round silently changes size when the tempo changes. Third, breath and rhyme landing shrink in seconds even when they stay fixed in beats.\n\nThose findings matter beyond one square on one evening. Marginal literature battles teach young writers metre, memory and public courage. A fair tempo rule protects that teaching from accidental cruelty. An unfair tempo rule can punish the slower, denser, more careful verse.\n\nThe article proceeds in four movements after this introduction. Theoretical background gathers what rap and poetry scholarship already knows about flow. The approach section states the model, its criteria and its limits. Development and discussion then works through the grid, cell by cell.\n\nA note on language belongs here as well. Bar means one measure of four beats, following rap usage. Density means syllables packed into that bar, unless seconds are named. Tempo always means beats per minute, never a vague feeling of energy.\n\nBy the end, the beat should look less innocent. It is an editor that cuts time without touching words. It is also a referee that never explains its decisions. Auditing that referee is the literary task of this article.\n\nThe circle itself deserves description before any numbers arrive. Neighbours stand shoulder to shoulder, leaving a small arena of pavement. Children sit on the kerb while elders watch from plastic chairs. A speaker, a phone and a borrowed microphone complete the modest equipment. Nothing in that inventory looks like an examination hall, yet judgement happens there.\n\nRivals usually know each other from school, work or the same street. Reputation travels faster than any single verse can travel. A newcomer faces the champion, the crowd and the beat simultaneously. That triple pressure explains why tempo fairness matters so much here. An invisible handicap can confirm an old hierarchy instead of testing skill.\n\nMarginal literature gatherings have long converted such spaces into authorship [1]. The battle adds direct contest to that collective claim. Each answer must honour the previous verse while defeating it. Listening is therefore a competitive skill, not a polite extra. The beat sets the deadline for that listening, bar after bar.\n\nRap history offers a parallel lesson about place and sound [2]. Streets, parks and block parties shaped the form before studios did. The periphery square belongs to that lineage of public making. Its rules deserve the same analytical respect as printed genre rules. Tempo is one of those rules, hiding inside the music.\n\nClose reading completes the justification for this audit [3]. If rhymes repay line-by-line attention on the page, they repay timing analysis in performance. A landing that arrives early or late changes meaning. The audit simply measures how tempo moves those landings. Literary criticism and arithmetic meet at the fourth beat.\n\nA final introductory caution concerns respect for the form. Counting syllables does not reduce a battle verse to arithmetic. The count protects the verse from an unexamined condition of performance. Poets in the square already know timing in their bodies. This article merely writes that bodily knowledge into numbers."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Flow is the central concept for any audit of rapped verse. Walser showed that rhythm, rhyme and rhetoric work together inside the music of Public Enemy [4]. The voice does not sit on top of the track like decoration. Voice and beat negotiate, push and answer each other continuously.\n\nKrims likewise treated rap music as a poetics of identity, not as chanting over noise [5]. Musical choices carry social meaning for performers and listeners. A tempo choice therefore carries meaning too, even when nobody announces it. Speed can signal urgency, modernity, aggression or simple habit.\n\nOhriner gave flow its fullest book-length rhythmic treatment. Flow, in that account, lives between music and speech, patterned by accent and interval [6]. Accented syllables arrive at measurable distances from each other. Those distances are exactly what a tempo change stretches or compresses.\n\nLanguage scholarship adds a second layer to the same event. Alim studied hip hop language as skilled verbal practice with its own norms [7]. Battle speech is judged by insiders who hear small deviations instantly. A rushed rhyme landing is audible to that trained ear.\n\nFreestyle improvisation also has a documented cognitive profile. Liu and colleagues scanned rappers improvising rhyming lyrics over an eight-bar beat [8]. Improvisation changed activity in regions tied to language and self-monitoring. The beat was the fixed frame inside which invention had to happen.\n\nThat experimental frame mirrors the square more than it first appears. Both settings give the performer a looping beat and a bar limit. Both reward rhymes invented under a deadline measured in beats. The laboratory simply makes the deadline visible and repeatable.\n\nMarginal literature scholarship supplies the social frame for the Brazilian scene. Tennina followed peripheral poets whose gatherings claim literary space from the city edge [1]. Authorship there is collective, public and territorial. A battle in the square extends that claim into direct verbal contest.\n\nRose connected rap to Black cultural politics and the sound of the city [2]. Bradley connected rap verse to rhyme craft, line by line [3]. Together they block two lazy readings of the battle. The verse is neither mere noise nor mere message; it is made form.\n\nThree theoretical distinctions follow from that literature. First, metre is a grid of beats, while flow is what a voice does inside the grid. Second, rhyme is an event placed in time, not only a matching sound. Third, breath is part of composition, not an accident between lines.\n\nThe metre and flow distinction protects the audit from a category error. The model never claims that faster delivery means better flow. It claims only that the same syllables occupy less time. Judging quality remains a human, cultural and literary act.\n\nRhyme placement deserves its own emphasis here. An end rhyme landing on the fourth beat closes a bar with a click. Move the tempo and that click arrives sooner after the previous one. The audience has less time to savour, compare and react.\n\nBreath placement is equally compositional in performed poetry. A pause of one beat can mark a turn, a joke or a challenge. At a slow tempo that pause lasts three quarters of a second. At a fast tempo the same pause shrinks toward half a second.\n\nPerformance rules shape poetic meaning in competitive formats generally. Timing, stance and audience address are learned alongside writing itself. A battle therefore teaches through its rules as much as through its verses. Tempo is one of those rules, even when it stays unspoken.\n\nReturning to the flow literature sharpens that claim. Ohriner again: intervals between accented syllables define much of perceived flow [6]. Walser again: the track and the voice form one dynamic system [4]. Tempo enters both accounts as a governing condition.\n\nThe theoretical gap is now easy to state. Scholarship describes flow, rhyme, identity and improvisation with great richness. Battle rules, however, rarely price tempo as a fairness variable. This audit fills that small, practical gap with arithmetic.\n\nGenre expectations also govern how density is heard. A sparse bar can sound confident, even contemptuous, in the right moment. A crowded bar can sound desperate when its rhymes blur together. Neither reading follows from syllable count alone. Context, stance and opponent all colour the judgement.\n\nCall and response adds a social metronome to the musical one. The crowd answers a strong landing with noise, hands and movement. That answer needs a fraction of time to happen. Faster tempos steal that fraction from the audience. Participation itself is therefore tempo-sensitive, not only delivery.\n\nMemory theory, in plain terms, favours the present audit. Listeners hold the previous rhyme while hearing the next bar. Shorter intervals can sharpen excitement and blur comparison at once. Which effect dominates depends on skill, familiarity and volume. The model measures the interval and leaves the effect open.\n\nIdentity remains present inside every technical choice [5]. Choosing a fast beat may claim modernity, courage or neighbourhood pride. Choosing a slow beat may claim weight, age or lyrical seriousness. Those claims are cultural arguments made without words. Auditing tempo does not erase them; it makes them discussable.\n\nImprovised rhyme also depends on a stock of ready phrases. Experienced battlers carry rhyme families, openings and closings in memory [8]. A faster beat rewards the largest ready stock most heavily. A slower beat leaves more room for invention on the spot. Tempo thus tilts the contest between memory and improvisation."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is exact counting under a declared composite teaching model. The data are invented verse densities and round lengths, not observations. Every inclusion and exclusion criterion is fixed before counting begins. The analysis compares tempos on identical written bars.\n\nA step-by-step protocol keeps the audit reproducible. Step one fixes the bar at four beats, the common battle measure. Step two sets four tempos: 80, 90, 100 and 110 beats per minute. Step three sets four densities: 8, 12, 16 and 20 syllables per bar.\n\nSelection of those values follows a stated rationale, not convenience. The tempo range spans a slow, spacious beat and a brisk, pressing beat. The density range spans a sparse bar and a very crowded bar. Together they form sixteen cells, each one fully computed.\n\nCorpus scholarship shows why such explicit units matter. Condit-Schultz built a digital corpus encoding rhythm, prosody and rhyme in rap transcriptions [9]. Counting syllables against measures is therefore an established scholarly gesture. This audit borrows the unit discipline without borrowing any real verse.\n\nKomaniecki showed that shared flow patterns can signal collaboration between rappers [10]. That finding warns against treating density as a solo trait. In a battle, rivals may converge on similar density to answer each other. The model still prices the shared clock beneath that convergence.\n\nThree formulas do all the work in this article. Bar duration in seconds equals 240 divided by tempo. Syllables per second equal density multiplied by tempo, divided by 240. Whole bars in a round equal the round length divided by bar duration, rounded down.\n\nInclusion criteria are narrow and declared in advance. Only complete bars count toward a round total. Only syllables inside the bar count toward density. Only the end rhyme on the fourth beat counts as the rhyme landing.\n\nExclusion criteria are equally explicit. Ad-libs, crowd chants and disc jockey shouts stay outside the count. Triplet subdivisions and double-time passages stay outside the basic grid. Their exclusion is a limit, discussed openly in the development section.\n\nA breath convention completes the model. The reference performer pauses for one beat after every four bars. Speaking therefore fills fifteen of every sixteen beats. Clock rate equals delivery rate multiplied by fifteen sixteenths.\n\nThree audit bands label the sixteen cells for discussion. Spacious means at most four syllables per second. Dense means above four and at most six syllables per second. Compressed means above six syllables per second, by declared convention.\n\nThose bands are conventions, not physiology and not law. No claim is made about lungs, tongues or universal comprehension limits. The bands simply give judges a shared vocabulary for the grid. A community may move the thresholds and keep the arithmetic.\n\nComparison rules prevent misleading headlines. Tempos are compared at equal density when speed is the question. Densities are compared at equal tempo when crowding is the question. Round totals are compared at equal seconds when opportunity is the question.\n\nA source and search note belongs in any honest approach. References were chosen for direct relevance to rhyme, flow, beat and marginal literature. Recent work sits beside older foundations, across several publishers and journals. Each reference is cited where its concept actually does work.\n\nThe review element of the method is therefore targeted, not exhaustive. This article does not summarise all hip hop studies or all peripheral literature. It assembles the minimum theory needed to price a beat. The grid then does the arguing, in public numbers.\n\nA worked example shows the protocol in miniature. Take twelve syllables per bar at 100 beats per minute. Bar duration equals 240 divided by 100, or 2.40 seconds. Rate equals twelve multiplied by 100, divided by 240. The result is exactly 5.00 syllables per second.\n\nRounding rules are stated before any table is read. Rates are shown to two decimal places throughout the article. Bar seconds follow the same convention in every table. Percentages are rounded to one decimal place. Exact fractions remain recoverable from the formulas given.\n\nSensitivity checks guard against fragile conclusions. Moving one tempo step changes rate by a fixed proportion at equal density. Moving one density step changes rate by four syllables per bar worth. Both effects are linear inside the model. No threshold in the article depends on a knife-edge value.\n\nAlternative round designs were considered and set aside deliberately. A sixteen-bar round fixes bars and lets seconds vary instead. That design is audited briefly through the eight-bar envelope. The forty-five-second round stays central because many battles use clocks. Either design still needs the tempo announced in advance.\n\nReproducibility requires no software beyond a pocket calculator. Every cell follows from multiplication and one division. Tables repeat the formulas so readers can check any entry. Corpus scholars encode far richer detail than this grid [9]. Simplicity here is a feature for square-side use, not a defect."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The grid delivers its first result immediately. At sixteen syllables per bar, delivery rises from 5.33 syllables per second at 80 beats per minute. The same written bar reaches 6.00 at 90 and 6.67 at 100. At 110 it reaches 7.33 syllables per second.\n\nThat climb is 37.5 percent from the slowest tempo to the fastest. No word changed, no rhyme moved, no rival intervened. Only the clock tightened around an identical verse. A judge hearing strain at the fast end may be hearing arithmetic.\n\nThe sparse bar tells a calmer story. Eight syllables per bar move from 2.67 to 3.67 syllables per second across the range. Every sparse cell stays inside the spacious band. A slow, open verse can absorb tempo change without changing character.\n\nThe crowded bar tells the harshest story. Twenty syllables per bar already reach 6.67 syllables per second at the slowest tempo. At 110 beats per minute they reach 9.17 syllables per second. One syllable then owns about 109 milliseconds of clock time.\n\nBetween those extremes sits the ordinary battle bar. Twelve syllables per bar give 4.00, 4.50, 5.00 and 5.50 syllables per second. The cell crosses from spacious into dense between 80 and 90. A modest tempo nudge quietly reclassifies the same verse.\n\nCounting bands across all sixteen cells sharpens the picture. Five cells are spacious, six are dense and five are compressed. The grid is balanced by design, not by nature. Real battles choose one cell at a time, often without knowing it.\n\nDensity per bar and density per second must therefore be reported together. A score sheet naming only syllables per bar hides the tempo effect. A score sheet naming only speed hides the written crowding. Fair judging needs both numbers, side by side, every round.\n\nThe second result concerns the size of a round. A forty-five-second round holds fifteen whole bars at 80 beats per minute. It holds sixteen at 90, eighteen at 100 and twenty at 110. The round grows by five bars while its clock length never changes.\n\nOpportunity grows with that bar count. At twelve syllables per bar, capacity rises from 180 to 240 syllables. At sixteen per bar, capacity rises from 240 to 320 syllables. The faster round offers a third more verbal room in total.\n\nThat gift comes with the squeeze already measured. More bars arrive, but each bar is shorter and each syllable faster. The performer gains space and loses time in the same gesture. Calling the fast beat simply generous or simply cruel misses half the audit.\n\nWhole-bar rounding adds a small, practical wrinkle. At 90 beats per minute, sixteen bars use about 42.7 of the forty-five seconds. Leftover seconds cannot hold another complete bar. Rules should state whether that remainder is silence, chant or bonus time.\n\nAn eight-bar verse shows the same effect at smaller scale. It lasts 24.0 seconds at the slowest tempo and 21.3 at 90. It lasts 19.2 seconds at 100 and about 17.5 at 110. A rival answering in eight bars answers inside a shrinking envelope.\n\nRhyme spacing is the third measured quantity. With one end rhyme per bar, rhymes arrive every 3.00 seconds at 80 beats per minute. They arrive every 2.67, 2.40 and 2.18 seconds as tempo rises. The interval shrinks by about 27.3 percent across the range.\n\nThat shrinking interval changes audience work. Listeners compare each landing with the previous landing from memory. Less time between landings means less time to register wit. Crowd reaction, itself a battle instrument, gets compressed as well.\n\nInternal rhymes complicate the picture in a productive way. A bar with two internal rhymes plus an end rhyme lands three events. At sixteen syllables and 110 beats per minute, those events crowd tightly. Bradley's close reading of rhyme craft helps judges hear that crowding [3].\n\nBreath room is the fourth quantity, and the most bodily. A one-beat pause lasts 0.75 seconds at 80 beats per minute. It lasts 0.67, 0.60 and about 0.55 seconds at the faster tempos. The planned breath shrinks even though its beat count is unchanged.\n\nA half-beat catch-breath shrinks further still. It offers 0.375 seconds at the slowest tempo and 0.273 at the fastest. That difference, about a tenth of a second, is small on paper. In a loud square, mid-verse, it can decide whether a line lands cleanly.\n\nThe breath convention also converts delivery rate into clock rate. Pausing one beat in sixteen multiplies rate by fifteen sixteenths. Sixteen syllables per bar at 100 beats per minute fall from 6.67 to 6.25. Judges should know which rate a score sheet is reporting.\n\nKeeping rate constant reveals the hidden trade most clearly. To hold 4.50 syllables per second, density must fall as tempo rises. The required density is 13.5 syllables per bar at 80 beats per minute. It is 12.0 at 90, 10.8 at 100 and about 9.8 at 110.\n\nIn other words, the fast beat taxes written density. A performer who keeps a comfortable rate must write emptier bars. A performer who keeps full bars must accept a faster rate. Either way, tempo reaches into composition, not only performance.\n\nHill showed how beats and rhymes can carry serious literacy learning in classrooms [11]. That pedagogical lens fits the square surprisingly well. Young battlers are learning metre, vocabulary and argument under public pressure. Tempo rules are part of that curriculum, whether named or not.\n\nWeinstein documented youth spoken word poetry as history, pedagogy and practice together [12]. Competitive performance there also teaches timing and audience address. The battle audit extends that lesson to one measurable rule. What is taught by the clock should be chosen, not inherited blindly.\n\nFairness proposals follow directly from the numbers. Announce the tempo before the round, in beats per minute. Give both rivals the identical beat within a round. State whether the round is fixed by seconds, by bars, or by both.\n\nA syllable budget is a stronger, optional instrument. Capping a forty-five-second round at 200 syllables sets a ceiling near 4.44 per second. That ceiling holds at any tempo the disc jockey chooses. It rewards selection and punch over sheer verbal volume.\n\nDensity bands offer a gentler instrument for judges. A compressed performance can earn credit for difficulty, openly. A spacious performance can earn credit for clarity, also openly. Trouble begins only when difficulty stays invisible and unpriced.\n\nLimits of the model must stay in view. Real flow uses triplets, pauses, syncopation and sudden double-time bursts. Real Portuguese verse plays with open syllables and vowel endings. The grid prices the frame, not the full artistry inside it.\n\nSyncopation deserves a specific caution here. Ohriner's accent intervals show that placement can matter as much as count [6]. Two bars with equal density can feel utterly different. The audit therefore supports judgement; it never replaces judgement.\n\nImprovisation adds another limit and another reason for fairness. Liu and colleagues showed invention happening inside a fixed beat frame [8]. A harsher frame taxes invention itself, not only delivery. Protecting thinking time is protecting the literature being made.\n\nThe square context returns at the end of the analysis. Tennina's peripheral poets claim authorship in public space [1]. A transparent tempo rule honours that claim with procedural respect. The beat becomes a shared agreement instead of a silent advantage.\n\nA judge's score sheet can now be redesigned concretely. One column records tempo in beats per minute for the round. A second column records estimated syllables per bar for each rival. A third column converts those entries into syllables per second. Difficulty credit then rests on visible numbers, not on impression.\n\nEstimating density live is easier than it sounds. Judges can count syllables in two sample bars per performer. The average of those bars approximates the round density well enough. Precision to one syllable is unnecessary for band placement. The bands exist precisely to absorb that estimation error.\n\nCrowd voting changes meaning under the audit as well. A roar after a compressed verse may reward risk and speed. Silence after a spacious verse may hide careful listening. Neither reaction should be read without the tempo context. Announcing tempo helps the crowd judge its own excitement.\n\nThe disc jockey emerges as an unacknowledged co-author. Selecting 110 rather than 80 beats per minute rewrites every bar's timing. That selection can favour a known fast talker before a word is spoken. Rotating the beat choice between rounds spreads that power. Transparency converts suspicion into shared procedure.\n\nHome advantage takes a measurable form in this light. A champion practised on one local beat owns a timing advantage. Visiting rivals meet that beat cold, under crowd pressure. Publishing the tempo in advance reduces the ambush effect. Skill remains decisive, but surprise stops masquerading as skill.\n\nAge and experience interact with tempo in opposite directions. Veterans carry larger rhyme stocks and calmer breath control. Newcomers often carry speed, hunger and recent practice. A very fast beat can therefore favour either generation, unpredictably. The audit refuses to predict the winner; it prices the tilt.\n\nLanguage structure adds a Brazilian specificity to the grid. Portuguese words frequently end in open vowels that carry rhyme clearly. That clarity can survive faster delivery better than clipped endings. The model counts syllables without weighing their phonetic weight. Local judges supply that weighing from lived knowledge.\n\nInternal rhyme density deserves a separate future count. End rhymes are visible in this audit; internal rhymes are not. A bar may hide three internal landings between its edges. Those landings compress further as tempo rises. Extending the grid inward is the natural next audit.\n\nDouble-time passages break the basic grid on purpose. A performer suddenly doubles syllables for one or two bars. At 90 beats per minute, that burst mimics a 180 tempo locally. Judges should credit the burst as chosen difficulty. The base tempo still frames how extreme the burst feels.\n\nTriplet flows bend the grid in a different direction. Three syllables ride where the beat expects two or four. Counting syllables per bar still captures total crowding. Placement inside the bar, however, escapes the simple rate. Flow scholarship on accent placement covers that remainder [6].\n\nSilence is also a density choice worth pricing. A rival may leave half a bar empty after a devastating line. At slow tempo that silence lasts one and a half seconds. At fast tempo it lasts barely one second. Dramatic timing, like breath, shrinks with the beat.\n\nTeaching applications follow for workshops and school battles. Students can perform one verse at three tempos and compare recordings. Counting syllables turns vague advice about rushing into evidence. Hill's classroom work shows beats carrying literacy learning seriously [11]. The square and the classroom can share the same exercise.\n\nSpoken word pedagogy supports that transfer between settings [12]. Performance rules are teachable, discussable and revisable by communities. A tempo rule adopted openly teaches fairness alongside metre. Young writers learn that form includes procedure, not only rhyme. That lesson outlasts any single battle result.\n\nNone of this requires expensive equipment or outside experts. A phone metronome application displays beats per minute instantly. A notebook score sheet holds the three audit columns. Two minutes of explanation before the round suffice. Fairness here is cheap, which makes its absence harder to excuse.\n\nOne more comparison isolates tempo from talent entirely. Imagine the same rival performing the identical verse twice in one evening. The first performance rides an 80 beat-per-minute loop in a quiet circle. The second rides 110 beats per minute before a louder crowd. Listeners may call the second braver and the first clearer, fairly. The audit adds that both judgements describe one clock change.\n\nThat thought experiment also warns against ranking across events. A champion crowned at a slow tempo and another at a fast tempo faced different tests. Their syllable rates, rhyme intervals and breath windows differed systematically. Comparing their titles without tempo records compares unlike contests. Archives of battle results should therefore store the beat beside the winner.\n\nRecording practice can preserve that context with almost no effort. A phone video already captures the beat for later listening. Naming the tempo in the video description costs ten seconds. Future viewers then hear density against its true clock. The square gains a memory that respects its own procedures."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit set out to price the beat inside a periphery rhyme battle. The objective was to measure tempo, syllable density, rhyme spacing and breath room together. The method was exact counting under a declared composite model. Four tempos crossed four densities in sixteen fully computed cells.\n\nThe results show a consistent squeeze. Sixteen syllables per bar rise from 5.33 to 7.33 syllables per second. That climb is 37.5 percent with no change to the written verse. Tempo alone reclassifies the same bar from dense toward compressed.\n\nThe round itself also changes size under a fixed clock. Forty-five seconds hold fifteen whole bars at the slowest tempo. They hold twenty whole bars at the fastest tempo. Opportunity and pressure grow together, and judges should see both.\n\nRhyme spacing and breath room shrink in seconds throughout. End rhymes move from every 3.00 seconds to every 2.18 seconds. A one-beat breath falls from 0.75 to about 0.55 seconds. Small numbers, repeated every bar, shape the whole performance.\n\nThe conclusion is therefore practical, not merely descriptive. Announce the tempo, share one beat between rivals, and state the round rule. Report density per bar and density per second side by side. Consider a syllable budget when volume starts defeating invention.\n\nThis novel contribution is an original new framework for a familiar scene. It extends flow scholarship toward battle fairness with repeatable arithmetic [6]. It also honours marginal literature by treating its square as a literary institution [1]. The beat, audited openly, becomes part of the poem's public contract.\n\nFreestyle rap in the periphery square deserves that contract. Invention under pressure is the art being celebrated there. Pressure should be chosen, announced and shared equally between rivals. Then the faster beat can thrill the circle without quietly rigging the rhyme battle.\n\nThe framework travels beyond one neighbourhood without losing its roots. Any rhyme battle, slam or freestyle circle can announce its tempo. Any judge can record syllable density beside rhyme quality. Any crowd can learn why a verse felt rushed or spacious. The arithmetic stays identical while the culture stays local.\n\nFuture audits can extend the grid in several directions. Internal rhymes, triplet passages and double-time bursts await counting. Audience reaction time could be measured rather than assumed. Real recordings, gathered with consent, could test the composite bands. Each extension should keep the same transparency about method.\n\nMarginal literature gains a small procedural tool from this exercise. Its square already produces authors, audiences and judgement in public [1]. Adding tempo to the public record strengthens that institution. The beat becomes an agreed condition of the poem. Fair pressure then serves invention, memory and courage alike.\n\nDensity, tempo and breath now have a shared public language. Spacious, dense and compressed describe cells, not human worth. A performer can choose a band and defend that choice artistically. A judge can reward the choice knowingly instead of guessing. That clarity is the audit's main gift to the rhyme battle.\n\nThe periphery square remains the true home of every number reported here. Marginal literature made that square a place of authorship and judgement. Freestyle rap made its beat a deadline for rhyme and breath. The audit only asks organisers to announce that deadline honestly. Tempo, density and syllable rate then belong to everyone in the circle.\n\nA fair rhyme battle does not need a slow beat or a fast beat. It needs a known beat, shared by both rivals in the round. It needs judges who can name density per bar and per second. It needs a crowd that understands why breath room shrank. Those needs are modest, teachable and already within reach.\n\nThis original contribution therefore ends where the battle begins. The novel framework prices the clock so invention can be judged fairly. The new framework leaves artistry, courage and local taste untouched. Results show the squeeze; organisers decide the remedy together. Therefore the next beat in the periphery square should be announced, shared and audited.\n\nWhen the next circle forms, let the tempo be spoken aloud first. Let both rivals nod to the same beat before either voice enters. The rhyme battle will still surprise everyone standing in that square."
+    }
+  ],
+  "slug": "periphery-rhyme-battle-beat-tempo-syllable-density-bar-audit-literature",
+  "tables": [
+    {
+      "caption": "Syllables per second by beat tempo and syllable density per bar, under the declared composite model. Bands: spacious at most 4.00, dense above 4.00 to 6.00, compressed above 6.00.",
+      "rows": [
+        [
+          "Tempo (beats per minute)",
+          "Bar seconds",
+          "8 per bar",
+          "12 per bar",
+          "16 per bar",
+          "20 per bar"
+        ],
+        [
+          "80",
+          "3.00",
+          "2.67",
+          "4.00",
+          "5.33",
+          "6.67"
+        ],
+        [
+          "90",
+          "2.67",
+          "3.00",
+          "4.50",
+          "6.00",
+          "7.50"
+        ],
+        [
+          "100",
+          "2.40",
+          "3.33",
+          "5.00",
+          "6.67",
+          "8.33"
+        ],
+        [
+          "110",
+          "2.18",
+          "3.67",
+          "5.50",
+          "7.33",
+          "9.17"
+        ]
+      ],
+      "source": "Author's exact counting from the declared composite grid; no real battle, performer or square was observed."
+    },
+    {
+      "caption": "Round opportunity and breath room by tempo. A round lasts forty-five seconds and only whole bars count; the breath pause is one beat after every four bars.",
+      "rows": [
+        [
+          "Tempo",
+          "Whole bars in 45 seconds",
+          "Syllables at 12 per bar",
+          "Syllables at 16 per bar",
+          "One-beat breath seconds",
+          "Rhyme interval seconds"
+        ],
+        [
+          "80",
+          "15",
+          "180",
+          "240",
+          "0.75",
+          "3.00"
+        ],
+        [
+          "90",
+          "16",
+          "192",
+          "256",
+          "0.67",
+          "2.67"
+        ],
+        [
+          "100",
+          "18",
+          "216",
+          "288",
+          "0.60",
+          "2.40"
+        ],
+        [
+          "110",
+          "20",
+          "240",
+          "320",
+          "0.55",
+          "2.18"
+        ]
+      ],
+      "source": "Author's exact counting from the declared composite model inputs stated in the Approach section."
+    }
+  ],
+  "title": "Faster Beat, Denser Bar: A Tempo and Syllable-Density Audit of the Periphery Rhyme Battle"
+}
