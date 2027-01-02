@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to examine whether an annual front-steps photograph can structure an invented three-generation family novel set in one house. The method is a theoretical comparison of three declared invented designs for the same twenty-four-year story: chronological generation parts, room-by-room chapters, and a refrain in which every chapter begins from one annual photograph on the same steps. Six scales code temporal clarity, generational echo, character individuation, house presence, absence legibility, and rereading reward, supported by invented counts of year markers, threshold returns, carried objects, marked absences, and scene echoes. The result shows the photograph refrain leading with a composite mean of 4.58, against 3.93 for room chapters and 3.77 for chronology, while chronology keeps the clearest time and rooms keep the strongest interior presence. The conclusion is that a repeated threshold image joins change and sameness with unusual economy, provided refusal, missing prints, and unequal control of the album remain visible.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP049",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented family novel model and its coding rules are fully described in the article itself.",
+    "ethics": "The family, house, street, photographs, album, scores, and counts in this article are invented constructions declared as such. No real family or photograph was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{chronology} = (4.7+3.4+4.5+3.2+3.5+3.3)/6 = 22.6/6 = 3.77",
+    "M_{rooms} = (3.3+4.0+3.6+4.8+3.8+4.1)/6 = 23.6/6 = 3.93",
+    "M_{refrain} = (4.2+4.8+4.3+4.6+4.9+4.7)/6 = 27.5/6 = 4.58",
+    "D_{refrain-rooms} = 4.58 - 3.93 = 0.65",
+    "D_{refrain-chronology} = 4.58 - 3.77 = 0.81",
+    "D_{absence} = 4.9 - 3.5 = 1.4",
+    "D_{echo} = 4.8 - 3.4 = 1.4"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "three-generation family novel",
+    "annual family photograph refrain",
+    "front steps threshold and chronotope",
+    "house novel and domestic space",
+    "postmemory and family archive",
+    "absence legibility in fiction"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:48:12Z",
+  "references": [
+    {
+      "authors": "Hirsch, Marianne",
+      "database": "MLA International Bibliography",
+      "source": "Harvard University Press",
+      "source_site": "www.mla.org",
+      "title": "Family Frames: Photography, Narrative, and Postmemory",
+      "url": "https://www.mla.org/",
+      "year": 1997
+    },
+    {
+      "authors": "Rose, Gillian",
+      "database": "Google Books",
+      "source": "Ashgate",
+      "source_site": "books.google.com",
+      "title": "Doing Family Photography: The Domestic, the Public and the Politics of Sentiment",
+      "url": "https://books.google.com/books?vid=ISBN9780754677321",
+      "year": 2010
+    },
+    {
+      "authors": "Kuhn, Annette",
+      "database": "Google Books",
+      "source": "Verso",
+      "source_site": "books.google.com",
+      "title": "Family Secrets: Acts of Memory and Imagination",
+      "url": "https://books.google.com/books?vid=ISBN9781859844069",
+      "year": 2002
+    },
+    {
+      "authors": "Bakhtin, M. M.",
+      "database": "MLA International Bibliography",
+      "source": "University of Texas Press",
+      "source_site": "www.mla.org",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://www.mla.org/",
+      "year": 1981
+    },
+    {
+      "authors": "Bachelard, Gaston",
+      "database": "Google Books",
+      "source": "Beacon Press",
+      "source_site": "books.google.com",
+      "title": "The Poetics of Space",
+      "url": "https://books.google.com/books?vid=ISBN9780807064733",
+      "year": 1994
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "MLA International Bibliography",
+      "source": "Cornell University Press",
+      "source_site": "www.mla.org",
+      "title": "Narrative Discourse: An Essay in Method",
+      "url": "https://www.mla.org/",
+      "year": 1980
+    },
+    {
+      "authors": "Ricoeur, Paul",
+      "database": "Google Books",
+      "source": "University of Chicago Press",
+      "source_site": "books.google.com",
+      "title": "Time and Narrative, Volume 1",
+      "url": "https://books.google.com/books?vid=ISBN9780226713328",
+      "year": 1984
+    },
+    {
+      "authors": "Barthes, Roland",
+      "database": "Google Books",
+      "source": "Hill and Wang",
+      "source_site": "books.google.com",
+      "title": "Camera Lucida: Reflections on Photography",
+      "url": "https://books.google.com/books?vid=ISBN9780809033409",
+      "year": 1981
+    },
+    {
+      "authors": "Mitchell, Erin",
+      "database": "New Prairie Press",
+      "source": "Studies in 20th Century Literature",
+      "source_site": "doi.org",
+      "title": "Writing Photography: The Grandmother in Remembrance of Things Past, the Mother in Camera Lucida, and Especially, the Mother in The Lover",
+      "url": "https://doi.org/10.4148/2334-4415.1488",
+      "year": 2000
+    },
+    {
+      "authors": "Hirsch, Marianne",
+      "database": "Duke University Press",
+      "source": "Poetics Today",
+      "source_site": "doi.org",
+      "title": "The Generation of Postmemory",
+      "url": "https://doi.org/10.1215/03335372-2007-019",
+      "year": 2008
+    },
+    {
+      "authors": "Knittel, Susanne C.; Forchieri, Sofía",
+      "database": "JSTOR",
+      "source": "Camden House",
+      "source_site": "doi.org",
+      "title": "There Is No 'Elsewhere': Scales of Complicity and Implication in the Contemporary German Family Novel",
+      "url": "https://doi.org/10.2307/jj.15684226.24",
+      "year": 2024
+    },
+    {
+      "authors": "Guhr, Svenja; Monaco, Jessica; Sherman, Alexander; Warner, Matt; Algee-Hewitt, Mark",
+      "database": "Journal of Computational Literary Studies",
+      "source": "Journal of Computational Literary Studies",
+      "source_site": "doi.org",
+      "title": "Making BERT Feel at Home. Modelling Domestic Space in 19th-Century British and Irish Fiction",
+      "url": "https://doi.org/10.48694/jcls.4164",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A family novel that follows three generations in one house faces a quiet structural problem. The house stays in place while the people change. Children become parents, parents become grandparents, and rooms acquire new uses without losing old names. A reader must feel both movements at once. Too much chronology turns the house into a corridor between dates. Too much space turns the generations into exhibits arranged by room. The literary question is therefore not only what happens to a family. It is which repeated form lets change and sameness be read together.\n\nThis article examines one small repeated form: an annual photograph taken on the front steps of the house. In the declared invented novel studied here, the family gathers on the same three steps every year. The camera position barely moves. The doorway, the railing, and the cracked second step remain visible. What changes is who stands where, who is held, who refuses, and who is missing. The photograph is thus a refrain rather than an illustration. It returns at regular intervals and asks the reader to compare.\n\nFamily photographs are never neutral records of such gatherings. Hirsch shows that family pictures construct kinship through conventions of pose, framing, and display [1]. A steps photograph declares who counts as family at a given moment. It also hides the quarrel before the shutter and the absence after it. Rose likewise treats family photography as a practice done with objects, places, and sentiments, not as a transparent window [2]. The annual image therefore carries both evidence and theatre. Its repetition makes that doubleness easier to see.\n\nThe contribution of this article is a novel framework for judging that repetition as novelistic structure. The framework compares three designs for the same invented three-generation story. The first design tells the generations in chronological parts. The second design organises chapters room by room. The third design anchors every chapter in one annual front-steps photograph. Each design keeps the same characters, house, deaths, births, and departures. Only the ordering principle changes. That control makes structural effects visible without pretending that a real novel was measured.\n\nThe invented house stands on a sloping street in a Brazilian city. It has a narrow front garden, three concrete steps, and a door painted green in the first generation. The grandmother arrives as a young mother and later rules the kitchen. Her daughter grows up in the back bedroom and returns with a child. The granddaughter inherits the house, the albums, and a dispute about selling it. No real family, house, street, or album is described. Every name, date, score, and count in the model is invented and declared as such.\n\nThe steps matter because they are a threshold rather than a room. People arrive there, leave from there, wait there, and are photographed before entering. A room chapter can show where memory settles. A threshold refrain shows memory being tested in public. Neighbours pass, a bus brakes below, and the family briefly arranges itself for an outside eye. Kuhn describes family photographs as starting points for memory work that moves between private traces and collective stories [3]. The steps give that movement a literal edge. Inside and outside meet on three worn slabs of concrete.\n\nThree questions guide the comparison. First, which design keeps time clearest across twenty-four years and three generations? Second, which design makes echoes between generations easiest to notice without flattening each person into a type? Third, which design makes absence legible when a familiar place on the steps stays empty? These questions join form to feeling. A structure may be elegant and still fail the reader. It may also be simple and still carry grief with unusual precision.\n\nThe argument developed below is conditional rather than absolute. Chronology remains strongest for plain temporal clarity. Room chapters remain strongest for the material presence of the house. The photograph refrain, however, joins time, place, pose, and absence in one repeatable unit. That joining is its literary advantage. It lets the reader measure a child against a railing and a widow against an empty space. It also lets the house age in the background of every chapter.\n\nThis new framework also guards against a sentimental reading of family albums. Repetition can console, but it can also coerce. A daughter may be placed where her mother stood before she has chosen anything. A son who left may be cropped by silence long before any photograph is cut. The refrain must therefore be judged by how it handles refusal and return. A good structure does not force every generation into the same pose. It shows the pressure of the pose and the small deviations that resist it.\n\nThe choice of steps rather than a sofa, a table, or a garden bench is deliberate. A sofa gathers those already admitted to the interior. A table gathers those invited to eat. The steps gather a wider and less settled company. A returning daughter can stand there before she has decided to enter. A neighbour can be pulled into the frame without becoming kin. A child can sit below the adults and still claim the centre. The threshold therefore tests belonging at its most negotiable point, where invitation and exclusion are both still possible.\n\nThat negotiability gives the refrain its narrative tension. Every annual photograph asks a small dramatic question before the chapter begins. Who has come back, who has been promoted to the top step, and who now holds the child? The answers are visible at once and explained only slowly. Suspense in such a novel need not depend on secrets alone. It can depend on placement. A reader who notices that the daughter has moved from the centre to the railing already knows that a family settlement has changed, even before the dialogue confirms it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The family novel has long used generation as a way to bind private life to historical change. Births, marriages, illnesses, and inheritances give large time a domestic scale. Yet generation can become a blunt unit. It may suggest that parents simply replace grandparents and that children merely repeat or rebel. A three-generation house novel needs finer joints. It needs scenes in which several ages occupy the same space at different speeds. The annual photograph supplies such a scene because everyone present is frozen together, however unequal their futures remain.\n\nHirsch argues that family photographs preserve ancestral history while also perpetuating a preferred version of it [1]. That double action is central here. The steps photograph preserves a cracked tread, a school uniform, and a grandmother's hand on the railing. It also prefers the smiling arrangement to the argument in the hallway. A novel that returns to the image can expose the preference gradually. Later chapters can reveal who had just arrived, who was about to leave, and who refused to smile. The refrain becomes a palimpsest rather than a proof.\n\nRose extends this caution by asking what people do with family snaps in domestic settings [2]. Photographs are displayed, stored, sent, hidden, and talked over. Their meanings change with handling. In the invented novel, prints move from a biscuit tin to a framed row and then to a phone screen. Each move changes the refrain. The tin invites rummaging and dispute. The framed row imposes order. The phone crop removes the steps and weakens the threshold. Structure and object history therefore interact, and the comparison must code both.\n\nKuhn treats photographs as material for interpretation rather than as keys that unlock a single past [3]. Memory work begins when an image is questioned. Who took this picture, and why is the photographer never on the steps? Why does the grandfather stand apart in one year and hold the baby in the next? Such questions turn description into narration. They also prevent the refrain from becoming decorative. Each return must add a question, a correction, or a newly noticed detail. Otherwise repetition is only a calendar with faces.\n\nBakhtin gives a name to the joining of time and space in narrative through the chronotope [4]. The front steps form a small chronotope of threshold, return, and departure. Time thickens there because the same place receives different ages. Space becomes charged because a few centimetres of step can mark promotion, exile, or mourning. The chronotope is modest, and that modesty is useful. It does not need a castle, a road, or a salon. Three steps can organise a family's sense of before and after.\n\nBachelard writes about the house as a privileged place for intimate values and remembered corners [5]. His account helps explain why room chapters exert such force. A kitchen, a back bedroom, and a hallway cupboard each hold a different temperature of memory. Yet intimacy can also disperse a long novel. Readers may remember rooms better than relations. The steps refrain answers that risk by returning to one shared surface. It does not abolish the rooms. It gives the reader a landing from which each room can be re-entered.\n\nNarrative theory clarifies what repetition does to order, duration, and frequency. Genette distinguishes the order of events from the order of their telling [6]. A chronological design keeps those orders close. A room design loosens them by grouping scenes according to place. A photograph refrain creates a third pattern. Events advance by years, but each chapter opens with a still image that summarises and withholds. Frequency becomes meaning: the same gathering told twenty-four times, never in quite the same way.\n\nRicoeur links narrative configuration to the human experience of time [7]. A plot does not merely list moments; it composes them into a followable whole. The annual photograph is a miniature act of configuration. It selects a day, arranges bodies, and implies a story about continuity. The chapter that follows can confirm or disturb that implication. Over twenty-four chapters, the reader learns to distrust easy continuity. The whole becomes followable not because nothing breaks, but because breaks have a visible place.\n\nBarthes distinguishes the general cultural reading of a photograph from the detail that wounds a particular viewer [8]. In a steps series, the general reading is easy: a family grows, ages, and thins. The wounding detail is smaller. It may be a hand no longer touching a shoulder, or a child's shoe untied in the year of a funeral. A novelist can plant such details without explaining them at once. The refrain trains attention. By the tenth photograph, the reader scans edges and gaps before reading faces.\n\nMitchell shows how described but withheld photographs of mothers and grandmothers can structure literary memory [9]. The invented novel uses a related device. Some annual photographs are described in detail, while one is missing and another is described only by two characters who disagree. Withholding matters because the series creates an expectation of completeness. A gap in the row of prints becomes an event. The reader feels the missing year as a missing stair. Absence is not announced by theme; it is produced by form.\n\nPostmemory names the relation of a later generation to stories and images that preceded its birth [10]. The granddaughter in the invented novel did not witness the first steps photograph. She nevertheless grows up inside its arrangement of who belongs. Her task is not simply to remember. It is to decide whether inherited poses are shelter, burden, or evidence. That decision gives the third generation agency. She can rehang the prints, leave a gap, or take a final photograph from inside the doorway.\n\nRecent work on the family novel stresses archives of photographs, letters, and inherited objects inside the narration itself [11]. Such archives do not settle the past. They mediate it and expose the labour of reconstruction. The steps series is an archive with a strict annual rhythm. Its regularity makes mediation visible. When a print is missing, cropped, or misdated, the reader notices the hand that kept the record. The novel can then ask who benefited from that keeping and who was kept out.\n\nDomestic space in fiction is also more than explicit mentions of home or house. Guhr and colleagues model domesticity through contextual and relational cues in nineteenth-century fiction [12]. Their finding supports a broad view of the threshold. The steps are domestic not because they are indoors, but because kinship is practised there. Greetings, poses, waiting, and farewells make the concrete slabs part of the home. A structure built on them can therefore be domestic and public at once.\n\nThese theories converge on a testable literary claim. A repeated threshold image should outperform pure chronology on echo and absence. It should rival room chapters on house presence while beating them on temporal clarity. It may lose to chronology on simple orientation and to rooms on interior texture. Those expected losses matter. A framework that predicts only victory would be publicity, not analysis. The comparison below therefore codes strengths and weaknesses for all three designs on the same six scales.\n\nRepetition in narrative is often treated as a risk of monotony, yet frequency can also create a scale against which difference becomes measurable. Genette's attention to frequency is useful precisely here [6]. The same gathering told once is an anecdote. Told twenty-four times with controlled variation, it becomes an instrument. Small changes gain weight because the background holds still. A repainted door, a taller child, or a missing chair carried onto the steps can register economic and emotional change more sharply than a summary of the intervening year.\n\nThe threshold also complicates the opposition between public history and private memory. Street names change, buses change, and school uniforms change behind the family. The steps photograph quietly admits those larger movements into the domestic frame. Ricoeur's account of configuration helps explain why such details do not remain background [7]. Once placed inside a followable whole, a new railing or a neighbour's demolished house becomes part of the family's time. The novel can register social change without leaving the front of one house."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical comparison of three structural designs for one declared invented novel. No real family, house, photograph, album, or reader was studied. The invented story spans twenty-four years and three generations in the same house. It contains twelve named characters, four births, three deaths, two departures, and one disputed inheritance. The house, steps, rooms, and annual gathering remain constant across designs. Only the chapter-ordering principle changes. That constancy is the first step of the protocol and the basis for fair comparison.\n\nThe sample is the set of twenty-four chapters implied by each design. In the chronological design, three parts follow the grandmother, the daughter, and the granddaughter in sequence. In the room design, twelve room chapters each contain scenes from several years. In the photograph design, twenty-four chapters each begin from one annual front-steps photograph. Chapter length is held near equal in the model. The same major events appear in every design. A death, for example, is never added to one version and removed from another.\n\nSelection criteria were fixed before scoring. A design had to preserve all major events, keep the house central, and remain plausible as a publishable literary novel. It also had to give each generation at least one scene of independent desire. That last criterion prevents the grandmother from becoming only an origin. It also prevents the granddaughter from becoming only an heir. Designs that solved structure by deleting a person were excluded. The comparison is therefore about arrangement, not about inventing a better family.\n\nSix scales code the literary effects named in the theoretical discussion. Temporal clarity measures how easily a reader can place a scene in year and generation. Generational echo measures how clearly repeated gestures, phrases, and positions link ages. Character individuation measures resistance to type and inherited pose. House presence measures the material and emotional force of the dwelling. Absence legibility measures how clearly missing, dead, or departed people remain readable. Rereading reward measures how much earlier chapters gain from later knowledge.\n\nEach scale runs from zero to five in the invented coding. A score near five means the design makes the effect available in most chapters with little explanatory help. A score near three means the effect appears but needs narration to repair confusion. A score near one means the design actively obscures the effect. Scores are judgements inside a declared model, not measurements of readers. Their purpose is comparative discipline. They force the argument to state where each design wins, where it loses, and by roughly how much.\n\nThe data source for scoring is the chapter map of each design. For every chapter, the map records year markers, returning characters, threshold scenes, carried objects, marked absences, and echoes of earlier scenes. These counts form the second table. They do not prove that real readers would respond in a given way. They show what each structure makes available to be noticed. Analysis then compares scale scores against those counts. A high echo score, for instance, must correspond to repeated scenes that a reader could actually compare.\n\nThe procedure has four steps. First, the fixed story inventory was written as a list of events and objects. Second, the inventory was distributed into the three chapter maps. Third, each map was coded on the six scales and the six counts. Fourth, the designs were compared pairwise, with attention to trade-offs rather than only to the composite mean. This review step is important. A design can lead overall while failing a value that a particular novelist may prize above all others.\n\nCitation practice follows the same discipline. Hirsch and Rose ground the account of family photographs as constructed and handled objects [1][2]. Bakhtin and Bachelard ground the claims about threshold time and intimate house space [4][5]. Genette and Ricoeur ground the treatment of order, frequency, and configuration [6][7]. Barthes, Mitchell, and the later Hirsch ground detail, withholding, and inherited images [8][9][10]. Recent family-novel and domestic-space studies check that the model speaks to current scholarship [11][12].\n\nTwo safeguards limit overclaiming. The first safeguard is declaration: the scenario, scores, and counts are invented, and the article says so wherever numbers appear. The second safeguard is symmetry: every design receives the same events, characters, and house. A third safeguard is negative coding. Refusal, cropping, misdating, and missing prints are counted as structural events, not as decoration. The method therefore compares forms under pressure. It asks what each form does when the family does not cooperate with its own image.\n\nThe analysis also distinguishes availability from effect. A repeated steps scene makes comparison available; it does not guarantee that every reader will compare well. A room chapter makes interior texture available; it does not guarantee temporal orientation. This distinction keeps the conclusion modest. The article can claim that one design affords certain readings more reliably inside the model. It cannot claim that real readers, real families, or real albums behave in the same way. That boundary is part of the contribution, because it shows where empirical reader research could later begin.\n\nScoring was checked against the counts for internal consistency. If a design scored high on echo, its chapter map had to contain repeated scenes, objects, or phrases that a reader could compare. If it scored high on absence, missing people had to be marked by place, object, or explicit notice. If it scored high on house presence, rooms or threshold details had to recur with material specificity. This cross-check prevents a score from floating free of the map. It also exposes where a design depends on explanatory narration rather than on form itself.\n\nThe comparison further records who controls the record in each design. In chronology, control belongs mainly to the narrating voice. In room chapters, control belongs to whoever keeps, locks, or inherits each space. In the refrain, control belongs to the photographer, the keeper of prints, and the person who arranges the bodies. That distribution matters for interpretation. A structure is never only a container for events. It also decides whose hand is visible on the frame and whose absence can be made to look natural."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clear inside the declared model, and its pattern matters more than its headline. The photograph refrain reaches a composite mean of 4.58 across the six scales. The room design reaches 3.93, and the chronological design reaches 3.77. The refrain therefore leads the room design by 0.65 and the chronological design by 0.81. This finding shows that a repeated threshold image joins effects that the other designs separate. Time, place, kinship, and absence become readable in the same recurring unit.\n\nTemporal clarity is the one scale where chronology still leads. It scores 4.7, against 4.2 for the photograph refrain and 3.3 for the room design. That result should not be minimised. A reader who wants to know exactly when a daughter left home is best served by straight sequence. The refrain narrows the gap by giving every chapter a year and a visible age ladder. Children rise against the railing, and adults move from centre to edge. Still, flashbacks inside chapters require care. The photograph dates the frame, not every memory the frame releases.\n\nGenerational echo shows the largest advantage for the refrain. It scores 4.8, against 4.0 for rooms and 3.4 for chronology. The evidence is built into the counts in Table 2. Direct echoes of an earlier scene appear in twenty-one of twenty-four refrain chapters. The room design produces fifteen such echoes, and chronology produces six. A hand placed on the same railing can link grandmother and granddaughter without a speech about inheritance. The reader sees the rhyme before any character names it.\n\nCharacter individuation is closer, and the closeness is instructive. Chronology scores 4.5, the refrain scores 4.3, and rooms score 3.6. Long chronological parts give each woman sustained interiority. The refrain risks turning people into positions: centre, edge, holder, refuser. It answers that risk through deviation. One year the daughter stands on the garden path instead of the steps. Another year the granddaughter takes the photograph and is present only as a shadow. Individuation survives when the pose is allowed to fail.\n\nHouse presence belongs most naturally to the room design, which scores 4.8. The refrain scores 4.6, and chronology scores 3.2. This finding demonstrates that a threshold can carry much of a house without replacing its interiors. The doorway frames curtains, a hallway mirror, and the edge of a kitchen table. Repairs to the railing and repainting of the door mark economic change. Yet the refrain cannot fully render the back bedroom at night. A wise novelist would let some chapters move inward after the photograph has set the year.\n\nAbsence legibility is where the refrain most clearly earns its keep. It scores 4.9, against 3.8 for rooms and 3.5 for chronology. Table 2 counts nineteen marked absences in the refrain design. Rooms mark eight, and chronology marks four. An empty place on the second step can hold a dead grandfather, a departed son, or a daughter who refused to come. The form gives absence a location. That location prevents grief from dissolving into general atmosphere, because the reader knows exactly where someone is not.\n\nRereading reward also favours the refrain, with a score of 4.7. Rooms score 4.1, and chronology scores 3.3. Early photographs change meaning after later revelations. A smiling arrangement becomes tense once the reader knows about the loan taken that winter. A missing print becomes louder after the inheritance dispute. Kuhn's account of memory work explains why such returns feel active rather than repetitive [3]. The image has not changed, but the questions brought to it have. Rereading becomes a second gathering on the same steps.\n\nThe counts support the scale pattern without turning the model into false empiricism. Explicit year markers appear in all twenty-four refrain chapters and all twenty-four chronological chapters. Room chapters carry only nine explicit year markers, because place rather than date opens the scene. Threshold scenes return twenty-four times in the refrain, twelve times in rooms, and five times in chronology. Objects pass between generations sixteen times in the refrain and fourteen times in rooms. The refrain thus combines dating with recurrence, which is precisely its structural claim.\n\nA possible objection is that annual regularity is too neat for family life. Real gatherings are missed, cameras fail, and houses are sold. The model answers by building irregularity into the refrain. One photograph is missing, one is misdated, one is taken indoors during rain, and one excludes the person who paid for the camera. These breaks keep the form honest. Hirsch warns that family images perpetuate preferred versions of kinship [1]. The novel must therefore show the preference being made, challenged, and sometimes refused.\n\nAnother objection concerns sentimentality. Steps, grandparents, and albums can invite a warm haze that softens conflict. Rose's attention to practice helps resist that haze [2]. Who prints the photograph, who frames it, and who throws away the duplicate are acts of power. In the invented novel, the grandmother keeps the tin and decides which prints survive. The daughter later scans only the years in which she looks happy. The granddaughter restores a cropped uncle to the row. Sentiment remains, but it is shown as labour and selection.\n\nThe refrain also changes the ethics of looking. Barthes helps distinguish the public story of an image from the detail that pierces one viewer [8]. A steps photograph may look harmonious to a neighbour and unbearable to the daughter who remembers the morning. The chapter can hold both readings without choosing too quickly. Mitchell's withheld maternal photographs offer a parallel for the missing print [9]. What cannot be shown still organises desire, blame, and curiosity. The reader is asked to look responsibly at gaps as well as faces.\n\nPostmemory becomes concrete in the final chapters of the model. The granddaughter inherits poses she did not choose and absences she did not cause [10]. Her decisive act is not to smash the album or to worship it. She takes the twenty-fourth photograph from inside the doorway, reversing the usual view. The street, the garden, and the backs of the steps become visible. That reversal shows agency within inheritance. The refrain ends by changing the camera position, not by pretending the past has been settled.\n\nComparison with recent family-novel scholarship keeps the model from treating the archive as a private cupboard. Knittel and Forchieri show how family novels use material traces to reflect on mediation and responsibility [11]. The steps archive does similar work at domestic scale. It asks who kept the record, who was cropped, and who must answer for the arrangement. Guhr and colleagues likewise warn against reducing domestic space to named rooms [12]. The threshold counts as domestic because kinship is practised there, under the eyes of the street.\n\nThe practical implication is a hybrid discipline rather than a single rule. Use the photograph to open or close chapters where comparison matters most. Let room scenes carry interior texture after the year has been set. Preserve chronological clarity through dates, ages, and visible repairs to the house. Above all, allow refusal. A character who will not stand on the steps tells the reader as much as a character who always takes the centre. The refrain works because the family can fail to perform it.\n\nLimits remain plain. The scores are invented judgements, and another coder could weight temporal clarity above absence. A novel about migration across countries might need roads and borders more than steps. A novel about a single room might rightly refuse the annual gathering. The evidence here shows an affordance inside one controlled model, not a law of the genre. That modesty strengthens the claim. The refrain is recommended where a house, three generations, and repeated return are already the story's centre of gravity.\n\nThe age ladder on the steps deserves separate attention because it converts growth into composition. A baby is held at chest height, then stands on the lowest step, then reaches the railing, then towers behind a seated grandmother. The reader does not need a birth date to feel time passing. Bodies measure the house, and the house measures bodies back. This reciprocal measurement is difficult for pure chronology to achieve without repeated description. It is also difficult for room chapters, where a child may be tall in the kitchen and small again in a remembered bedroom.\n\nControl of the camera creates a second, quieter plot. The grandfather photographs the early years and is therefore absent from images he made possible. The daughter later uses a timer and runs into the frame, arriving breathless at the edge. The granddaughter photographs from inside the doorway and refuses the old outside view. Each change in technique changes the meaning of presence. Hirsch's account of family frames supports reading these choices as kinship claims, not as technical footnotes [1]. Who stands behind the camera is also being placed by the family.\n\nThe missing print in year seventeen tests the whole system. Chronology would report the quarrel that prevented the gathering. Rooms would show the hallway where the album gap is noticed. The refrain makes the reader wait for an image that never arrives, then carry that non-arrival into later chapters. Mitchell's withheld photographs clarify the force of such a gap [9]. Absence becomes structural rather than thematic. When the gathering resumes in year eighteen, the empty place is read against the missing year as well as against the dead.\n\nThe inheritance dispute gains clarity from the same device. A will can state who receives the house, but the steps series shows who maintained its public face. The daughter who repainted the door appears beside the fresh paint. The son who sent money from elsewhere is absent from the years his money repaired the roof. Neither fact settles the legal question. Together they complicate the moral one. The novel can therefore stage fairness as a conflict between visible care and invisible support, with the photograph favouring visibility and the narration correcting that favour.\n\nThat correction is essential to the framework's honesty. A refrain built on images will always privilege those who could be present, dressed, and willing to pose. Work at night, illness, migration, and shame may keep a person off the steps without removing them from the family's real history. The chapter prose must restore those off-frame lives. When it does, the photograph becomes a question about evidence rather than a verdict. The reader learns to ask not only who is missing, but what kind of presence the form is unable to record."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The annual front-steps photograph turns a three-generation house novel into a sequence of comparable thresholds. In the declared invented comparison, the refrain leads on generational echo, absence legibility, and rereading reward. Chronology still leads on temporal clarity and narrowly on individuation. Room chapters still lead on house presence. The conclusion is therefore not that one design should rule alone. It is that repetition at a threshold can join time, place, pose, and loss more completely than either sequence or rooms alone.\n\nThree practical rules follow for a novelist using this form. First, keep the camera position stable enough for comparison, but let people deviate, refuse, or disappear. Second, date the frame clearly while allowing memory inside the chapter to move. Third, treat the album as an archive of power, not as a box of warm evidence. Hirsch and Rose together support that caution about construction and handling [1][2]. Kuhn adds that memory begins when the image is questioned rather than merely admired [3].\n\nThe form also offers a disciplined way to write inheritance. Objects, rooms, and debts matter, but inherited poses matter too. A granddaughter may receive a house and still need to decide where to stand in its doorway. Postmemory becomes visible when that decision is staged against earlier arrangements [10]. Bakhtin's chronotope and Bachelard's intimate house meet on the steps [4][5]. The threshold is small, yet it holds departure, return, and the pressure to smile.\n\nFuture work could test the framework with real readers or with published family novels. Such work would need consent, careful handling of family images, and attention to who is excluded from archives. It could compare the refrain with letters, recipes, voice notes, or annual meals. The present article makes a narrower contribution. It shows, inside a declared invented model, why a repeated steps photograph can carry three generations without flattening them. The house remains, the family changes, and the empty place on the second step keeps speaking.\n\nA final caution concerns the beauty of the device itself. A row of annual photographs can look so orderly that it forgives what the family did to produce the order. The novel must keep the cost of arrangement in view. Someone was called back from the street, someone was told to smile, and someone was left outside the frame. Rose's practice-based account and Kuhn's memory work both insist on those acts of handling and questioning [2][3]. The refrain earns its emotion only when the reader can see both the gathering and the labour that gathered it.\n\nThe steps remain after the final photograph because houses outlast the arrangements made in front of them. That simple fact gives the refrain its closing force. Generations do not replace one another cleanly; they overlap, return, refuse, and leave marks on the same concrete. A novel that returns to the threshold each year can honour that overlap without surrendering order. It can show a family becoming different in the very place where it most wished to look the same.\n\nFor the reader, the reward is a particular kind of attention. Faces are read, but so are edges, gaps, hands, and the changing paint on a door. That attention is literary because it is trained by form over time. By the final chapter, a single empty place can carry years of argument, care, departure, and return. Few devices in the family novel make so much history visible in so small a space, or make its visibility feel so fragile."
+    }
+  ],
+  "slug": "three-generation-family-novel-front-steps-annual-photograph-refrain-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by structural design in the declared invented three-generation house novel model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Chronological generations",
+          "Room-by-room chapters",
+          "Annual front-steps photograph refrain"
+        ],
+        [
+          "Temporal clarity",
+          "4.7",
+          "3.3",
+          "4.2"
+        ],
+        [
+          "Generational echo",
+          "3.4",
+          "4.0",
+          "4.8"
+        ],
+        [
+          "Character individuation",
+          "4.5",
+          "3.6",
+          "4.3"
+        ],
+        [
+          "House presence",
+          "3.2",
+          "4.8",
+          "4.6"
+        ],
+        [
+          "Absence legibility",
+          "3.5",
+          "3.8",
+          "4.9"
+        ],
+        [
+          "Rereading reward",
+          "3.3",
+          "4.1",
+          "4.7"
+        ],
+        [
+          "Composite mean",
+          "3.77",
+          "3.93",
+          "4.58"
+        ]
+      ],
+      "source": "Author's coding of the declared invented family novel model."
+    },
+    {
+      "caption": "Table 2. Counts per twenty-four chapters in the declared invented three-generation house novel model.",
+      "rows": [
+        [
+          "Count in twenty-four chapters",
+          "Chronological generations",
+          "Room-by-room chapters",
+          "Annual front-steps photograph refrain"
+        ],
+        [
+          "Chapters with explicit year marker",
+          "24",
+          "9",
+          "24"
+        ],
+        [
+          "Scenes returning to the front steps",
+          "5",
+          "12",
+          "24"
+        ],
+        [
+          "Objects passing between generations",
+          "7",
+          "14",
+          "16"
+        ],
+        [
+          "Marked absences",
+          "4",
+          "8",
+          "19"
+        ],
+        [
+          "Direct echoes of an earlier scene",
+          "6",
+          "15",
+          "21"
+        ],
+        [
+          "Chapters ending on an unresolved family question",
+          "8",
+          "11",
+          "14"
+        ]
+      ],
+      "source": "Author's counting of the declared invented family novel model."
+    }
+  ],
+  "title": "Same Steps, Changing Family: The Annual Front-Steps Photograph as Refrain in a Three-Generation House Novel"
+}
