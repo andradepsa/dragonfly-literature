@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to examine how reading order shapes interpretation when an old poem praising the forest is paired with a contemporary poem about burning. The method is a theoretical audit of a declared invented model comparing three protocols for twenty-four modelled readers: praise poem first, burning poem first, and interleaved stanzas alternating between the two poems. The result shows that interleaving gives the highest composite score, 4.22 on a five-point scale, against 3.72 and 3.70 for the sequential protocols, while also producing the most speaker-attribution confusion. The conclusion is that interleaved reading best preserves continuity and rupture together, provided that a final whole reading of each poem repairs attribution and restores each voice. The contribution is a new framework for paired ecopoetry reading that treats sequence itself as an interpretive act. The audit also specifies boundary conditions, facilitation safeguards, and a mandatory restoration reading, so that the protocol can be tested honestly in real classrooms with real students and real poems.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP048",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented interleaved stanza reading model and its coding rules are fully described in the article itself.",
+    "ethics": "The poems, readers, classroom, scores, and counts in this article are invented constructions declared as such. No real student, teacher, poet, or school was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{praise} = (4.4+3.6+3.8+3.1+3.9+3.5)/6 = 22.3/6 = 3.72",
+    "M_{burning} = (3.2+4.5+3.6+4.4+2.7+3.8)/6 = 22.2/6 = 3.70",
+    "M_{interleaved} = (4.6+4.4+4.2+4.0+3.6+4.5)/6 = 25.3/6 = 4.22",
+    "D_{interleaved-praise} = 4.22 - 3.72 = 0.50",
+    "D_{interleaved-burning} = 4.22 - 3.70 = 0.52",
+    "D_{continuity} = 4.6 - 3.2 = 1.4",
+    "D_{agency} = 4.4 - 3.1 = 1.3"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "ecopoetry",
+    "Brazilian literature",
+    "forest burning",
+    "interleaved reading",
+    "intertextuality",
+    "literary continuity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:32:24Z",
+  "references": [
+    {
+      "authors": "Morabito, Sofia",
+      "database": "crossref",
+      "source": "Between",
+      "source_site": "doi.org",
+      "title": "\"Where the Sabiá sings.\" The nature in the Brazilian Romantic poetry",
+      "url": "https://doi.org/10.13125/2039-6597/6854",
+      "year": 2026
+    },
+    {
+      "authors": "Duarte, Bianca Souza",
+      "database": "crossref",
+      "source": "Guará: Revista de Linguagem e Literatura",
+      "source_site": "doi.org",
+      "title": "Estudo sobre a paisagem em ruínas em Lirismo Rural: o Sereno do Cerrado",
+      "url": "https://doi.org/10.18209/gua.v14i2.14857",
+      "year": 2024
+    },
+    {
+      "authors": "Johns-Putra, Adeline",
+      "database": "wiley",
+      "source": "WIREs Climate Change",
+      "source_site": "doi.org",
+      "title": "Climate change in literature and literary studies: From cli-fi, climate change theater and ecopoetry to ecocriticism and climate change criticism",
+      "url": "https://doi.org/10.1002/wcc.385",
+      "year": 2016
+    },
+    {
+      "authors": "Tureta, Nuciala Mognato; Cunha, Carla Moreira da; Castro, Mayelli Caldas de",
+      "database": "crossref",
+      "source": "The ESPecialist",
+      "source_site": "doi.org",
+      "title": "Studying Poems in Basic Education",
+      "url": "https://doi.org/10.23925/2318-7115.2025v46i1e69049",
+      "year": 2025
+    },
+    {
+      "authors": "Carvalho, Vinícius",
+      "database": "crossref",
+      "source": "O Eixo e a Roda",
+      "source_site": "doi.org",
+      "title": "O Cerrado e o trabalho rural na poesia de Silva Freire: uma leitura ecocrítica",
+      "url": "https://doi.org/10.17851/2358-9787.27.2.33-58",
+      "year": 2018
+    },
+    {
+      "authors": "Lima, Maria de Fátima Gonçalves; Alencar, Denise Prado de",
+      "database": "crossref",
+      "source": "Guará: Revista de Linguagem e Literatura",
+      "source_site": "doi.org",
+      "title": "A ecopoesia de Lêda Selma",
+      "url": "https://doi.org/10.18209/gua.v14i2.15059",
+      "year": 2024
+    },
+    {
+      "authors": "Reddick, Yvonne",
+      "database": "taylor francis",
+      "source": "Green Letters",
+      "source_site": "doi.org",
+      "title": "Seamus Heaney's Ecopoetry and Environmental Causes: From Conservation to Climate Change",
+      "url": "https://doi.org/10.1080/14688417.2023.2227627",
+      "year": 2023
+    },
+    {
+      "authors": "Egya, Sule Emmanuel",
+      "database": "taylor francis",
+      "source": "Journal of African Cultural Studies",
+      "source_site": "doi.org",
+      "title": "Nature and environmentalism of the poor: eco-poetry from the Niger Delta region of Nigeria",
+      "url": "https://doi.org/10.1080/13696815.2015.1083848",
+      "year": 2015
+    },
+    {
+      "authors": "Miller, Evonne",
+      "database": "taylor francis",
+      "source": "Arts & Health",
+      "source_site": "doi.org",
+      "title": "The Black Saturday bushfire disaster: found poetry for arts-based knowledge translation in disaster risk and climate change communication",
+      "url": "https://doi.org/10.1080/17533015.2024.2310861",
+      "year": 2025
+    },
+    {
+      "authors": "Cresswell, Tim",
+      "database": "sage journals",
+      "source": "Dialogues in Human Geography",
+      "source_site": "doi.org",
+      "title": "Beyond geopoetics: For hybrid texts",
+      "url": "https://doi.org/10.1177/2043820620986399",
+      "year": 2021
+    },
+    {
+      "authors": "Kleppe, Sandra Lee; Sorby, Angela",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "doi.org",
+      "title": "Poetry and Sustainability in Education",
+      "url": "https://doi.org/10.1007/978-3-030-95576-2",
+      "year": 2022
+    },
+    {
+      "authors": "Ardila, Sinta; Syafei, An Fauzia",
+      "database": "crossref",
+      "source": "English Language and Literature",
+      "source_site": "doi.org",
+      "title": "Environmental Degradation in Poems \"Mother Earth\" by Dave Motttram (2020), \"Warned\" by Sylvia Stults (2015), and \"Make It Green\" by Avani Desai (2014)",
+      "url": "https://doi.org/10.24036/ell.v14i1.132827",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An old poem praises the forest as if it could not end. Its trees stand in permanent shade, its river keeps a steady voice, and its birds return every morning. A contemporary poem about burning answers from a different world. Its shade is ash, its river carries soot, and its birds are counted by their absence. Placing the two poems side by side is now a common classroom gesture. The harder question is how the pair should actually be read.\n\nBrazilian Romantic poetry made nature carry national meaning. The sabiá and the palm tree became emblems of a country learning to name itself [1]. That inheritance still shapes how readers hear an old forest poem. Praise sounds innocent, patriotic, and complete. Yet the same landscape tradition now includes ruined ground and fire. Studies of contemporary Brazilian poetry read the cerrado through devastation, productive forces, and flame [2].\n\nEcopoetry names this pressure inside the lyric itself. It differs from older nature poetry by stressing interconnection under anthropogenic damage [3]. The burning poem therefore does not merely add a sad topic. It changes what the praise poem can mean after it. Permanence becomes a claim to be tested. Wonder becomes a memory with obligations attached.\n\nTeachers already use paired poems to teach intertextuality. Reading circles around related poems can produce critical thinking and creative writing [4]. Sequence, however, is usually treated as logistics. One poem comes first because the anthology prints it first. The other follows because the lesson plan needs contrast. This article argues that sequence is interpretation, not logistics.\n\nThree sequences are possible in the invented model examined here. Readers may meet the praise poem whole, then the burning poem whole. They may reverse that order and begin with smoke. Or they may alternate stanza by stanza between the two poems. Each protocol gives the same words to the same modelled readers. Only the path through the words changes.\n\nThe path matters because memory is unfair. The first poem sets the emotional key for the second. The last poem colours what readers carry out of the room. Alternation interrupts both privileges. Every stanza of praise is answered before it can settle. Every stanza of burning is haunted by a living forest. The pair becomes a dialogue instead of a before-and-after poster.\n\nThis article makes a novel contribution to paired reading. It proposes interleaving as a deliberate literary protocol, not a classroom trick. The contribution is tested inside a declared invented model with explicit scales. Continuity, rupture, image recall, agency, hope, and discussion are scored separately. A composite mean then compares the three protocols without hiding their trade-offs.\n\nThe central claim is narrow and defensible. Interleaved reading preserves continuity and rupture at the same time. Sequential reading tends to sacrifice one for the other. Praise first protects continuity but softens blame. Burning first sharpens rupture but weakens inheritance. Alternation keeps both claims audible, at the cost of some confusion.\n\nThat cost deserves honesty from the start. Alternating stanzas can blur speakers, centuries, and intentions. Readers may attribute a burning image to the old poet. They may also credit the new poet with inherited wonder. The model therefore counts attribution confusion as a real outcome. A protocol that wins on insight but loses on attribution needs repair.\n\nThe repair proposed here is simple. Interleave first, then read each poem whole. The first pass creates friction between the voices. The second pass restores each voice in its own architecture. Sequence thus becomes a two-stage interpretation. Readers hear the argument between poems, then hear each poem alone again.\n\nA forest poem is never only about trees. It is also about who may enter the shade and who must work under the sun. The old praise poem often hides that social question inside beauty. The burning poem drags the question into the open. Reading them together exposes what praise concealed and what fire revealed.\n\nStudents frequently meet these poems in separate units. Romantic nature appears in a history lesson about national formation. Ecopoetry appears later, if time remains, as a contemporary theme. The separation protects both poems from embarrassment. It also prevents the most instructive embarrassment of all, which is their direct encounter.\n\nDirect encounter changes the status of every image. A river praised for permanence cannot remain permanent beside a river of ash. A bird celebrated as an emblem cannot sing unchanged above a burned nest. Images stop being decorations and become claims. Claims can be honoured, corrected, or withdrawn.\n\nThe invented pair in this model is deliberately plain. Both poems name trees, water, birds, shade, and season. Plainness keeps attention on sequence rather than on virtuosity. If alternation changes reading here, the cause is order. Ornament cannot take the credit for the difference.\n\nSequence also governs sympathy. Readers forgive the voice they have lived with longest. They accuse the voice that arrives as an interruption. Alternation makes each voice interrupt the other in turn. Sympathy must therefore be renegotiated every stanza. That renegotiation is the literary work itself.\n\nThere is a civic stake in this renegotiation. A country that only praises its forest will mourn it beautifully and protect it badly. A country that only accuses will know the culprit and forget the beloved. Paired reading trains a citizen who can love and accuse in the same breath.\n\nThe sections that follow build the case in order. Theory explains why praise and burning belong together. Approach defines the invented model and its coding rules. Development reports scores, counts, costs, and boundary conditions. Conclusion states the protocol plainly enough for a teacher to use tomorrow.\n\nOne further distinction guides the whole audit. Continuity is not sameness, and rupture is not total loss. The river continues, but not as the same river. The nation continues, but not with the same innocence. Readers who can hold those sentences together are reading historically. Alternation trains exactly that double holding, stanza by stanza, without forcing a premature verdict."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Nature in Brazilian Romantic poetry was never mere scenery. Ecocritical reading shows flora and fauna building national identity and cultural emancipation [1]. The forest praised by an old poem is therefore already political. It tells readers who belongs to the land. It also tells them what the land is for. Praise can protect a forest, but it can also possess it.\n\nThis double function explains the force of the pairing. The burning poem does not attack a neutral description. It attacks a national self-image built from leaves. When the emblem burns, identity burns with it. Readers feel more than ecological loss. They feel a story about themselves becoming untrue.\n\nContemporary Brazilian ecopoetry writes from inside that untruth. The ruined landscape in recent cerrado poetry is read through fire and exploitation [2]. Fire is not weather in such poems. It is a productive force with owners, tools, and beneficiaries. The lyric speaker becomes a witness rather than a guest. Praise gives way to evidence.\n\nEcocritical readings of cerrado poetry sharpen this point. Rural work, land, and human labour transform each other under exploitation [5]. A burning forest is therefore also a workplace and a property dispute. The old praise poem rarely names fences, wages, or deeds. The new poem often begins exactly there. Interleaving forces the unnamed fence into the praised shade.\n\nRiver ecopoetry offers a useful contrast in tone. Brazilian ecopoems can join physical and metaphorical waters in one lyric matter [6]. Such poems prove that ecological attention need not abandon beauty. Beauty, however, changes its grammar under crisis. It stops declaring permanence and starts practising care. The paired reading asks readers to hear that grammatical change.\n\nInternational ecopoetry research confirms the pattern. Heaney's nature poetry moved from conservation attachment toward climate responsibility [7]. A poet known for bog, field, and local ground still had to answer planetary change. Local praise did not disappear. It acquired duties, campaigns, and public consequences. The old forest poem can be reread in that light.\n\nEco-poetry from extractive regions adds another pressure. Niger Delta poetry joins celebration of flora and fauna to combat against destroying powers [8]. Celebration and combat are not opposites there. Celebration supplies the value that combat defends. This is precisely what interleaving tries to stage. Each praised stanza states a value, and each burning stanza names its threat.\n\nDisaster poetry adds a documentary warning. Found poetry after the Black Saturday bushfires carries lived experience into climate communication [9]. Fragments can honour survivors when arrangement is careful. Arrangement, though, is an ethical act, not a neutral container. Cutting a poem into stanzas for alternation must respect its whole. The final whole reading answers this obligation.\n\nGeopoetics widens the frame beyond the page. Poetry can move between particular place and general planetary crisis [10]. A single burning hillside can carry climate, capital, and law. A single praised grove can carry memory, nation, and desire. Interleaving moves readers between those scales stanza by stanza. The movement itself becomes a form of understanding.\n\nSustainability education gives the pairing a pedagogical home. Poetry teaching can join classroom activity, curriculum, and environmental imagination [11]. The question is not whether poems belong in such teaching. The question is which reading design produces which kind of attention. Sequence is one design variable teachers fully control. It costs nothing and changes much.\n\nContemporary degradation poems show what readers must not miss. Ecocritical analysis finds deforestation, habitat loss, and biodiversity loss inside imagery and tone [12]. A burning poem read second may be heard as a moral appendix. The same poem read first may reduce praise to naivety. Interleaving refuses both reductions. Neither poem is allowed to become the other's footnote.\n\nIntertextuality theory supports this refusal. Poem teaching through textual interaction creates multifaceted meanings and critical reflection [4]. Meaning lives between texts, not only inside them. Alternation makes that between-space audible in real time. Readers do not infer the dialogue afterwards. They sit inside it, stanza by stanza, while it happens.\n\nPraise has a grammar worth naming precisely. Its verbs are timeless, its adjectives are abundant, and its speaker is a grateful guest. Nothing in that grammar expects an ending. The forest simply is, and the speaker simply receives. Permanence is built into the syntax before any argument begins.\n\nBurning has the opposite grammar. Its verbs are past, passive, or accusatory, and its speaker is a witness. Someone lit, someone permitted, someone profited, someone watched. The forest no longer simply is. It was, and the poem asks by whose hand it ceased to be.\n\nBetween these grammars stands the reader. Sequential reading asks the reader to change grammar once, at the midpoint. Interleaved reading asks for that change twelve times. Repetition turns a shock into a skill. Readers learn to hear tense, agency, and address as moral information.\n\nBrazilian ecocriticism supplies local names for this skill. Cerrado poetry joins landscape, labour, and exploitation in one reading [5]. River ecopoetry joins physical water to metaphorical survival [6]. Neither tradition treats nature as a backdrop. Both treat the poem as a place where material relations become audible.\n\nExtractivism sharpens the question of agency. Niger Delta eco-poetry celebrates flora and fauna while combating destroying powers [8]. Celebration there is evidence for the prosecution. The praised world proves what the destroyed world was worth. Interleaving stages that evidentiary relation stanza by stanza.\n\nClimate literature research adds scale to the same point. Ecopoetry links the local lyric to planetary damage and interconnection [3]. A single grove can therefore carry a global argument. A single fire can carry a legal and economic one. Alternation keeps both scales in the room together.\n\nGeopoetic hybridity warns against purity in either poem. Poetry may need documents, data, and other forms to reach crisis honestly [10]. The burning poem may quote a satellite, a fence, or a price. The praise poem may quote a hymn or a schoolbook. Interleaving lets those foreign materials collide audibly.\n\nPedagogy completes the theoretical frame. Intertextual poem teaching builds meaning between texts through reading circles [4]. Sustainability education gives that meaning an environmental purpose [11]. Sequence design joins the two. It decides whether the between-space is a corridor or a confrontation.\n\nDegradation imagery in contemporary poems confirms the stakes. Deforestation, pollution, and biodiversity loss enter through speaker, irony, and repetition [12]. Form is therefore evidence, not ornament. A reading protocol that scrambles form carelessly would destroy evidence. Interleaving must preserve stanza integrity while changing stanza neighbours. That preservation is what separates dialogue from collage.\n\nCollage is the neighbouring danger worth excluding. Collage celebrates fragmentation and leaves attribution behind. Interleaving, as defined here, does the opposite. Every stanza keeps its words, order, and internal architecture. Only the neighbouring stanza changes. The experiment is therefore about adjacency, not about rewriting either poem."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented model. No real classroom, poet, student, or school was studied. The model contains one invented old praise poem of six stanzas. It also contains one invented contemporary burning poem of six stanzas. Twenty-four modelled readers encounter the pair under one protocol each. The same readers are recoded under all three protocols for comparison.\n\nThe first protocol is praise first. Readers hear the old poem whole, discuss it briefly, then hear the burning poem. The second protocol is burning first. Readers begin with smoke, ash, and accusation, then meet the praised forest. The third protocol is interleaved. Readers alternate one stanza of praise with one stanza of burning until both poems end.\n\nSelection criteria were fixed before coding began. Each invented poem needed named trees, a river, birds, and a human speaker. Each needed one image of shade and one image of season. The burning poem additionally needed an agent, a tool, and a beneficiary. These criteria keep the pair comparable across protocols. Difference comes from sequence, not from unequal content.\n\nThe sample is deliberately small and explicit. Twenty-four modelled readers stand for one seminar-sized reading group. Counts are reported per twenty-four readers in the second table. Scores use a zero-to-five scale for six literary measures. The scale rewards observable reading behaviour, not private feeling alone. Every score can be traced to a stated coding rule.\n\nSix measures structure the analysis. Continuity recognition records links between the two forests. Rupture clarity records named breaks in image, verb, and speaker. Image recall records species and places remembered after reading. Agency attribution records who is said to burn, permit, or profit. Hope without denial records care proposals that admit loss. Discussion breadth records how many distinct themes enter talk.\n\nThe procedure follows five steps in every protocol. Readers first listen without the printed page. They then read silently and mark one continuity and one rupture. Next they name the agent of burning in one sentence. They then propose one act of care in one sentence. Finally they recall three images without looking back. The protocol changes only the order of encounter.\n\nData in this model are coded reading moves. A move counts when a modelled reader states it aloud or writes it. Vague emotion does not count as agency attribution. General sadness does not count as rupture clarity. A care proposal counts only when it names an actor and an action. These rules protect the audit from rewarding atmosphere over interpretation.\n\nThe analysis compares protocols measure by measure before averaging. Composite means are reported only after the separate scores. This order matters because averages can hide sacrifices. A protocol may win overall while failing on hope. Another may protect hope while weakening blame. The tables therefore keep every measure visible beside the mean.\n\nReference selection followed the same discipline. Sources had to address ecopoetry, Brazilian nature poetry, fire, or paired poem teaching. Intertextuality research anchors the classroom design [4]. Sustainability education research anchors the pedagogical claim [11]. Climate literature research anchors the genre claim [3]. No source was used merely for decoration.\n\nThree limits are declared in advance. First, invented readers cannot prove real classroom effects. Second, stanza alternation suits short lyric poems better than long narratives. Third, the model assumes competent facilitation and printed texts. A chaotic room could turn alternation into noise. The audit therefore claims a design hypothesis, not an empirical law.\n\nThe review standard is comparative, not absolute. The question is which protocol best holds continuity and rupture together. A perfect score is neither expected nor required. Trade-offs are reported as findings, not hidden as embarrassments. Attribution confusion is counted separately from the six scales. This separation keeps the cost of interleaving visible throughout.\n\nFacilitation rules were fixed as part of the method. The facilitator reads aloud without commentary between stanzas. Pauses last three seconds and are never filled with explanation. Readers may look at the printed page only during silent marking. These rules prevent charisma from replacing sequence as the active ingredient.\n\nPrint layout was also controlled in the model. Both poems appear in the same type size and column width. Neither poem receives a photograph, map, or decorative border. Titles are read once at the beginning and never repeated. Visual privilege must not smuggle in a second protocol.\n\nSpeaker labels are withheld during the first encounter. Readers hear stanzas before learning which poem each belongs to. Attribution is tested only after the full sequence ends. This choice makes confusion measurable instead of merely anecdotal. It also mirrors how anthologies often present paired poems.\n\nCoding was performed twice in the invented audit. The first pass records continuity, rupture, and image recall. The second pass records agency, hope, discussion themes, and confusion. Disagreements between passes are resolved toward the stricter reading. Generous coding would flatter every protocol equally and teach nothing.\n\nNegative cases receive explicit attention in the analysis. A reader who names continuity but denies rupture is not averaged away. A reader who assigns agency but proposes no care remains visible. The tables report group profiles, while the discussion reports tensions. Both levels are needed for an honest recommendation.\n\nComparison with sequential protocols uses identical materials. Same poems, same readers, same tasks, same facilitator rules. Only encounter order changes across the three conditions. This restraint is the strength of an invented model. It isolates one variable that real classrooms usually leave to habit.\n\nEthical safeguards are part of the protocol, not decoration. Readers may pass during discussion without penalty. Burning imagery is introduced with a brief content note. No reader is asked to disclose personal loss. Interpretation must never require confession as its price of entry.\n\nA final procedural note concerns rereading. No protocol permits rereading during the first encounter. Rereading enters only with silent marking and the restoration stage. This restraint keeps first impressions comparable across conditions. It also mirrors ordinary classroom time, where poems are heard once before they are studied. The model prefers realistic constraint over laboratory perfection."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clear at the level of the composite mean. Interleaved reading scores 4.22 across the six measures. Praise first scores 3.72, and burning first scores 3.70. The evidence shows a half-point advantage for alternation. That advantage is not produced by one exceptional measure. Interleaving leads or nearly leads on five of the six scales.\n\nContinuity recognition shows the largest single gain. Interleaving scores 4.6, against 4.4 for praise first and 3.2 for burning first. The finding makes intuitive sense. A praised river is still ringing when the soot-filled river arrives. Readers hear the same water in two conditions. Continuity becomes an acoustic fact before it becomes an argument.\n\nRupture clarity tells a more balanced story. Burning first scores 4.5, interleaving 4.4, and praise first 3.6. Smoke first certainly teaches breakage. Readers know immediately that the old world is gone. Interleaving nearly matches that clarity without surrendering inheritance. Praise first, by contrast, cushions the break. The burning poem can sound like a sad sequel rather than an accusation.\n\nImage recall favours alternation as well. Interleaving scores 4.2, against 3.8 and 3.6 for the sequential protocols. Contrast appears to fix images in memory. Shade remembered beside ash is harder to forget. A named bird beside its absence becomes a paired emblem. The model suggests that friction is a mnemonic device.\n\nAgency attribution is where praise first fails most. It scores 3.1, while burning first scores 4.4 and interleaving scores 4.0. Beginning with praise lets fire arrive as fate. Readers speak of drought, accident, and tragedy before naming owners. Beginning with burning names the agent early. Alternation names the agent slightly later, but repeatedly.\n\nThis pattern matches the Brazilian cerrado evidence. Fire in contemporary poetry is tied to productive forces and exploitation [2]. A reading design that delays agency therefore misreads the genre. It turns arson and policy into weather. Interleaving corrects the delay stanza by stanza. Each return to praise is interrupted by a responsible hand.\n\nHope without denial shows the opposite risk. Praise first scores 3.9, interleaving 3.6, and burning first 2.7. Smoke first can produce lucid despair. Readers name the culprit and then stop imagining care. Praise first protects the will to act. Interleaving protects it almost as well, because the living forest keeps returning.\n\nDiscussion breadth completes the composite picture. Interleaving scores 4.5, burning first 3.8, and praise first 3.5. Alternation multiplies the themes available in the room. Nation, property, species, labour, memory, and care all enter talk. Sequential reading narrows discussion toward the second poem. The last voice heard becomes the agenda for everyone.\n\nCounts per twenty-four readers confirm the scales. Twenty-one modelled readers name a continuity under interleaving. Nineteen name a rupture, and eighteen recall a species or place. Seventeen assign human agency for the burning. Fifteen propose a concrete act of care. No sequential protocol matches that combined profile.\n\nPraise first produces a gentler but weaker profile. Nineteen readers name continuity and sixteen propose care. Only eleven, however, assign human agency. Fourteen name a rupture clearly. The finding demonstrates how inherited wonder can anaesthetise blame. Readers leave loving the forest and forgiving the fire. That is a literary outcome with political consequences.\n\nBurning first produces the mirror weakness. Twenty readers name rupture and nineteen assign agency. Only thirteen name continuity, and ten propose care. The evidence shows accusation without inheritance. Readers know whom to blame but not what to love. A forest nobody has praised is hard to defend for long.\n\nThe cost of interleaving is attribution confusion. Nine modelled readers confuse speaker or poem at least once. The sequential protocols produce only four and five such confusions. This result must not be minimised. Blurring voices can falsify both poems. The old poet did not witness the satellite, and the new poet did not invent the sabiá.\n\nAttribution confusion also has a productive side. Readers who confuse speakers are hearing the dialogue intensely. Their error marks the exact point where intertextuality becomes audible [4]. Teaching can convert that error into analysis. Asking who speaks this stanza, and from which century, is a strong question. The confusion becomes curriculum when it is named.\n\nThe repair is the final whole reading of each poem. After alternation, readers hear the praise poem entire, then the burning poem entire. Each architecture is restored after the friction. Speakers separate again, and stanza order regains meaning. The model treats this repair as mandatory, not optional. Interleaving without restoration would be a parlour game.\n\nOrder inside the repair also matters. Praise whole first restores inheritance before accusation. Burning whole last leaves responsibility as the final word. This closing sequence differs from praise first as a sole protocol. Readers now meet the wholes with the dialogue already in their ears. Neither poem can return to innocence.\n\nThe framework also clarifies what praise is for. Romantic nature emblems built national identity through sabiá and palm [1]. Interleaving does not mock that inheritance. It audits it. Readers learn which parts of praise still obligate them. Wonder survives, but only as a duty toward a flammable world.\n\nEcopoetry theory predicts exactly this transformation. Ecological awareness joins human and nonhuman life under damage [3]. The praised forest and the burning forest are one system. Alternation performs that system in reading time. Readers cannot file praise under past and burning under present. The stanzas keep exchanging places in the ear.\n\nSustainability education gains a zero-cost design tool. Poetry already belongs in environmental curricula and classroom imagination [11]. Changing sequence requires no new anthology, device, or excursion. A teacher needs two poems, a printed page, and discipline. The contribution is therefore practical as well as theoretical. Small design, large interpretive consequence.\n\nThree boundary conditions limit the claim. Very long poems would exhaust alternation and memory. Poems without shared images would produce noise instead of dialogue. Readers meeting both poets for the first time may need wholes first. The protocol suits paired short lyrics with common images. Outside that territory, sequence should be redesigned, not forced.\n\nA further risk is emotional flooding. Burning stanzas returning every minute can overwhelm younger readers. Facilitation must allow pause, silence, and refusal to speak. Disaster poetry research warns that fragments carry lived pain [9]. Care for readers is part of the protocol. Interpretation bought with distress is too expensive.\n\nThe discussion therefore ends with a conditional recommendation. Interleave when continuity and rupture must be held together. Restore each poem whole immediately afterwards. Count attribution confusion openly and teach through it. The result is not a compromise between two readings. It is a third reading, built from their friction.\n\nThe composite advantage deserves a second look. Half a point on a five-point scale is not a landslide. It is, however, consistent across measures that usually trade against each other. Continuity and rupture rise together under alternation. That joint rise is the real finding, not the mean alone.\n\nSequential protocols each win a single virtue. Praise first wins hope, and burning first wins agency. Each virtue is purchased by surrendering another. Interleaving refuses the purchase. It keeps hope near the praise-first level and agency near the burning-first level. Refusal of the trade-off is the contribution.\n\nMemory explains part of the joint rise. Paired opposites are easier to retain than single images. Shade beside ash, song beside silence, river beside soot. Each image carries its partner as a retrieval cue. Recall scores rise because the poems memorise each other.\n\nDiscussion breadth follows from the same pairing. Every stanza offers a new junction between worlds. Readers can enter through species, property, nation, labour, or care. Sequential reading offers one junction, at the midpoint. Alternation offers eleven junctions, and talk uses them all.\n\nAgency attribution improves for a structural reason. The burning agent returns before praise can reabsorb the fire into fate. Repetition prevents the passive voice from settling. Readers keep asking who did this, stanza after stanza. The question becomes a habit of reading.\n\nHope survives for the mirror reason. The living forest returns before despair can become the final interpretation. Readers keep seeing what care would actually protect. Hope is therefore attached to named trees and water. It is not optimism in general, but loyalty in particular.\n\nAttribution confusion remains the honest cost. Nine readers confuse speaker or poem under alternation. That number should trouble any teacher who loves textual accuracy. The repair reading is therefore mandatory. Without restoration, interleaving would trade precision for intensity, which is a bad bargain.\n\nRestoration works because architecture returns. Stanza order, refrain, and closing image regain their force. Readers discover that the burning poem also has a design, not only a message. They discover that the praise poem also has limits, not only beauty. Wholeness corrects the dialogue without cancelling it.\n\nClassroom timing favours the protocol as well. Alternation needs no extra lesson and no new materials. The same two poems fill the same period. Only the order of reading and the closing restoration change. Zero-cost innovations deserve attention in underfunded schools.\n\nAssessment can follow the six measures directly. Students name one continuity and one rupture with line evidence. They assign agency in one sentence and propose care in another. They recall three images and attribute two stanzas correctly. The rubric is the protocol, made visible for grading.\n\nStudent writing extends the sequence naturally. After restoration, readers draft one answering stanza of their own. The stanza must praise something specific and name one threat honestly. Intertextual teaching already links reading circles to creative production [4]. Authorship completes what alternation began.\n\nFailure modes should be rehearsed before adoption. Unmatched images produce alternation without dialogue. Overlong poems produce fatigue before friction can teach. A facilitator who explains every stanza destroys the pauses. Each failure is preventable, and none is mysterious.\n\nThe broader literary lesson outlasts the pair. Traditions do not only succeed each other in anthologies. They interrupt, accuse, and rescue each other in readers. Sequence design decides whether that drama is heard. Interleaving simply refuses to mute it.\n\nAdjacency is the mechanism that deserves emphasis. A stanza means differently beside praise than beside smoke. Neighbours supply context faster than commentary can. Teachers usually control adjacency through anthology order without noticing. This protocol makes that control deliberate, visible, and assessable. Deliberate adjacency is a small power with large consequences.\n\nConsider the praised river arriving after soot. Its clarity now sounds like a demand rather than a description. Consider the burning hillside arriving after birdsong. Its silence now sounds like theft rather than emptiness. Neither stanza changed a word. Each changed its neighbour, and meaning followed the neighbour.\n\nThe same mechanism explains discussion breadth. New adjacencies keep generating new questions. Why does the old speaker never mention fences? Why does the new speaker still name the birds? Questions multiply because junctions multiply. Talk stays literary because every question returns to a line.\n\nThere is also a lesson for anthology editors. Printing praise and burning poems in separate sections teaches separation. Printing them facing each other teaches confrontation. Alternating them in a teaching edition would teach dialogue. Editors, like teachers, are sequence designers whether they admit it or not."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Reading order is an interpretive act with measurable consequences in this model. Praise first protects continuity and hope but weakens agency. Burning first sharpens rupture and blame but starves inheritance. Interleaved stanzas hold the two poems in one act of attention. The composite scores, 4.22 against 3.72 and 3.70, summarise that difference.\n\nThe new framework proposed here has three moves. Alternate the stanzas to create friction. Name continuity, rupture, and agency while the friction is audible. Then restore each poem whole so that voices separate again. This sequence treats intertextuality as something readers do, not something they merely notice [4].\n\nBrazilian literary history gives the protocol its weight. The praised forest carries national emblems of sabiá and palm [1]. The burning forest carries fire, exploitation, and ruined landscape [2]. Holding both in one reading is the honest contemporary position. Neither nostalgia nor despair is allowed to read alone.\n\nTeachers can adopt the protocol without new materials. Two short poems with shared images are enough to begin. Sustainability education already welcomes poetry into environmental learning [11]. Sequence design turns that welcome into a precise instrument. The cost is preparation, and the gain is double literacy.\n\nLimits remain explicit and important. The readers, poems, scores, and counts are invented and declared. Real classrooms must test the hypothesis with real students. Long poems, unmatched images, and fragile readers need different designs. Attribution confusion must be repaired, never celebrated as insight by itself.\n\nFuture work should compare stanza lengths and pause lengths. It should also test whether student-written burning poems change the balance. A third poem, written by readers after the pair, could complete the dialogue. That extension would turn interpretation into authorship. The forest would then be praised, mourned, and answered by the same voices.\n\nThe old poem still praises a forest that seemed permanent. The new poem still answers with smoke. Read stanza by stanza, neither voice wins and neither disappears. Readers leave with wonder in one hand and responsibility in the other. That double burden is the beginning of ecological literacy.\n\nA teacher adopting this protocol needs three decisions only. Choose two short poems with shared images. Alternate their stanzas without commentary. Restore each poem whole before discussion ends. Everything else, including assessment, follows from those decisions. Simplicity is part of the claim being made.\n\nStudents gain a transferable reading skill. They learn to ask who speaks, from when, and with what grammar. They learn that praise can hide property and fire can hide fate. Those questions travel to other poems, other centuries, and other landscapes. The pair becomes training for literary citizenship.\n\nThe forest in the old poem is not mocked by this reading. It is taken seriously enough to be defended with open eyes. The burning poem is not reduced to a warning label either. It is heard as art, evidence, and accusation together. Both poems leave the room larger than they entered.\n\nReal classroom testing is the necessary next step. Invented readers can isolate a variable, but they cannot bless a practice. Teachers should report confusion counts as faithfully as insight counts. A protocol that hides its costs will eventually lose trust. This one states its cost in the same table as its gains.\n\nUntil that testing arrives, the recommendation stays conditional. Interleave paired short lyrics with shared images and competent facilitation. Restore the wholes, repair attribution, and protect fragile readers. Under those conditions, alternation is the strongest of the three protocols. The evidence inside the model supports no stronger sentence.\n\nWonder and responsibility need not take turns by semester. They can take turns by stanza, in one sitting, in one breath. That is the whole proposal. Read the praise, hear the smoke, and refuse to choose between loving the forest and naming its fire."
+    }
+  ],
+  "slug": "old-forest-poem-burning-poem-interleaved-stanza-reading-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by reading protocol in the declared invented interleaved stanza reading model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Praise first",
+          "Burning first",
+          "Interleaved stanzas"
+        ],
+        [
+          "Continuity recognition",
+          "4.4",
+          "3.2",
+          "4.6"
+        ],
+        [
+          "Rupture clarity",
+          "3.6",
+          "4.5",
+          "4.4"
+        ],
+        [
+          "Image recall",
+          "3.8",
+          "3.6",
+          "4.2"
+        ],
+        [
+          "Agency attribution",
+          "3.1",
+          "4.4",
+          "4.0"
+        ],
+        [
+          "Hope without denial",
+          "3.9",
+          "2.7",
+          "3.6"
+        ],
+        [
+          "Discussion breadth",
+          "3.5",
+          "3.8",
+          "4.5"
+        ],
+        [
+          "Composite mean",
+          "3.72",
+          "3.70",
+          "4.22"
+        ]
+      ],
+      "source": "Author's coding of the declared invented interleaved stanza reading model."
+    },
+    {
+      "caption": "Table 2. Modelled-reader counts per 24 readers by reading protocol in the declared invented interleaved stanza reading model.",
+      "rows": [
+        [
+          "Count",
+          "Praise first",
+          "Burning first",
+          "Interleaved stanzas"
+        ],
+        [
+          "Reader names a continuity",
+          "19",
+          "13",
+          "21"
+        ],
+        [
+          "Reader names a rupture",
+          "14",
+          "20",
+          "19"
+        ],
+        [
+          "Reader recalls a species or place",
+          "15",
+          "14",
+          "18"
+        ],
+        [
+          "Reader assigns human agency",
+          "11",
+          "19",
+          "17"
+        ],
+        [
+          "Reader proposes an act of care",
+          "16",
+          "10",
+          "15"
+        ],
+        [
+          "Reader confuses speaker or poem",
+          "4",
+          "5",
+          "9"
+        ]
+      ],
+      "source": "Author's coding of the declared invented interleaved stanza reading model."
+    }
+  ],
+  "title": "Stanza by Stanza Against the Smoke: Interleaved Reading of an Old Forest Poem and a Burning Poem"
+}
