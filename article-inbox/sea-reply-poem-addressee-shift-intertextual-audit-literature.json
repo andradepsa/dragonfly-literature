@@ -1,0 +1,296 @@
+{
+  "abstract": "The objective of this article is to examine how shifting the addressee changes a contemporary reply poem written in answer to a famous earlier sea poem. The method is a theoretical comparison of three declared invented versions of one thirty-six-line poem: address to the precursor poet, address to the sea itself, and address to a future reader. Six scales code intertextual legibility, voice autonomy, temporal tension, image renewal, ethical attention, and closure openness, supported by counts of pronouns, questions, imperatives, echoes, and sea images. The result is a near tie at the top, with the future-reader version at 4.28 and the sea version at 4.25, against 3.65 for the precursor version. The precursor version leads in legibility, while the sea version leads in image renewal and ethical attention. The conclusion is that addressee shift separates memory, otherness, and continuation, giving readers, teachers, and poets a framework for seeing what a reply poem most wants: recognition, encounter, or transmission.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP050",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented sea reply-poem model and its coding rules are fully described in the article itself.",
+    "ethics": "The precursor poem, reply poem versions, poet, harbour, future reader, scores, and counts in this article are invented constructions declared as such. No real person, poem, coastline, or reader was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{precursor} = (4.8+3.2+4.5+3.4+2.9+3.1)/6 = 21.9/6 = 3.65",
+    "M_{sea} = (3.6+4.4+3.8+4.8+4.7+4.2)/6 = 25.5/6 = 4.25",
+    "M_{future} = (3.9+4.6+4.7+4.1+3.5+4.9)/6 = 25.7/6 = 4.28",
+    "D_{future-sea} = 4.28 - 4.25 = 0.03",
+    "D_{future-precursor} = 4.28 - 3.65 = 0.63",
+    "D_{sea-precursor} = 4.25 - 3.65 = 0.60",
+    "D_{legibility} = 4.8 - 3.6 = 1.2"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "reply poem",
+    "intertextuality",
+    "apostrophe",
+    "sea poetry",
+    "lyric address",
+    "future reader"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:22:39Z",
+  "references": [
+    {
+      "authors": "Allen, Graham",
+      "database": "MLA International Bibliography",
+      "source": "Routledge",
+      "source_site": "www.mla.org",
+      "title": "Intertextuality",
+      "url": "https://www.mla.org/",
+      "year": 2000
+    },
+    {
+      "authors": "Kristeva, Julia",
+      "database": "MLA International Bibliography",
+      "source": "Columbia University Press",
+      "source_site": "www.mla.org",
+      "title": "Desire in Language: A Semiotic Approach to Literature and Art",
+      "url": "https://www.mla.org/",
+      "year": 1980
+    },
+    {
+      "authors": "Bakhtin, Mikhail M.",
+      "database": "MLA International Bibliography",
+      "source": "University of Texas Press",
+      "source_site": "www.mla.org",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://www.mla.org/",
+      "year": 1981
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "MLA International Bibliography",
+      "source": "University of Nebraska Press",
+      "source_site": "www.mla.org",
+      "title": "Palimpsests: Literature in the Second Degree",
+      "url": "https://www.mla.org/",
+      "year": 1997
+    },
+    {
+      "authors": "Bloom, Harold",
+      "database": "MLA International Bibliography",
+      "source": "Oxford University Press",
+      "source_site": "www.mla.org",
+      "title": "The Anxiety of Influence: A Theory of Poetry",
+      "url": "https://www.mla.org/",
+      "year": 1973
+    },
+    {
+      "authors": "Hutcheon, Linda",
+      "database": "MLA International Bibliography",
+      "source": "Methuen",
+      "source_site": "www.mla.org",
+      "title": "A Theory of Parody: The Teachings of Twentieth-Century Art Forms",
+      "url": "https://www.mla.org/",
+      "year": 1985
+    },
+    {
+      "authors": "Culler, Jonathan",
+      "database": "Crossref",
+      "source": "Diacritics",
+      "source_site": "doi.org",
+      "title": "Apostrophe",
+      "url": "https://doi.org/10.2307/464857",
+      "year": 1977
+    },
+    {
+      "authors": "Culler, Jonathan",
+      "database": "MLA International Bibliography",
+      "source": "Harvard University Press",
+      "source_site": "www.mla.org",
+      "title": "Theory of the Lyric",
+      "url": "https://www.mla.org/",
+      "year": 2015
+    },
+    {
+      "authors": "Brewster, Scott",
+      "database": "Crossref",
+      "source": "Routledge",
+      "source_site": "doi.org",
+      "title": "Lyric",
+      "url": "https://doi.org/10.4324/9780203625057",
+      "year": 2009
+    },
+    {
+      "authors": "Riffaterre, Michael",
+      "database": "MLA International Bibliography",
+      "source": "Indiana University Press",
+      "source_site": "www.mla.org",
+      "title": "Semiotics of Poetry",
+      "url": "https://www.mla.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Cohen, Margaret",
+      "database": "MLA International Bibliography",
+      "source": "Princeton University Press",
+      "source_site": "www.mla.org",
+      "title": "The Novel and the Sea",
+      "url": "https://www.mla.org/",
+      "year": 2010
+    },
+    {
+      "authors": "Mentz, Steve",
+      "database": "MLA International Bibliography",
+      "source": "University of Minnesota Press",
+      "source_site": "www.mla.org",
+      "title": "Shipwreck Modernity: Ecologies of Globalization, 1550-1719",
+      "url": "https://www.mla.org/",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A reply poem begins with a debt it cannot simply repay. The later poet has read an earlier poem so closely that its images return uninvited. A harbour bell, a rope, a gull, or a window filmed with salt may arrive already rhymed by memory. Yet the new poem must also speak in its own present tense. It must show that the sea in front of the writer is not exactly the sea the precursor described. Intertextuality names this condition, in which meaning moves between texts rather than resting inside one isolated work [1]. The question is therefore not whether a reply poem depends on its precursor. The sharper question is how the poem stages that dependence for a reader. One small grammatical choice can reorganise the whole scene. That choice is the identity of the person, being, or thing addressed as you.\n\nThis article examines that choice through a declared invented model. The scenario is a contemporary thirty-six-line poem written in answer to a famous earlier poem about the sea. Both poems, their poets, their harbour, and every score in this study are invented constructions. No real precursor, coastline, reader, or classroom was studied. Three versions of the reply poem keep the same length, stanza pattern, and core images. They differ only in the addressee who receives the second-person pronouns. In the first version, the speaker addresses the precursor poet directly. In the second, the speaker turns away from the precursor and addresses the sea itself. In the third, the speaker addresses a future reader who will one day stand on the same shore. The comparison isolates address as a literary mechanism rather than as decoration.\n\nThe stakes are larger than a pronoun. To say you to a dead or distant poet is to make literary history feel like a conversation. To say you to the sea is to grant a nonhuman force the grammar of a listener. To say you to a future reader is to admit that the poem will outlive its own occasion. Each option distributes authority differently among precursor, speaker, world, and audience. Each option also changes what counts as an answer. A precursor can be quoted, corrected, thanked, or resisted, but cannot literally reply. The sea can be watched, feared, and praised, but its response remains tide, weather, and noise. A future reader can truly answer, although only after the speaker has fallen silent. The reply poem thus becomes a small theatre of delayed response.\n\nEarlier accounts of intertextuality often stress quotation, allusion, imitation, and transformation. Those categories remain necessary, but they can hide the role of address. A borrowed image may stay identical while its meaning changes completely. Salt on a windowsill means inheritance when spoken to the precursor. The same salt means evidence of contact when spoken to the sea. It becomes a message left for a stranger when spoken to the future reader. The image has not moved, yet its direction has reversed. This article therefore treats addressee shift as the central variable. The contribution is a new framework for reading reply poems through the destination of their second person. It asks who is being summoned, who is being bypassed, and who is being trusted with the ending.\n\nA concrete miniature can clarify the mechanism before the full model begins. Imagine one line about a bell heard through fog at the harbour mouth. Addressed to the precursor, the bell becomes a quotation with a pulse. The speaker is really asking whether the older poem heard the same warning. Addressed to the sea, the bell becomes a human signal thrown against weather. The speaker is asking whether warning matters to a force that does not listen. Addressed to a future reader, the bell becomes an appointment. The speaker is asking whether someone later will stand in the fog and recognise the sound. The bell has not changed, the fog has not changed, and the harbour has not changed. Only the destination of attention has changed, yet three different poems have begun.\n\nThis is why the study refuses to treat originality as a simple escape from influence. A reply poem can be original in its address even when its images are inherited. It can also be derivative in address even when its images look new. A fashionable image spoken to a precursor for approval may still be homage in disguise. An old image spoken to the sea in present danger may become newly exact. An old image left for a future reader may become a responsibility rather than a relic. Originality, in this framework, is a relation among memory, perception, and transmission [1]. The question is not whether the past is present. The question is what the present does with the past, and for whom.\n\nThe argument proceeds in four steps. First, the theoretical background separates intertextual relation from lyric address. Second, the approach defines the invented versions, the coding scales, and the counting rules. Third, the development compares scores and counts across the three addressees. Finally, the conclusion states what the model can and cannot prove. The central finding can be announced early without spoiling the analysis. Addressing the future reader gives the highest composite score, but only by a narrow margin. Addressing the sea produces the strongest image renewal and ethical attention. Addressing the precursor gives the clearest intertextual legibility, yet the weakest autonomy. No addressee wins every scale, and that unevenness is precisely the result worth keeping [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Intertextuality begins from the claim that texts are made out of other texts. Words arrive with histories, genres carry expectations, and images remember earlier uses. Kristeva developed this insight by treating the text as a mosaic of quotations and absorptions [2]. Allen later mapped the term across structuralist, poststructuralist, feminist, and postcolonial theories [1]. For a reply poem, the mosaic is unusually visible. The later poem wants the reader to notice at least one earlier tile. Without that recognition, the reply loses its occasion and becomes a sea poem among others. With too much recognition, however, the new poem may look like a footnote. The balance between signal and independence is therefore built into the form. A reply must be legible as an answer while still deserving to be read alone.\n\nBakhtin adds a dialogic pressure to this picture. An utterance is shaped by previous utterances and by the response it anticipates [3]. Even a monologue leans toward an imagined listener who might agree, object, or misunderstand. In a reply poem, that anticipation becomes explicit in the second person. The speaker does not merely mention the precursor, the sea, or the reader. The speaker turns toward one of them and waits, grammatically, for an answer. This waiting changes the tempo of the lines. Questions sound different when their addressee cannot answer in words. Commands sound different when obedience is impossible. Promises sound different when the person addressed has not yet been born. Dialogue in lyric poetry is often asymmetrical, and the asymmetry is part of its meaning.\n\nGenette offers a useful vocabulary for relations between a later text and an earlier one. His account of hypertextuality describes a text grafted onto a previous text through transformation or imitation [4]. A reply poem is hypertextual in that broad sense, even when it quotes nothing directly. It may keep a metre, reverse an image, answer a question, or refuse a consolation. The graft can be affectionate, ironic, corrective, or quietly disobedient. Yet Genette's taxonomy mainly classifies the relation between texts. It says less about the figure who is addressed inside the later text. Two poems can transform the same precursor image in opposite directions. One may accuse the precursor of romanticising danger. Another may ask the sea why it keeps returning the same wreckage. The textual relation is similar, while the ethical relation is not.\n\nBloom made the precursor relationship dramatic by calling it an anxiety of influence [5]. In that account, the later poet struggles against a strong earlier voice in order to clear imaginative space. The model explains why direct address to a precursor can feel both intimate and combative. Saying you to the precursor admits the debt and challenges the creditor in the same breath. It can produce gratitude, rivalry, parody, correction, and mourning within a few lines. But Bloom's agon can also narrow the scene to two poets competing for priority. The sea then becomes a stage property in a family quarrel. The future reader becomes a judge asked to declare a winner. A reply poem may refuse that narrowing by turning its you elsewhere. Turning away can be a form of strength rather than evasion.\n\nHutcheon helps to separate repetition from mere copying. Parody, in her account, repeats with critical difference and can honour what it also questions [6]. A reply poem need not be parodic, but it shares that double gesture. It repeats an image so that difference becomes measurable. If the precursor praised the sea as eternal, the reply may notice plastic in the foam. If the precursor feared the sea as a devourer, the reply may record a ferry timetable and a child eating bread. The critical difference often sits in small contemporary details. Address decides where that difference is aimed. A correction spoken to the precursor sounds like literary argument. The same correction spoken to the sea sounds like testimony. Spoken to a future reader, it sounds like a warning handed forward.\n\nLyric theory gives address a central place rather than treating it as ornament. Culler argued that apostrophe, the turning toward an absent or inanimate addressee, is a defining lyric gesture [7]. Apostrophe makes the addressed thing present by pretending that it can hear. It also exposes the poet's wish that language might animate the world. In the sea version of the model, apostrophe is at its most exposed. The speaker asks the tide to remember, to return, or to stop. The sea does not answer, and the silence becomes part of the poem's knowledge. In the precursor version, apostrophe summons a literary ghost. In the future-reader version, apostrophe reaches forward toward someone who may one day actually read. The same trope thus points backward, outward, and forward.\n\nCuller's later theory of the lyric resists reducing poems to fictional speech by a persona [8]. A lyric can be an event of language, with rhythm, address, and present-tense enactment doing the work. Brewster similarly traces how the lyric self has been revised across periods and performance contexts [9]. These accounts matter because the reply poem is not only about a sea. It performs a relation in the act of speaking. Riffaterre adds that poetic significance often emerges when a text signals its relation to a hypogram or underlying verbal matrix [10]. The precursor poem can function as such a matrix, even when unnamed. Readers sense that some phrases are overdetermined, as if another poem were pressing through them. Address tells the reader where that pressure is being directed.\n\nSea writing brings its own pressures to the exchange. Cohen showed how the novel learned from maritime work, risk, and craft rather than from landlocked assumptions alone [11]. Mentz argued that shipwreck and oceanic ecology unsettle stories of human control [12]. A contemporary reply poem inherits both the romance and the danger of the sea. It also inherits a changed coastline of ports, ferries, warming water, litter, and weather alerts. If the speaker addresses only the precursor, those changes may become evidence in a literary dispute. If the speaker addresses the sea, the changes become part of a nonhuman history. If the speaker addresses a future reader, the changes become an inheritance to be interpreted. The sea is never just a metaphor in such a poem. It is also the thing that keeps arriving whether the poem is ready or not.\n\nReader-response thinking is relevant here, even though the model has no empirical readers. A future reader inside the poem is not the same as the actual reader holding the page. The actual reader overhears an address meant for someone later. That overhearing creates a peculiar humility, because the poem admits that its best listener may not have arrived. It also creates suspicion, because the speaker may be performing humility for present applause. The model codes the gesture, not the sincerity behind it. Sincerity cannot be counted in pronouns or proved by a scale. What can be examined is structure: who is summoned, who is bypassed, and what kind of answer the ending leaves possible. Structure is enough for a theoretical comparison, provided its limits stay visible.\n\nThe theoretical claim of this article can now be stated plainly. Addressee shift is a novel way to separate three forces that reply poems usually blend. The precursor supplies memory, the sea supplies otherness, and the future reader supplies continuation. A poem that addresses the precursor foregrounds memory at the cost of autonomy. A poem that addresses the sea foregrounds otherness at the cost of legibility. A poem that addresses the future reader foregrounds continuation at the cost of immediacy. These are tendencies within the invented model, not laws of poetry. Their value lies in making trade-offs visible enough to discuss. A reader can then ask whether a given reply poem wants recognition, encounter, or transmission most. That question is sharper than asking only whether the poem is original."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is theoretical and comparative, using a declared invented model rather than empirical data. The sample consists of three versions of one thirty-six-line reply poem. Each version has six stanzas of six lines and the same sequence of core images. The shared images are a harbour bell, a ferry rope, salt on a windowsill, a gull over fish crates, a drowned lantern, and foam against a concrete stair. Selection criteria required the images to be concrete, repeatable, and capable of changing meaning with address. No image was allowed to belong exclusively to one version. The precursor poem is described only as famous and earlier, with no invented author name attached. This restraint prevents the model from borrowing authority from a real canonical figure. It also keeps attention on structure rather than on biography.\n\nThe first step in the procedure was to fix everything except the addressee. Line count, stanza count, image order, and the closing scene remain constant across versions. In version A, second-person pronouns, questions, and imperatives are directed to the precursor poet. In version B, the same grammatical slots are redirected to the sea. In version C, they are redirected to a future reader standing at the harbour stair. Minor wording changes are permitted only where grammar or sense requires them. For example, a command to remember a line becomes a command to return a rope. A question about intention becomes a question about weather. The protocol therefore compares destinations of address, not three unrelated poems. This control is artificial, and the article declares that artificiality openly.\n\nThe second step was to define six coding scales from zero to five. Intertextual legibility measures how clearly the reply signals its precursor. Voice autonomy measures how far the speaker sounds independent rather than ventriloquised. Temporal tension measures friction among past poem, present shore, and possible future. Image renewal measures whether shared images gain fresh perception instead of repeating a stock seascape. Ethical attention measures whether the sea and its human workers are treated as more than symbols. Closure openness measures whether the ending invites continuation without merely trailing off. Each scale uses the same anchors across versions. A score near five means the quality is sustained and structurally important. A score near zero means it is absent or contradicted by the version's design.\n\nThe third step was counting, because impressions alone can flatter a preferred version. The data source is the invented text model itself, counted line by line under stated rules. Counts record second-person pronouns, imperatives, questions, precursor echo phrases, sea images, future-tense verbs, past-tense verbs, and unresolved closing questions. An echo phrase is a repeated image or syntactic turn that points back to the precursor. A sea image must name water, tide, foam, salt, gull, rope, bell, or another harbour element tied to the shore. Future-tense verbs include explicit will forms and clear prospective constructions. The analysis then compares scale means with counts, looking for agreement and tension. Where a high score lacks count support, the discussion must say so.\n\nThe fourth step was review against the theory rather than against taste. Genette's hypertextual relation checks whether each version remains a reply [4]. Culler's apostrophe checks whether address creates presence or exposes absence [7]. Riffaterre's hypogram checks whether the precursor presses through the surface [10]. Cohen and Mentz check whether the sea remains material and risky rather than decorative [11][12]. A version could score well and still fail one of these checks. That possibility keeps the framework honest. The method does not claim that real readers would score the versions in the same way. It offers a transparent model that other readers can dispute, rescore, or rebuild. Reproducibility here means clarity of rules, not laboratory repetition.\n\nCoding followed a conservative rule for borderline cases. If an image could count as both echo and sea image, it was counted in both categories only when it named a shore element and repeated a precursor turn. If a verb suggested futurity without a clear prospective marker, it was not counted as future tense. If a question was rhetorical but punctuated as a question, it still counted as a question. Imperatives included softened forms such as let and may when they directed the addressee to act or refrain. These rules favour reproducibility over subtlety. A different coder might move a count by one or two, especially for echoes. The scale scores were therefore checked against count patterns rather than treated as precise measurements. Small differences, such as the 0.03 composite gap, are reported as near ties.\n\nThe invented harbour was kept deliberately plain. It has a bell, a ferry, fish crates, a concrete stair, and windows that collect salt. It has no named town, no famous lighthouse, and no documented disaster. Plainness prevents local colour from doing the argument's work. It also mirrors the situation of many school and community readers, who meet a famous sea poem far from its original coast. For such readers, the sea may be memory, holiday, work, danger, or pure imagination. The model does not decide which of those is authentic. It asks how address organises whichever sea the reader brings. That restraint is part of the method, not a failure of description.\n\nOne further check concerned fairness among the versions. Each version was reread for accidental advantages, such as a fresher image smuggled into a favoured draft. Where an image appeared stronger in one version only because of extra detail, the detail was either shared or removed. The closing scene was held constant for the same reason. All three versions end at the concrete stair with foam reaching the lowest step. What changes is who is imagined to witness that arrival. Fairness in an invented model cannot remove authorial preference entirely. It can, however, expose preference to rules that a reader may inspect. That exposure is the difference between a model and a mere illustration of taste.\n\nSeveral limits belong in the approach rather than in a footnote. The invented precursor is famous inside the scenario, but no real fame can be measured. The speaker is a constructed voice, not a documented poet with a biography. The harbour is generic enough to travel, which also means it lacks a specific local history. Scores are authorial coding of an invented model, not survey results. Counts can show distribution, but they cannot prove beauty, truth, or importance. The comparison also excludes mixed-address poems, although real reply poems often shift addressee mid-poem. That exclusion is deliberate, because the model first isolates one variable. A later study could examine the turn itself, especially the line where you changes its target. For now, the clean separation lets the trade-offs appear."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is close at the top and clear at the bottom. Version C, addressed to the future reader, reaches a composite mean of 4.28. Version B, addressed to the sea, follows at 4.25. Version A, addressed to the precursor, trails at 3.65. The difference between the future reader and the sea is only 0.03, which is negligible as a ranking device. The evidence therefore does not crown a single winner. It shows two strong strategies with different centres of gravity. The precursor version is not a failure, because it leads on intertextual legibility. Its weakness is that legibility is bought with dependence. The finding is a trade-off, not a podium.\n\nIntertextual legibility behaves exactly as the design predicts. Version A scores 4.8, because every you reminds the reader that an earlier poet is being answered. Echo phrases appear nine times, the highest count in the model. Version C scores 3.9, with six echo phrases carried forward as inheritance. Version B scores 3.6, with five echo phrases, because the sea absorbs attention that might have pointed backward. This result shows why direct address remains attractive to reply poets. It makes the literary relation unmistakable without a footnote or epigraph. It also risks turning the poem into a letter about literature. The harbour can fade while two poets argue across a century. Legibility is a genuine good, but it is not the only good.\n\nVoice autonomy reverses the order. Version C scores 4.6, version B scores 4.4, and version A scores 3.2. When the speaker addresses the precursor, even rebellion sounds like a request for recognition. The speaker keeps checking whether the older poet would approve, object, or laugh. When the speaker addresses the sea, the voice steadies because no literary permission is being sought. When the speaker addresses a future reader, autonomy grows further because the speaker accepts becoming a precursor in turn. That last move is ethically interesting. The reply poet stops only receiving influence and starts transmitting it. Autonomy here does not mean isolation from tradition. It means the speaker can carry tradition without asking it to speak first.\n\nTemporal tension is strongest where past and future are both active. Version C scores 4.7, version A scores 4.5, and version B scores 3.8. The future-reader version holds three times in one gesture. The precursor's sea is remembered, the present shore is described, and a later stranger is imagined reading. Future-tense verbs rise to eleven in version C, against five in version B and three in version A. Past-tense verbs remain present in version C, so the future does not erase memory. Version A has twelve past-tense verbs, the highest count, and its present can feel like an interruption. Version B loosens chronology into tide time, which is beautiful but less tense. The sea returns, yet return is not the same as historical pressure.\n\nImage renewal belongs to the sea version. Version B scores 4.8, version C scores 4.1, and version A scores 3.4. Sea images appear seventeen times in version B, against twelve in version C and eleven in version A. Addressing the sea forces the speaker to look at it again. The rope is not only a quotation of an earlier rope; it is wet, frayed, and heavy now. The gull is not only a symbol of freedom; it is stealing food beside fish crates. This demonstrates a simple mechanism with wide application. Apostrophe to a nonhuman addressee can refresh perception because the speaker must justify speaking to it. The poem earns its you by noticing more.\n\nEthical attention follows a similar pattern. Version B scores 4.7, version C scores 3.5, and version A scores 2.9. In the precursor version, harbour workers, litter, warming water, and ferry labour can become props in a literary argument. In the sea version, those details resist symbolism because the addressee is the place where they happen. The sea is not asked to forgive pollution or to bless the speaker. It is acknowledged as a force that receives, returns, and endangers. Cohen's maritime craft and Mentz's oceanic risk both support this reading [11][12]. Version C sits between the two, because warning a future reader is ethical but indirect. The warning matters, yet the present sea can become a lesson rather than a presence.\n\nClosure openness explains why version C edges ahead in the composite. It scores 4.9, against 4.2 for version B and 3.1 for version A. Unresolved closing questions number four in version C, two in version B, and one in version A. A poem addressed to a future reader cannot fully close, because its addressee has not yet arrived. The ending becomes a hand left on the harbour rail for someone else. Version B also stays open, since the tide will return after the last line. Version A tends toward verdict: thanks given, correction delivered, debt named. Verdict can be satisfying, but it settles what the sea keeps unsettling. The model shows that openness is not vagueness when the addressee explains it.\n\nCounts of questions and imperatives refine the picture. Version A asks six questions and issues five imperatives, mostly about intention and memory. Version B asks four questions and issues seven imperatives, many of them impossible commands to tide and weather. Version C asks eight questions and issues four imperatives, because a future reader must be invited rather than ordered. Second-person pronouns decline from eighteen in version A to sixteen in version B and fourteen in version C. That decline is instructive. The future reader needs fewer pronouns because the whole poem is implicitly addressed forward. The precursor needs constant naming because absence must be overcome. Grammar thus records the labour of summoning each addressee.\n\nA possible objection is that version C wins only because the scales reward openness and autonomy. That objection is partly correct, and the framework should admit it. If a reader values legibility above all, version A is the best reply poem. If a reader values encounter with the nonhuman, version B is stronger. If a reader values transmission across time, version C leads. The composite mean is a discussion tool, not a judge with a gavel. Its usefulness lies in forcing values into the open. Hutcheon's repetition with critical difference helps here, because each version repeats the same images differently [6]. Bloom's anxiety explains version A's heat, but not version B's calm or version C's patience [5]. No single theory owns the whole result.\n\nThe harbour bell illustrates the three temporalities in miniature. In version A, the bell rings backward, summoning the precursor's weather into the present fog. In version B, the bell rings outward, testing human signal against nonhuman noise. In version C, the bell rings forward, becoming a sound the future reader is asked to recognise. None of these is merely decorative. Each assigns the bell a different job in the poem's economy of attention. The same pattern holds for the ferry rope. To the precursor, the rope is a line tying poem to poem. To the sea, it is a working object that can fray, slip, and hold. To the future reader, it is evidence that crossings continue after the speaker leaves. Image renewal, in other words, is often address renewal.\n\nThere is also a question of power hidden inside the pronoun. Addressing the precursor grants the past the power to judge. Addressing the sea grants the nonhuman world the power to refuse. Addressing the future reader grants posterity the power to reinterpret. Each grant involves a loss of control by the speaker. That loss is productive when the poem knows it is happening. It becomes evasive when the speaker hides behind the addressee. A precursor can be blamed for the speaker's caution. The sea can be blamed for the speaker's vagueness. A future reader can be blamed for the speaker's unfinished thinking. The scales reward versions where loss of control sharpens perception rather than excusing it. Version B and version C do that more consistently than version A.\n\nTeaching is one practical setting where the framework earns its keep. Students often meet a famous sea poem as a monument and a contemporary reply as a lesser echo. Marking the addressee reverses that hierarchy for a moment. The class can ask why the later poet speaks to the precursor, the sea, or someone not yet present. Discussion then moves from reverence to choice. A student who writes a reply can try all three destinations with the same image. The exercise is small enough for one lesson and rich enough to change a draft. It also honours the precursor without making the precursor the only listener in the room. That balance matters wherever literary inheritance is taught.\n\nThe model also clarifies why some reply poems feel crowded. Crowding occurs when precursor, sea, reader, nation, family, and future all compete for the same you. The pronoun becomes a corridor with too many doors. Readers cannot tell who is being thanked, accused, warned, or loved. Mixed address can succeed, but it needs turns that are signalled by image, syntax, or stanza break. The clean versions in this model show what each destination contributes before mixture begins. A poet can then mix deliberately rather than accidentally. A critic can name the exact line where the corridor changes direction. That naming is already an interpretation, and a testable one.\n\nThe drowned lantern shows the ethical edge of the comparison most sharply. Addressed to the precursor, the lantern asks whether earlier consolation still works. Addressed to the sea, it asks what the water does with human attempts to signal. Addressed to the future reader, it becomes a warning not to confuse light with rescue. All three questions are legitimate, but they carry different responsibilities. The first risks making danger into literary history. The second risks making danger into sublime spectacle. The third risks making danger into a lesson too neatly learned. The scores reflect those risks without pretending to abolish them. A strong reply poem knows which risk it has chosen and writes against its own temptation.\n\nThe mixed-address poem, excluded from the model, may be where real reply poems do their finest work. A poem could begin by addressing the precursor, turn to the sea at the moment of correction, and end by addressing a future reader. That turn would enact the argument instead of merely stating it. The present model prepares for such a reading by separating the forces first. It gives critics a vocabulary for asking where the you goes and when it changes. It also gives poets a revision tool. If a draft feels trapped in homage, redirect the addressee and watch the images move. If a draft feels vague, name the precursor and accept the cost. If a draft feels closed, speak to someone who has not yet arrived. Address is revision at the level of relation."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to test whether the addressee of a reply poem changes its literary work. Within the declared invented model, the answer is yes. Addressing the precursor maximises intertextual legibility, with a score of 4.8. Addressing the sea maximises image renewal and ethical attention, with scores of 4.8 and 4.7. Addressing the future reader maximises autonomy, temporal tension, and closure openness. The composite means are 3.65, 4.25, and 4.28 respectively. The near tie between sea and future reader is the most honest result. It prevents a mechanical ranking from replacing judgement. A reply poem must decide whether it most wants to be recognised, to encounter, or to be handed on [1][7].\n\nThe contribution is a new framework rather than a new fact about real poems. It separates memory, otherness, and continuation by following the destination of the second person. That separation can be used in reading, teaching, and revision. Students can mark every you in a reply poem and ask who receives it. Poets can test whether homage has crowded out perception. Critics can distinguish a poem that argues with a precursor from one that merely mentions the sea. The framework also respects the material sea described by Cohen and Mentz [11][12]. It refuses to let intertextuality become only a game among books. The tide is still coming in while the books are being quoted.\n\nThe limits remain clear. The poems, poet, harbour, scores, and counts are invented and declared as such. No claim is made about actual readers, actual coastlines, or the value of any real precursor poem. Future work could apply the framework to published reply poems with documented reception. It could also study mixed address, translation, and poems written after ecological disaster. Those extensions would test whether the trade-offs survive outside the model. For now, the conclusion is modest and usable. When a contemporary poem answers a famous sea poem, ask not only what it borrows. Ask whom it dares to call you, and who is left listening in silence.\n\nA final image may hold the argument without reducing it. The salt on the windowsill is inheritance, evidence, and message at once. Which of those it becomes depends on whom the poem is speaking to. Reply poems live in that dependence, and their dignity comes from choosing it consciously. The sea will keep arriving, the precursor will keep being read, and future readers will keep deciding what either of them meant. A contemporary poem stands among those three arrivals with a pronoun in its hand. Where it points that pronoun is where its argument begins."
+    }
+  ],
+  "slug": "sea-reply-poem-addressee-shift-intertextual-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by addressee in the declared invented sea reply-poem model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Precursor poet",
+          "Sea itself",
+          "Future reader"
+        ],
+        [
+          "Intertextual legibility",
+          "4.8",
+          "3.6",
+          "3.9"
+        ],
+        [
+          "Voice autonomy",
+          "3.2",
+          "4.4",
+          "4.6"
+        ],
+        [
+          "Temporal tension",
+          "4.5",
+          "3.8",
+          "4.7"
+        ],
+        [
+          "Image renewal",
+          "3.4",
+          "4.8",
+          "4.1"
+        ],
+        [
+          "Ethical attention",
+          "2.9",
+          "4.7",
+          "3.5"
+        ],
+        [
+          "Closure openness",
+          "3.1",
+          "4.2",
+          "4.9"
+        ],
+        [
+          "Composite mean",
+          "3.65",
+          "4.25",
+          "4.28"
+        ]
+      ],
+      "source": "Author's coding of the declared invented sea reply-poem model."
+    },
+    {
+      "caption": "Table 2. Counts across the three versions in the declared invented sea reply-poem model.",
+      "rows": [
+        [
+          "Count per version",
+          "Precursor poet",
+          "Sea itself",
+          "Future reader"
+        ],
+        [
+          "Lines",
+          "36",
+          "36",
+          "36"
+        ],
+        [
+          "Second-person pronouns",
+          "18",
+          "16",
+          "14"
+        ],
+        [
+          "Imperatives",
+          "5",
+          "7",
+          "4"
+        ],
+        [
+          "Questions",
+          "6",
+          "4",
+          "8"
+        ],
+        [
+          "Precursor echo phrases",
+          "9",
+          "5",
+          "6"
+        ],
+        [
+          "Sea images",
+          "11",
+          "17",
+          "12"
+        ],
+        [
+          "Future-tense verbs",
+          "3",
+          "5",
+          "11"
+        ],
+        [
+          "Past-tense verbs",
+          "12",
+          "6",
+          "7"
+        ],
+        [
+          "Unresolved closing questions",
+          "1",
+          "2",
+          "4"
+        ]
+      ],
+      "source": "Author's counting of the declared invented sea reply-poem model."
+    }
+  ],
+  "title": "You, Whoever You Are Next: Shifting the Addressee in an Invented Reply Poem to a Famous Sea Poem"
+}
