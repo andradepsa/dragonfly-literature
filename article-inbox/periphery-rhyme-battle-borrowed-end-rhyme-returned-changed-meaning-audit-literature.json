@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to examine a borrowed end rhyme returned with changed meaning in an invented peripheral square rhyme battle. The method is a theoretical comparison of three declared invented replies to the same closing rhyme: copying the rhyme, returning it with reversed meaning, and avoiding it for a new sound family. Six scales code listening visibility, semantic turn, originality, crowd uptake, respect for the opponent, and closure, supported by feature counts. The result is that the changed return reaches a composite mean of 4.65, above avoidance at 3.45 and copying at 2.75. The conclusion is that audible listening becomes authorship when recognition, transformation, and public completion occur in the same reply. The article contributes a reusable reading framework for teachers, critics, and listeners who want to distinguish repetition from transformation in improvised verse. It also shows how a single rhyme anchor can join sound, place, respect, and closure inside a competitive oral genre.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP049",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented rhyme battle model and its coding rules are fully described in the article itself.",
+    "ethics": "The square, performers, crowd, rhyme lines, scores, and counts in this article are invented constructions declared as such. No real rhyme battle or performer was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{copying} = (4.6+1.8+2.1+3.4+2.0+2.6)/6 = 16.5/6 = 2.75",
+    "M_{changed} = (4.8+4.9+4.5+4.7+4.4+4.6)/6 = 27.9/6 = 4.65",
+    "M_{avoidance} = (1.9+3.2+4.3+3.8+3.9+3.6)/6 = 20.7/6 = 3.45",
+    "D_{changed-copying} = 4.65 - 2.75 = 1.90",
+    "D_{changed-avoidance} = 4.65 - 3.45 = 1.20",
+    "D_{turn} = 4.9 - 1.8 = 3.1",
+    "D_{listening} = 4.8 - 1.9 = 2.9"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "rhyme battle in Brazil",
+    "marginal literature in Brazil",
+    "peripheral literature and slam poetry",
+    "freestyle rap improvisation",
+    "borrowed end rhyme and listening",
+    "oral poetry in the peripheral square"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:28:20Z",
+  "references": [
+    {
+      "authors": "Sousa Neto, Dário Ferreira",
+      "database": "crossref",
+      "source": "REVELL – Revista de Estudos Literários da UEMS",
+      "source_site": "doi.org",
+      "title": "Epifania da potência: as batalhas de sangue como gênero discursivo",
+      "url": "https://doi.org/10.61389/revell.v2i40.9543",
+      "year": 2025
+    },
+    {
+      "authors": "Silva, Glaycon de Souza Andrade e",
+      "database": "crossref",
+      "source": "Boletim Alfenense de Geografia",
+      "source_site": "doi.org",
+      "title": "Resistência cultural: a importância das batalhas de rima como territórios fundamentais do Hip-Hop em Belo Horizonte – MG",
+      "url": "https://doi.org/10.29327/243949.2.4-8",
+      "year": 2022
+    },
+    {
+      "authors": "Batalha, Eryck de Jesus Furtado",
+      "database": "crossref",
+      "source": "GEOgraphia",
+      "source_site": "doi.org",
+      "title": "Lugar e espaço público: a presença da diferença em batalhas de MC em Belém, Pará",
+      "url": "https://doi.org/10.22409/GEOgraphia2021.v23i51.a29421",
+      "year": 2021
+    },
+    {
+      "authors": "Almeida, Itamara Patrícia de Souza; Marinho, Ana Cristina",
+      "database": "crossref",
+      "source": "Revista do GELNE",
+      "source_site": "doi.org",
+      "title": "Literatura marginal/periférica, “novos” saraus e slams",
+      "url": "https://doi.org/10.21680/1517-7874.2023v25n1ID29845",
+      "year": 2023
+    },
+    {
+      "authors": "Souza, Beatriz Santos de; Marandola Jr., Eduardo",
+      "database": "crossref",
+      "source": "RUA",
+      "source_site": "doi.org",
+      "title": "Germinações poético-periféricas: 15 anos de slam no Brasil e sua relação com a literatura periférica",
+      "url": "https://doi.org/10.20396/rua.v31i2.8681765",
+      "year": 2025
+    },
+    {
+      "authors": "Nascimento, Luana Caroline",
+      "database": "crossref",
+      "source": "Revista Internacional de Folkcomunicação",
+      "source_site": "doi.org",
+      "title": "A voz e a dor da periferia brasileira em rimas e batalhas: a popularização do slam como recriação da poesia contemporânea",
+      "url": "https://doi.org/10.5212/RIF.v.19.i42.0017",
+      "year": 2021
+    },
+    {
+      "authors": "Kaimoti, Ana Paula Macedo Cartapatti",
+      "database": "scielo",
+      "source": "Estudos de Literatura Brasileira Contemporânea",
+      "source_site": "www.scielo.br",
+      "title": "A poesia das autoras negras do slam: escrever e viver",
+      "url": "https://doi.org/10.1590/2316-40186909",
+      "year": 2023
+    },
+    {
+      "authors": "Bergamini, Claudia Vanessa; Fernandes, Frederico Augusto Garcia",
+      "database": "crossref",
+      "source": "Boitatá",
+      "source_site": "doi.org",
+      "title": "O rap como voz da periferia londrinense: uma abordagem de produções poéticas orais",
+      "url": "https://doi.org/10.5433/boitata.2006v1.e30657",
+      "year": 2006
+    },
+    {
+      "authors": "Jia, Mian",
+      "database": "crossref",
+      "source": "Multimodal Communication",
+      "source_site": "doi.org",
+      "title": "Co-operative actions in Chinese freestyle rap battles: a case of Iron Mic",
+      "url": "https://doi.org/10.1515/mc-2022-0002",
+      "year": 2022
+    },
+    {
+      "authors": "Hisama, Ellie M.",
+      "database": "crossref",
+      "source": "The Oxford Handbook of Critical Improvisation Studies",
+      "source_site": "doi.org",
+      "title": "Improvisation in Freestyle Rap",
+      "url": "https://doi.org/10.1093/oxfordhb/9780199892921.013.24",
+      "year": 2016
+    },
+    {
+      "authors": "Alim, H. Samy; Lee, Jooyoung; Carris, Lauren Mason",
+      "database": "crossref",
+      "source": "Discourse & Society",
+      "source_site": "doi.org",
+      "title": "Moving the crowd, ‘crowding’ the emcee: The coproduction and contestation of black normativity in freestyle rap battles",
+      "url": "https://doi.org/10.1177/0957926510395828",
+      "year": 2011
+    },
+    {
+      "authors": "Cross, Keith; Fujioka, Takako",
+      "database": "crossref",
+      "source": "Neuropsychologia",
+      "source_site": "doi.org",
+      "title": "Auditory rhyme processing in expert freestyle rap lyricists and novices: An ERP study",
+      "url": "https://doi.org/10.1016/j.neuropsychologia.2019.03.022",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A rhyme battle in a peripheral square begins before the first verse is finished. The crowd forms a circle, the beat marks a shared pulse, and each performer knows that listening is part of the contest. A strong line does not end when its rhyme lands. It stays in the air as material for the next voice. The opponent may ignore that material, repeat it as mockery, or return it with a changed meaning. This article examines the third possibility, because it turns hearing into visible poetic work [1].\n\nBrazilian rhyme battles, or rhyme battles, are now widely described as a discursive genre with specific rules. They gather young people, mostly from urban peripheries, in streets, squares, and digital circulation after the event [1]. Their force comes from a tension that print poetry rarely stages so openly. The verse must sound invented in the moment, yet it must also answer what has just been said. Originality therefore cannot mean starting from nothing. In a battle, originality often means taking the opponent's sound and making it mean otherwise.\n\nThe square matters to that exchange. Research on rhyme battles as hip-hop territories shows that the chosen place is not a neutral stage. It is appropriated by young people who turn public space into a place of recognition [2]. Work on MC battles in squares likewise treats place and public space as part of the event, not as scenery behind it [3]. A borrowed rhyme can therefore carry more than phonetic cleverness. When the returned word names a gate, a street, a bus stop, or a wall, the reply also disputes who may describe the neighbourhood.\n\nThis dispute belongs to a longer history of marginal and peripheral literature in Brazil. New saraus and poetry slams strengthened a collective logic already present in marginal literature and peripheral literature [4]. Those scenes joined orality, performance, citizenship, and links with social movements, including hip-hop [4]. A rhyme battle is not identical to a sarau or a slam, and the differences matter. Still, the three forms share a refusal to wait for permission from established literary institutions. They make an audience in the place where the poem happens.\n\nThe contribution of this article is a new framework for reading one small move inside that larger scene. The move is the borrowed end rhyme returned with changed meaning. The framework separates three replies to the same invented closing rhyme. In the first reply, the second performer copies the rhyme and its image. In the second, the performer keeps the sound but reverses its sense. In the third, the performer avoids the rhyme and opens a new sound family. Comparing the three replies shows why audible listening can be a form of authorship.\n\nThe scenario is invented and declared as such throughout the article. No real battle, performer, square, judge, or crowd was observed. The first performer ends a round by rhyming on the English word gate, used here as a clear model of a rhyme anchor. The gate first means exclusion, a locked entrance guarded by others. The changed reply keeps gate but makes it an opening that neighbours themselves unlock. The question is not which invented performer would win a real contest. The question is what each reply makes readable about listening, respect, turn, and closure.\n\nThat question matters for literary study because genre is visible in such choices. A chronicle, a sonnet, and a rhyme battle all have constraints, but they distribute those constraints differently. In the battle, constraint arrives from another person's mouth, seconds earlier. The reply must handle sound, sense, timing, and public judgement at once. A copied rhyme proves memory without transformation. An avoided rhyme may prove invention without answer. The changed return joins memory and invention, and it lets the crowd hear both operations in a single line.\n\nThe problem can be stated as a question about evidence. How can a listener tell, in a few seconds, that a performer has truly answered an opponent? Speed alone does not prove answerhood, and novelty alone does not prove listening. The gap in ordinary praise is that it often names energy while missing relation. This article aims to make relation audible and therefore discussable. The borrowed rhyme is the trace, and the changed meaning is the proof of work.\n\nA battle also differs from a written poem exchanged between absent authors. The opponent stands inside the same circle and hears the reply with the crowd. That presence raises the stakes of every repetition. To copy a rhyme is to hold up a mirror in public. To change its meaning is to argue with the mirror while everyone watches. To avoid it is to turn toward another wall of the square. Each gesture is social before it is decorative, and each can be read.\n\nThe gate image was chosen because it joins sound to access. Gates decide who enters, who waits, and who must explain a presence. In peripheral neighbourhoods, such decisions are rarely abstract. They appear in school entrances, health posts, sports courts, condominium walls, and bus terminals. A performer who first rhymes on a locked gate names a familiar frustration. A reply that opens the gate together names a familiar hope. The rhyme anchor thus carries a civic miniature inside a verbal game.\n\nThis miniature should not be inflated into a claim about all Brazilian battles. The model is a lens, not a census. Its purpose is to slow down a moment that performance makes fast. By holding the scene still, the article can separate memory, invention, respect, and closure. Those separations then travel back to real listening as questions. A reader at a real battle will still need local knowledge. The framework only insists that borrowed sound deserves the same attention as new sound.\n\nThe article therefore treats a small verbal move as a literary event. That treatment is justified by the density of the moment. Sound, memory, rivalry, place, and judgement converge in one rhyme. A slow reading can separate those forces without denying their simultaneity. The separation is analytical, while the performance remains whole. Readers should keep both truths in view. The model explains a mechanism; the square supplies the life that mechanism serves."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Peripheral literature provides the first layer of the framework. Scholarship on slam in Brazil traces how marginal literature and later peripheral literature prepared ground for spoken poetry scenes [5]. The sarau collectives did not merely add venues to an unchanged literary system. They changed who could appear as a poet, where a poem could happen, and which experiences counted as literary material [5]. A rhyme battle inherits that changed scene even when its rules are more openly competitive. The circle in the square is an institution made for an evening.\n\nSlam research adds a second layer, because it shows how performance and judgement shape the poem. Brazilian slam is described as spoken poetry inside hip-hop culture, tensioning oral, written, and visual practices [6]. Its usual rules require authorial texts, a short time limit, and judgement by jury and public [6]. Rhyme battles differ, since improvisation and direct reply are central. Yet both forms make reception part of composition. The performer writes or improvises toward listeners who can answer immediately with noise, silence, gesture, or scores.\n\nThe poetry of Black women slam authors sharpens this point about place and authority. That scholarship asks what space slam occupies in a contested Brazilian literary territory [7]. It also reads the slam poem as a text able to problematise national literary criticism itself [7]. For the present framework, the lesson is methodological as well as thematic. A returned rhyme should not be judged only as a technical trick. It may also claim the right to rename a shared place, and that claim can carry histories of race, gender, class, and territory.\n\nRap as oral poetry provides a third layer. Early research on rap in a peripheral neighbourhood treated it as oral poetic production with social and cultural implications [8]. That framing resists the idea that a battle verse is only entertainment between songs. Rhyme, rhythm, address, and local reference do literary work together. When a performer borrows an end rhyme, the borrowing is therefore not a failure of invention by itself. Oral traditions often create through recurrence, variation, and answer. The critical task is to distinguish empty repetition from meaningful variation.\n\nStudies of freestyle battles give that distinction a precise interactional form. In Chinese freestyle rap battles, performers accumulated earlier end rhymes and created situated rhyming patterns across rounds [9]. They also adapted lyrics and bodily movements from opponents, displaying improvisation and lyricism through transformation [9]. This finding is central here, although the Brazilian square and the Chinese final are different scenes. It shows that cooperation and competition are not opposites in a battle. A performer needs the opponent's material in order to defeat the opponent well.\n\nImprovisation scholarship explains why that need is demanding. Freestyle rap requires performers to invent rhyming lyrics and rhythmic patterns under time pressure [10]. In a battle, the audience helps determine the winner, so invention must be legible at speed [10]. A changed rhyme return is legible in a special way. The crowd recognises the old sound before it understands the new sense. Recognition buys a fraction of attention, and the semantic turn spends that attention. Copying also gains recognition, but it spends less. Avoidance may be brilliant, yet it must build recognition from a new sound.\n\nThe crowd is not a passive meter of that process. Ethnographic work on freestyle battles shows participants coproducing and contesting the norms of the space itself [11]. The crowd helps decide which styles, identities, and claims sound legitimate in the circle [11]. Crowd uptake in the present model therefore means more than loudness. It means that listeners can repeat, anticipate, or complete the returned rhyme. When a gate first meant exclusion and then means opening, the crowd can hear a small public argument. The rhyme becomes a handle by which the argument is carried.\n\nRhyme processing research adds a cognitive footnote to the literary account. Expert freestyle lyricists and novices differ in how auditory rhyme sequences are processed and judged [12]. Technical judgement of whether a rhyme is perfect can separate from aesthetic judgement of whether it pleases [12]. That separation supports the coding used below. A copied rhyme may be technically exact and aesthetically thin. A changed return may keep the same sound while altering value. An avoided rhyme may be fresh in sound but weaker as an answer. Sound identity and poetic achievement are related, not identical.\n\nThese layers produce five expectations for the invented comparison. First, the changed return should score highest for listening visibility, because the borrowed sound is unmistakable. Second, it should score highest for semantic turn, because the image changes direction. Third, copying should show memory but low originality and low respect. Fourth, avoidance should preserve originality while weakening answerhood. Fifth, closure should be strongest when the final rhyme resolves both the sound and the dispute. The model is theoretical, so these expectations organise reading rather than report field results.\n\nGenre theory helps explain why the reply has such force. A genre is not only a container for content; it is a set of expectations about who speaks, who answers, and what counts as a move. Rhyme battles make those expectations unusually explicit through rounds, beats, and crowd judgement [1]. The borrowed rhyme is therefore a recognised move inside the genre. Its value depends on how the move is executed. Copying, changing, and avoiding are three executions of one recognised possibility.\n\nTerritory adds another expectation. Battles appropriate squares and streets, turning circulation space into a temporary cultural institution [2][3]. That appropriation is fragile, because the circle can be dispersed by rain, noise complaints, or policing. Its fragility makes the event's internal order more important. Listening rules protect the circle from becoming mere shouting. When a performer answers the exact rhyme, the crowd hears order inside competition. The square becomes a place where young people govern attention by shared rules.\n\nMarginal and peripheral literature also changed the meaning of publication. A poem could circulate through a sarau, a slam, a wall, a video, or a self-made book before any large publisher noticed it [4][5]. The battle verse belongs to that wider ecology of circulation. Even an improvised line may be recorded, quoted, and judged later online. The borrowed rhyme then leaves a second trace. Later listeners can replay the moment and test whether the turn was real. Performance becomes archive without losing its first public.\n\nSlam and rap scholarship warns against separating form from social position. Who speaks, from which neighbourhood, and with what history can change how a line is received [6][7][8]. A changed rhyme returned by a young Black woman, for example, may contest more than the opponent's image. It may contest who is expected to hold the microphone at all. The invented model does not assign identities to its performers. That abstention keeps the mechanism clear, but real analysis must restore identity and context before judging.\n\nCognitive rhyme research should be used with similar care. Laboratory tasks can separate technical rhyme judgement from aesthetic pleasure [12]. A square is not a laboratory, and crowd pleasure is social as well as auditory. Still, the distinction prevents a simple error. Perfect rhyme identity does not guarantee poetic success. The copied reply is exact and weak. The changed reply is exact and strong because meaning moves. Sound supplies the hinge; semantics decides whether the hinge opens a door or only creaks.\n\nA final theoretical caution concerns translation. Rhyme depends on the sounds of a specific language, and Portuguese rhyme families differ from English ones. The gate anchor is thus a model, not a translated transcript. Its clarity is purchased by abstraction. A study of an actual Brazilian battle would need Portuguese lines, local slang, and the beat that carried them. The present framework would then be tested against material that can resist it. Resistance would improve the categories."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical comparison of three declared invented replies. The sample is deliberately small, because the aim is to isolate one variable. Each version keeps the same square, the same beat, the same first performer, and the same closing rhyme anchor. Only the second performer's reply changes. This selection follows the logic of a controlled reading exercise. It cannot estimate what real crowds usually reward. It can show what differences become visible when one poetic decision is varied and the rest is held still.\n\nThe protocol has six steps. Step one fixes the opening image, a locked gate at the edge of the square. Step two writes three replies with the same number of lines. Step three codes each reply on six literary scales from zero to five. Step four counts visible features such as borrowed rhyme tokens and place images. Step five compares the composite means and the largest gaps. Step six tests the reading against contrary interpretations, including mockery, homage, and simple rhyme poverty.\n\nThe criteria were chosen before the scores were assigned. Listening visibility asks whether the reply audibly answers the previous rhyme. Semantic turn asks whether the borrowed image changes meaning. Originality asks whether the reply adds a new relation, not merely a new word. Crowd uptake asks whether listeners could anticipate or repeat the turn. Respect for the opponent asks whether the reply defeats the line without erasing the person. Closure asks whether the exchange feels completed rather than merely stopped.\n\nThe data are the invented lines, the scale scores, and the feature counts. No recording, transcript, interview, or observation stands behind them. This limit is stated plainly so that the model is not mistaken for ethnography. The source of authority is comparative coherence, supported by scholarship on battles, slam, rap, and rhyme [1][9][12]. A reader can reject a score and still use the categories. That reusability is part of the method, because the framework is meant for classroom and critical reading.\n\nAnalysis proceeds by contrast rather than by ranking alone. The composite mean summarises each version, but the pattern across scales matters more. A version could win the mean while failing respect, and that failure would remain important. The counts in the second table check whether the scores correspond to visible textual features. If the changed return scored high for semantic turn, it should also contain changed-meaning tokens. If avoidance scored low for listening, it should contain no borrowed rhyme tokens. This internal check guards against decorative numbers.\n\nThree exclusions define the scope. First, the model does not judge vocal timbre, dance, clothing, or microphone technique. Those elements matter in real battles, as multimodal research shows [9]. Second, it does not model judges' scores, because crowd uptake and literary closure are not the same as victory. Third, it does not treat Portuguese rhyme phonetics in detail. The English anchor gate is a transparent substitute, chosen so that sound identity and meaning change are easy to follow. A Portuguese version would need its own rhyme families and local references.\n\nThe review of contrary readings is built into the procedure. Copying might be homage in one scene and mockery in another. Avoidance might be a refusal to play on the opponent's terms, not a failure to listen. A changed return might sound clever while leaving the underlying insult untouched. These possibilities do not destroy the framework. They mark where context would have to enter before any real performance could be judged. The invented model isolates a mechanism; it does not issue a universal law of battle quality.\n\nThe coding scale uses half points only where a version sits between clear anchors. A score near five means the feature is unmistakable in the invented lines. A score near three means the feature is present but incomplete. A score near one means the feature is barely visible. These anchors keep the numbers from pretending to be measurements. They are explicit judgements, offered so that another reader can disagree productively. Disagreement would still use the same six questions, which is the framework's main product.\n\nA second check concerns internal consistency between tables. The changed return must lead in semantic turn and changed-meaning tokens. Copying must lead or nearly lead in borrowed tokens while trailing in turn. Avoidance must lead in new rhyme families while trailing in listening. If those patterns failed, the scores would be revised. This procedure resembles a small audit rather than a statistical test. It asks whether the story told by the means is the same story told by the counts.\n\nThe comparison also records what it cannot decide. It cannot decide whether a real crowd would shout louder for mockery than for transformation. It cannot decide whether judges would reward risk, humour, or local references more heavily. It cannot decide how a beat drop or a gesture would alter the turn. Multimodal battle research shows that bodies and timing matter [9]. The model brackets those factors to isolate rhyme relation. Bracketing is a method choice, not a claim that the bracketed factors are minor.\n\nFinally, the approach treats the opponent as a co-maker of the reply. Without the first gate line, the changed gate line would lose its point. This dependence is not a defect in authorship. It is the battle's specific form of authorship, built from answer and counter-answer [9][11]. Coding respect for the opponent therefore belongs inside literary analysis. A reply that erases its source may win a shout and still weaken the genre. A reply that transforms its source strengthens both the line and the circle.\n\nReproducibility here means that another reader can rebuild the comparison. The opening image, the three replies, the six scales, and the counts are all stated. A teacher could replace the gate with a bridge, a kitchen, or a football pitch. The scores would change, and the discussion would change with them. That variability is expected. The method does not freeze judgement; it gives judgement a shared grammar. Shared grammar is what allows disagreement to become learning."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clear within the invented model. The changed return receives the highest composite mean, 4.65 on a five-point scale. Avoidance follows at 3.45, and copying falls to 2.75. The gap between changed return and copying is 1.90 points. The gap between changed return and avoidance is 1.20 points. These numbers are coding outcomes, not measurements of a real crowd. Their value lies in making the reasoning inspectable. A reader who disputes the result can point to the exact scale where the dispute begins.\n\nListening visibility shows why copying cannot be dismissed too quickly. Copying scores 4.6, almost the changed return score of 4.8. Both replies prove that the second performer heard the rhyme anchor. The evidence separates hearing from answering. A copied gate repeats exclusion and turns recognition into ridicule. The changed gate keeps recognition but moves the image toward opening. This finding supports the interactional account of battles, where accumulated rhymes become resources across rounds [9]. The resource still has to be transformed before it becomes a strong reply.\n\nSemantic turn is the largest single difference in the model. Copying scores 1.8, avoidance scores 3.2, and the changed return scores 4.9. The changed reply does not merely add a new topic after the old sound. It reverses the value of the same object. A gate that kept neighbours out becomes a gate neighbours open together. That reversal gives the crowd a before and an after inside one word. It also gives the square a small narrative, from blockage to agency, without leaving the battle format.\n\nOriginality follows a less obvious pattern. Avoidance scores 4.3, close to the changed return at 4.5, while copying scores 2.1. This shows that new sound alone is not the only form of invention. The changed return is original because it creates a new relation to old material. Such relational originality fits oral and peripheral scenes, where recurrence can carry collective memory [4][8]. It also corrects a print-centred habit. In that habit, the newest word looks most creative. In the circle, the most creative act may be the word everyone already heard, heard differently.\n\nCrowd uptake strengthens the same point. The changed return scores 4.7, avoidance 3.8, and copying 3.4. The crowd can anticipate the rhyme sound in both copying and changed return. Only the changed return rewards anticipation with surprise. That combination is powerful in performance, because listeners feel included and then redirected. Research on battles as coproduced spaces helps explain the effect [11]. The crowd is not simply reacting to a finished poem. Its recognition completes the turn, and its response tells the performer that the turn has landed.\n\nRespect for the opponent separates victory from erasure. Copying scores 2.0, because repetition makes the first performer sound like an echo of himself or herself. Avoidance scores 3.9, because it leaves the opponent's line intact while moving elsewhere. The changed return scores 4.4, because it acknowledges the line and answers its claim. This does not make the battle gentle, and it should not. A battle needs attack, risk, and the possibility of defeat. Respect here means that the opponent remains a maker whose words were worth answering.\n\nClosure completes the pattern. The changed return scores 4.6, avoidance 3.6, and copying 2.6. Closure is not the same as politeness or agreement. It is the feeling that the exchange has reached a point where another line would need a new problem. Copying leaves the gate locked and the insult hanging. Avoidance opens a new rhyme family, so the old dispute remains beside the new display. The changed return closes the dispute by transforming its central image. Sound, sense, and place arrive at the same ending.\n\nThe feature counts support the scale reading. The changed return contains five borrowed rhyme tokens and five changed-meaning tokens. Copying contains six borrowed tokens and no changed-meaning tokens. Avoidance contains no borrowed tokens and six new rhyme families. These counts demonstrate the mechanism in visible form. Copying has more borrowing than the changed return, yet less achievement. Avoidance has more new rhyme families, yet weaker answerhood. Quantity of novelty and quantity of repetition both fail as single measures. The relation between repetition and change is the measure that matters.\n\nPlace images add a literary dimension that a purely technical account would miss. The changed return contains seven place images, avoidance six, and copying three. In the invented lines, the changed gate is joined by the square, the bus stop, the wall, and the streetlight. Those images root the reversal in shared territory. This matters because battles appropriate public space and make belonging audible [2][3]. A rhyme returned with changed meaning can therefore redraw the map of the square. It says that the same entrance can be narrated by those who were kept outside it.\n\nThe model also clarifies the relation between rhyme battle and marginal literature. Marginal and peripheral scenes value collective logic, orality, and performance [4][5]. The changed return embodies that logic inside a competitive form. It depends on another voice, addresses a present crowd, and transforms a shared image. Slam scholarship similarly shows poems contesting who may speak and from where [6][7]. The battle reply is shorter and more improvised than a slam poem. Still, both can turn a local scene into a claim about literary authority.\n\nA contrary reading must be considered. In some battles, exact copying could function as homage, quotation, or a trap. A performer might repeat the rhyme to expose its weakness before breaking it in the next round. The present model codes a single reply, not a multi-round strategy. If copying were followed by transformation, its meaning would change. That limit is useful rather than embarrassing. It shows that the unit of analysis matters. A line, a round, and a whole battle can support different judgements about the same borrowed sound.\n\nAvoidance also deserves a stronger defence than the mean alone suggests. Refusing the opponent's rhyme can refuse the opponent's framing. A performer may reject a demeaning image instead of decorating it with a clever turn. In such a case, avoidance could carry ethical force that the present scales understate. The framework can absorb that objection by adding a framing-refusal scale in future use. For the invented gate, however, the image is contestable rather than degrading. Returning it changed is therefore stronger than leaving it untouched.\n\nThe changed return has its own risk. Clever reversal can become a formula, and crowds learn formulas quickly. If every locked gate becomes an open gate, surprise decays into routine. Freestyle skill depends on timing, variation, and response to the immediate opponent [10]. A borrowed rhyme must also survive technical and aesthetic judgement at speed [12]. The model therefore does not recommend a trick to be repeated everywhere. It identifies a relation to listen for: recognition, transformation, and public completion in the same move.\n\nFor teaching, the framework offers a compact exercise. Students can take one closing rhyme and write three replies: copy, changed return, and avoidance. They then code listening, turn, originality, uptake, respect, and closure. The exercise connects genre study with creative production, a link central to peripheral literary scenes [5]. It also prevents a common classroom error. Students often praise only the newest image or the fastest delivery. The three-reply comparison shows how answerhood can be crafted, heard, and discussed with evidence.\n\nThe listening scale deserves one more distinction. Hearing can be private, but answerhood must be public. A performer may inwardly notice the opponent's rhyme and still reply with unrelated brilliance. The crowd cannot reward what it cannot hear. Copying and changed return both make hearing public through sound identity. Only the changed return makes judgement public as well. It shows not just that the line was heard, but how the line was understood. That second showing is where literary interpretation enters the battle.\n\nHumour complicates the comparison in a productive way. Copying often aims at laughter, and laughter can be a legitimate battle weapon. The model gives copying a crowd uptake score of 3.4, not zero, for that reason. Yet laughter at repetition tends to fade when the joke has no second turn. The changed return can also be funny, especially when the reversal is unexpected. Its humour carries an argument after the laugh. The crowd remembers the gate differently, not only the opponent's embarrassment.\n\nRisk is unevenly distributed across the three replies. Copying risks sounding dependent. Avoidance risks sounding evasive. Changed return risks failing in public, because the crowd knows exactly which word must be transformed. That visible risk is part of its value. Freestyle performance already requires invention under pressure [10]. The changed return adds a self-imposed constraint to that pressure. By accepting the opponent's sound, the performer makes the task harder and the success clearer. Constraint becomes display.\n\nThe square's geography intensifies the display. If the gate in the line resembles a real gate near the circle, the reversal points outward to shared experience. Place images in the changed return therefore do more than decorate. They verify that the new meaning belongs to the neighbourhood. Research on battles in public space supports this reading of place as participant [3]. A rhyme can be technically neat and geographically empty. The changed gate is strong because its metaphor can be walked to, pointed at, and remembered.\n\nThere is also a lesson for how literary value is recognised outside the square. Institutions often reward the solitary new voice and overlook the art of reply. Peripheral scenes have long challenged that hierarchy by valuing collectives, saraus, slams, and battles [4][5]. The changed rhyme makes the challenge audible in miniature. Its author is unmistakably present, yet the line depends on another author. Originality and dependence rise together. That paradox is not a problem to solve; it is the genre's central achievement.\n\nThe result also suggests a different way to archive battles. A recording preserves sound, but a transcript can mark borrowed rhymes and changed meanings. Such marking would help later listeners see the reply structure. It would also protect performers from being reduced to isolated punchlines. The archive would show listening as labour. In peripheral scenes where recognition is scarce, that labour deserves record. A line that answers well is evidence of attention, and attention is a cultural resource."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to examine a borrowed end rhyme returned with changed meaning. The invented comparison shows that the changed return joins qualities that copying and avoidance hold separately. Copying proves hearing without transformation. Avoidance proves invention without audible answer. The changed return proves both, and it lets the crowd complete the turn. Its composite mean of 4.65, against 3.45 and 2.75, summarises that pattern inside the declared model [9].\n\nThe conclusion is not that every battle should reward the same move. Real battles involve bodies, beats, histories, judges, and local norms that this model excludes [1][11]. Nor is the conclusion that repetition is weak by nature. Oral poetry, rap, slam, and peripheral literature all create through recurrence and collective memory [4][8]. The narrower claim is stronger. When a rhyme is borrowed, its poetic value depends on what the borrowing does to meaning, place, and the opponent's standing.\n\nThat claim gives literary readers a precise question for the circle. Do not ask only whether the rhyme is new, exact, or fast. Ask whether the reply heard the previous voice, changed its image, and gave listeners a turn they could carry. In a peripheral square, that question joins form to territory. The gate remains the same word, but it no longer means the same thing. Listening, in that moment, becomes authorship.\n\nThe framework can be carried to other rhyme anchors without forcing the same result. A borrowed rhyme on hunger, mother, street, or future would each test listening differently. Some images should be refused rather than reversed. Some copies may honour an elder or quote a shared refrain. The six scales do not decide those cases in advance. They slow the judgement down and name its parts. That slowing is useful in a form built for speed.\n\nFor readers of marginal and peripheral literature, the point is finally about recognition. A young performer in a square asks to be heard as a maker, not as noise at the edge of the city. The opponent's rhyme, returned changed, recognises another maker while claiming the same right. Crowd, place, sound, and sense meet in that recognition [2][6]. The battle remains a contest, but its best reply is also a form of listening. Literature appears there, in public, before anyone gives it permission.\n\nThree practical implications follow. Teachers can use the three replies to teach genre, listening, and revision in one exercise. Critics can ask whether novelty is relational or merely lexical. Organisers can value answerhood alongside speed, humour, and stage presence. None of these uses requires treating the invented scores as facts. They require only the discipline of naming what a reply does. That discipline honours performers by taking their craft seriously.\n\nThe limits remain explicit. The model excludes bodies, beats, identities, judges, and Portuguese phonetics. It studies one rhyme anchor in one invented square. It cannot rank real performers or predict real crowds. Those limits protect the claim from overreach. Inside them, the comparison is coherent and the mechanism is visible. A borrowed rhyme can be copied, avoided, or returned changed. Only the changed return makes recognition and transformation coincide.\n\nThe gate image finally returns as a test for literary institutions. Who is allowed through the gate of literature, and who must rhyme outside it? Marginal and peripheral scenes have already answered by building their own circles [4][5]. The rhyme battle adds a precise lesson in how those circles judge. They listen for answer, turn, and respect under pressure. Scholarship can learn from that listening. The borrowed rhyme, returned changed, shows a poem being made by hearing another poem well."
+    }
+  ],
+  "slug": "periphery-rhyme-battle-borrowed-end-rhyme-returned-changed-meaning-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by reply type in the declared invented peripheral square rhyme battle model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Rhyme copied",
+          "Rhyme returned changed",
+          "Rhyme avoided"
+        ],
+        [
+          "Listening visibility",
+          "4.6",
+          "4.8",
+          "1.9"
+        ],
+        [
+          "Semantic turn",
+          "1.8",
+          "4.9",
+          "3.2"
+        ],
+        [
+          "Originality",
+          "2.1",
+          "4.5",
+          "4.3"
+        ],
+        [
+          "Crowd uptake",
+          "3.4",
+          "4.7",
+          "3.8"
+        ],
+        [
+          "Respect for opponent",
+          "2.0",
+          "4.4",
+          "3.9"
+        ],
+        [
+          "Closure",
+          "2.6",
+          "4.6",
+          "3.6"
+        ],
+        [
+          "Composite mean",
+          "2.75",
+          "4.65",
+          "3.45"
+        ]
+      ],
+      "source": "Author's coding of the declared invented rhyme battle model."
+    },
+    {
+      "caption": "Table 2. Feature counts by reply type in the declared invented peripheral square rhyme battle model.",
+      "rows": [
+        [
+          "Count in reply",
+          "Rhyme copied",
+          "Rhyme returned changed",
+          "Rhyme avoided"
+        ],
+        [
+          "Borrowed rhyme tokens",
+          "6",
+          "5",
+          "0"
+        ],
+        [
+          "Changed-meaning tokens",
+          "0",
+          "5",
+          "0"
+        ],
+        [
+          "Direct address lines",
+          "5",
+          "6",
+          "4"
+        ],
+        [
+          "Place images",
+          "3",
+          "7",
+          "6"
+        ],
+        [
+          "Crowd response cues",
+          "4",
+          "8",
+          "5"
+        ],
+        [
+          "New rhyme families",
+          "1",
+          "3",
+          "6"
+        ]
+      ],
+      "source": "Author's counting of the declared invented rhyme battle model."
+    }
+  ],
+  "title": "The Borrowed Rhyme Returned Changed: Listening and Reply in a Peripheral Square Rhyme Battle"
+}
