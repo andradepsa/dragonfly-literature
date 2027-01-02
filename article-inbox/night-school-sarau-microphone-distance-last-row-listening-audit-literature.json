@@ -1,0 +1,271 @@
+{
+  "abstract": "The objective of this article is to audit how microphone distance shapes last-row listening, poetry performance, and shared meaning at a night-school classroom sarau. A sarau is a gathering where participants read poems aloud, listen together, and discuss what they heard. The method is a theoretical analysis of a declared invented composite model with twenty-seven readings. Three arrangements are compared: a wandering handheld microphone, a close fixed stand, and no microphone with chairs moved into a closer semicircle. Six coded scales and five discussion counts separate word recall, line endings, listening ease, interpretation diversity, speaker confidence, and belonging. The results show a composite mean of 4.18 for the close fixed stand, 3.73 for the closer semicircle, and 2.98 for the wandering handheld microphone. The finding is not that equipment creates meaning. Steady distance protects the last row from losing line endings, while the semicircle protects belonging. The conclusion therefore recommends a brief sound check, a marked standing place, and seat rotation. This new framework treats audibility as part of literary interpretation, not as a technical extra. It also refuses to turn an invented model into evidence about real students or real schools.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP046",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The sarau, classroom, readers, listeners, counts, and scores in this article are invented composite constructions declared as such. No real school, student, teacher, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{wandering} = (2.6+2.4+2.7+3.1+3.8+3.3)/6 = 17.9/6 = 2.98",
+    "M_{fixed} = (4.4+4.5+4.3+4.2+3.6+4.1)/6 = 25.1/6 = 4.18",
+    "M_{semicircle} = (3.7+3.5+3.4+4.0+3.2+4.6)/6 = 22.4/6 = 3.73",
+    "D_{word} = 4.4 - 2.6 = 1.8",
+    "D_{belonging} = 4.6 - 4.1 = 0.5",
+    "D_{confidence} = 3.8 - 3.6 = 0.2"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "night-school sarau",
+    "microphone distance",
+    "last-row listening",
+    "poetry performance",
+    "shared meaning",
+    "speech intelligibility"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:00:00Z",
+  "references": [
+    {
+      "authors": "Ministério da Educação",
+      "database": "gov.br",
+      "source": "Ministério da Educação",
+      "source_site": "www.gov.br",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/pt-br/cne/normas-classificadas-por-assunto/diretrizes-para-a-educacao-basica",
+      "year": 2018
+    },
+    {
+      "authors": "Tennina, Lucía",
+      "database": "Beatriz Viterbo Editora",
+      "source": "Beatriz Viterbo Editora",
+      "source_site": "beatrizviterboeditora.com.ar",
+      "title": "¡Cuidado con los poetas! Literatura y periferia en la ciudad de Sao Paulo",
+      "url": "https://beatrizviterboeditora.com.ar/coleccion/5/ensayos-criticos/380/¡cuidado-con-los-poetas",
+      "year": 2018
+    },
+    {
+      "authors": "Arroyo, Miguel G.",
+      "database": "Editora Vozes",
+      "source": "Editora Vozes",
+      "source_site": "www.vozes.com.br",
+      "title": "Passageiros da noite: do trabalho para a EJA: itinerários pelo direito a uma vida justa",
+      "url": "https://www.vozes.com.br/",
+      "year": 2017
+    },
+    {
+      "authors": "Candido, Antonio",
+      "database": "Ouro sobre Azul",
+      "source": "Vários escritos",
+      "source_site": "ourosobreazul.com.br",
+      "title": "O direito à literatura",
+      "url": "http://ourosobreazul.com.br",
+      "year": 2004
+    },
+    {
+      "authors": "Zumthor, Paul",
+      "database": "University of Minnesota Press",
+      "source": "University of Minnesota Press",
+      "source_site": "www.upress.umn.edu",
+      "title": "Oral Poetry: An Introduction",
+      "url": "https://www.upress.umn.edu/",
+      "year": 1990
+    },
+    {
+      "authors": "Bernstein, Charles",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "academic.oup.com",
+      "title": "Close Listening: Poetry and the Performed Word",
+      "url": "https://academic.oup.com/",
+      "year": 1998
+    },
+    {
+      "authors": "Novak, Julia",
+      "database": "Brill",
+      "source": "Rodopi",
+      "source_site": "brill.com",
+      "title": "Live Poetry: An Integrated Approach to Poetry in Performance",
+      "url": "https://brill.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Middleton, Peter",
+      "database": "University of Alabama Press",
+      "source": "University of Alabama Press",
+      "source_site": "www.uapress.ua.edu",
+      "title": "Distant Reading: Performance, Readership, and Consumption in Contemporary Poetry",
+      "url": "https://www.uapress.ua.edu/",
+      "year": 2005
+    },
+    {
+      "authors": "Culler, Jonathan",
+      "database": "Harvard University Press",
+      "source": "Harvard University Press",
+      "source_site": "www.hup.harvard.edu",
+      "title": "Theory of the Lyric",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 2015
+    },
+    {
+      "authors": "Shield, Bridget M.; Dockrell, Julie E.",
+      "database": "aip publishing",
+      "source": "The Journal of the Acoustical Society of America",
+      "source_site": "pubs.aip.org",
+      "title": "The effects of environmental and classroom noise on the academic attainments of primary school children",
+      "url": "https://doi.org/10.1121/1.2812596",
+      "year": 2008
+    },
+    {
+      "authors": "Sato, Hiroshi; Bradley, John S.",
+      "database": "pubmed",
+      "source": "The Journal of the Acoustical Society of America",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Evaluation of acoustical conditions for speech communication in working elementary school classrooms",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18397014/",
+      "year": 2008
+    },
+    {
+      "authors": "Fish, Stanley",
+      "database": "Harvard University Press",
+      "source": "Harvard University Press",
+      "source_site": "www.hup.harvard.edu",
+      "title": "Is There a Text in This Class? The Authority of Interpretive Communities",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 1980
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A poem read aloud in a classroom reaches different ears in different conditions. The front row hears breath, consonants, pauses, and the small laugh before a difficult line. The last row may hear a voice crossing chair legs, a fan, traffic, and whispered side talk. Both rows attend the same sarau, yet they do not receive the same poem. This article asks a precise question about that uneven reception. How does microphone distance change what the last row can recall, interpret, and discuss? The question matters because shared meaning begins with a shared chance to hear. A discussion can look collective while quietly resting on unequal access to the words.\n\nBrazilian curricular guidance expects students to share meanings built while reading or listening to literary texts [1]. That expectation includes noticing differences and tensions between personal and collective ways of grasping a text [1]. A night-school sarau makes those differences visible in a concrete room. Students arrive after work, family duties, buses, and long days. Some read their own poems, while others read a classmate's text with permission. The event is modest, but its literary stakes are real. Who gets heard clearly, and who must reconstruct missing words from goodwill?\n\nResearch on poetry gatherings in Brazilian urban peripheries shows that saraus create public positions for speakers often pushed aside [2]. Tennina describes these gatherings as places where subjects present themselves through literature [2]. That insight warns against treating the microphone as neutral furniture. A microphone can enlarge a shy voice across a hall. It can also reward the student who already knows how to hold it, angle it, and project. Distance from the mouth becomes a small technology of inclusion or exclusion. The audit proposed here examines that technology without romanticising it.\n\nAdult and youth education adds another layer to the scene. Arroyo portrays night students as workers travelling from labour toward a right to education [3]. Their evening presence already costs time, energy, and transport money. Asking them to strain for every third word adds a hidden tax. Fatigue also changes listening, memory, and willingness to speak afterwards. A fair sarau therefore owes its audience more than an open invitation. It owes them conditions under which a poem can actually arrive. Audibility belongs inside the pedagogy, not outside the door.\n\nThe problem is easy to miss because applause can hide it. A warm room may clap for courage while the back rows missed the final image. Teachers may praise participation while only front-row students quote exact lines. The speaker may leave believing the poem landed, although its ending dissolved. None of these failures requires bad intention from anyone. They arise from distance, room noise, reverberation, and habit. The gap in ordinary sarau planning is the absence of a listening audit. This article fills that gap with a small, transparent, theoretical model.\n\nThe contribution is a new framework for reading microphone distance as literary form. It is original in joining three usually separate concerns. First, it treats line endings as fragile carriers of rhyme, syntax, and surprise. Second, it treats the last row as an interpretive position, not merely a seat. Third, it compares amplification with a closer semicircle, so buying equipment is not assumed. The model is invented and declared, with coded scores rather than field data. Its value lies in making trade-offs discussable before a real event. A school can then test the framework locally, with consent, and revise every number.\n\nConsider the final line of a short poem about a bus stop at midnight. The speaker lowers her voice because the image is intimate, not weak. Front-row listeners lean in and catch the street name, the hour, and the joke. Back-row listeners hear a soft ending and guess from the applause. Later, discussion praises the poem's tenderness in general terms. Nobody asks why the street name mattered, because half the room never received it. The example is invented, but the mechanism is familiar. Volume falls exactly where meaning often becomes most precise.\n\nThree sub-questions organise the audit that follows. First, which arrangement best protects exact words at the back of the room? Second, which arrangement best invites back-row listeners into interpretation afterwards? Third, what does each arrangement cost the speaker in confidence and ease? These questions prevent a single score from hiding the trade-offs. They also keep the poem, rather than the device, at the centre. A microphone is judged by the reading it makes possible. Chairs are judged by the same standard.\n\nScope limits are declared at the outset to avoid inflated claims. The article does not evaluate poetic quality, teaching quality, or student achievement. It does not compare brands of microphone or loudspeaker. It does not claim that adult learners hear like children in acoustic studies. It does not treat applause, attendance, or enthusiasm as proof of comprehension. The narrower claim concerns reception conditions inside one imagined classroom. That narrowness is a strength, because each variable can be inspected.\n\nNight-school timing sharpens every one of these concerns. Classes often begin after shifts in shops, kitchens, warehouses, clinics, and buses. Students may have eaten quickly, travelled far, and left children with relatives. Arroyo's night travellers carry those itineraries into the classroom with them [3]. Asking for intense listening under poor conditions is therefore not neutral. It spends the scarcest resource in the room, which is rested attention. Good arrangement returns some of that attention to the poem itself.\n\nThe roadmap is simple and deliberately practical. Theoretical background joins literary rights, oral performance, lyric form, and classroom acoustics. Approach defines the invented composite model, its arrangements, scales, and counts. Development and discussion interprets the coded results and their counterarguments. Conclusion converts the audit into a short organiser's checklist. Throughout, the last row remains the test of fairness. If the back can hear, quote, and answer, the sarau is genuinely shared [1][2].\n\nOne further distinction guides the whole argument. Hearing a voice is not the same as hearing a poem. A voice can register as presence, courage, rhythm, and emotion. A poem also needs words in sequence, endings in place, and address intact. Sarau audiences deserve both presence and sequence. When sequence fails, praise may still be sincere and generous. Yet criticism, memory, and disagreement lose their common object. The audit measures that common object, seat by seat [1].\n\nThe stakes are modest in scale and serious in kind. Nobody needs a laboratory to move chairs or mark a standing place. Everybody needs a reason to notice who is straining to hear. This article supplies that reason in literary terms [2][3]. It asks organisers to audit reception before celebrating participation. Applause then becomes evidence of welcome, not a mask for loss. The poem, the speaker, and the last row all gain."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Candido argues that literature answers a deep human need and should be defended as a right [4]. That claim changes how a school sarau should be judged. Access is not complete when a poem is merely scheduled on a programme. A student seated far from the speaker also needs access to its sounds and turns. The right to literature includes the right to hear a classmate's line ending. It also includes the right to disagree after hearing the whole poem. Partial hearing produces partial citizenship inside the discussion.\n\nZumthor treats oral poetry as an event of voice, body, presence, and reception [5]. In that view, performance is not decoration added to a finished page. Breath, tempo, gesture, and room response help realise the poem. Microphone distance enters this realisation as a bodily relation. A wandering microphone follows nervous hands and changing posture. A fixed stand asks the body to settle at one marked place. Each arrangement produces a different voice, even with identical words on paper.\n\nBernstein's collection on close listening presents poetry reading as a performed art with its own sound [6]. The essays gathered there refuse to reduce a reading to transparent delivery [6]. That refusal matters for a classroom audit of audibility. A close microphone can reveal whisper, grain, and hesitation as expressive choices. A distant microphone can flatten those choices into a general murmur. Listening closely therefore requires more than goodwill from the audience. It requires a signal in which fine vocal differences survive the room.\n\nNovak offers an integrated approach to live poetry across voice, body, space, and audience response [7]. Her toolkit supports separating variables that everyday talk often blends together [7]. Microphone distance is one variable, but never the only one. Poem length, diction, speaker experience, and audience familiarity also matter. A careful audit names these rivals instead of crediting equipment for everything. It also records where listeners sat, because position shapes reception. Novak's approach thus turns a vague impression into comparable observations.\n\nMiddleton studies poetry performance, readership, and consumption as situated cultural practices [8]. Poems travel through rooms, pages, screens, and institutions, changing as they move [8]. The last row is one such site of travel, only metres from the speaker. Distance there is social as well as acoustic. Late arrivals, workers with bags, and students avoiding attention often sit at the back. Their interpretations may be rich, yet the room gives them the weakest signal. Middleton's situated view prevents blaming those listeners for inattention.\n\nCuller asks readers to notice lyric address, rhythm, refrain, and the ritual force of patterned language [9]. Those features depend on hearing small formal signals at the right moment. A missed line ending can erase a rhyme that binds two images. A swallowed refrain can turn participation into uncertain mumbling. Lyric form is therefore vulnerable to ordinary classroom noise. The audit gives line-ending recall its own scale for this reason. It refuses to treat a poem as only a theme that survives any delivery.\n\nClassroom acoustics research shows that environmental and internal noise can harm school performance [10]. Shield and Dockrell linked higher noise exposure with weaker attainment in primary schools [10]. Their setting differs from adult night education, so direct transfer would be careless. Still, the direction of the finding supports taking noise seriously. Sato and Bradley measured speech, noise, reverberation, and speech-to-noise ratios in working classrooms [11]. Their work shows that communication quality can be described with concrete room variables [11]. Fish, finally, argues that interpretive communities shape what counts as a text and a reading [12]. A sarau community cannot share interpretations fairly when only some members heard the lines [12].\n\nTennina's account of peripheral saraus also clarifies why voice matters politically [2]. Speaking a poem in public can reposition a person whom institutions overlook. That repositioning fails when the voice dissolves before reaching the back. The audience then witnesses courage without receiving the text. Witnessing courage is valuable, yet it is not the same as reading together. A sarau promises both presence and poem, body and language. Audibility protects the second half of that promise.\n\nArroyo adds that adult learners bring knowledge forged in work and survival [3]. Their interpretations of a poem about buses, rent, or night shifts may be exact. Losing line endings therefore wastes interpretive resources already present. The back row is not an empty zone waiting for culture to arrive. It contains readers whose experience could correct front-row readings. Fair hearing lets that experience enter discussion with textual evidence. The audit thus links acoustics to epistemic justice in miniature.\n\nPerformance theory also warns against worshipping clarity alone. Zumthor's oral event includes gesture, timing, audience noise, and shared breath [5]. A perfectly amplified reading can still feel cold or overcontrolled. Bernstein's close listening likewise values grain, pause, and vocal risk [6]. The goal is not studio polish inside a classroom. The goal is enough signal for expressive differences to remain perceptible. Clarity serves expression; it should not replace it.\n\nNovak's integrated toolkit helps separate speaker, text, space, and audience [7]. That separation prevents lazy explanations after a difficult reading. A poem may fail at the back because diction is dense. It may fail because the speaker rushes line endings. It may fail because chairs stretch too far from the voice. Each cause suggests a different remedy and a different cost. The audit records arrangement first, because arrangement is easiest to change.\n\nMiddleton's situated account adds institutions to that list of causes [8]. Schools inherit rooms designed for lectures, examinations, and rows facing forward. A sarau inside such a room inherits its hierarchy of seats. Front places signal diligence, while back places can signal withdrawal. Moving chairs into a semicircle quietly contests that inherited script. The contest is spatial before it is verbal. Literature events remake rooms, even when budgets cannot.\n\nCuller's lyric address becomes concrete in this spatial setting [9]. A poem may address a mother, a city, a lover, or an absent friend. Listeners overhear that address and decide how to answer it. If pronouns and verbs vanish, overhearing becomes guessing. Refrains suffer similarly when their return cannot be recognised. Form is not an ornament placed over content. Form is the path by which content reaches a community [12].\n\nListening ethics joins these literary and acoustic strands. To listen well is to grant another person's words a fair arrival. That grant depends on habits, but also on chairs, distance, and noise. Shield and Dockrell remind organisers that rooms can tax attention [10]. Sato and Bradley show that speech conditions can be described and improved [11]. Ethics without room craft becomes exhortation. Room craft without ethics becomes mere volume.\n\nInterpretive communities also form through repeated small permissions [12]. A back-row student who is heard once may speak again. A student who misses lines twice may stop volunteering interpretations. Silence then looks like apathy, although the room produced it. Candido's right to literature must include the right to respond [4]. Response requires text, confidence, and an audience that waits. Microphone distance touches all three conditions at once."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is theoretical and comparative, using a declared invented composite model. No real school, student, teacher, poem, or sarau was observed for this article. The model imagines one rectangular classroom with forty chairs and a ceiling fan. A borrowed loudspeaker stands near the front wall, slightly to the left. Twenty-seven short readings are coded, nine under each arrangement. Poems vary in length, rhyme, narrative clarity, and speaker experience. These details create a plausible audit scene without pretending to report fieldwork.\n\nArrangement A is the wandering handheld microphone, held near the chest. Its distance from the mouth drifts between roughly twenty-five and forty centimetres. Speakers turn toward friends, lower the microphone while reading, and raise it for emphasis. Arrangement B is a close fixed stand, placed eight to twelve centimetres from the mouth. Each speaker steps to a tape mark after a brief sound check. Arrangement C removes the microphone and moves chairs into a closer semicircle. The last row then sits nearer, although the room holds fewer spare seats.\n\nSix scales from zero to five code the literary goods at stake. Last-row word recall records whether key words survive to the back. Line-ending recall records rhyme words, final verbs, and closing images. Listening ease records how little strain the back row reports in the model. Interpretation diversity records distinct readings offered during discussion. Speaker confidence records steadiness, willingness to continue, and recovery after stumbling. Belonging records whether listeners feel addressed as members of the gathering.\n\nFive counts complement the scales and keep the audit concrete. Requests to repeat a line show where hearing failed publicly. Last-row comments show whether back seats enter the discussion. Distinct speakers show whether talk spreads beyond confident regulars. Misheard key words show substitutions that could bend interpretation. Poems volunteered for the next sarau show whether the event invites return. Counts and scales can disagree, and that disagreement is informative. A warm event may still lose words, while a clear event may feel formal.\n\nThe coding rules follow Novak's separation of performance variables [7]. Only microphone arrangement and chair geometry change across the three coded blocks. Poem difficulty is balanced by design, with rhymed, free, and narrative texts in each block. Speaker experience is also balanced, mixing first-time and returning readers. Room noise stays constant, including fan hum and occasional corridor sounds. These controls are modelling choices, not discoveries about actual classrooms. They let the reader see which conclusions depend on which assumptions.\n\nAcoustic variables are described qualitatively rather than measured with instruments. The model borrows that caution from classroom studies using speech-to-noise ratios [11]. It also remembers that noise can affect attention beyond simple audibility [10]. No decibel value is invented, because false precision would weaken the audit. Distance bands, seat position, and repeat requests carry the comparison instead. A real school could add a sound-level application, consent forms, and hearing checks. This article only proposes the framework and tests its internal coherence.\n\nScale anchors keep the coding from drifting into vague praise. A score near five means the back row can quote words and endings accurately. A score near three means the gist survives, with frequent reconstruction. A score near one means listeners mainly watch a performance they cannot follow. Confidence anchors run from freezing or abandoning the poem to steady recovery. Belonging anchors run from feeling tolerated to feeling directly addressed. These anchors are stated so another organiser can dispute them openly.\n\nBalancing rules protect the comparison from obvious confounding. Each block contains rhymed, free-verse, and narrative poems. Each block mixes first-time readers with returning readers. Poem length stays between fourteen and thirty lines. Topics rotate across work, family, city, love, and memory. No arrangement receives only easy poems or only confident speakers. The balance is artificial, as composite models usually are. Its purpose is transparency, not disguised realism.\n\nSensitivity checks ask whether conclusions survive small score changes. Raising wandering-handheld recall by half a point still leaves it last. Lowering fixed-stand belonging by half a point still leaves it first overall. Removing speaker confidence from the mean widens the fixed stand's lead. Removing belonging narrows the semicircle's advantage but not its recall edge. These checks show which findings are sturdy inside the model. They also show where local values could legitimately change the ranking.\n\nExcluded variables are named rather than silently ignored. Hearing aids, ear infections, and individual auditory processing are not coded. Microphone quality, loudspeaker placement, and battery failure are held constant. Printed handouts are excluded, because they change listening into reading. Video recording is excluded, because replay changes memory and risk. Applause length is excluded, because warmth can mask incomprehension. Each exclusion marks a place where a real audit should expand.\n\nReproducibility here means repeating the reasoning, not copying the numbers. Another school can keep the arrangements, scales, counts, and anchors. It should replace every score with consented local observation. It should record seat maps, poem types, and speaker experience. It should ask back-row listeners what they heard before discussion begins. That sequence prevents confident interpretations from rewriting memory. The framework travels; the invented values should not.\n\nData handling in a real version would need explicit consent. Students should know what is counted, why, and who sees it. Counts should describe arrangements, never rank individual worth. Misheard words should be logged without naming the listener. Speaker confidence should be self-reported, not guessed by hosts. These safeguards keep an audit from becoming surveillance. They also improve honesty, because participants understand the purpose.\n\nAnalysis proceeds by contrast rather than by statistical theatre. Means summarise scales, while counts test whether discussion changed. Sensitivity checks probe whether rankings survive small changes. Counterarguments then limit the practical recommendation. No significance test is reported, because no sample exists. That restraint is part of the method, not a missing decoration. Invented numbers must never borrow the costume of inference.\n\nA final coding note concerns uncertainty inside the model itself. Scores are rounded to one decimal place for readability. Means are reported to two decimal places for comparison. Neither precision implies measurement error, confidence intervals, or population inference. The numbers behave like transparent weights in an argument. Readers may change the weights and watch the ranking respond. That openness is preferable to hidden judgement dressed as objectivity [7]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear ordering on the composite mean. The close fixed stand reaches 4.18, the closer semicircle reaches 3.73, and the wandering handheld reaches 2.98. That gap is driven mainly by recall and listening ease. Last-row word recall rises from 2.6 under the wandering microphone to 4.4 at the fixed stand. Line-ending recall rises from 2.4 to 4.5 across the same contrast. The evidence inside the model therefore favours steady distance over casual handling. A microphone held far from the mouth can be worse than a planned voice.\n\nThe closer semicircle performs better than many equipment-first accounts would predict. Its word recall score is 3.7, below the fixed stand but well above the wandering microphone. Belonging reaches 4.6 in the semicircle, the highest score in the whole table. Faces are visible, reactions travel quickly, and nobody performs toward a machine. Interpretation diversity also stays high at 4.0, close to the fixed stand's 4.2. The finding complicates any simple claim that amplification equals inclusion. Moving chairs can be a literary intervention with zero purchase cost.\n\nSpeaker confidence tells a different and equally important story. The wandering handheld scores 3.8, slightly above the fixed stand at 3.6. Holding something can steady nervous hands and give the speaker control. A stand may feel like an examination, especially for a first-time reader. The semicircle scores lowest for confidence, at 3.2, despite its warmth. Near faces can encourage one student and expose another. An audit that only maximised recall would miss this human cost. Choice, rehearsal, and permission to pass remain necessary safeguards.\n\nDiscussion counts sharpen the picture beyond the coded scales. Requests to repeat a line fall from fourteen with the wandering microphone to four at the fixed stand. Last-row comments rise from five to thirteen across that same change. Misheard key words fall from eighteen to six, reducing accidental reinterpretation. These numbers align with Fish's account of interpretive communities [12]. When the back row hears the same lines, its members can contest meanings. When it hears fragments, discussion quietly becomes a front-row privilege.\n\nClose listening helps explain why line endings suffer first [6]. Final words often arrive with falling pitch, reduced breath, and a glance downward. A distant microphone captures the louder middle of the line better than its close. Rhyme, punch lines, and syntactic turns therefore vanish at the back. Zumthor's attention to voice and presence also clarifies the loss [5]. The poem's event becomes thinner when breath and pause disappear. What remains may be a summary of content rather than a performed text.\n\nCuller's lyric features give the audit a specifically literary reason to care [9]. Refrains invite the room to anticipate, join, or silently complete a pattern. Apostrophe turns toward an absent person, a city, a mother, or death. Those turns need audible pronouns, verbs, and changes of address. If the last row misses them, interpretation drifts toward generic emotion. The discussion may still sound lively, but it discusses a different poem. Formal listening is thus a condition for democratic interpretation, not a pedantic extra.\n\nCounterarguments limit how far the model should be pushed. A close microphone can amplify plosives, breath noise, and page rustling. It can also make a soft-spoken student feel monitored rather than supported. Printed texts could rescue recall while changing listening into silent checking. Seat rotation could share the back row without solving its weak signal. Hearing differences among students require individual accommodations beyond this framework. The audit therefore recommends options, not a single compulsory technique. Its scores are arguments for attention, not commands for every classroom.\n\nPractical consequences follow in a modest sequence for organisers. First, test the microphone with a quiet reader, not only a confident host. Second, mark where the speaker should stand and keep distance steady. Third, move chairs closer before blaming students for low participation. Fourth, invite last-row comments early, while the poem is still fresh. Fifth, rotate seats across evenings so nobody owns the weak position. These steps honour Candido's right to literature in material form [4]. They also respect night students whose time and energy are already spent [3].\n\nArrangement by arrangement, the wandering handheld is the cautionary case. It feels informal and friendly, which explains its popularity. Speakers gesture, turn, laugh, and forget the microphone's position. Volume surges on stressed syllables and collapses at line endings. The back row receives emphasis without syntax, feeling without exact words. Fourteen repeat requests show listeners trying to repair the loss. Repair is generous, but repeated repair interrupts the poem's spell.\n\nThe close fixed stand succeeds by removing one source of variation. Distance stays steady while the speaker concentrates on breath and pace. A brief sound check also teaches where soft endings disappear. That rehearsal may matter as much as the stand itself. Students learn to finish lines toward the room, not toward the page. The device becomes a small training partner rather than a trophy. Its formality remains a cost, especially for shy first-time readers.\n\nThe closer semicircle succeeds by changing geometry instead of gain. Shorter air paths preserve consonants without electronic amplification. Eye contact lets listeners signal confusion before discussion starts. Speakers can adjust pace when faces show that a line was missed. Belonging rises because nobody is exiled to a distant back wall. Capacity falls, however, and late arrivals may stand outside the circle. Inclusion by geometry still needs a plan for overflow.\n\nAn invented line-ending case shows why recall scales matter. Suppose a poem ends three stanzas with the words rent, lent, and spent. The rhyme binds housing, debt, and exhausted wages into one argument. Front-row listeners hear the chain and discuss economic pressure precisely. Back-row listeners hear three soft endings and discuss sadness generally. Both readings are sincere, but only one can cite the poem's mechanism. Interpretation diversity without shared text can become unequal guessing [12].\n\nDiscussion equity is where acoustic choices become literary choices. Thirteen last-row comments under the fixed stand signal a wider interpretive community. Five comments under the wandering microphone signal quieter withdrawal. Distinct speakers rise from seven to twelve across the same contrast. Those counts matter more than applause volume or smiling photographs. They show who gets to make meaning after the poem ends. A sarau that only amplifies speakers, not listeners, remains incomplete.\n\nCost analysis favours humble interventions before purchases. Tape marks, chair movement, sound checks, and seat rotation cost almost nothing. A borrowed stand costs less than replacing a whole sound system. Training hosts to test quiet readers costs a few minutes. Printing large-type poems may help some listeners and distract others. Each option should be offered without stigma or forced disclosure. The cheapest fair arrangement is often the one already in the room.\n\nFailure modes deserve the same attention as average scores. Feedback squeal can punish the front row while helping the back. Plosives can turn intimate lines into percussive noise. A stand set too high can hide the speaker's mouth and face. A semicircle can expose students who chose the back for safety. Repeat requests can embarrass listeners who fear seeming inattentive. Organisers should watch for these harms during the event. Averages must never excuse a preventable humiliation.\n\nA decision rule emerges from the trade-offs rather than from one mean. Choose the fixed stand when the room is long, noisy, or crowded. Choose the semicircle when numbers allow and belonging is fragile. Avoid the wandering handheld unless speakers are trained and distance is monitored. Offer printed texts as an option, not as a substitute for hearing. Rotate seats so the weak position does not become an identity. Review repeat requests after each sarau and adjust one variable at a time.\n\nSeat rotation deserves separate emphasis because it redistributes risk. Even a good arrangement leaves some seats weaker than others. Rotating across evenings prevents weakness from becoming a social label. It also teaches front-row regulars what the back row endures. That embodied lesson can change hosting habits faster than advice. Students who have strained to hear will protect quiet readers. Empathy becomes procedural when seats actually move.\n\nPrinted support is the strongest alternative intervention. Large-type texts can rescue recall, support hearing differences, and aid memory. They can also pull eyes down and weaken collective listening. The audit therefore treats print as an option beside sound. A listener may follow silently, glance only at endings, or ignore the page. Choice preserves dignity across different bodies and habits. No single channel should monopolise access to the poem [4][6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective of auditing microphone distance at a night-school classroom sarau. The method compared a wandering handheld microphone, a close fixed stand, and a closer semicircle. The results gave composite means of 2.98, 4.18, and 3.73 respectively. Shared meaning depended on last-row listening, line endings, and discussion access. Poetry performance was therefore shaped by distance, chairs, and room noise. The framework treats audibility as literary interpretation, not technical decoration.\n\nBelonging and confidence prevent a purely acoustic verdict. The semicircle best protected belonging, while holding a microphone slightly protected confidence. A wise organiser will combine steady distance with visible faces and real choice. Sound checks, tape marks, seat rotation, and early back-row invitations cost little. They also answer the curricular expectation of sharing literary meanings [1]. Students cannot share what only the front row received.\n\nThe invented composite model must not be mistaken for evidence about real students. Its numbers are coded arguments, open to replacement by local observation. A school that tests the framework should seek consent and protect shy readers. It should also record hearing needs, poem difficulty, and speaker experience. Those additions would strengthen the audit without weakening its central insight. Distance from the mouth is distance from the discussion.\n\nA sarau succeeds when a poem reaches the last row as a poem. That means words, endings, pauses, and address survive the crossing. It also means back-row listeners can answer, disagree, and volunteer next time. Microphone distance is small, measurable, and easy to ignore. For that reason, it deserves a place in literary planning. The last row is not the edge of the audience. In a fair sarau, it is where shared meaning proves itself [12].\n\nThe practical minimum is short enough to tape inside a cupboard door. Test with a quiet reader, mark the standing place, and move chairs closer. Invite the last row early, rotate seats, and count repeat requests. Protect speaker choice, because confidence and belonging are literary goods too. These steps convert the audit from theory into habit. They respect the objective, method, and results without overstating them.\n\nFuture local studies could replace every invented score with consented observation. They could compare printed support, seat rotation, and hearing accommodations separately. They could ask whether line-ending recall predicts discussion quality over time. They could follow volunteered poems into the next sarau and beyond. Such work would test the framework where it matters most. Until then, the model offers a disciplined way to notice distance. Shared meaning begins when the last row can hear the poem.\n\nMicrophone distance, last-row listening, poetry performance, and shared meaning belong in one sentence. The night-school classroom sarau proves that sentence every time a quiet ending crosses the room. Steady distance, closer chairs, and early back-row voices protect that crossing. The conclusion is therefore practical as well as theoretical. Arrange the room so the poem can arrive, then let interpretation begin.\n\nOrganisers can begin at the next sarau without new funding. Move the chairs, test a quiet voice, and listen from the back. Ask the last row what arrived before asking what it meant. That order respects poetry performance, shared meaning, and adult time. It also turns microphone distance into a visible, correctable choice [1]."
+    }
+  ],
+  "slug": "night-school-sarau-microphone-distance-last-row-listening-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by microphone arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Wandering handheld",
+          "Close fixed stand",
+          "Closer semicircle"
+        ],
+        [
+          "Last-row word recall",
+          "2.6",
+          "4.4",
+          "3.7"
+        ],
+        [
+          "Line-ending recall",
+          "2.4",
+          "4.5",
+          "3.5"
+        ],
+        [
+          "Listening ease",
+          "2.7",
+          "4.3",
+          "3.4"
+        ],
+        [
+          "Interpretation diversity",
+          "3.1",
+          "4.2",
+          "4.0"
+        ],
+        [
+          "Speaker confidence",
+          "3.8",
+          "3.6",
+          "3.2"
+        ],
+        [
+          "Belonging",
+          "3.3",
+          "4.1",
+          "4.6"
+        ],
+        [
+          "Composite mean",
+          "2.98",
+          "4.18",
+          "3.73"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Discussion counts by microphone arrangement in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Wandering handheld",
+          "Close fixed stand",
+          "Closer semicircle"
+        ],
+        [
+          "Requests to repeat a line",
+          "14",
+          "4",
+          "8"
+        ],
+        [
+          "Last-row comments",
+          "5",
+          "13",
+          "11"
+        ],
+        [
+          "Distinct speakers",
+          "7",
+          "12",
+          "12"
+        ],
+        [
+          "Misheard key words logged",
+          "18",
+          "6",
+          "10"
+        ],
+        [
+          "Poems volunteered for next sarau",
+          "3",
+          "6",
+          "7"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Microphone Distance, Last-Row Listening, and Poetry Performance at a Night-School Classroom Sarau"
+}
