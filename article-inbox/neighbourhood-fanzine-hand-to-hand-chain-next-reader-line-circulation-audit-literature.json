@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to examine whether a next-reader line inside the back cover improves the literary circulation of an invented neighbourhood fanzine of resident short stories. The method is a theoretical comparison of three declared invented designs for the same sixty-copy issue: a free take-away stack, a loan shelf with return date cards, and a hand-to-hand chain in which each holder writes the name of the next reader. Six scales code reach, completion, author visibility, conversation, trust, and preservation, supported by invented counts of handovers, completions, notes, recoveries, and conversations. The result shows the chain leading with a composite mean of 4.40, against 3.68 for the loan shelf and 2.98 for the stack, while the stack keeps the highest raw reach and the shelf the strongest preservation. The conclusion is that addressing a copy to a named reader strengthens completion, recognition of resident authors, and talk about the stories, provided refusal is allowed and travelled copies are later archived.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP054",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented fanzine model and its coding rules are fully described in the article itself.",
+    "ethics": "The neighbourhood, authors, readers, bakery, shelf, scores, and counts in this article are invented constructions declared as such. No real fanzine or reader was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{stack} = (4.8+2.6+3.1+2.4+2.2+2.8)/6 = 17.9/6 = 2.98",
+    "M_{loan} = (3.4+3.9+3.6+3.2+3.8+4.2)/6 = 22.1/6 = 3.68",
+    "M_{chain} = (3.9+4.6+4.7+4.8+4.5+3.9)/6 = 26.4/6 = 4.40",
+    "D_{chain-loan} = 4.40 - 3.68 = 0.72",
+    "D_{chain-stack} = 4.40 - 2.98 = 1.42",
+    "D_{conversation} = 4.8 - 2.4 = 2.4",
+    "D_{completion} = 4.6 - 2.6 = 2.0"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "neighbourhood fanzine circulation",
+    "hand-to-hand zine distribution",
+    "next-reader line and paratext",
+    "resident short stories in Brazil",
+    "community archive and local literacies",
+    "DIY publishing and participatory culture"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:41:46Z",
+  "references": [
+    {
+      "authors": "Duncombe, Stephen",
+      "database": "Google Books",
+      "source": "Verso",
+      "source_site": "books.google.com",
+      "title": "Notes from Underground: Zines and the Politics of Alternative Culture",
+      "url": "https://books.google.com/books?vid=ISBN9781859841587",
+      "year": 1997
+    },
+    {
+      "authors": "Triggs, Teal",
+      "database": "MLA International Bibliography",
+      "source": "Thames and Hudson",
+      "source_site": "www.mla.org",
+      "title": "Fanzines: The DIY Revolution",
+      "url": "https://www.mla.org/",
+      "year": 2010
+    },
+    {
+      "authors": "Piepmeier, Alison",
+      "database": "New York University Press",
+      "source": "New York University Press",
+      "source_site": "nyupress.org",
+      "title": "Girl Zines: Making Media, Doing Feminism",
+      "url": "https://nyupress.org/",
+      "year": 2009
+    },
+    {
+      "authors": "Chidgey, Red",
+      "database": "jstor",
+      "source": "Signs: Journal of Women in Culture and Society",
+      "source_site": "doi.org",
+      "title": "Free, Trade: Distribution Economies in Feminist Zine Networks",
+      "url": "https://doi.org/10.1086/599265",
+      "year": 2009
+    },
+    {
+      "authors": "Mathews, Emilee; Emerson, María Evelia",
+      "database": "Library Resources & Technical Services",
+      "source": "Library Resources & Technical Services",
+      "source_site": "journals.ala.org",
+      "title": "From Niche to Norm: A Case Study of Zines in a Circulating Collection",
+      "url": "https://doi.org/10.5860/lrts.69n4.8550",
+      "year": 2025
+    },
+    {
+      "authors": "Baker, Sarah; Cantillon, Zelmarie",
+      "database": "springer",
+      "source": "Archival Science",
+      "source_site": "doi.org",
+      "title": "Zines as Community Archive",
+      "url": "https://doi.org/10.1007/s10502-022-09388-1",
+      "year": 2022
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "MLA International Bibliography",
+      "source": "Cambridge University Press",
+      "source_site": "www.mla.org",
+      "title": "Paratexts: Thresholds of Interpretation",
+      "url": "https://www.mla.org/",
+      "year": 1997
+    },
+    {
+      "authors": "Chartier, Roger",
+      "database": "Stanford University Press",
+      "source": "Stanford University Press",
+      "source_site": "www.sup.org",
+      "title": "The Order of Books: Readers, Authors, and Libraries in Europe Between the Fourteenth and Eighteenth Centuries",
+      "url": "https://www.sup.org/",
+      "year": 1994
+    },
+    {
+      "authors": "Barton, David; Hamilton, Mary",
+      "database": "Routledge",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "Local Literacies: Reading and Writing in One Community",
+      "url": "https://www.routledge.com/",
+      "year": 1998
+    },
+    {
+      "authors": "Zavam, Aurea Suely",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "www.scielo.br",
+      "title": "Fanzine: a plurivalência paratópica",
+      "url": "https://doi.org/10.1590/1982-4017-06-01-01",
+      "year": 2006
+    },
+    {
+      "authors": "Guerra, Paula; Quintela, Pedro (eds.)",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "link.springer.com",
+      "title": "Punk, Fanzines and DIY Cultures in a Global World: Fast, Furious and Xerox",
+      "url": "https://doi.org/10.1007/978-3-030-28876-1",
+      "year": 2020
+    },
+    {
+      "authors": "García-Marín, David",
+      "database": "Universidad San Pablo CEU",
+      "source": "Doxa Comunicación",
+      "source_site": "doxacomunicacion.es",
+      "title": "From zine to podcast. Rethinking participatory culture from a comparative analysis of alternative media",
+      "url": "https://doi.org/10.31921/doxacom.n30a5",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A neighbourhood fanzine of short stories written by residents can be finished long before it is read. The pages may be folded, stapled, and stacked in a neat pile, yet the literary event still depends on a fragile passage from hand to hand. Who takes the first copy, who keeps it, who passes it on, and who never hears that it exists are not administrative details after the writing. They shape which stories meet a reader, in what order of attention, and with what sense of obligation or permission. Zines have long been read as small publications that join writing, making, and circulation in one practice [1]. Their modest material form is therefore part of their meaning, not a poor substitute for a larger book [2].\n\nThis article examines one small design choice inside that passage. The invented fanzine studied here contains twelve short stories by residents of one neighbourhood, printed in sixty identical copies. On the inside back cover, each copy carries a ruled line with a simple instruction: write the name of the next reader, then hand the copy to that person. The line is short, almost bureaucratic. Yet it changes the copy from an object waiting to be found into an object already addressed to someone. The question is whether that address strengthens the literary life of the fanzine or merely adds a duty that readers quietly ignore.\n\nThe comparison is theoretical and the scenario is declared as invented. Three circulation designs for the same issue are placed side by side. In the first, copies form a free take-away stack at a bakery counter. In the second, copies are lent from a community shelf with a return date card. In the third, copies move through a hand-to-hand chain guided by the next-reader line. The stories, authors, page count, and print run stay constant across the three designs. Only the route of the copy changes, so differences can be traced to circulation rather than to content.\n\nThe problem matters because resident writing often fails at the threshold between production and reception. A workshop can produce moving stories, a photocopier can multiply them, and a launch afternoon can fill a room with applause. After that afternoon, however, copies may rest in drawers while neighbours who would recognise their own street in a story never open one. Distribution is then mistaken for a solved problem because copies exist. Existence is not reading, and a stack that slowly shrinks gives no evidence about completion, conversation, or care. The next-reader line is interesting precisely because it makes each transfer visible inside the object itself.\n\nThere is also a literary reason to study the line. A name written by the previous reader becomes a tiny paratext added after publication. It tells the new reader that someone thought of them while holding these stories. That thought may be affectionate, teasing, or strategic, as when a story about a flooded lane is passed to the neighbour who always clears the drain. The name does not change a single sentence of the twelve stories. It does change the frame through which the first page is approached, because the reader enters as a chosen recipient rather than as a passer-by. A chosen recipient may read with more patience, or may resist being chosen.\n\nThe contribution of this article is a new framework for judging that small frame. Instead of asking only how many copies move, the framework separates reach, completion, author visibility, conversation, trust, and preservation. A design can win on reach while losing on completion, as a free stack often does. A design can protect copies while narrowing their public, as a loan shelf may do. The hand-to-hand chain is tested against both rivals on the same six scales. This separation prevents a single cheerful number, such as copies taken, from hiding weak reading or silent disposal.\n\nThe argument developed below is cautious. The next-reader line is not treated as magic, and the invented scores are not presented as field evidence. They are a disciplined way to compare mechanisms that any real project could later observe. The chain is expected to help where neighbours already know one another by name and where handing over a copy naturally starts a short conversation. It is expected to help less where names are unknown, where writing a name feels like surveillance, or where the first holders form a closed circle. Those limits are part of the result, not an embarrassment to be hidden.\n\nThe article proceeds in four moves. The theoretical background places the fanzine between alternative publishing, paratext, local literacy, and community archive. The approach then defines the invented issue, the three circulation designs, and the coding criteria in replicable steps. The development and discussion report the coded result, compare the designs scale by scale, and test the chain against counterexamples. The conclusion states what the line can and cannot do, and what a real neighbourhood project should record before claiming success.\n\nThe twelve invented stories show why address can matter so much. One tells of a corner shop that kept a notebook of credit for families between paydays. Another follows a bus driver who learned every passenger's stop by heart. A third remembers the year the lane flooded and neighbours carried furniture upstairs in the rain. Such stories are not addressed to humanity in general. They are addressed, whether their authors say so or not, to the people who can check them against memory. A reader who recognises the shop, the driver, or the flood reads with a double attention, enjoying the tale and auditing it at once. The next-reader line simply makes that double attention deliberate by choosing the checker.\n\nThat choice also changes the ethics of representation. Resident stories always risk exposing neighbours who did not ask to become characters. A copy taken anonymously from a stack can carry a recognisable portrait anywhere, including to readers who will laugh at the wrong moment. A copy handed to a named reader travels inside a web of accountability. The giver can warn that a story touches a recent grief, or can choose the one reader who will understand a joke kindly. Address is therefore not only a device for increasing reading. It is a way of keeping representation answerable to the represented."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Zine scholarship begins from the refusal to separate text from the means of its making. Duncombe describes zines as an alternative culture in which producers write, print, and circulate outside the gatekeeping of commercial publishing [1]. That outside position is not simply a lack of resources. It is a claim that ordinary people may address one another in print without waiting for permission from an editor, a market, or a canon. A neighbourhood fanzine of resident stories belongs to that claim, because its authors are also its first public. The neighbour who writes about the bus queue may be read by the neighbour who stood in it.\n\nTriggs likewise treats the fanzine as a designed object whose cuts, folds, handwriting, and photocopied texture carry meaning [2]. A ruled line on the inside back cover therefore deserves the same attention as a cover image or a contents page. It is a graphic instruction, but also a social one. The line invites a hand to write, and handwriting is harder to mistake for mass production than printed type. Each completed line proves that a particular copy passed through a particular judgement about who should read next. The copy accumulates a small history that no two copies share, even though the printed stories are identical.\n\nPiepmeier shows that girl zines joined media making to feminist self-understanding, so that producing a zine was also producing a voice [3]. The resident fanzine extends that insight to place. Writing a story about one's own street is a way of saying that the street is worth narrating and that its residents are worth hearing. Circulation then decides whether that saying remains inside the writing group or travels to the people named, disguised, or remembered in the stories. If the copy never leaves the workshop table, the voice has been produced but not yet answered. The next-reader line tries to force an answer by naming its addressee.\n\nDistribution has its own economies, and they are rarely only monetary. Chidgey analyses feminist zine networks in which free copies, trades, and gifts created obligations and affiliations alongside reading [4]. A free stack at a bakery looks generous because nobody pays, yet its gift is anonymous and therefore easy to forget. A hand-to-hand gift is different. The giver has selected the receiver, and the receiver knows it. That knowledge can warm the reading, because the story arrives with a face attached. It can also create a mild debt, because ignoring a named gift feels different from ignoring a leaflet. The framework below treats that debt as trust when it supports care, and as pressure when it blocks refusal.\n\nLibraries have recently tested whether zines can circulate like other holdings without losing their character. Mathews and Emerson describe zines moving from niche material toward a circulating collection, with cataloguing and lending rules attached [5]. The loan shelf in this article borrows that logic at neighbourhood scale. A return date protects the copy and promises the next borrower a turn. Yet a date can also turn reading into a task with a deadline, and a shelf can make the fanzine feel like property guarded by an institution. The comparison therefore asks whether protection is bought at the price of conversation. A copy that returns on time but starts no talk has preserved paper more than literature.\n\nBaker and Cantillon argue that zines can function as a community archive, holding memories and identities that official records miss [6]. Resident short stories are archival in exactly that sense. They record nicknames for corners, vanished shops, flood marks, jokes, and the order in which news travels along a street. Preservation is thus a literary scale, not a librarian's extra. Still, an archive that nobody opens preserves only potential. The hand-to-hand chain writes names into the copy, which enriches the archive with a record of reception. The same names raise a privacy question, because a future reader can see who held the copy before. The design must therefore allow a first name, a nickname, or a street name rather than demanding a full legal identity.\n\nGenette's account of paratexts explains why such a line can matter out of proportion to its size [7]. Titles, prefaces, dedications, and cover notes form a threshold that guides how a text is entered. The next-reader line is a threshold written after publication by readers themselves. It resembles a dedication, except that the dedicator is not the author and the dedicatee changes at every transfer. Each new name re-dedicates the same twelve stories to a new person. That repeated dedication may renew attention at the very moment when a used copy might otherwise look tired. It may also misdirect attention, if the receiver reads only to discover why they were chosen.\n\nChartier's history of reading warns against treating the printed object as a transparent container for meaning [8]. The order of books, their formats, and the practices around them shape what reading can be. A fanzine taken from a bakery stack is read, if at all, as a free extra beside bread and change. The same fanzine received from a neighbour's hand is read as a message. The same fanzine borrowed against a return date is read as a loan. These are three different reading contracts wrapped around identical pages. The article's scales are an attempt to name the differences among those contracts without pretending that one contract fits every street.\n\nLocal literacy research adds a further caution. Barton and Hamilton show that reading and writing are embedded in everyday practices, relationships, and places rather than floating as abstract skills [9]. A next-reader line works only where naming and handing over are already intelligible practices. In a street where neighbours greet one another and borrow tools, the line extends an existing literacy of trust. In a building where residents avoid one another, the same line may feel like an accusation or a chain letter. The design cannot create community from nothing. At best, it can give an existing, fragile sociability a literary object to move along its paths.\n\nBrazilian scholarship on the fanzine stresses its in-between position, neither fully inside official literature nor outside writing altogether. Zavam describes the fanzine through a paratopic plurality, a genre that speaks from a place beside established places [10]. The neighbourhood fanzine is paratopic in that sense. It is literature, but it is also a noticeboard, a gift, a record, and a test of who counts as an author. The next-reader line intensifies that plurality. The copy is at once a book to read, a letter to a named person, and a register of its own journey. Judging it by sales or by shelf presence alone would miss the genre it actually inhabits.\n\nGlobal accounts of punk, fanzines, and do-it-yourself cultures show that small publications travel through scenes, friendships, and improvised infrastructures [11]. The hand-to-hand chain is a deliberate version of that improvised travel. Instead of hoping that copies drift to the right readers, the line asks each holder to choose the next reader and to leave evidence of the choice. Deliberation is the novelty claimed here. Drift favours the already confident, who pick up free material and talk about it. A named choice can reach the quiet neighbour who would never take from a stack but will accept a copy offered by name. Whether it does so depends on who holds the first copies.\n\nParticipatory culture is often celebrated as if participation were automatically equal. García-Marín rethinks participatory culture by comparing alternative media, which helps separate genuine agency from mere activity [12]. Writing a name on a line is activity, but it becomes agency only if the choice is real and the receiver may refuse, delay, or pass the copy onward without shame. The framework therefore counts conversation and trust alongside movement. A chain that moves quickly because nobody dares to stop it would score well on reach and badly on trust. That distinction is the theoretical heart of the comparison that follows."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical comparison of three circulation designs for one declared invented fanzine. No real neighbourhood, author, reader, bakery, or shelf was studied. The invented issue contains twelve short stories by residents, runs to twenty-four pages, and is printed in sixty copies. Each story is between six hundred and nine hundred words. The authors are named on a contents page, with the street or landmark each story concerns. These details are fixed so that circulation, not content, is the variable under analysis. Any reader could rebuild the same model from the description given here.\n\nThe first step defines the three designs with equal print runs and equal starting points. In the take-away design, all sixty copies sit in a free stack at a bakery counter for thirty days. In the loan design, all sixty copies sit on a community shelf, each with a return date card allowing fourteen days. In the chain design, the twelve authors each receive five copies and must write a next reader's name inside the back cover before handing each copy over. Every later holder repeats that act. The three designs therefore differ in address, obligation, and visibility, while the object itself stays the same.\n\nThe second step sets the selection criteria for the scales. A scale was kept only if it named a distinct literary or social good that circulation could plausibly change. Reach asks how many distinct readers a copy can meet. Completion asks whether a reader is likely to finish the twelve stories. Author visibility asks whether resident writers become known as writers. Conversation asks whether the copy starts talk about the stories. Trust asks whether holders care for the copy and feel free to refuse it. Preservation asks whether copies and their reception history survive the thirty days. Sales were excluded, because all three designs are free.\n\nThe third step codes each design on each scale from zero to five. A score of five means the design strongly supports the good by its own mechanism. A score of three means the mechanism is neutral or mixed. A score of one means the mechanism works against the good. Scores were assigned by asking what the design makes easy, what it makes awkward, and what evidence it leaves behind. The coding follows the theoretical background: distribution economies inform trust [4], circulating collections inform preservation [5], and paratext informs completion and conversation [7]. The scores are judgements inside a declared model, not measurements from a field sample.\n\nThe fourth step adds counts that a real project could record without special equipment. For sixty copies over thirty days, the model counts copies leaving the first point, completed readings recorded, named handovers, marginal notes, copies recovered, and conversations reported. These counts are invented in the same declared sense as the scores. Their purpose is to show what evidence would look like if the model were tested. A design that cannot produce evidence about its own success should not be praised for success. The take-away stack is weakest here, because a shrinking pile records departure and nothing else.\n\nThe fifth step compares the designs in two ways. Composite means summarise the six scales, so that a design strong on one good but weak on others cannot hide behind a single number. Scale-by-scale differences then show where the advantage actually sits. This double comparison follows the caution that participation must be separated into distinct goods rather than celebrated as one blur [12]. It also follows local literacy research, because a mechanism that works through relationships must be judged on relational scales and not only on movement [9]. The analysis therefore reports both the mean and the pattern behind the mean.\n\nSeveral exclusions keep the protocol honest. Digital copies are excluded, because a forwarded file would change the meaning of handwriting, custody, and return. Payment is excluded, because a price would introduce a different economy of commitment. Author fame is excluded, because resident writers begin as neighbours rather than as public names. The thirty-day window is long enough for a chain to move and short enough for a stack to be forgotten. A longer window would favour preservation designs, and the discussion notes that limit. The sample is one invented issue, so generalisation is offered as a mechanism to test, never as a proven law.\n\nThe review step checks the model against counterexamples before any conclusion is drawn. A closed circle of first holders could turn the chain into a private club. A name could embarrass a reader who struggles with print. A bakery stack could reach strangers whom no neighbour would dare to name. A loan shelf could protect the only copies of stories that families want to keep. Each counterexample is allowed to lower the relevant score or to qualify the claim. This procedure keeps the comparison from becoming an advertisement for the newest design. The result must survive its own objections.\n\nTwo sensitivity checks test whether the ranking depends on generous coding. In the first check, the chain loses half a point on trust, as if naming readers created more pressure than the main coding assumes. Its composite mean falls from 4.40 to about 4.32, still above the loan shelf. In the second check, the stack gains half a point on completion, as if bakery readers finished more stories than assumed. Its mean rises from 2.98 to about 3.06, still last. The ranking is therefore not an artefact of one friendly score. A real test should still record refusals separately, because a design that wins by pressure would fail the trust scale in practice even if its mean stayed high.\n\nThe coding also separates evidence that a design produces from evidence that an observer must chase. The chain produces its own record in the name lines, so handovers can be counted from recovered copies. The loan shelf produces return cards, which record custody but not reading. The stack produces almost no record, so completion must be guessed from later conversation. This asymmetry is itself a finding about method. Projects that choose anonymous distribution also choose blindness about their own reception. They may still be right to choose it, for openness or safety, but they should not claim reading they cannot show."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clear inside the declared model, and its pattern matters more than its headline. The hand-to-hand chain reaches a composite mean of 4.40 across the six scales. The loan shelf reaches 3.68, and the free take-away stack reaches 2.98. The chain therefore leads the loan design by 0.72 and the stack by 1.42 on a five-point scale. This finding shows that addressing a copy to a named reader changes more than speed of movement. It changes the reading contract, because the receiver knows that a specific person expected the stories to matter to them.\n\nReach is the one scale where the free stack nearly matches the chain. The stack scores 4.8 on reach, against 3.9 for the chain and 3.4 for the loan shelf. A bakery counter meets strangers, hurried shoppers, and neighbours who would not accept a personal offer. That openness is a real good, and the model does not dismiss it. The evidence of the counts, however, separates departure from reading. Of sixty copies, fifty-seven leave the stack, but only nineteen completed readings are recorded. The chain sends out fifty-two copies and records forty-seven completions. Reach without completion is distribution theatre, impressive at the counter and quiet in the home.\n\nCompletion is where the named line earns its keep. The chain scores 4.6 on completion, against 3.9 for the loan shelf and 2.6 for the stack. A return date also supports completion, because the borrower knows the copy must go back. The named handover supports it differently. The receiver has been chosen, often because one story touches their street, their trade, or their family memory. Curiosity about that choice pulls the reader past the first story. The paratextual threshold described by Genette is renewed at every transfer, so each reader begins with a reason that belongs to them alone [7].\n\nAuthor visibility shows the sharpest social difference among the designs. The chain scores 4.7, the loan shelf 3.6, and the stack 3.1. In the chain, the giver often names the author while handing the copy over, as in saying that the story about the corner shop was written by the woman from the third house. The author becomes a neighbour with a craft, not a name on a contents page. That visibility matters for resident writing, because the next issue depends on new authors believing that authorship is recognised. Piepmeier's link between making media and forming a voice is completed only when the voice is heard and attributed [3].\n\nConversation follows the same pattern and strengthens the claim. The chain scores 4.8 on conversation, against 3.2 for the loan shelf and 2.4 for the stack. The counts record thirty-six reported conversations for the chain, seventeen for the loan design, and nine for the stack. A handover is already a small conversation, and the name on the line gives the next handover a topic. Readers can ask why they were chosen, disagree with a story's version of the street, or recommend the tale that should travel to a particular cousin. The fanzine becomes a reason to talk across fences that ordinary politeness rarely crosses.\n\nTrust is the scale that prevents the result from becoming naive. The chain scores 4.5 on trust, above the loan shelf at 3.8 and the stack at 2.2. Holders care for a copy that carries names, because damaging it would break a visible sequence. Yet the same visibility can pressure a receiver who does not want the copy. The model therefore assumes that refusal is explicitly allowed on the inside cover, beside the line itself. Without that permission, the trust score would fall and the chain would resemble a chain letter. Chidgey's distribution economies warn that gifts bind as well as free, so the design must protect the right to decline [4].\n\nPreservation is the loan shelf's strongest ground, and the chain does not win it. The shelf scores 4.2 on preservation, the chain 3.9, and the stack 2.8. Forty-four chain copies are recovered after thirty days, against thirty-eight loan copies and eleven stack copies. The chain recovers more copies than the shelf, because names make copies traceable. The shelf still scores higher, because its copies return to one guarded place with cards intact. Baker and Cantillon's community archive argument suggests a hybrid ending: after thirty days, chain copies should be gathered into a local archive with their name lines preserved as reception history [6]. Circulation and archive then complete one another instead of competing.\n\nThe marginal notes count reveals a quieter literary effect. The model records thirty-one marginal notes in chain copies, fourteen in loan copies, and eight in stack copies. A named reader writes back more readily, because the copy already contains handwriting and therefore invites more. Notes may correct a date, add a nickname, or mark the sentence that sounds exactly like a grandfather. Such notes turn the fanzine into a layered neighbourhood text. They also raise an editorial question for a second issue: which notes deserve print, and who decides? The chain thus produces not only readers but also candidate contributors, which is how a resident literature renews itself.\n\nCounterexamples qualify the finding without overturning it. If the twelve authors give their five copies only to close friends, the chain becomes a club and reach collapses. The model guards against this by asking each author to name at least two readers outside their own household and street. If names are written in full and kept without consent, privacy suffers and trust falls. The model therefore permits nicknames and street names. If a reader has low print confidence, being named may feel like exposure. The giver must then offer to read one story aloud together, turning the handover into shared reading rather than a test. Each guard is cheap, and each protects a scale that the line alone cannot protect.\n\nThe bakery stack also keeps one advantage that the chain should borrow rather than scorn. Strangers and newcomers are precisely the people a named chain may miss, because nobody knows their names yet. A wise project would reserve a small stack for the unnamed, beside the chain copies. Ten stack copies could welcome the new family on the street, while fifty chain copies carry the named route. The comparison is therefore not a war among designs. It demonstrates that address, openness, and custody are different goods, and that a mature circulation plan assigns each good to the mechanism that serves it best. The loan shelf, likewise, remains the right home for archive copies that must not travel.\n\nWhat the evidence demonstrates, within the limits of an invented model, is that the smallest paratext can reorganise a whole literary circuit. One ruled line changes who feels addressed, who finishes reading, whose authorship is spoken aloud, and what history the copy carries home. That is a large return on a cheap device. It also explains why fanzine cultures have always trusted improvised infrastructures of friendship and scene [11]. The chain simply makes that trust deliberate, visible, and answerable. A real project should now test the mechanism with recorded handovers, completions, refusals, and conversations, rather than assuming that the model must be right.\n\nThe story-level pattern inside the chain is as instructive as the composite mean. In the invented counts, the flood story travels furthest, because every holder knows a neighbour who lived through that rain. The credit-notebook story starts the most conversation, because readers disagree about whether the shopkeeper was generous or watchful. The bus driver story is most often read aloud, because its stops name the whole neighbourhood in sequence. A stack cannot reveal such differences, since nobody records which story carried a copy from hand to hand. The chain reveals them through the names chosen and the notes left behind. Editors of a second issue would learn not only that the fanzine was read, but which kinds of story create obligation, argument, and affection.\n\nAuthor order also changes under the chain. On the contents page, the twelve authors appear in the order of their streets. In conversation, a different order emerges, led by the authors whose stories are named at handovers. That spoken order is a local canon in miniature. It can reward the vivid storyteller and neglect the quiet one whose tale needs a second reading. The model therefore recommends that givers name a story and an author at each handover, rotating attention deliberately. Without that habit, author visibility could concentrate on two or three names. With it, visibility spreads across the twelve, and the fanzine teaches its public to value more than the loudest voice.\n\nRefusals, finally, should be read as data rather than failure. In the invented model, four named readers decline the copy, two because of grief touched by a story and two because of time. Each refusal still produces a conversation and a better next choice. A stack records no refusals, because not taking a copy leaves no trace. A loan shelf records late returns, which look like faults even when they mean slow, careful reading. The chain is the only design in which a no can be informative and respected at once. That is a strong literary virtue, because a public that may refuse is a public whose yes means something."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The next-reader line turns a neighbourhood fanzine from a stack of identical copies into a sequence of addressed gifts. In the declared invented comparison, the hand-to-hand chain leads on completion, author visibility, conversation, and trust. The free stack still leads on raw reach, and the loan shelf still leads on preservation. The conclusion is therefore not that one design should rule alone. It is that circulation must be designed with the same care as writing, because the route of a copy decides which literary goods are actually delivered.\n\nThree practical rules follow for any real resident fanzine. First, print the line with an explicit right to refuse, delay, or pass the copy onward unread. Second, allow nicknames and street names, so that the reception history never becomes a register of full identities. Third, gather the travelled copies after a fixed period into a community archive, where their name lines and marginal notes become part of the neighbourhood record [6]. A small unnamed stack should remain for newcomers whom no chain can yet address.\n\nThe limits of this article are plain. The issue, scores, and counts are invented, and no real reader was observed. The mechanism is plausible because it joins paratext [7], gift distribution [4], and local literacy [9] in one cheap device. Plausibility is not proof. The contribution offered here is a framework with named scales and recordable counts, ready for a real street to test. If the chain fails there, the framework will show exactly which good failed, and that failure will still teach the next issue how to travel better.\n\nA future real test needs only modest instruments. Each copy should carry a number, the next-reader line, and the refusal permission in plain words. Holders should record the date of each handover beside the name they write. After thirty days, recovered copies should be counted, completions asked about without blame, and conversations noted in a single shared page. Refusals should be tallied with their reasons when readers offer them. Those records would convert this theoretical comparison into evidence. They would also honour the fanzine's own principle, which is that neighbours are authors of the record and not merely its subject.\n\nThe smallest line in the fanzine may therefore be its most consequential sentence. It is written by readers, addressed to readers, and completed only when a hand actually moves. Resident literature deserves that movement, because its stories were never meant to rest in a pile. They were meant to travel the same streets they describe, gathering names, notes, disagreements, and care along the way. Pass the copy to a named reader, allow that reader to refuse, and bring the travelled copy home to the archive. That is the whole design, and its simplicity is the point.\n\nNone of this requires money, permission, or a platform. It requires a ruled line, a pencil, and the discipline to treat handing over a copy as part of the literary work itself. That discipline is available to any street, school, or reading group willing to record what happens next. The fanzine already contains the stories. The line contains the invitation. The neighbours, named one by one, contain the public that resident writing has been waiting for [10]."
+    }
+  ],
+  "slug": "neighbourhood-fanzine-hand-to-hand-chain-next-reader-line-circulation-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by circulation design in the declared invented neighbourhood fanzine model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Free take-away stack",
+          "Loan shelf with return card",
+          "Hand-to-hand next-reader chain"
+        ],
+        [
+          "Reach",
+          "4.8",
+          "3.4",
+          "3.9"
+        ],
+        [
+          "Completion",
+          "2.6",
+          "3.9",
+          "4.6"
+        ],
+        [
+          "Author visibility",
+          "3.1",
+          "3.6",
+          "4.7"
+        ],
+        [
+          "Conversation",
+          "2.4",
+          "3.2",
+          "4.8"
+        ],
+        [
+          "Trust",
+          "2.2",
+          "3.8",
+          "4.5"
+        ],
+        [
+          "Preservation",
+          "2.8",
+          "4.2",
+          "3.9"
+        ],
+        [
+          "Composite mean",
+          "2.98",
+          "3.68",
+          "4.40"
+        ]
+      ],
+      "source": "Author's coding of the declared invented fanzine circulation model."
+    },
+    {
+      "caption": "Table 2. Counts per sixty copies over thirty days in the declared invented neighbourhood fanzine model.",
+      "rows": [
+        [
+          "Count in thirty days",
+          "Free take-away stack",
+          "Loan shelf with return card",
+          "Hand-to-hand next-reader chain"
+        ],
+        [
+          "Copies leaving first point",
+          "57",
+          "41",
+          "52"
+        ],
+        [
+          "Completed readings recorded",
+          "19",
+          "33",
+          "47"
+        ],
+        [
+          "Named handovers",
+          "0",
+          "6",
+          "49"
+        ],
+        [
+          "Marginal notes",
+          "8",
+          "14",
+          "31"
+        ],
+        [
+          "Copies recovered",
+          "11",
+          "38",
+          "44"
+        ],
+        [
+          "Conversations reported",
+          "9",
+          "17",
+          "36"
+        ]
+      ],
+      "source": "Author's counting of the declared invented fanzine circulation model."
+    }
+  ],
+  "title": "Pass It to a Named Reader: Hand-to-Hand Circulation of a Neighbourhood Fanzine of Resident Short Stories"
+}
