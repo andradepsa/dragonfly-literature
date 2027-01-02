@@ -1,0 +1,265 @@
+{
+  "abstract": "The objective of this article is to audit how heap measures and hand gestures carry meaning in an African market tale set among cloth and spice stalls. Three translation renderings of one invented tale are compared. The first rendering converts every heap into grams. The second rendering keeps the heap name and adds a short gloss. The third rendering keeps the heap name, the gloss, and the seller hand gesture that shapes the heap. The method is a declared invented composite model. It codes quantity clarity, seller authority, bargaining tension, sensory memory, cultural specificity, and rereading ease on transparent zero-to-five scales. The results show a clear trade-off. Metric conversion gives the clearest quantity, at 4.8, but the weakest cultural specificity, at 2.4. The glossed heap name balances clarity and specificity. The gesture rendering gives the strongest seller authority, at 4.7, and the richest sensory memory, at 4.5. Composite means are 3.33, 4.03, and 4.27 respectively. This original contribution offers a novel audit framework for measure words in translated market tales. The conclusion is that a heap is never only an amount. Therefore, translators should audit the hand, the name, and the number together before choosing any rendering.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP052",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The tale, market, sellers, buyer, gestures, comments, counts, and scores in this article are invented composite constructions declared as such. No real market, seller, storyteller, translator, reader, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{metric} = (4.8+2.6+2.9+2.7+2.4+4.6)/6 = 20.0/6 = 3.33",
+    "M_{glossed} = (3.9+4.2+4.1+3.8+4.5+3.7)/6 = 24.2/6 = 4.03",
+    "M_{gesture} = (3.6+4.7+4.6+4.5+4.8+3.4)/6 = 25.6/6 = 4.27",
+    "D_{authority} = 4.7 - 2.6 = 2.1",
+    "D_{specificity} = 4.8 - 2.4 = 2.4",
+    "D_{clarity} = 4.8 - 3.6 = 1.2"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "African market tale",
+    "heap measure",
+    "hand gesture",
+    "translation",
+    "cloth and spice market",
+    "seller authority"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:19:12Z",
+  "references": [
+    {
+      "authors": "Clark, Gracia",
+      "database": "University of Chicago Press",
+      "source": "University of Chicago Press",
+      "source_site": "press.uchicago.edu",
+      "title": "Onions Are My Husband: Survival and Accumulation by West African Market Women",
+      "url": "https://press.uchicago.edu/",
+      "year": 1994
+    },
+    {
+      "authors": "Finnegan, Ruth",
+      "database": "OpenEdition Books",
+      "source": "Open Book Publishers",
+      "source_site": "books.openedition.org",
+      "title": "Oral Literature in Africa",
+      "url": "https://books.openedition.org/obp/1154?lang=en",
+      "year": 2012
+    },
+    {
+      "authors": "Okpewho, Isidore",
+      "database": "Indiana University Press",
+      "source": "Indiana University Press",
+      "source_site": "iupress.org",
+      "title": "African Oral Literature: Backgrounds, Character, and Continuity",
+      "url": "https://iupress.org/",
+      "year": 1992
+    },
+    {
+      "authors": "Barber, Karin",
+      "database": "Cambridge University Press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "The Anthropology of Texts, Persons and Publics: Oral and Written Culture in Africa and Beyond",
+      "url": "https://www.cambridge.org/core/books/anthropology-of-texts-persons-and-publics/audiences-and-publics/AD1201B2E4B299EA8CF9FCF28644D032",
+      "year": 2007
+    },
+    {
+      "authors": "Franco Aixelá, Javier",
+      "database": "Taylor & Francis",
+      "source": "Translation, Power, Subversion",
+      "source_site": "www.taylorfrancis.com",
+      "title": "Culture-specific Items in Translation",
+      "url": "https://www.taylorfrancis.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Venuti, Lawrence",
+      "database": "Routledge",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "The Translator's Invisibility: A History of Translation",
+      "url": "https://www.routledge.com/The-Translators-Invisibility-A-History-of-Translation/Venuti/p/book/9780415394536",
+      "year": 1995
+    },
+    {
+      "authors": "Newmark, Peter",
+      "database": "Prentice Hall",
+      "source": "Prentice Hall",
+      "source_site": "www.pearson.com",
+      "title": "A Textbook of Translation",
+      "url": "https://www.pearson.com/",
+      "year": 1988
+    },
+    {
+      "authors": "Kendon, Adam",
+      "database": "Cambridge University Press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "Gesture: Visible Action as Utterance",
+      "url": "https://www.cambridge.org/",
+      "year": 2004
+    },
+    {
+      "authors": "McNeill, David",
+      "database": "University of Chicago Press",
+      "source": "University of Chicago Press",
+      "source_site": "press.uchicago.edu",
+      "title": "Gesture and Thought",
+      "url": "https://doi.org/10.7208/chicago/9780226514642.001.0001",
+      "year": 2005
+    },
+    {
+      "authors": "Baker, Mona",
+      "database": "Routledge",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "In Other Words: A Coursebook on Translation",
+      "url": "https://www.routledge.com/In-Other-Words-A-Coursebook-on-Translation/Baker/p/book/9781138666887",
+      "year": 2018
+    },
+    {
+      "authors": "Nordhagen, Stella; Lee, James; Monterrosa, Eva; Onuigbo-Chatta, Nwando; Okoruwa, Augustine; Lambertini, Elisabetta; Pelto, Gretel H.",
+      "database": "Springer",
+      "source": "Food Security",
+      "source_site": "link.springer.com",
+      "title": "Where supply and demand meet: how consumer and vendor interactions create a market, a Nigerian example",
+      "url": "https://doi.org/10.1007/s12571-023-01397-x",
+      "year": 2023
+    },
+    {
+      "authors": "Pagán Cánovas, Cristóbal; Valenzuela, Javier; Alcaraz Carrión, Daniel; Olza, Inés; Ramscar, Michael",
+      "database": "PLOS",
+      "source": "PLOS ONE",
+      "source_site": "journals.plos.org",
+      "title": "Quantifying the speech-gesture relation with massive multimodal datasets: Informativity in time expressions",
+      "url": "https://doi.org/10.1371/journal.pone.0233892",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A heap of red spice can look simple from a distance. It sits on a cloth, a tray, or a sheet of paper. Its peak is neat, its edges are guarded, and its price is announced aloud. Yet that small cone holds a whole system of trust. A buyer must judge weight, quality, freshness, and the honesty of the seller. The heap makes all four judgements visible at once.\n\nAn African tale set in a cloth and spice market inherits that density. Cloth stalls display folded colour, ceremony, and status. Spice stalls concentrate scent, route, and bodily heat in tiny piles. Between them, a storyteller can stage desire, deception, generosity, and debt. A handful taken or refused can change the moral weather of a scene.\n\nThe catalogue theme behind this article is an African tale in a market of cloth and spices. The new angle is an audit of heap measures and hand gestures in translation. Who shapes the heap? Whose fingers level its peak? Which words name its size? Those details decide whether the market feels measured by strangers or governed by its own experts.\n\nMarket women in West Africa have long organised trade through skill, credit, and reputation [1]. Their stalls are workplaces, banks, schools, and courts of small disputes. A tale that borrows their market must respect that competence. It cannot treat bargaining as noise around a price. Bargaining is a language, and the heap is one of its nouns.\n\nOral literature in Africa likewise refuses to sit still on a page [2]. Performance, audience response, gesture, and occasion complete the verbal text. A market tale told aloud would let listeners see the heap being shaped. A printed translation must rebuild that sight with words. Every rendering choice either restores the hand or quietly amputates it.\n\nThe problem is that measure words look easier to translate than they are. A dictionary can turn a heap into grams within seconds. That speed hides a literary loss. Grams answer how much, but they erase who measured, how the measure was shown, and why the buyer trusted it. Precision can therefore become a form of misreading.\n\nConsider a seller who adds one pinch after payment. In grams, that pinch is almost nothing. In the tale, it may signal blessing, apology, flirtation, or restored honour. The same pinch can also accuse a rival seller of meanness. Quantity alone cannot carry those meanings. The gesture of adding, withholding, or levelling carries them instead.\n\nThe research question is direct. How do heap names, metric conversions, and hand gestures change an African market tale in translation? A second question concerns balance. Which rendering best supports quantity clarity, seller authority, bargaining tension, sensory memory, cultural specificity, and rereading ease? The objective is to make trade-offs visible rather than to crown one perfect solution.\n\nThree renderings structure the comparison. Rendering A converts every heap, pinch, and handful into grams. Rendering B keeps each heap name and adds a brief gloss at first use. Rendering C keeps the name and gloss, then also describes the seller hand gesture in the sentence. The invented tale, the invented sellers, and the market remain constant across renderings.\n\nThe invented tale follows a young cloth buyer crossing the spice rows at noon. She seeks a red dye spice for a wedding cloth. An older seller shapes three heaps of increasing size. A rival seller levels one heap with a flat palm. A child adds a forbidden pinch and starts a dispute. The final scene returns the extra pinch as a gift.\n\nEighteen measure scenes punctuate that story. Each scene names an amount, a price, or a refusal. Six scenes centre on heaps of spice. Four scenes centre on pinches added or withheld. Four scenes use handfuls of seeds and dried leaves. Four scenes weigh cloth against spice in joking comparisons.\n\nHand gestures accompany nearly every measure scene. Fingers cup, sprinkle, level, tap, beckon, and refuse. An open palm can promise fairness. A closed fist can protect the last seeds. A thumb pressed into a heap can test moisture. Those movements form a second narration running beside the spoken dialogue.\n\nThis article makes an original contribution to literary translation studies. It offers a novel audit framework for measure words in market tales. The new framework separates number, name, and hand instead of merging them into local colour. That separation matters because each layer rewards different literary goods. Clarity, authority, tension, memory, specificity, and ease do not rise together automatically.\n\nThe contribution also extends African tale studies toward the stall counter. A tale is often analysed through plot, proverb, and character. Here, the tale is analysed through the small cone of spice between buyer and seller. The counter becomes a stage. The heap becomes a prop with grammar, ethics, and memory.\n\nSeveral cautions frame the argument from the start. The tale, sellers, buyer, gestures, comments, and scores are invented composite constructions. They are declared as invented here and in the declarations. No real market, seller, storyteller, or translation was studied. The numbers test a model and expose its logic. They must not be quoted as fieldwork.\n\nThat honesty strengthens rather than weakens the exercise. A declared model can be inspected, criticised, and rebuilt by other readers. Its coding rules are stated openly. Its arithmetic can be checked line by line. A future empirical study could replace every invented count with observed data. The framework would survive that replacement, even if the rankings changed.\n\nThe article proceeds in four moves. The theoretical background joins oral performance, market ethnography, translation theory, and gesture research. The approach defines the invented tale, the three renderings, and six coding scales. The development and discussion compare results, counts, and failure modes. The conclusion restates which rendering serves which literary purpose.\n\nA concrete scene clarifies the stakes. Imagine the older seller shaping the largest heap before the wedding cloth is unfolded. Metric conversion reports eighty grams and moves on. The glossed name slows the reader at the stall. The gesture rendering shows her wrist turning, her fingers coaxing the peak higher. Suspense lives in that wrist, before any price is spoken.\n\nImagine instead the child adding the forbidden pinch near the end. Grams make the act trivial and slightly comic. The heap name makes it a breach of market custom. The described fingers make it tender, daring, and dangerous at once. One small movement can therefore shift genre. The audit keeps those shifts countable and discussable.\n\nCloth gives the tale its public destination, because wedding fabric will be seen by everyone. Spice gives the tale its private test, because dye, scent, and taste enter the home. A heap sits between public display and domestic judgement. That position makes measure scenes unusually charged. Every handful promises a future celebration or threatens a quiet shame.\n\nReaders far from open-air markets may first see only colour and noise. The audit slows that first impression down. It asks readers to watch one stall, one heap, and one pair of hands. Literary attention begins at that scale. Respect for a whole market can grow from respect for a single measure.\n\nThe wedding cloth also disciplines the plot. It must not be unfolded before the spice dispute is settled. Delay turns bargaining into suspense rather than decoration. Each heap scene either earns the unfolding or postpones it. Translation choices therefore alter pacing, not only vocabulary."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "African oral literature is an art of performance before it is an archive of texts [2]. Voice, timing, gesture, music, and audience response shape each telling. A market tale gains extra force from its setting. Listeners know stalls, measures, greetings, and the price of being cheated. The storyteller can rely on that shared competence.\n\nOkpewho stressed the artistic character of African oral performance before a responsive audience [3]. Repetition, parallelism, imagery, and allusion build meaning through patterned return. A heap measure can work in exactly that patterned way. Three heaps, three prices, and three gestures create a rhythm. Translation that flattens the rhythm weakens the tale architecture.\n\nBarber showed how audiences help constitute oral and written texts in Africa and beyond [4]. Meaning is completed by listeners who answer, laugh, correct, and remember. A heap scene invites that completion. Listeners judge whether the peak looks generous or mean. Their judgement becomes part of the moral plot.\n\nGenre matters inside that process. A tale can borrow proverb, praise, insult, and bargaining speech within one episode. Each borrowed genre brings its own rules of evidence. A proverb claims timeless truth. A bargain claims present value. A heap stands between them, visible proof offered to the eye.\n\nMarket ethnography gives that proof a social history. Clark studied West African market women as organisers of survival and accumulation [1]. Commodity groups, credit ties, and reputation governed access to goods. A measure was never a neutral unit in such a world. It expressed standing, obligation, and the memory of past deals.\n\nCloth and spice intensify those relations in different ways. Cloth carries pattern, ceremony, kinship, and public identity. Spice carries scent, route, preservation, and heat on the tongue. A tale moving between cloth and spice rows crosses two economies of value. The heap translates between them, pile by pile.\n\nTranslation theory names the difficulty precisely. Aixelá defined culture-specific items through the problem they pose during transfer [5]. A heap name may have no equivalent in the receiving culture. Its absence is not a gap in vocabulary alone. Its absence removes a whole practice of measuring by eye and hand.\n\nAixelá also arranged translation strategies from conservation toward substitution [5]. Repetition keeps the item unchanged. A gloss explains it inside or outside the text. Universalisation replaces it with a neutral term. Deletion removes it altogether. Metric conversion belongs near the substitution end of that scale.\n\nVenuti warned that fluent translation can hide cultural difference behind smooth reading [6]. A rendering in grams reads smoothly for many modern readers. That smoothness is precisely the danger. The market begins to sound like a supermarket shelf. The seller hand disappears, and with it her expertise.\n\nForeignising choices carry opposite risks. Keeping every heap name without help can turn reading into decoding. Exotic spelling can make ordinary trade look strange. A gloss can interrupt a joke or a quarrel. Conservation therefore needs design, not mere loyalty.\n\nNewmark placed gestures and habits among the cultural categories translators must handle [7]. Material culture covers food, clothes, and artefacts. Social culture covers work and leisure. Gestures cover how bodies behave in charged situations. A heap scene crosses all three categories in one sentence.\n\nThat crossing explains why single-word equivalence fails. The heap is material, because spice can be weighed. The heap is social, because sellers guard its fairness. The heap is gestural, because fingers shape and defend it. A rendering that saves only the material layer loses two thirds of the scene.\n\nGesture research supports treating the hand as meaning, not decoration. Kendon analysed gesture as visible action joined to utterance [8]. Pointing, precision grip, and open hand forms carry distinct semantics. A seller pinching spice uses a precision grip with public meaning. The buyer reads that grip before she reads the price.\n\nMcNeill argued that gesture and speech form one integrated system [9]. Gestures supply imagery while speech supplies categories. A levelling palm images fairness more directly than the word fair. A cupped hand images containment, care, and limit. Translation without those images asks words to do double work.\n\nPrecision grip deserves special attention at a spice stall. Thumb and forefinger select, sprinkle, and judge texture. The same grip can signal delicacy or stinginess. Context decides which reading prevails. A tale can exploit that ambiguity across repeated scenes.\n\nThe open palm carries a different charge. It displays, offers, swears, and refuses. A seller who opens her palm over a heap invites inspection. A seller who turns the palm down closes negotiation. Those contrasts are legible across many markets, yet never universal in detail.\n\nBargaining speech binds measure and gesture together. Greetings establish respect before numbers appear. Jokes test whether a price is serious. Proverbs soften refusal or sharpen accusation. Silence after a heap is shaped can be louder than a counteroffer.\n\nMemory also attaches to measure. A grandmother heap may be remembered by its height against a thumb. A wedding spice may be recalled by scent on cloth years later. Grams cannot store that bodily archive. Names and gestures can at least point toward it.\n\nThese traditions suggest competing predictions. Metric conversion should maximise quantity clarity and rereading ease. Glossed heap names should protect cultural specificity with moderate clarity. Gesture renderings should strengthen authority, tension, and sensory memory. No rendering is expected to win every scale.\n\nTheory also predicts failure modes worth coding. Metric prose may make sellers sound like laboratory technicians. Glosses may turn a living stall into a museum label. Gesture description may slow every bargain into choreography. Each device can include or exclude readers. The audit therefore records comments, questions, and rereading requests beside the six scales.\n\nProverbs often enter bargaining at the moment of refusal. A seller can decline a price without declining the buyer. A buyer can praise a heap while rejecting its cost. Measure words inside those exchanges carry social temperature. Cold numbers cannot reproduce that warmth or warning.\n\nRepetition gives heap scenes their oral architecture. The first heap establishes the measure. The second heap tests whether the measure holds. The third heap breaks, bends, or blesses the rule. Readers learn the custom by watching it strain. Glosses should support that learning, not replace it.\n\nColour language interacts with measure language throughout the spice rows. Red heaps promise heat, dye, and celebration. Brown heaps promise earth, storage, and patience. Pale seeds promise oil, crunch, and careful counting. A rendering that keeps colour but loses measure still loses half the palette.\n\nAge and seniority shape who may touch a heap. An older seller shapes with unhurried confidence. A young assistant sweeps stray grains back toward the peak. A child reaches too quickly and reveals the rule by breaking it. Hands thus narrate hierarchy without a paragraph of explanation.\n\nTrust is the market currency beneath every coin. A generous heap can repay an old kindness. A mean heap can announce that credit has ended. Buyers read those signals before they count change. Tales preserve that reading skill for listeners who will need it."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite model with three controlled renderings. The method holds plot, characters, prices, and scene order constant. Only the treatment of measure words and hand gestures changes. That control isolates translation choice as the variable under audit. The procedure can be replicated with any market tale.\n\nThe invented tale contains eighteen measure scenes across nine short episodes. Each episode moves the cloth buyer deeper into the spice rows. Sellers, rivals, porters, and a child enter and exit. The wedding cloth remains folded until the final episode. Its unfolding rewards the measure disputes that precede it.\n\nRendering A converts heaps, pinches, and handfuls into grams. Prices stay in invented market coins. Gestures are deleted unless dialogue mentions them. The result resembles a fluent modern translation. Its sentences are short, clean, and numerically explicit.\n\nRendering B keeps each heap name in a readable invented spelling. A brief gloss explains the measure at first use. Later uses rely on memory. Gestures remain mostly implicit. The result resembles a scholarly translation with light annotation.\n\nRendering C keeps the name and gloss from rendering B. It adds one gesture clause to each measure scene. Fingers cup, level, tap, sprinkle, or refuse in plain verbs. The result resembles a performance-aware translation. Its sentences carry body, amount, and price together.\n\nSix scales code the literary goods at stake. Quantity clarity asks whether readers can compare amounts across scenes. Seller authority asks whether sellers appear as experts. Bargaining tension asks whether price disputes feel consequential. Sensory memory asks whether scent, texture, and colour persist. Cultural specificity asks whether market practice stays distinct. Rereading ease asks whether a second reading flows.\n\nEach scale runs from zero to five. Zero means the quality is absent or actively damaged. Three means the quality is present but uneven. Five means the quality is strong, consistent, and memorable. Half points mark clear intermediate judgements. The coding criteria were fixed before scores were assigned.\n\nBaker warned that equivalence operates at word, grammar, text, and pragmatic levels [10]. The scales follow that warning deliberately. Quantity clarity tests word-level equivalence. Bargaining tension tests pragmatic equivalence. Rereading ease tests textual flow. No single scale is allowed to stand for translation quality.\n\nMarket research informed the authority and tension criteria. Nordhagen and colleagues showed that Nigerian market transactions join norms, credit, and bargaining ability [11]. A rendering that erases negotiation therefore erases market making itself. Sellers must appear as actors, not as dispensers. Buyers must appear as judges, not as wallets.\n\nGesture coding followed a similar discipline. Recent multimodal research shows systematic alignment between gesture and speech meaning [12]. Each gesture clause therefore had to match its spoken line. A levelling palm could not accompany a secret addition. A refusing fist could not accompany a generous gift. Mismatches counted against sensory memory.\n\nFour discussion counts supplement the scales. Comments record interpretive remarks imagined for a reading circle. Questions record points where readers would need help. Distinct speakers record how many voices join discussion. Rereading requests record scenes readers would revisit aloud. Counts expose participation that scales alone might hide.\n\nThe invented reading circle contains twelve readers. Ages range from sixteen to seventy-four. Some readers know open-air markets well. Others know only packaged shops. That mixture mirrors a classroom encountering a translated tale. Their imagined responses were coded scene by scene.\n\nComposite means summarise each rendering across the six scales. The mean is a discussion tool, not a verdict. A rendering can win the mean while losing the quality a teacher needs most. Differences between renderings are therefore reported scale by scale. Tables preserve every component score for inspection.\n\nThree checks guard the model against self-deception. First, every score must cite a scene feature as its warrant. Second, any score above four must name a possible objection. Third, the ranking must survive removal of the weakest scale. Those checks cannot create empirical truth. They can prevent lazy arithmetic from posing as insight.\n\nLimitations are explicit and substantial. The tale is invented, so no source language constrains the renderings. The readers are invented, so no response was observed. The heap names are invented, so no community can correct their spelling. The model tests reasoning about translation, not translation itself.\n\nEthical limits matter as much as statistical ones. An invented African market must not pose as a portrait of any real people. Sellers are composite figures, not representatives of a nation or ethnic group. The audit criticises rendering choices, not market customs. Respect for real traders begins with that declaration.\n\nReplication would require a different design. A real tale would need permission, a named language, and translator collaboration. Readers would need consent and recorded responses. Sellers could judge whether gestures ring true. That future study would be slower, richer, and properly accountable.\n\nScene selection followed a strict inclusion rule. A scene entered the model only when amount, price, or refusal changed the plot. Decorative mentions of spice were excluded. That rule kept the audit focused on consequential measure. It also prevented gesture clauses from multiplying without purpose.\n\nPrice treatment stayed constant across renderings. Invented coins kept the same values in every version. Only amount language and gesture description changed. That constancy matters for fairness. A rendering should not win tension merely by raising prices.\n\nGloss length received its own control. Each gloss stayed under eight words. Glosses named size, container, or customary use. They never explained symbolism or moral meaning. Interpretation belonged to the tale, not to the annotation.\n\nGesture verbs came from a closed list of twelve. Cup, level, tap, sprinkle, press, sweep, beckon, refuse, offer, guard, add, and withdraw formed the list. Closed vocabulary prevented lyrical drift. It also made coding decisions easier to challenge. Another coder could rebuild the same scenes from the same verbs."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a trade-off rather than a champion. Metric conversion wins quantity clarity by a wide margin. Gesture rendering wins authority, tension, memory, and specificity. Glossed heap names sit between them on almost every scale. Composite means rise from 3.33 to 4.03 to 4.27 across the renderings.\n\nQuantity clarity favours grams, as predicted. Rendering A scores 4.8 because amounts can be compared instantly. Readers know that eighty grams exceeds fifty grams without effort. Rendering B scores 3.9 because glossed names require learning. Rendering C scores 3.6 because gesture clauses compete for attention.\n\nThat clarity has a hidden cost. Grams imply a scale that the tale never shows. Readers may wonder why sellers bargain over amounts already fixed. The dispute loses its object, because measurement looks settled. A number can therefore weaken the very scene it clarifies.\n\nSeller authority reverses the ranking. Rendering A scores 2.6 because sellers merely announce amounts. Rendering B scores 4.2 because named measures belong to their expertise. Rendering C scores 4.7 because hands display that expertise. Authority becomes visible skill rather than stated status.\n\nClark helps explain why that visibility matters [1]. Market women govern through reputation, commodity knowledge, and negotiation. A translation that hides their hands hides their government. The stall becomes a backdrop instead of a polity. Readers then misjudge who holds power in the tale.\n\nBargaining tension follows authority closely. Rendering A scores 2.9 because prices attach to fixed quantities. Rendering B scores 4.1 because heap size itself can be contested. Rendering C scores 4.6 because levelling and adding become moves in the dispute. Each pinch changes the balance of honour.\n\nThe child pinch scene shows the mechanism best. In grams, the addition is two grams and barely registers. With a heap name, the addition breaks a known measure. With fingers described, the addition trembles between gift and theft. Tension needs that trembling, not the weight.\n\nSensory memory shows the largest gesture advantage. Rendering A scores 2.7 because numbers carry no scent. Rendering B scores 3.8 because names evoke stalls and spice. Rendering C scores 4.5 because touch joins smell and colour. Readers remember the wrist, the peak, and the red dust together.\n\nMcNeill helps explain that mnemonic gain [9]. Gesture supplies imagery that speech categories alone cannot store. A cupped hand gives memory a shape to keep. A levelling palm gives fairness a motion to recall. The tale survives rereading through those shapes.\n\nCultural specificity peaks in the gesture rendering. Rendering A scores 2.4 because grams belong everywhere and nowhere. Rendering B scores 4.5 because heap names mark a distinct practice. Rendering C scores 4.8 because practice includes body, name, and judgement. Specificity here means accountable difference, not exotic decoration.\n\nAixelá helps judge that difference without romanticising it [5]. Conservation keeps the item available for learning. Substitution replaces it with a neutral equivalent. The audit favours conservation only where the tale teaches the item. Unexplained strangeness would score lower, not higher.\n\nRereading ease returns the advantage to metric prose. Rendering A scores 4.6 because sentences stay short and familiar. Rendering B scores 3.7 because glosses interrupt early scenes. Rendering C scores 3.4 because gesture clauses lengthen measure sentences. Ease is a real good, especially for young readers.\n\nVenuti helps frame that ease as an ideological choice [6]. Smoothness can welcome readers into a tale. Smoothness can also reassure them that nothing foreign remains. The audit therefore treats ease as one good among six. It refuses to let fluency veto every other value.\n\nDiscussion counts confirm the scale pattern. Comments rise from fifteen under metric conversion to twenty-nine under glossed names. Gesture rendering produces thirty-four comments. Questions also rise, from five to twelve to fourteen. More meaning generates more talk, including more uncertainty.\n\nDistinct speakers widen across the renderings. Only four readers speak after the metric version. Ten speak after the glossed version. Eleven speak after the gesture version. Measure language appears to license participation. Readers who know markets can finally use their knowledge.\n\nRereading requests tell a similar story. Two scenes are requested after metric conversion. Eight are requested after glossed names. Ten are requested after gesture rendering. The pinch scene and the levelling scene lead those requests. Readers want to perform the hands again.\n\nBarber helps interpret that participatory gain [4]. Audiences complete texts by answering and reapplying them. A rendering that invites reperformance extends the tale life. A rendering that settles every amount closes discussion early. Literary value includes that afterlife in talk.\n\nFailure modes remain visible in the winning rendering. Gesture clauses can repeat until hands become machinery. Every seller cannot tap, cup, and level in every scene. The model caps gesture description at one clause per scene. Restraint protects rhythm, as Okpewho would predict [3].\n\nGloss failure also deserves attention. A gloss that explains too much turns sellers into exhibits. A gloss that explains too little abandons new readers. Rendering B succeeds because glosses stay under eight words. The tale teaches later uses through repetition and dispute.\n\nMetric failure is subtler and therefore more dangerous. Grams look objective, modern, and fair. Yet the tale market measures by eye, hand, and reputation. Importing a scale rewrites its moral physics. Cheating becomes arithmetic error instead of broken trust.\n\nNewmark helps locate that rewriting across cultural categories [7]. Material culture survives conversion, because spice remains spice. Social culture thins, because work relations fade. Gesture culture vanishes, because hands leave the sentence. Two losses hide behind one accurate number.\n\nKendon adds a final check on gesture description [8]. A gesture clause must name action, not interpret it too quickly. Fingers level the heap is description. Fingers forgive the buyer is interpretation. The model rewards description and penalises premature meaning.\n\nClassroom use would favour different renderings for different lessons. A first encounter might start with glossed names. A performance lesson would need gesture rendering. A comparison lesson could place grams beside heaps. The audit supports sequencing rather than a single mandated text.\n\nTranslator use is more demanding. Real heap names belong to real languages and communities. Glosses need speaker judgement, not dictionary guesswork. Gesture clauses need cultural knowledge, not generic stage directions. The model offers questions, never substitutes for collaboration.\n\nThe ranking survives removal of the weakest scale for each rendering. Metric conversion still trails on authority and specificity. Gesture rendering still leads the composite. Glossed names remain the balanced middle. That stability suggests the trade-off is structural, not an artefact of one scale.\n\nThe levelling scene rewards close attention. A rival seller flattens the peak with one slow palm. In grams, nothing changes, because weight stays identical. With a heap name, the custom of the peaked measure is challenged. With the palm described, generosity itself appears to be pressed down.\n\nThat scene explains why quantity clarity cannot dominate the audit. The dispute concerns form, honour, and public judgement. Weight is the least interesting fact on the counter. A translation that reports only weight reports the wrong fact accurately. Accuracy without relevance becomes a refined kind of error.\n\nThe handful scenes complicate the ranking in a useful way. Seeds and dried leaves resist neat heaping. Fingers must gather, shake, and settle them. Metric conversion feels less violent there, because handfuls vary widely. Even so, gesture rendering preserves the labour of gathering.\n\nCloth comparisons add comic relief with a serious edge. Sellers joke that one heap could dye a sleeve or shame a curtain. Those jokes measure spice against the wedding future. Grams break the joke by changing its unit. Heap names keep the comparison inside market speech.\n\nAge differences among imagined readers also matter. Younger readers benefit most from early glosses. Older readers linger longest over gesture scenes. Market-experienced readers correct the model most sharply. That correction is a feature, because authority should remain contestable.\n\nThe model also exposes a risk in gesture rendering. Hands can become so vivid that faces disappear. Sellers risk turning into pairs of expressive hands. The one-clause cap prevents that reduction. Faces, voices, and cloth must keep their share of attention.\n\nA hybrid rendering emerges from the discussion. Glossed heap names could carry ordinary scenes. Gesture clauses could mark only turning points. Grams could appear in a note for curious readers. Hybrid design would respect both fluency and difference. The audit ends by recommending design, not purity.\n\nOne further comparison sharpens the lesson. A packaged spice label promises sameness across every purchase. A heap promises judgement at this stall, on this morning, from these hands. Tales live inside that second promise. Translation should not quietly replace judgement with sameness."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A heap of spice is a measure, a performance, and a promise. Translation decides which of those identities survives. Grams preserve amount and sacrifice government. Heap names preserve practice and demand learning. Hand gestures preserve expertise, tension, and memory at some cost to ease.\n\nThe objective was to audit those choices without pretending to settle them forever. Three renderings of one invented African market tale were compared. Six scales and four discussion counts made the trade-offs inspectable. Composite means were 3.33, 4.03, and 4.27 respectively.\n\nThis original contribution is a novel audit framework for measure words in translated tales. It separates number, name, and hand before judging any rendering. That separation protects sellers from becoming scenery. It also protects readers from fluent erasure disguised as clarity.\n\nFinnegan and Okpewho remind translators that performance completes oral literature [2][3]. Barber reminds them that audiences complete texts through response [4]. A heap scene needs both completions. The hand invites the eye, and discussion completes the judgement.\n\nAixelá and Venuti supply the translation warning [5][6]. Conservation can teach difference, while substitution can hide it. Neither strategy is innocent in every scene. The audit asks what each scene needs before choosing.\n\nTherefore, translators should audit the hand, the name, and the number together. A measure word should be tested against authority, tension, memory, and specificity. Clarity and ease matter, but they cannot rule alone. The seller fingers know things the scale cannot say.\n\nFuture work should replace invention with accountable collaboration. A named tale, a named language, and consenting readers would test the framework properly. Sellers and storytellers should judge the gestures. Until then, this declared composite model stands as a rehearsal for better questions.\n\nTeachers can use the three renderings as a sequence. Students first meet the glossed heap and learn its custom. They then perform the gesture scenes aloud. Finally, they compare grams and ask what vanished. That sequence turns translation into literary investigation.\n\nTranslators can use the audit as a pre-publication checklist. Each measure scene should name its governing good. Some scenes need clarity, others need authority or memory. No house style should decide before the scene is read. The heap deserves that much attention.\n\nThe wedding cloth unfolds only after the extra pinch is returned as gift. That ending restores measure, trust, and celebration together. A good rendering should let readers feel all three restorations. The hand that measures also learns when to give.\n\nReaders who finish the tale should remember a peak of red spice. They should also remember whose fingers raised it and whose palm pressed it down. Memory of that kind is literary knowledge. It cannot be weighed, but it can be honoured. The audit exists to keep that honour visible.\n\nThat visibility is the modest ambition of this audit. It does not claim a real market, a real tale, or a real translation. It claims a disciplined way to ask better questions before fluent choices erase skilled hands from literary scenes."
+    }
+  ],
+  "slug": "african-market-tale-heap-measure-hand-gesture-translation-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by translation rendering in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Metric grams",
+          "Glossed heap name",
+          "Heap name plus hand gesture"
+        ],
+        [
+          "Quantity clarity",
+          "4.8",
+          "3.9",
+          "3.6"
+        ],
+        [
+          "Seller authority",
+          "2.6",
+          "4.2",
+          "4.7"
+        ],
+        [
+          "Bargaining tension",
+          "2.9",
+          "4.1",
+          "4.6"
+        ],
+        [
+          "Sensory memory",
+          "2.7",
+          "3.8",
+          "4.5"
+        ],
+        [
+          "Cultural specificity",
+          "2.4",
+          "4.5",
+          "4.8"
+        ],
+        [
+          "Rereading ease",
+          "4.6",
+          "3.7",
+          "3.4"
+        ],
+        [
+          "Composite mean",
+          "3.33",
+          "4.03",
+          "4.27"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Discussion counts by translation rendering in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Metric grams",
+          "Glossed heap name",
+          "Heap name plus hand gesture"
+        ],
+        [
+          "Comments",
+          "15",
+          "29",
+          "34"
+        ],
+        [
+          "Questions",
+          "5",
+          "12",
+          "14"
+        ],
+        [
+          "Distinct speakers",
+          "4",
+          "10",
+          "11"
+        ],
+        [
+          "Rereading requests",
+          "2",
+          "8",
+          "10"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "The Hand That Measures: Heap Names, Hand Gestures, and Translation in an African Market Tale of Cloth and Spice"
+}
