@@ -1,0 +1,275 @@
+{
+  "abstract": "The objective of this article is to audit naming in a theatre play adapting a river myth at a dry-season ferry crossing. The method codes an invented teaching composite of 400 staging decisions by principal naming trap, then compares programme alone against an elder glossary with custodian credit and spoken correction. The result shows official name replacement, keeper anonymity, refrain summary and stone-name cuts dominating the composite, with 368 of 400 decisions carrying a material trap. Adding glossary, credit and correction raises elder name retention from 29 percent to 73 percent and keeper credit from 36 percent to 81 percent. The conclusion is that adaptation authority lives in poster, programme, sign, surtitle and refrain, not only in plot or theme. Therefore the novel contribution is a four-question naming audit asking who names first, whose name survives, what translation hides and who can correct error. The framework supports intertextual reading, ecocritical attention to waterscape labour, and classroom analysis of custody, credit and repair.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP050",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the naming audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scholarly sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the staging decisions, keeper, elders, stones and crossing are an invented teaching composite, clearly labelled as such throughout, and no real community, sacred narrative or production is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Any material trap cases = 400 - 32 = 368 cases",
+    "Any material trap share = 368 / 400 x 100 = 92 percent",
+    "Official replacement share = 88 / 400 x 100 = 22 percent",
+    "Keeper anonymity share = 72 / 400 x 100 = 18 percent",
+    "Refrain summary share = 64 / 400 x 100 = 16 percent",
+    "Stone name cut share = 64 / 400 x 100 = 16 percent",
+    "Glossary without credit share = 48 / 400 x 100 = 12 percent",
+    "Blocked correction share = 32 / 400 x 100 = 8 percent",
+    "Principal trap total = 88 + 72 + 64 + 64 + 48 + 32 + 32 = 400 cases",
+    "Programme alone elder retention = 58 / 200 x 100 = 29 percent",
+    "Glossary correction elder retention = 146 / 200 x 100 = 73 percent",
+    "Elder retention difference = 73 - 29 = 44 percentage points",
+    "Keeper credit gain = 81 - 36 = 45 percentage points",
+    "Both names explained gain = 78 - 31 = 47 percentage points"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "river myth",
+    "theatre adaptation",
+    "ferry crossing",
+    "place naming",
+    "oral art performance",
+    "waterscape ecocriticism"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:57:30Z",
+  "references": [
+    {
+      "authors": "Hutcheon, L.; O'Flynn, S.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "A Theory of Adaptation",
+      "url": "https://doi.org/10.4324/9780203095010",
+      "year": 2013
+    },
+    {
+      "authors": "Sanders, J.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Adaptation and Appropriation",
+      "url": "https://doi.org/10.4324/9781315737942",
+      "year": 2016
+    },
+    {
+      "authors": "Prentice, M.; Barker, M.",
+      "database": "oxford academic",
+      "source": "Oxford Bibliographies in Anthropology",
+      "source_site": "https://academic.oup.com/",
+      "title": "Intertextuality and Interdiscursivity",
+      "url": "https://doi.org/10.1093/obo/9780199766567-0171",
+      "year": 2017
+    },
+    {
+      "authors": "Genette, G.",
+      "database": "university of nebraska press",
+      "source": "University of Nebraska Press",
+      "source_site": "https://www.nebraskapress.unl.edu/",
+      "title": "Palimpsests: Literature in the Second Degree",
+      "url": "https://books.google.com/books?id=KbYzNp94C9oC",
+      "year": 1997
+    },
+    {
+      "authors": "Garrard, G.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Ecocriticism",
+      "url": "https://doi.org/10.4324/9780203806838",
+      "year": 2012
+    },
+    {
+      "authors": "Cavalcanti, S.",
+      "database": "taylor francis",
+      "source": "English Studies",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Marsh did not Confine Them but Defined Them: An Ecocritical Analysis of Waterscapes in Contemporary Anglophone Environmental Narratives",
+      "url": "https://doi.org/10.1080/0013838X.2024.2443712",
+      "year": 2024
+    },
+    {
+      "authors": "Mostaco, E.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Estudos da Presenca",
+      "source_site": "https://www.scielo.br/",
+      "title": "Hardships of Inconstancy",
+      "url": "https://doi.org/10.1590/2237-266083625",
+      "year": 2019
+    },
+    {
+      "authors": "Pucci, M. D.",
+      "database": "scielo",
+      "source": "Vibrant: Virtual Brazilian Anthropology",
+      "source_site": "https://www.scielo.br/",
+      "title": "Aspects of Paiter Surui Oral Art",
+      "url": "https://doi.org/10.1590/s1809-43412011000100015",
+      "year": 2011
+    },
+    {
+      "authors": "Schechner, R.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Performance Studies: An Introduction",
+      "url": "https://books.google.com/books?vid=ISBN9780415502313",
+      "year": 2013
+    },
+    {
+      "authors": "Boal, A.",
+      "database": "pluto press",
+      "source": "Pluto Press",
+      "source_site": "https://www.plutobooks.com/",
+      "title": "Theatre of the Oppressed",
+      "url": "https://www.google.com.au/books/edition/Theater_of_the_Oppressed/RUiRzwEACAAJ",
+      "year": 1979
+    },
+    {
+      "authors": "Buell, L.",
+      "database": "harvard university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.hup.harvard.edu/",
+      "title": "The Environmental Imagination: Thoreau, Nature Writing, and the Formation of American Culture",
+      "url": "https://www.google.com.au/books/edition/_/l1__YQEACAAJ",
+      "year": 1995
+    },
+    {
+      "authors": "Brasil. Ministerio da Educacao",
+      "database": "ministerio da educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A ferry crossing can carry two names at once. One name belongs to the printed programme. Another name belongs to elders who cross in the dry season. The stage play imagined here adapts a regional river myth. Its central scene stops at exposed stones and shallow water. A keeper poles passengers between banks while reciting old place names. Each name recalls a flood, a burial, a fish run, or a quarrel. The audience hears geography as memory rather than scenery. Adaptation therefore begins before plot or costume. It begins when a production decides whose name for the crossing will be spoken first [1].\n\nThe problem is sharper than translation between languages. A programme may call the place Ferry Crossing Number Four. Elders in the fiction call it Stones That Remember Feet. Neither label is neutral. The numbered label promises administration, timetable, and safe passage. The remembered label promises ancestry, danger, and obligation. When actors speak only the numbered label, the myth becomes decoration. When they speak only the remembered label, newcomers may lose orientation. The research question asks how a river myth play can hold both names without letting print erase voice. That question frames the audit developed in this article [2].\n\nIntertextual reading helps because the play is never alone. It answers oral tellings, maps, schoolbooks, songs, and earlier stage versions. Meaning moves between those layers rather than sitting inside one script. A spectator who knows the crossing hears an extra scene. A spectator from elsewhere hears rhythm, gesture, and unfamiliar names. Both experiences are legitimate, yet they are not equal in authority. The production can either rank them silently or stage their tension openly. This article argues for open tension, with naming treated as dramaturgy rather than background information [3].\n\nThe gap addressed here concerns small decisions with large effects. Critics often discuss fidelity, casting, music, and ending. They less often audit programme notes, surtitles, prop signs, and spoken toponyms. Yet those small surfaces teach audiences what counts as the real place. A painted sign can overrule a grandmother. A glossary can restore her authority or turn her into folklore. The objective is to make those choices visible, countable, and revisable. The invented composite below supplies a teaching case for that visibility, not evidence about any actual community or production [4].\n\nSeason matters because the river changes its evidence. In flood months, the crossing is water, current, and risk. In dry months, stones, mud cracks, and old channels appear. Names attached to submerged features become audible again. The keeper can point to a rock that winter hides. Children can walk where boats once turned. A myth about a river guardian therefore changes with hydrology. Staging the dry season exposes the archive under the surface. It also exposes who is allowed to read that archive aloud before strangers [5].\n\nWater in literature is seldom a passive backdrop. Marshes, channels, and crossings organise belonging and exclusion. They join banks while also marking who may pass. The ferry scene condenses that paradox into a few steps. Passengers pay, wait, listen, and surrender balance. The keeper controls tempo through pole, breath, and naming. If the script gives the keeper no name, power looks natural. If the keeper names every stone, power becomes knowledge that can be questioned. Ecocritical attention keeps the river present as agent, limit, and witness [6].\n\nBrazilian stage history warns against innocent adaptation. Colonial theatre used translation and performance inside projects of conversion and rule. Indigenous meanings survived, shifted, and sometimes resisted within imposed forms. A contemporary river myth play inherits that uneven history even when intentions are generous. Goodwill does not settle who edits the elder, who owns the recording, or who profits from tickets. The audit therefore asks about custody as well as beauty. It treats respect as a set of checkable arrangements, not as a mood announced in a preface [7].\n\nOral art adds another caution about voice. Narrative, chant, timbre, and pause can carry knowledge that transcription flattens. A name spoken slowly over water differs from the same name printed in a list. The keeper's refrain may mark breath, depth, and permission together. Cutting the refrain for pace can cut the map itself. Keeping every repetition without context can exoticise the speaker. The production needs a middle discipline. It must explain enough for entry while refusing to convert living speech into a museum label [8].\n\nThe contribution claimed here is a naming audit for adaptation. It follows four questions through script, programme, sign, and sound. Who names the crossing first? Whose name survives in print? Which names receive translation or glossary support? Who can correct the name during performance? Those questions extend adaptation theory toward custody of place words. They also give teachers a concrete exercise in intertextual and interdiscursive reading. Students can compare layers without pretending that one layer is the untouched original [1].\n\nThree cautions govern the argument from the start. First, the composite numbers are invented and declared as such. Second, no real Indigenous, riverside, or ferry community is described. Third, the myth is a composite teaching fiction, not a retelling of a specific people's sacred narrative. Those limits protect the exercise from false ethnography. They also sharpen its use. Because inputs are explicit, every percentage can be checked by hand. Because the scene is invented, disagreement can focus on method rather than on representing neighbours without consent [2].\n\nA short scene can therefore carry a long argument. Passengers wait on cracked mud while the keeper tests each stone. A child asks why the sign and the keeper disagree. An elder answers with a flood year and a lost canoe. A visitor checks a phone map and finds only the numbered label. Nobody is simply wrong, yet authority is unevenly distributed. The play becomes interesting when that unevenness is staged rather than smoothed away. Spectators must decide which name they will repeat after leaving. Repetition after the performance is where adaptation continues in everyday speech [6]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Adaptation theory rejects simple fidelity as the main test. Hutcheon describes adaptation as repetition with variation across media and contexts. A stage version repeats names, gestures, and episodes, yet variation is where meaning happens. The ferry crossing repeated from oral telling becomes bodies, light, and timed silence. Variation can honour the source or domesticate it. The audit therefore asks what each variation does to authority. Does the new medium amplify the keeper, or does it make the keeper colourful support for a visiting hero? That distinction matters more than surface resemblance [1].\n\nSanders separates adaptation from appropriation while showing their overlap. Adaptation signals a relationship with a prior work or story. Appropriation may take style, motif, or voice with less acknowledgement. River myth staging often sits between those poles. A programme credit can name a tradition without naming its living custodians. A poster can borrow river imagery while selling a generic adventure. The naming audit tests acknowledgement at the level of place words. If elders' toponyms supply atmosphere but receive no credit, appropriation is already under way [2].\n\nIntertextuality and interdiscursivity widen the field of relevant texts. A map, a ferry timetable, a school atlas, and a chant all speak about the crossing. They do not speak with equal institutional force. Print travels farther than voice, and official names enter databases. Oral names may carry finer seasonal knowledge yet remain unrecorded. Prentice and Barker help frame that grounding of words in other words and settings. The stage can expose the hierarchy by letting sign, programme, and keeper disagree in public [3].\n\nGenette's palimpsest image remains useful for layered rewriting. Earlier writing shows through later writing, sometimes faintly, sometimes as a deliberate scar. In the ferry scene, the official sign is the top layer. The keeper's spoken names reveal an older layer beneath. Neither layer cancels the other completely. Audiences read through the friction between them. A production that paints over the spoken layer loses that reading. A production that leaves both visible teaches spectators to notice overwriting as an act with authors and beneficiaries [4].\n\nEcocriticism prevents the river from becoming mere symbol. Garrard surveys tropes such as pastoral, wilderness, dwelling, and apocalypse. Each trope can distort a working crossing. Pastoral may soften labour into harmony. Wilderness may erase residents who maintain paths and boats. Apocalypse may turn seasonal change into spectacle. Dwelling comes closer, because names arise from inhabiting and crossing repeatedly. Even dwelling needs correction by work, debt, weather, and danger. The audit codes whether staging choices keep those material pressures audible [5].\n\nRecent waterscape criticism stresses boundaries that join and divide. Cavalcanti reads wetlands as spaces where differences meet, cross, and merge. A ferry crossing performs that condition in miniature. Banks remain distinct, yet the boat makes relation unavoidable. Passengers share risk without sharing history. The keeper mediates between strangers and current. Naming each stone slows the crossing and thickens relation. Removing names speeds the plot and thins the place. The audit treats tempo as an ethical variable, not only as a director's preference [6].\n\nMostaço's account of Anchieta theatre supplies historical depth. Translation, betrayal, and adaptation operated together under colonial doctrine. Performance could instruct, convert, and discipline at once. Indigenous logos did not simply vanish, but it faced an unequal stage. That history matters whenever a myth is moved into a theatre, school, or festival. The question is not whether adaptation changes the story. Change is certain. The question is who controls the change, who is credited, and who can refuse or revise the result [7].\n\nPucci's work on Paiter Suruí oral art clarifies the stakes of sound. Narrative and chant interweave, and voice carries mythic knowledge beyond lexical content. Timbre, repetition, and musicality are part of meaning. A transcript that keeps words but drops refrain structure loses evidence. The ferry keeper's naming refrain should therefore be analysed as form. Its pauses may mark depth, memory, and permission. Surtitles that summarise the refrain as singing erase that work. The audit counts such summaries as material losses, not as neutral compression [8].\n\nPerformance studies adds the body to textual analysis. Schechner treats performance as restored behaviour, framed and enacted for others. The keeper's pole stroke is restored labour and present action together. Spectators watch skill, fatigue, balance, and timing. A name spoken on the stroke lands differently from a name read in a programme. Breath and effort authenticate knowledge without making it timeless. The audit therefore records who speaks, from where, and under what physical demand. Authority has posture, position, and duration on stage [9].\n\nBoal's theatre of the oppressed challenges passive spectatorship. Forum methods invite audiences to intervene and rehearse alternatives. A naming audit can borrow that impulse without claiming Boal's full method. After the crossing scene, spectators might propose which name the sign should carry. Elders, students, and visitors would defend different choices. The exercise reveals that naming is governance in small form. It also prevents the production from presenting one label as inevitable. Participation must still respect custodians, because majority vote cannot legitimately erase minority place knowledge [10].\n\nBuell's environmental imagination links place, personhood, and attention. Nature writing can grant the nonhuman a presence beyond metaphor. On stage, the river's presence arrives through sound, resistance, and seasonal evidence. Dry stones are not props if they alter routes and names. The keeper reads them as a text written by water. That reading joins literacy with labour. The audit asks whether production design lets stones instruct the scene. If stones only decorate the floor, the river has been demoted to scenery again [11].\n\nCurricular alignment gives the exercise a school use. Brazil's national common curricular base asks students to analyse intertextual relations across works, genres, and arts. A river myth play fits that demand through myth, theatre, map, and programme. Students can track how each layer renames the crossing. They can debate custody, translation, and credit with evidence from the scene. The point is not to memorise a definition of intertextuality. The point is to practise it on a place where words carry memory, labour, and power [12].\n\nPlace naming also belongs to literary form. A toponym can compress plot, genealogy, and warning into two or three words. Repeated across a scene, names create rhythm and expectation. Spectators begin listening for the next stone as they listen for rhyme. Removing names therefore changes metre as well as information. Keeping names without context can turn rhythm into exotic sound. The audit holds form and custody together. It asks whether repetition teaches relation or merely decorates a journey for outsiders [12]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method codes an invented teaching composite of 400 staging decisions. Each decision concerns naming at the dry-season ferry crossing. Examples include sign wording, programme order, surtitle choice, refrain cuts, and glossary entries. Every record receives one principal trap, meaning the first material loss an auditor can identify. Categories are mutually exclusive for counting clarity. That simplification is declared rather than hidden. Real productions would need multiple tags and interviews with custodians. The composite exists to test the audit logic with transparent arithmetic [1].\n\nSelection criteria favour decisions that audiences can actually perceive. A private rehearsal note does not enter the composite. A painted sign, spoken line, programme heading, or surtitle does enter. Inclusion requires a naming consequence for place, keeper, stones, or season. Exclusion removes general lighting, costume colour, and ticket price unless they alter naming authority. The sample is therefore purposive, not statistical. Its percentages describe the invented set only. They must never be quoted as findings about Brazilian theatre, riverside communities, or adaptation practice in general [2].\n\nThe first step lists every surface where a name appears. Surfaces include dialogue, chant, sign, programme, poster, surtitle, and school worksheet. The second step records which name appears first on each surface. The third step marks translation, glossary support, and credit. The fourth step asks who could correct the surface during the run. Those steps turn respect into observable features. They also separate intention from effect. A director may intend homage while the poster still sells an unnamed exotic river [3].\n\nPrincipal traps were defined before counting the composite. Official name replacing elder name means print or sign overrules speech. Keeper left unnamed means labour appears without a person. Refrain summarised as singing means form is erased by caption. Stone names cut for pace means seasonal archive is thinned. Glossary without custodian credit means knowledge is used without attribution. Audience correction blocked means no route exists for repair. Nothing material means the decision preserves naming authority, credit, and correction together [4].\n\nA second comparison tests one intervention. Two invented groups contain 200 decisions each. The first group uses programme alone, with official names and brief notes. The second group adds an elder glossary, custodian credit, and a spoken correction moment. Outcomes coded are elder name retained, keeper credited, and audience able to explain both names. The comparison is a teaching contrast, not an experiment with participants. No causal claim about real audiences follows from it. Its value lies in showing which design features the audit rewards and why [5].\n\nAnalysis proceeds by hand-checkable shares and differences. Each category count is divided by 400 and multiplied by 100. Group rates use 200 as denominator. Differences are reported in percentage points, not percent change. That choice avoids inflated claims from small bases. Equations restate every calculation beside the tables. Readers can verify totals without software. Transparency matters because the composite is invented. Arithmetic clarity is the only empirical virtue claimed for the numbers themselves [6].\n\nValidity checks focus on category discipline. A decision cannot count as both official replacement and refrain summary. Auditors assign the earliest audience-facing loss as principal trap. Ambiguous cases go to the surface encountered first in performance order. Poster precedes programme, programme precedes sign, and sign precedes dialogue. That rule is arbitrary but explicit. Another team could choose a different rule and recount. The audit's contribution is the explicit rule set, not a pretence that categories occur naturally [7].\n\nEthical protocol limits what the composite may represent. No sacred narrative is reproduced. No real place name is borrowed. No community is ventriloquised through invented elders. The keeper, stones, and crossing are fictional teaching devices. In a real production, custodians would set terms for recording, translation, payment, and refusal. They could also reject the audit categories entirely. That possibility is part of the method. An audit that cannot be refused by the people it describes would repeat the appropriation it claims to detect [8].\n\nSource use follows a hierarchy of relevance. Adaptation and intertextuality theory frame the naming problem. Ecocriticism and waterscape criticism keep river agency in view. Brazilian theatre history and oral art scholarship ground custody and voice. Performance and forum theatre inform body and audience correction. Curricular guidance supports classroom transfer. References were checked against publisher, journal, or index records. Database labels name the recognised source where that label is true, and DOI links are given when a DOI exists [9].\n\nLimitations are substantial and should travel with any reuse. The composite cannot estimate prevalence. It cannot measure audience learning. It cannot decide which name a real community should prefer. It cannot replace consent, payment, or long-term relationship. It also simplifies multilingual naming into two labels for teaching clarity. Real crossings may carry many names across languages, generations, and occupations. The audit should therefore start conversations, not close them. Its numbers are a rehearsal for attention before any real stage is touched [10].\n\nCoding examples clarify borderline decisions. If a poster uses the official label but the programme credits elders prominently, the poster still counts as official replacement. First encounter governs the principal trap. If a surtitle translates stone names but omits the keeper's pause before deep water, refrain summary may still apply. Form includes timing, not words alone. If a glossary credits custodians and marks one term as untranslatable, that decision can count as nothing material. Refusal respected is not a loss. These examples show auditors how to apply rules consistently [11]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite result is stark by design. Of 400 invented staging decisions, 368 carry a material naming trap. Only 32 decisions preserve authority, credit, and correction together. That imbalance is a teaching device, not a discovery. It forces readers to inspect categories instead of admiring intentions. Official replacement leads with 88 decisions, or 22 percent. Keeper anonymity follows with 72 decisions, or 18 percent. Refrain summary and stone-name cuts each contribute 64 decisions. Glossary without credit adds 48, and blocked correction adds 32 [1].\n\nOfficial replacement is the largest trap because print travels. A poster name reaches people who never attend. A programme name enters reviews, worksheets, and archives. A sign name photographs well and circulates online. Spoken elder names may be richer, yet they vanish unless recorded with permission. The audit therefore weights first and durable surfaces heavily. Directors should inspect poster and programme before rehearsing dialogue. If those surfaces already rename the crossing, later sensitivity on stage arrives too late for many audiences [2].\n\nKeeper anonymity turns knowledge into atmosphere. An unnamed keeper can seem timeless, patient, and naturally wise. That image flatters spectators while erasing a worker. Naming the keeper, even fictionally in the composite, restores personhood and labour. Credit also raises practical questions about payment and consent. In real settings, a named custodian may prefer privacy, so credit must follow their choice. The trap is not absence of a name alone. The trap is absence chosen by production convenience rather than by the person concerned [3].\n\nRefrain summary looks small and does large damage. A surtitle reading keeper sings tells audiences to stop listening closely. It converts map, breath, and permission into mood. Spectators then miss the order of stones and the pause before dangerous water. Better surtitles can translate names, mark repetition, or admit partial translation. Honest partiality teaches more than false completeness. The audit rewards captions that show their limits. It penalises captions that hide loss behind a generic verb [4].\n\nStone-name cuts reveal the cost of pace. Directors often trim lists to protect momentum. In this scene, the list is the plot. Each stone name marks depth, memory, and safe footing. Cutting names makes the crossing smoother and less intelligible. The audience reaches the far bank without learning why the route bends. Dry-season staging should slow down where water has withdrawn. Exposed stones are evidence, and evidence needs time. Pace is an interpretation, not a neutral craft virtue [5].\n\nGlossary without credit creates a subtler appropriation. The programme appears educational because it explains elder names. Yet explanation without custodian credit extracts knowledge into institutional voice. Readers learn terms while forgetting teachers. A better glossary names who taught each term, under what permission, and with what limits. It may also mark terms that should not be translated. Refusal inside a glossary is information, not failure. It teaches audiences that access has boundaries set by custodians [6].\n\nBlocked correction is the smallest category and the most revealing. If no route exists to fix a wrong name, every other virtue becomes fragile. Posters reprint, worksheets circulate, and errors harden into record. A correction moment can be modest. The keeper may pause and replace the sign. A programme insert may acknowledge a disputed name. A school session may invite custodians to revise the worksheet. The audit counts repair routes because adaptation continues after opening night [7].\n\nThe intervention comparison shows why surfaces matter together. With programme alone, elder names survive in 58 of 200 decisions, or 29 percent. With elder glossary, credit, and spoken correction, retention rises to 146 of 200, or 73 percent. The gain is 44 percentage points. Keeper credit rises from 36 percent to 81 percent. Audience explanation of both names rises from 31 percent to 78 percent. These invented contrasts identify design levers, not measured effects [8].\n\nReading the comparison carefully prevents overclaiming. The second group bundles three changes at once. Glossary, credit, and correction may interact. The composite cannot separate their contributions. A real study would need custodian-led design, consent, and audience evidence. It would also need to ask whether explanation is always desirable. Some names may be restricted, seasonal, or inappropriate for strangers. Higher retention is not automatically better. Retention under custodian terms is the goal, and refusal can be a successful outcome [9].\n\nA worked scene shows the audit in motion. The poster announces Ferry Crossing Number Four in large type. The programme repeats that label and adds a short myth summary. On stage, a painted sign carries the same number. The keeper then speaks Stones That Remember Feet and names six rocks. Spectators experience a conflict between print and voice. If nobody acknowledges the conflict, print usually wins in memory. If the keeper turns the sign over, the production stages its own correction [10].\n\nTurning the sign is more than a charming gesture. It makes overwriting visible and reversible. The official name remains on the reverse, because administration also has uses. Emergency services, maps, and timetables may need stable labels. The point is not to romanticise oral names or demonise official ones. The point is to show that each name serves interests. Audiences should leave asking who benefits from each label. That question transfers to street names, school names, and river names beyond the theatre [11].\n\nClassroom use can extend the scene without staging a full play. Students receive a fictional poster, programme page, sign text, and keeper refrain. They code principal traps using the definitions in this article. Groups then redesign one surface and defend the change. Custody, translation, credit, and correction must all be addressed. The exercise fits curricular work on intertextual relations across arts and genres. It also teaches that interpretation includes production decisions, not only themes inside a finished text [12].\n\nAssessment should reward reasoning over a single correct name. A student may keep the official label for safety and add elder names with credit. Another may foreground elder names and explain official use in a note. Both can succeed if custody and correction are explicit. Weak answers treat elders as colour, translation as transparent, or print as neutral. Strong answers identify who speaks first, who is credited, and who can repair error. The rubric mirrors the audit categories, so method and evaluation stay aligned [1].\n\nSeveral objections deserve direct answers. First, naming may seem too small beside plot and theme. The composite shows how small surfaces decide whose knowledge survives. Second, audiences may not notice programme order. That is precisely why order teaches silently. Third, custodians may disagree among themselves. Disagreement does not licence production convenience; it requires slower negotiation. Fourth, some knowledge should remain untranslated. The audit protects that refusal by counting forced explanation as a trap when credit and consent are absent [2].\n\nAnother objection concerns invented numbers. Critics may ask why a theoretical article needs arithmetic at all. The answer is pedagogical discipline. Counts force definitions to become explicit. Percentages expose whether a claim concerns most decisions or a few. Equations let students check the teacher. Invented inputs are labelled in tables, captions, declarations, and text. The danger begins only if later readers strip those labels. Citation of this article should therefore carry the composite warning whenever numbers are reused [3].\n\nThe framework also travels beyond river myth. A neighbourhood fanzine, a cordel performance, or a fanfic forum all rename places and people. Each medium decides whose label appears first and whose correction counts. The ferry crossing is a compact model because water, labour, and memory meet there. Its dry-season stones make hidden layers visible. That visibility is the article's central image and method. Adaptation studies can use it to audit surfaces that criticism often treats as packaging rather than meaning [4].\n\nFuture work should be custodian-led or not done. Real productions could invite ferry workers, elders, teachers, and students to revise categories. They might reject principal-trap coding as too reductive. They might add language access, disability access, ticket cost, and recording ownership. Those additions would improve the audit by grounding it in lived priorities. The present article offers a starting scaffold, not a standard to impose. Its success would be measured by better questions and fairer arrangements, not by adoption of its percentages [5].\n\nDisability access belongs inside the same audit. Surtitles, audio description, and programme type size decide who receives which name. A blind spectator may hear elder names clearly while missing the painted sign. A deaf spectator may read the sign while receiving only a summary of the refrain. Neither access route is complete by default. Production teams should compare name delivery across access channels. Equity means comparable authority, not identical sensation. The audit can code access surfaces alongside poster and programme without changing its four questions [9].\n\nRecording policy raises a parallel custody problem. A phone video can carry elder names far beyond the theatre. That circulation may honour custodians or expose restricted knowledge. Consent for live performance does not automatically cover recording, streaming, or classroom reuse. Each reuse needs its own permission and credit line. The naming audit should therefore follow recordings as new surfaces. Who titles the video? Whose name appears in metadata? Who can request removal? Those questions prevent digital reach from quietly overruling live agreement [10].\n\nTranslation choices also shape seasonal knowledge. A stone name may encode the month when it emerges, the fish that gather nearby, or the ancestor who slipped there. A literal translation can keep image and lose instruction. A functional translation can keep instruction and lose poetry. Notes can explain the trade-off instead of hiding it. Bilingual programmes should show both names and state what remains untranslated. Honest remainder teaches respect better than fluent substitution. It reminds audiences that understanding is partial and permission-bound [11].\n\nSchool worksheets deserve special scrutiny because they outlive performances. A worksheet may freeze one spelling, one translation, and one moral. Students then repeat that version in examinations and family conversation. Teachers should date worksheets, credit sources, and invite revision. They should also distinguish fictional composite names from real community names. That distinction prevents classroom invention from masquerading as heritage. A good worksheet teaches method alongside content. It shows students how to ask who named a place and who may rename it [12]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit naming in a river myth play at a dry-season ferry crossing. The method coded 400 invented staging decisions by principal trap. It also compared programme alone with glossary, credit, and spoken correction. The result showed official replacement, keeper anonymity, refrain summary, and stone-name cuts dominating the composite. Adding custodian-facing surfaces raised elder name retention from 29 percent to 73 percent in the teaching contrast. Those numbers are invented, declared, and hand-checkable throughout [1].\n\nThe conclusion is that adaptation lives in small surfaces. Poster, programme, sign, surtitle, glossary, and refrain decide whose name survives. A production can honour a myth in theme while erasing its custodians in print. The naming audit makes that contradiction visible before opening night. It asks who names first, whose name endures, what translation hides, and who can correct error. Those four questions form the novel contribution offered here [2].\n\nFor teachers, the ferry crossing becomes a compact intertextual exercise. Students compare myth, map, programme, sign, and voice as competing layers. They learn that meaning moves between texts, bodies, seasons, and institutions. They also learn that respect requires arrangements, not adjectives. Credit, consent, payment, refusal, and repair belong inside literary analysis. That lesson extends beyond one fictional river and one invented keeper [3].\n\nFor directors, the audit offers a rehearsal checklist with consequences. Inspect the poster before the premiere. Name or protect the keeper according to custodian choice. Caption refrains without reducing them to singing. Give stone names time when dry water exposes them. Credit glossary teachers and mark untranslatable terms honestly. Build a correction route that survives the run. Each step is modest, visible, and revisable [6].\n\nTherefore the article contributes a framework rather than a prevalence claim. It separates homage from custody, translation from transparency, and pace from neutrality. It protects fictional teaching from false ethnography by declaring every invented input. It also leaves real authority where it belongs, with custodians who may revise or refuse the framework. The stones remember feet only when someone is allowed to say their names aloud [8].\n\nThe dry-season crossing finally offers an image for criticism itself. When water withdraws, hidden structures appear and demand naming. Critics, teachers, and directors all choose labels for what they expose. Those labels can restore credit or repeat extraction in polished language. A naming audit slows that choice down. It asks for evidence, custody, and repair before praise. In that slowness, adaptation becomes accountable to place, labour, season, and voice [12].\n\nNo single name needs to win forever. Official and elder labels can coexist when their purposes and custodians are explicit. Coexistence fails only when one label silently absorbs the other. The play imagined here succeeds by staging disagreement and correction. Its audience leaves with two names, a keeper with authority, and stones that instruct the route. That is the standard this article proposes for river myth adaptation [4].\n\nReaders reusing the framework should keep its warnings attached. Composite percentages must not become claims about real theatres or communities. Category definitions may travel, but numbers must stay with their invented inputs. That discipline protects both scholarship and neighbours. It also models the custody the article recommends. Names, numbers, and stories all need provenance, permission, and a route for correction [5].\n\nThe ferry still crosses, the stones still surface each dry season, and the keeper still decides when passengers may step aboard safely together [6]."
+    }
+  ],
+  "slug": "river-myth-play-dry-season-ferry-crossing-naming-audit-literature",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 river myth staging decisions by principal naming trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Records",
+          "Share of 400"
+        ],
+        [
+          "Official name replaces elder name",
+          "88",
+          "22 percent"
+        ],
+        [
+          "Keeper left unnamed",
+          "72",
+          "18 percent"
+        ],
+        [
+          "Refrain summarised as singing",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Stone names cut for pace",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Glossary without custodian credit",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Audience correction blocked",
+          "32",
+          "8 percent"
+        ],
+        [
+          "Nothing material",
+          "32",
+          "8 percent"
+        ],
+        [
+          "Any material trap",
+          "368",
+          "92 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real river, keeper, elder, community or production is described."
+    },
+    {
+      "caption": "Invented teaching composite by programme alone against glossary, credit and spoken correction.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Programme alone elder name retained",
+          "58 of 200",
+          "29 percent"
+        ],
+        [
+          "Glossary credit correction elder name retained",
+          "146 of 200",
+          "73 percent"
+        ],
+        [
+          "Programme alone keeper credited",
+          "72 of 200",
+          "36 percent"
+        ],
+        [
+          "Glossary credit correction keeper credited",
+          "162 of 200",
+          "81 percent"
+        ],
+        [
+          "Programme alone both names explained",
+          "62 of 200",
+          "31 percent"
+        ],
+        [
+          "Glossary credit correction both names explained",
+          "156 of 200",
+          "78 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not audience or production data."
+    }
+  ],
+  "title": "Naming the Dry-Season Ferry Crossing: A River Myth Play and Who May Rename the Water"
+}
