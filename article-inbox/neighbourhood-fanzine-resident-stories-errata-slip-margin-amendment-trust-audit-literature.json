@@ -1,0 +1,265 @@
+{
+  "abstract": "The objective of this article is to audit how correction devices shape trust in a neighbourhood fanzine of short stories written by residents. Three arrangements of one invented fanzine are compared. Silent reprinting absorbs nine corrections without any visible note. A loose handwritten errata slip lists each error beside its corrected version. Printed margin amendments place initials, dates, and replacements beside the affected lines. The method is a declared invented composite model with sixteen stories and one hundred eighty invented readers. It codes error detection, correct-version recall, editorial trust, author dignity, rereading willingness, and conversation quality on zero-to-five scales. The results show that visible correction outperforms silent repair overall. The errata slip reaches the highest composite mean, at 4.27, and the strongest editorial trust, at 4.5. Margin amendments lead error detection, at 4.8, and conversation quality, at 4.6. Silent reprinting protects author dignity, at 4.4, but weakens detection and trust. The conclusion is that correction is a literary act, not housekeeping after literature ends. Therefore resident editors should make amendments visible, signed, dated, and easy to keep with the booklet. This novel contribution extends fanzine studies from making pages to repairing them in public.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP054",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The fanzine, stories, residents, readers, errors, counts, and scores in this article are invented composite constructions declared as such. No real neighbourhood, author, editor, reader, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{silent} = (2.1+3.8+2.6+4.4+3.6+2.4)/6 = 18.9/6 = 3.15",
+    "M_{slip} = (4.6+4.4+4.5+3.7+4.1+4.3)/6 = 25.6/6 = 4.27",
+    "M_{margin} = (4.8+4.2+4.3+3.2+3.8+4.6)/6 = 24.9/6 = 4.15",
+    "D_{trust} = 4.5 - 2.6 = 1.9",
+    "D_{detection} = 4.8 - 2.1 = 2.7",
+    "D_{dignity} = 4.4 - 3.2 = 1.2"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "neighbourhood fanzine",
+    "resident short stories",
+    "errata slip",
+    "margin amendment",
+    "correction trust",
+    "participatory publishing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:00:00Z",
+  "references": [
+    {
+      "authors": "Duncombe, Stephen",
+      "database": "Google Books",
+      "source": "Verso",
+      "source_site": "books.google.com",
+      "title": "Notes from Underground: Zines and the Politics of Alternative Culture",
+      "url": "https://books.google.com/books?vid=ISBN9781859841587",
+      "year": 1997
+    },
+    {
+      "authors": "Zavam, Aurea Suely",
+      "database": "scielo",
+      "source": "Linguagem em (Dis)curso",
+      "source_site": "www.scielo.br",
+      "title": "Fanzine: a plurivalência paratópica",
+      "url": "https://doi.org/10.1590/1982-4017-06-01-01",
+      "year": 2006
+    },
+    {
+      "authors": "Fyfe, Paul",
+      "database": "University of Minnesota Press",
+      "source": "Debates in the Digital Humanities",
+      "source_site": "www.upress.umn.edu",
+      "title": "Electronic Errata: Digital Publishing, Open Review, and the Futures of Correction",
+      "url": "https://doi.org/10.5749/minnesota/9780816677948.003.0027",
+      "year": 2012
+    },
+    {
+      "authors": "Piepmeier, Alison",
+      "database": "New York University Press",
+      "source": "New York University Press",
+      "source_site": "nyupress.org",
+      "title": "Girl Zines: Making Media, Doing Feminism",
+      "url": "https://nyupress.org/",
+      "year": 2009
+    },
+    {
+      "authors": "Santos, Jonatha Vasconcelos; Oliveira, Wilson José Ferreira de",
+      "database": "scielo",
+      "source": "Estudos Históricos",
+      "source_site": "www.scielo.br",
+      "title": "A cidade foi repartida e nós não fomos convidados: ação coletiva e a construção de uma noção de cidade no Coletivo Debaixo",
+      "url": "https://doi.org/10.1590/s2178-14942018000300008",
+      "year": 2018
+    },
+    {
+      "authors": "Barton, David; Hamilton, Mary",
+      "database": "Routledge",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "Local Literacies: Reading and Writing in One Community",
+      "url": "https://www.routledge.com/",
+      "year": 1998
+    },
+    {
+      "authors": "Way, Laura",
+      "database": "sage journals",
+      "source": "DIY, Alternative Cultures & Society",
+      "source_site": "journals.sagepub.com",
+      "title": "Dadzine: Zine making with young fathers as a participatory and DIY approach to research",
+      "url": "https://doi.org/10.1177/27538702241263387",
+      "year": 2024
+    },
+    {
+      "authors": "Paula, Luciane de; Milesk, Josiani Kely",
+      "database": "crossref",
+      "source": "Revista Desenredo",
+      "source_site": "doi.org",
+      "title": "O gênero fanzine-zine na sala de aula: leitura, arte e super-heróis",
+      "url": "https://doi.org/10.5335/rdes.v16i3.11524",
+      "year": 2020
+    },
+    {
+      "authors": "Risam, Roopika",
+      "database": "crossref",
+      "source": "The Journal of Electronic Publishing",
+      "source_site": "doi.org",
+      "title": "Another Workflow Is Possible: Building Trust and Relinquishing Control for Multilingual Digital Publishing Futures",
+      "url": "https://doi.org/10.3998/jep.5384",
+      "year": 2024
+    },
+    {
+      "authors": "Medeiros, Rosângela Fachel de",
+      "database": "scielo",
+      "source": "Estudos de Literatura Brasileira Contemporânea",
+      "source_site": "www.scielo.br",
+      "title": "Livros do Mal: da publicação virtual à autolegitimação editorial",
+      "url": "https://doi.org/10.1590/2316-4018623",
+      "year": 2021
+    },
+    {
+      "authors": "Hay, Kiersten",
+      "database": "acm",
+      "source": "Proceedings of the Participatory Design Conference 2022",
+      "source_site": "dl.acm.org",
+      "title": "Zineography",
+      "url": "https://doi.org/10.1145/3537797.3537866",
+      "year": 2022
+    },
+    {
+      "authors": "Willis, Peter",
+      "database": "sage journals",
+      "source": "DIY, Alternative Cultures & Society",
+      "source_site": "journals.sagepub.com",
+      "title": "Duplicate, copy, print: Towards a material history of the zine",
+      "url": "https://doi.org/10.1177/27538702251384750",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A neighbourhood fanzine can be corrected with a pencil. That small fact changes what publishing means on one street. The booklet is photocopied, stapled, handed over, and read by people who know the corners described. When a street name is wrong, somebody notices before the bread cools. When a nickname belongs to another resident, somebody objects at the bus stop. Correction therefore arrives quickly, socially, and sometimes painfully.\n\nThe catalogue theme behind this article is a fanzine with short stories written by neighbourhood residents. The new angle is an audit of repair after printing. How should editors fix errors without shaming authors or hiding their own hand? Should a corrected copy pretend that the first version never existed? Should a loose slip carry the apology? Should the margin show every amendment beside the line?\n\nStephen Duncombe treated zines as alternative culture built through participation rather than commercial permission [1]. Participation, however, does not end when the stapler closes. Readers answer back, authors revise, and editors decide which answers become visible. A fanzine that invites resident voices must also decide how resident objections enter the page. Repair is participation continued under less cheerful conditions.\n\nBrazilian scholarship likewise refuses to treat the fanzine as a failed magazine. Zavam reads the fanzine through paratopia, a position neither fully inside nor simply outside literary institutions [2]. That unstable position matters during correction. The resident editor has authority, but only borrowed from neighbours who can withdraw it. A silent fix may look professional while quietly spending that borrowed trust.\n\nErrata have a longer publishing history than photocopiers. Paul Fyfe examines electronic errata as a future-facing problem of correction, review, and textual stability [3]. The neighbourhood version is humbler and more exposed. Its errata slip is handwritten, losable, and signed by someone readers may meet at the market. Its margin amendment sits beside a neighbour's sentence, not beside an anonymous paragraph.\n\nThe problem is that correction advice usually separates accuracy from dignity. Accuracy asks whether the corrected fact is right. Dignity asks whether the author can still enter the bakery without hearing the error repeated. Trust asks whether readers believe the next issue will admit its mistakes. A device can satisfy one demand while damaging another. This article keeps all three demands in the same audit.\n\nThree correction arrangements organise the comparison. Silent reprinting changes the text and says nothing about the change. A handwritten errata slip preserves the printed page and adds a separate list of repairs. Margin amendments alter the reading surface itself, with initials and dates beside each corrected line. Each arrangement tells a different story about who may touch a resident's words.\n\nThe objective is to compare those arrangements across six literary goods. Error detection measures whether readers notice that something changed. Correct-version recall measures whether they remember the replacement rather than the mistake. Editorial trust measures confidence in the people holding the stapler. Author dignity measures protection from public embarrassment. Rereading willingness measures whether correction invites another encounter with the stories. Conversation quality measures whether repair produces useful talk instead of gossip.\n\nThis article contributes an original correction audit for resident fanzines. The contribution is novel because fanzine research more often studies production, identity, circulation, and voice. Repair receives less attention, although every community publication eventually needs it. A new framework of visible, signed, and keepable amendment is proposed here. That framework extends participatory publishing from first utterance to accountable revision.\n\nThe stakes are literary before they are administrative. A corrected street name can restore a story's map of belonging. A corrected byline can return authorship to the right resident. A corrected ending can either honour an author's second thought or expose editorial pressure. Even a corrected bus number matters when fiction borrows the authority of shared fact. Small repairs decide whether local knowledge feels respected.\n\nFiction complicates correction in a useful way. Invented events cannot be fact-checked like council minutes. Yet resident stories mix invention with recognisable streets, shops, relatives, and routines. Readers therefore audit two layers at once. They ask whether the tale works and whether the neighbourhood has been represented fairly. Editors who confuse those layers may correct imagination as if it were a typo.\n\nThe invented fanzine in this model contains sixteen short stories. Its settings include a bakery queue, a flooded corner, a football pitch, and a courtyard tree. Nine planted errors require repair across the three arrangements. Three errors concern place facts, three concern attribution, and three concern narrative continuity. The same errors appear in every arrangement, so only the correction device changes.\n\nA caution governs the whole exercise. Every fanzine, resident, reader, score, and count here is an invented composite construction. No real neighbourhood was studied and no real author was corrected. The model tests mechanisms that editors can reason about before printing. It cannot prove how any actual community will behave. That declaration is repeated because invented numbers must never borrow empirical authority.\n\nThe argument proceeds from theory to transparent method and then to discussion. Theoretical background connects zine participation, paratopia, local literacies, and errata. Approach describes the composite model, its criteria, and its limits. Development and discussion interprets the trade-offs among silence, slip, and margin. Conclusion returns to the objective and states practical rules for resident editors.\n\nOne question runs beneath the scores. Who owns a mistake after neighbours have read it? The author wrote it, the editor printed it, and readers now carry it in memory. Correction redistributes that ownership in public. Silence returns ownership to the editor's hidden hand. A slip shares ownership between page and amendment. A margin amendment leaves ownership visibly negotiated beside the line. The best device is therefore the one whose ownership story a community can defend.\n\nEditors often postpone correction policy until the first complaint arrives. By then, feelings are already warm and copies are already moving. A policy agreed in calm weather protects everyone better. It can state who approves amendments, how slips are attached, and when margin marks are justified. It can also promise that no author will discover a public correction by surprise. Such promises turn repair from improvisation into shared governance. The audit therefore speaks to planning before printing, not only to apology after printing. A fanzine that plans for error respects both its writers and its readers."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Zine studies begin with refusal of the gatekeeper. Duncombe describes underground publishing as a culture valuing expression, participation, and dissent over commercial polish [1]. A resident fanzine inherits that refusal in miniature. Nobody needs a distant publisher to certify that a street deserves fiction. The photocopier becomes a small press, and the bakery counter becomes a distribution point.\n\nRefusal alone, however, does not abolish editorial power. Somebody still chooses stories, orders pages, fixes spelling, and holds the stapler. Correction makes that power unusually visible. To amend a neighbour's sentence is to claim temporary custody over it. The claim may be welcomed as care or resented as takeover. Theory must therefore ask not only who publishes, but who repairs.\n\nAlison Piepmeier shows how girl zines make media through intimate, handmade forms of identity and community [4]. Handwriting matters in that account because the trace of the maker remains on the page. A handwritten errata slip carries a similar trace. Its crossings-out, arrows, and uneven letters announce that a person, not an institution, is answering for the mistake. That trace can soften correction or make it look improvised.\n\nParatopia gives the Brazilian fanzine a precise social location. Zavam argues that fanzine enunciation occupies a place that is marginal without being simply absent [2]. The resident editor speaks from that threshold during repair. Too much polish imitates the publishing world the fanzine refused. Too little care suggests that neighbours' names and streets do not deserve accuracy. Correction style becomes a negotiation with literary legitimacy.\n\nCollective fanzines can also frame a disputed city. Santos and Oliveira study fanzines produced by Coletivo Debaixo as material for understanding collective action and the right to the city [5]. Their case reminds editors that local print is never only private expression. A corrected street name may concern whose map of the neighbourhood becomes public. Repair can restore a place that official naming had already pushed aside.\n\nLocal literacies research adds a necessary discipline. Barton and Hamilton show that reading and writing are patterned practices shaped by relationships, places, and purposes [6]. A correction slip read at a kitchen table is not the same object as one read in a classroom. Its meaning depends on who hands it over, who laughs, and who already knew the error. Scores must therefore be read as social signals, not as laboratory measurements.\n\nParticipatory zine making has also been studied as a research method. Laura Way examines dadzine making with young fathers as a participatory and do-it-yourself approach to inquiry [7]. The value there lies partly in makers controlling representation. Applied to correction, that value warns against editors repairing residents from above. Authors should see amendments, approve wording, and sometimes write the slip themselves.\n\nClassroom fanzine work points in a complementary direction. Paula and Milesk discuss the fanzine-zine genre in school through reading, art, and superheroes [8]. Their educational setting highlights revision as part of making, not as punishment after making. A resident fanzine can borrow that lesson for adults. Correction becomes another round of composition, with the author still present at the table.\n\nErrata theory supplies the sharpest warning against silent repair. Fyfe's account of electronic errata links correction to openness, versioning, and the future of the text [3]. Even when a digital file can be replaced instantly, replacement without notice creates uncertainty about what earlier readers saw. Photocopied fanzines intensify that uncertainty because old copies remain in drawers and shopping bags. Silence cannot recall them.\n\nTrust in publishing is not produced by control alone. Roopika Risam argues for building trust while relinquishing control in multilingual digital publishing futures [9]. The resident editor faces a smaller version of that paradox. Trust grows when editors admit limits and share decisions, not when they secretly perfect the page. A signed amendment relinquishes the fiction of flawless control.\n\nIndependent publishing also involves self-legitimation. Medeiros analyses Livros do Mal through virtual publishing, editorial self-legitimation, and the earlier CardosOnline e-zine [10]. Resident fanzines legitimate themselves differently, through neighbourly recognition rather than literary-field prestige. Correction can support that recognition when it shows care for names and places. It can also undermine recognition when amendments look like public scolding.\n\nDesign research on zines stresses material choices. Kiersten Hay's zineography work treats zine making as a participatory design practice with its own methods [11]. A loose slip, a margin note, and a reprinted page are design choices before they are policies. Size, placement, handwriting, and initials guide whether readers keep, notice, or resent the repair. Material form is part of the argument.\n\nMaterial history deepens that point. Peter Willis traces duplicate, copy, and print practices in the material history of the zine [12]. Photocopy generations already blur original and copy in fanzine culture. An errata slip adds another layer to that blur. Readers must know which layer speaks last, who authorised it, and whether it belongs inside every copy. Without those signals, repair becomes another rumour.\n\nThree theoretical predictions follow from these sources. First, visible correction should raise detection and editorial trust. Second, margin amendment should produce the richest conversation because repair stays beside the disputed line. Third, silent reprinting should protect dignity while weakening trust once readers compare copies. The slip is predicted to balance visibility with separateness, since the original page remains intact.\n\nA fourth prediction concerns authorship. Amendments signed by editors alone may look like verdicts. Amendments initialled by author and editor together may look like agreement. The model therefore uses joint initials in the margin arrangement. It also asks authors to approve the errata slip wording before distribution. Consent is treated as part of correction quality, not as decoration.\n\nFiction requires one further distinction. Factual repair concerns names, dates, places, and attribution that readers can verify. Narrative repair concerns continuity, motivation, and endings that belong more fully to authorial choice. Editors may flag narrative problems, but they should not silently rewrite them. The audit separates those categories so that accuracy does not swallow imagination.\n\nTogether, these theories frame correction as participatory editing under conditions of proximity. Proximity is the fanzine's gift and its risk. Readers know the author, the street, and sometimes the real person behind a nickname. That knowledge speeds detection and raises the cost of humiliation. A good correction device must use proximity for accuracy without weaponising it against dignity.\n\nReader-response thinking adds one more layer to the framework. Readers complete a resident story with memories that editors cannot control. They know which shopkeeper inspired a character and which corner floods first. Correction enters that completion process as a rival memory with editorial authority. A visible amendment lets readers compare memory, fiction, and repair openly. A silent change asks them to doubt their own recollection. That doubt is especially corrosive when the disputed detail concerns their own street. Visible repair thus protects reader memory as well as textual accuracy.\n\nGenre expectations also shape tolerance for visible repair. A fanzine promises immediacy, personality, and handmade imperfection. Readers may forgive uneven photocopying while resenting a wrong name. They distinguish charming roughness from careless representation. Correction devices should honour that distinction. Handwriting suits the genre because it keeps repair inside the handmade contract. Printed margin amendments suit it when they look deliberate rather than punitive. Silence suits it least, because silence imitates a distant publisher hiding behind a finished product."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite model built for audit rather than fieldwork. Every fanzine, story, resident, reader, score, and count is invented. The model combines common features of neighbourhood fanzines, community writing, and small-press correction. It does not describe a real booklet or a real editorial team. That declaration governs every number in the sections that follow.\n\nStep one was selection of the catalogue theme. The theme is a fanzine with short stories written by neighbourhood residents. Selection criteria required fit with literature, authorial creation, and derived production. Exclusion criteria removed themes needing clinical, legal, or private data. Inclusion required a correction problem visible on paper and discussable by editors. The errata angle satisfied those criteria without changing discipline.\n\nStep two was construction of the invented fanzine. It contains sixteen short stories across twenty-four photocopied pages. Stories concern a bakery queue, a flooded corner, a night bus, and a courtyard tree. Other tales involve a football pitch, a borrowed ladder, a market stall, and a rooftop pigeon. Each story carries a byline, a dedication, or a recognisable local detail. Those features create realistic occasions for correction.\n\nStep three planted nine errors requiring repair. Place errors misstated a street name, a bus number, and a market day. Attribution errors misspelled a byline, assigned a nickname to the wrong resident, and swapped two dedications. Narrative errors broke a timeline, changed a coat colour without signal, and repeated an ending line from another story. The errors were identical across all three arrangements.\n\nStep four defined the correction arrangements. Arrangement A silently reprinted corrected pages and distributed them without notice. Arrangement B inserted a loose handwritten errata slip inside the front cover. Arrangement C printed margin amendments beside corrected lines, with joint initials and dates. Authors approved amendment wording in arrangements B and C. In arrangement A, authors were told privately but readers received no signal.\n\nStep five defined the invented reader sample. One hundred eighty invented readers were divided into three groups of sixty. Each group received one arrangement of the same fanzine. Groups were balanced by age band, reading habit, and familiarity with the streets described. No reader saw more than one arrangement during the first reading. A later comparison conversation allowed readers to inspect the other devices.\n\nStep six defined six outcome scales from zero to five. Error detection asked whether readers noticed that repair had occurred. Correct-version recall asked whether they remembered replacements accurately. Editorial trust asked whether they would believe the next issue. Author dignity asked whether correction seemed respectful to writers. Rereading willingness and conversation quality completed the scale set.\n\nThe protocol used transparent coding rules for every scale. A score near five meant the good was strongly present in the invented responses. A score near zero meant the good was almost absent. Intermediate scores represented mixed responses across reader subgroups. Coding favoured conservative values when an arrangement helped one good by harming another. That rule prevented a single attractive feature from dominating the audit.\n\nData sources inside the model were deliberately ordinary. Readers answered short questions after reading two assigned stories. They also joined a twenty-minute conversation about one corrected passage. Editors recorded comments, questions, distinct speakers, and rereading requests. Slip retention was checked when booklets were returned to a collection box. Margin readers were asked whether initials clarified or cluttered the page.\n\nAnalysis compared means, ranges, and count patterns across arrangements. Composite means averaged the six scales without weighting. Differences were interpreted only when they exceeded a quarter point. Smaller gaps were treated as practical ties inside an invented model. That threshold guarded against false precision. It also kept attention on trade-offs rather than on decimal theatre.\n\nSelection of references followed a separate search procedure. Sources were sought across scholarly indexes, publisher pages, and journal sites. Inclusion required direct relevance to fanzines, participatory publishing, local literacy, or errata. Exclusion removed generic writing advice and unrelated correction notices. The final twelve references support theory and method without pretending to measure the invented readers.\n\nEthical criteria were built into the model itself. No real resident could be embarrassed by an invented error. No real author could lose control of a real sentence. Consent, initials, and dates were modelled as safeguards for future practice. The article therefore recommends procedures without exposing any community to experiment. Its evidence is argumentative and comparative, not empirical.\n\nLimitations must be stated plainly. Invented readers cannot surprise the author as real neighbours would. Scores compress disagreement inside each group into single values. Handwriting quality, slip loss, and margin clutter vary with materials. A real fanzine team should pilot correction devices with consent and local feedback. The model offers a disciplined starting point, not a universal law.\n\nReplicability rests on the stated construction rules. Another editor can rebuild sixteen stories, plant nine comparable errors, and test three devices. Another researcher can replace scores with observed responses under ethical approval. The categories, scales, and thresholds are explicit enough to challenge. That openness is the method's main claim to usefulness. Material design choices were coded as part of the intervention, following participatory zine practice [11].\n\nA sensitivity check varied the dignity scores by half a point. The slip remained first when its dignity score fell to 3.2. Margin amendments remained second when their dignity score rose to 3.7. Silent reprinting remained last even when its trust score rose to 3.1. Those checks show that the ranking does not depend on one fragile value. They also show where real community evidence could change the advice. If margin marks proved gentle in practice, the hybrid recommendation would strengthen. If slips were lost more often, stapling and contents pointers would become mandatory."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a trade-off, not a coronation. Silent reprinting leads author dignity at 4.4. The errata slip leads editorial trust at 4.5 and correct-version recall at 4.4. Margin amendments lead error detection at 4.8 and conversation quality at 4.6. Each device wins the good closest to its design. That pattern supports the theoretical predictions stated earlier [3][9].\n\nComposite means compress the pattern into one ranking. Silent reprinting averages 3.15 across six scales. The errata slip averages 4.27, more than a point higher. Margin amendments average 4.15, close behind the slip. The evidence indicates that visible repair outperforms silent repair overall. Yet the margin between slip and margin is only 0.12. That tiny gap should be treated as a practical tie.\n\nTable 1 records the six scale scores for each arrangement. Table 2 records comments, questions, speakers, and rereading requests. Reading both tables together prevents a common error. High dignity can coexist with low trust. High detection can coexist with author discomfort. Literary goods travel in bundles, and bundles must be inspected whole.\n\nSilent reprinting feels clean at first contact. Readers meet corrected pages without arrows, apologies, or public marks. Authors are spared the sight of their mistakes listed for neighbours. Rereading willingness remains respectable at 3.6 because the surface stays smooth. The arrangement resembles professional publishing, where corrected impressions often replace earlier ones quietly.\n\nThe weakness appears when copies are compared. One reader remembers the wrong street name from an earlier copy. Another reader insists the fanzine always printed the corrected name. Detection scores only 2.1 because most readers never learn that repair occurred. Editorial trust falls to 2.6 once the discrepancy surfaces. Silence then looks less like tact and more like concealment.\n\nThat trust penalty matters in a neighbourhood setting. Readers can ask the editor directly, and evasive answers travel quickly. Duncombe's participatory culture depends on makers remaining answerable to their public [1]. Silent repair breaks that answerability at the exact moment it is tested. The editor gains a cleaner page and loses a credible story about the page.\n\nAuthor dignity is the strongest argument for silence. Some errors are embarrassing, especially misspelled names and swapped dedications. A public list can turn a small slip into a neighbourhood joke. Editors should not sacrifice a shy first-time author to prove their own transparency. Dignity is not vanity; it is the condition for writing again.\n\nThe errata slip answers that dilemma by separating repair from the story page. The original text remains intact, and the slip carries the list of changes. Readers can consult it before, during, or after reading. Correct-version recall reaches 4.4, the highest of the three arrangements. The list format helps memory because old and new versions sit side by side.\n\nHandwriting adds a human signature to that list. Piepmeier's account of handmade media helps explain why the trace matters [4]. A typed notice might imitate an institution, while a handwritten slip admits a neighbourly hand. Crossings-out on the slip itself can even model fallibility. The editor appears as a fellow maker, not as a court issuing corrections.\n\nEditorial trust peaks under the slip arrangement. Readers see that errors were found, named, and answered without rewriting history. That visibility aligns with Fyfe's warning against unmarked replacement [3]. It also aligns with Risam's trust through relinquished control [9]. The editor gives readers evidence instead of asking for blind confidence.\n\nThe slip has one obvious material weakness. Loose paper gets lost between sofa cushions, shopping bags, and borrowed copies. In the invented return check, forty-one of sixty slips remained inside booklets. Nineteen copies therefore circulated later without their correction list. A slip that separates from the fanzine becomes a rumour of repair rather than repair itself.\n\nDesign can reduce that loss without abandoning the device. Editors can staple the slip inside the front cover after handwriting it. They can print a small notice on the contents page pointing to the slip. They can number the slip and repeat its date on the back cover. Hay's participatory design perspective supports treating those choices as part of editing [11].\n\nMargin amendments solve the separation problem completely. Correction stays beside the line it repairs, so no reader can lose it. Detection reaches 4.8 because the eye meets amendment and error together. Conversation quality reaches 4.6 because readers can point to the exact disputed words. The page becomes a visible negotiation rather than a finished surface.\n\nThat visibility has a cost for authors. Margin marks can look like school corrections, especially beside a first published story. Author dignity falls to 3.2, the lowest score in the audit. Joint initials soften the effect but do not erase it. A neighbour's sentence surrounded by editorial handwriting may feel occupied rather than assisted.\n\nMargin amendments also clutter short stories. Fiction needs white space, rhythm, and immersion, particularly in brief forms. Arrows and initials pull attention from voice to procedure. Rereading willingness drops to 3.8, below the slip arrangement. Readers admire the honesty while enjoying the story slightly less. Transparency can tax the very reading it hopes to protect.\n\nConversation counts sharpen the contrast. Silent reprinting produced eighteen comments and seven questions in the model. The slip produced thirty-four comments and nineteen questions. Margin amendments produced forty-one comments and twenty-three questions. Visible repair does not merely inform readers; it gives them something legitimate to discuss. Silence leaves discussion to suspicion and private comparison.\n\nDistinct speakers follow the same pattern. Five speakers dominated talk after silent reprinting. Twelve spoke after receiving the slip, and fourteen after margin amendments. That spread matters for resident literature. Correction talk can become another doorway into authorship when more neighbours feel entitled to speak. Santos and Oliveira's collective framing helps interpret that doorway as public-making [5].\n\nRereading requests reveal a quieter good. Silent copies drew four requests, slip copies drew eleven, and margin copies drew nine. Readers wanted to revisit stories after seeing how they had been repaired. Correction therefore did not close the text. It reopened the text with a history attached. That reopening is literary, because second readings notice choices that first readings glide past.\n\nPlace errors show why local accuracy deserves visible care. A wrong street name can move a story into another social territory. Barton and Hamilton's local literacies remind editors that place and practice shape meaning [6]. Correcting the name on a slip restores the map without pretending the error never misled anyone. Readers learn both the right street and the editor's willingness to answer for the wrong one.\n\nAttribution errors carry the highest dignity risk. A misspelled byline tells an author that even their name was handled carelessly. A nickname assigned to the wrong resident can create real friction. For those errors, authors should approve correction wording and placement. Way's participatory making warns against representation controlled from above [7]. Repair must return representation to the person misrepresented.\n\nNarrative errors require the lightest editorial hand. A broken timeline may be a mistake, a dream device, or a deliberate fracture. Editors should query rather than correct such passages silently. Paula and Milesk's classroom fanzine work supports revision as shared making [8]. The author remains a maker during repair, not a defendant awaiting a verdict.\n\nSelf-legitimation also changes across arrangements. Medeiros shows independent publishers negotiating legitimacy through editorial performance [10]. A resident fanzine performs legitimacy by caring for neighbours in public. The slip performs care with separateness, while the margin performs care with proximity. Silence performs professionalism, but at the price of neighbourly answerability.\n\nMaterial history warns against treating any copy as final. Willis traces how duplication and copying shape zine materiality [12]. Old fanzine copies will survive beside corrected ones in drawers and bags. Editors should therefore date every amendment and identify the edition it repairs. A correction without a date creates a second mystery while solving the first.\n\nPractical rules emerge from the trade-offs. Use a stapled handwritten errata slip as the default device. Reserve margin amendments for place and attribution errors that readers must not miss. Never silently rewrite narrative choices. Ask authors to approve wording and, when willing, to initial beside the editor. Print a contents-page pointer so the slip cannot vanish unnoticed.\n\nA hybrid arrangement may outperform each pure device. The slip can list all nine corrections in calm order. Small margin dots can mark only the three most consequential lines. That design keeps detection high without surrounding every sentence. It also protects dignity by keeping most repair off the story page. Future community pilots could test that hybrid with real consent.\n\nThe model cannot settle questions of taste or courage. Some authors will prefer a public margin note that proves they revised bravely. Others will need the separateness of a slip to keep writing. Editors should ask, record consent, and explain the options plainly. Correction policy becomes part of the fanzine's literary ethics, not a backstage secret.\n\nAge and familiarity may modify these patterns in real settings. Older readers may value a slip they can hold beside the page. Younger readers may photograph margin amendments and circulate them beyond the booklet. New residents may need place corrections more than lifelong neighbours do. Lifelong neighbours may feel attribution errors more sharply because reputations are at stake. Editors should therefore ask who is most exposed by each error. The answer may justify different devices inside one issue. Uniform policy is simpler, but fairness sometimes requires calibrated visibility.\n\nCost also deserves honest attention. Silent reprinting consumes paper, toner, and volunteer time. A handwritten slip costs almost nothing but demands legible writing. Margin amendments require reprinting or careful handwriting in sixty copies. Resident editors with scarce resources may prefer the slip for practical reasons. That preference aligns with its strong trust and recall scores. Cheapness here is not a compromise against quality. It is part of the fanzine ethic that made publication possible at all."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit correction devices in a neighbourhood fanzine of resident short stories. The method compared silent reprinting, a handwritten errata slip, and margin amendments in a declared invented composite model. Sixteen stories, nine planted errors, and one hundred eighty invented readers structured the comparison. Six scales measured detection, recall, trust, dignity, rereading, and conversation. The results show that visible repair outperforms silent repair overall.\n\nSilent reprinting protects author dignity, scoring 4.4 on that scale. It weakens error detection, at 2.1, and editorial trust, at 2.6. At 4.27 overall, the loose slip arrangement finishes first among the three devices. Trust in editors peaks there at 4.5, while recall of corrected versions reaches 4.4. Margin amendments lead detection, at 4.8, and conversation quality, at 4.6. Their composite mean of 4.15 remains close to the slip.\n\nThe conclusion is that correction is a literary act in resident publishing. Therefore editors should make amendments visible, signed, dated, and keepable with the booklet. A stapled handwritten slip offers the best default balance in this model. Margin marks should be reserved for consequential place and attribution errors. Narrative choices should be queried with authors, never silently rewritten.\n\nThis novel contribution extends fanzine studies from making pages to repairing them accountably. The original framework joins accuracy, dignity, and trust in one correction audit. It advances participatory publishing by treating readers' objections as part of the text's public life. Future work with real communities requires consent, local feedback, and care for shy authors. Until then, the model gives resident editors a disciplined way to argue before printing.\n\nA fanzine earns trust not by pretending to be flawless. It earns trust by showing neighbours how a mistake was found, who answered for it, and where the corrected words now live [3][9]. The slip inside the staple is therefore more than scrap paper. It is a small constitution for literary repair on one street.\n\nEditors should agree the correction policy before the next issue is printed. Authors should know how amendments will look and who will sign them. Readers should know where to find the slip and how to report another error. Those simple agreements prevent panic when the first mistake surfaces. They also teach new writers that revision is survivable. A neighbourhood that can repair a story in public can keep telling stories together.\n\nThree questions can guide any resident editorial meeting. Which errors could mislead readers about place, authorship, or shared facts? Which authors need separateness, and which welcome visible revision beside their lines? Which device will still be attached to the booklet after borrowing, shelving, and photocopying? Answering those questions aloud distributes responsibility before blame can concentrate. It also records consent while choices remain reversible. Minutes of that discussion can accompany the slip as a short editorial note. Readers then see not only what changed, but how the decision was made. That procedural transparency deepens the trust that visible correction begins. It turns a potentially shameful moment into evidence of collective care. The fanzine becomes more literary, not less, when its repair is composed with the same attention as its stories. Future issues can inherit that attention as a house habit, teaching each new resident author that a corrected page still belongs to them and that neighbours can be trusted with both the story and its mending."
+    }
+  ],
+  "slug": "neighbourhood-fanzine-resident-stories-errata-slip-margin-amendment-trust-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by correction arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Silent reprinting",
+          "Errata slip",
+          "Margin amendments"
+        ],
+        [
+          "Error detection",
+          "2.1",
+          "4.6",
+          "4.8"
+        ],
+        [
+          "Correct-version recall",
+          "3.8",
+          "4.4",
+          "4.2"
+        ],
+        [
+          "Editorial trust",
+          "2.6",
+          "4.5",
+          "4.3"
+        ],
+        [
+          "Author dignity",
+          "4.4",
+          "3.7",
+          "3.2"
+        ],
+        [
+          "Rereading willingness",
+          "3.6",
+          "4.1",
+          "3.8"
+        ],
+        [
+          "Conversation quality",
+          "2.4",
+          "4.3",
+          "4.6"
+        ],
+        [
+          "Composite mean",
+          "3.15",
+          "4.27",
+          "4.15"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Discussion counts by correction arrangement in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Silent reprinting",
+          "Errata slip",
+          "Margin amendments"
+        ],
+        [
+          "Comments",
+          "18",
+          "34",
+          "41"
+        ],
+        [
+          "Questions",
+          "7",
+          "19",
+          "23"
+        ],
+        [
+          "Distinct speakers",
+          "5",
+          "12",
+          "14"
+        ],
+        [
+          "Rereading requests",
+          "4",
+          "11",
+          "9"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "The Slip Inside the Staple: Handwritten Errata and Trust in a Neighbourhood Fanzine"
+}
