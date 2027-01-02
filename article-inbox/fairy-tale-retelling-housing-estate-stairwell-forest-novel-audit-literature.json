@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to examine how a fairy tale can be retold as a novel set in a housing estate without reducing the estate to modern scenery. The method is a theoretical comparison of three declared invented designs for the same eighteen-chapter story: direct substitution of tale props, structural transposition of narrative functions and social causes, and a counter-tale in which residents contest events and meaning. Six scales code recognisability, estate specificity, character agency, social causality, intertextual tension, and ending earnedness, supported by counts of props, stairwell scenes, neighbour motives, decisions, socially caused chapters, and contested versions. The result shows structural transposition leading with a composite mean of 4.52, ahead of the counter-tale at 4.38 and direct substitution at 3.18, while direct substitution keeps the clearest recognition and the counter-tale leads in agency and tension. The conclusion is that strong retelling preserves tale pressure, rebuilds causes through rent, work, repair, and access, and lets residents answer the inherited story.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP050",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented housing estate novel model and its coding rules are fully described in the article itself.",
+    "ethics": "The housing estate, family, residents, chapters, scores, and counts in this article are invented constructions declared as such. No real estate, family, or resident was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{direct} = (4.8+2.6+3.1+2.4+3.0+3.2)/6 = 19.1/6 = 3.18",
+    "M_{structural} = (4.1+4.7+4.4+4.8+4.5+4.6)/6 = 27.1/6 = 4.52",
+    "M_{counter} = (3.4+4.8+4.7+4.2+4.9+4.3)/6 = 26.3/6 = 4.38",
+    "D_{structural-counter} = 4.52 - 4.38 = 0.14",
+    "D_{structural-direct} = 4.52 - 3.18 = 1.34",
+    "D_{causality} = 4.8 - 2.4 = 2.4",
+    "D_{recognition} = 4.8 - 4.1 = 0.7"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "fairy-tale retelling",
+    "housing estate novel",
+    "structural transposition",
+    "intertextuality and adaptation",
+    "stairwell and threshold space",
+    "social causality in fiction"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:53:43Z",
+  "references": [
+    {
+      "authors": "Zipes, Jack",
+      "database": "MLA International Bibliography",
+      "source": "Routledge",
+      "source_site": "www.mla.org",
+      "title": "Why Fairy Tales Stick: The Evolution and Relevance of a Genre",
+      "url": "https://www.mla.org/",
+      "year": 2006
+    },
+    {
+      "authors": "Bacchilega, Cristina",
+      "database": "University of Pennsylvania Press",
+      "source": "University of Pennsylvania Press",
+      "source_site": "doi.org",
+      "title": "Postmodern Fairy Tales: Gender and Narrative Strategies",
+      "url": "https://doi.org/10.9783/9780812200638",
+      "year": 1997
+    },
+    {
+      "authors": "Warner, Marina",
+      "database": "Google Books",
+      "source": "Chatto & Windus",
+      "source_site": "books.google.com",
+      "title": "From the Beast to the Blonde: On Fairy Tales and Their Tellers",
+      "url": "https://books.google.com/books?id=3MuBAAAAMAAJ",
+      "year": 1994
+    },
+    {
+      "authors": "Tatar, Maria",
+      "database": "MLA International Bibliography",
+      "source": "Princeton University Press",
+      "source_site": "www.mla.org",
+      "title": "The Hard Facts of the Grimms' Fairy Tales",
+      "url": "https://www.mla.org/",
+      "year": 2003
+    },
+    {
+      "authors": "Joosen, Vanessa",
+      "database": "Wayne State University Press",
+      "source": "Wayne State University Press",
+      "source_site": "wsupress.wayne.edu",
+      "title": "Critical and Creative Perspectives on Fairy Tales: An Intertextual Dialogue Between Fairy-Tale Scholarship and Postmodern Retellings",
+      "url": "https://wsupress.wayne.edu/9780814334522/",
+      "year": 2011
+    },
+    {
+      "authors": "Benson, Stephen (ed.)",
+      "database": "Wayne State University Press",
+      "source": "Wayne State University Press",
+      "source_site": "wsupress.wayne.edu",
+      "title": "Contemporary Fiction and the Fairy Tale",
+      "url": "https://wsupress.wayne.edu/9780814332542/",
+      "year": 2008
+    },
+    {
+      "authors": "Hutcheon, Linda",
+      "database": "Google Books",
+      "source": "Routledge",
+      "source_site": "books.google.com",
+      "title": "A Theory of Adaptation",
+      "url": "https://books.google.com/books?vid=ISBN9780415967945",
+      "year": 2006
+    },
+    {
+      "authors": "Sanders, Julie",
+      "database": "Google Books",
+      "source": "Routledge",
+      "source_site": "books.google.com",
+      "title": "Adaptation and Appropriation",
+      "url": "https://books.google.com/books?vid=ISBN9780415311724",
+      "year": 2006
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "MLA International Bibliography",
+      "source": "University of Nebraska Press",
+      "source_site": "www.mla.org",
+      "title": "Palimpsests: Literature in the Second Degree",
+      "url": "https://www.mla.org/",
+      "year": 1997
+    },
+    {
+      "authors": "Propp, Vladimir",
+      "database": "Google Books",
+      "source": "University of Texas Press",
+      "source_site": "books.google.com",
+      "title": "Morphology of the Folktale",
+      "url": "https://books.google.com/books?vid=ISBN0292783760",
+      "year": 1968
+    },
+    {
+      "authors": "Kostecka, Weronika; Mínguez-López, Xavier",
+      "database": "Project MUSE",
+      "source": "Marvels & Tales",
+      "source_site": "doi.org",
+      "title": "Once Upon a Time in Japan: Adaptation Strategies in Grimm's Fairy Tale Classics Series",
+      "url": "https://doi.org/10.13110/marvelstales.35.1.0109",
+      "year": 2021
+    },
+    {
+      "authors": "Harris Satkunananthan, Anita",
+      "database": "Project MUSE",
+      "source": "Marvels & Tales",
+      "source_site": "digitalcommons.wayne.edu",
+      "title": "Mise en Abyme and Katabasis: Helen Oyeyemi's and Tanith Lee's Reimaginings of Snow White",
+      "url": "https://digitalcommons.wayne.edu/marvels/vol34/iss2/3",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Moving a fairy tale into a housing estate looks deceptively simple. The forest becomes a stairwell, the cottage becomes a flat, and the path home becomes a landing with a broken light. Yet a change of scenery is not yet a retelling. If every old object merely receives a modern substitute, the estate remains a costume worn by an unchanged story. The harder literary question concerns causality. What makes a child leave, who controls food and keys, which neighbours help, and what kind of ending can the place honestly support? Those questions decide whether the new setting thinks, or only decorates.\n\nFairy tales survive because they can be carried into new social worlds while keeping a recognisable pressure of hunger, danger, desire, and return [1]. Their brevity helps that travel, but brevity also creates a temptation. A writer may keep the famous props and discard the relations that once made those props matter. A locked pantry, for example, is not automatically a gingerbread house. It becomes narratively similar only when hunger, invitation, secrecy, and unequal power gather around its door. Resemblance must therefore be earned scene by scene, not announced by a title or a chapter heading.\n\nThis article examines a declared invented novel set in a housing estate of four blocks and two hundred and forty flats. The invented protagonist, Lina, is sixteen and lives with her mother, a night cleaner, and her younger brother, Theo. During one winter, rent arrears, a broken lift, and a locked community pantry push the siblings into repeated journeys across landings, courtyards, and service corridors. No real estate, family, resident, or reader was studied. The novel, its chapters, scores, and counts are theoretical constructions created for comparison.\n\nThree designs organise the same invented story kernel in different ways. The first uses direct substitution, matching tale elements to estate equivalents one by one. The second uses structural transposition, preserving narrative functions while rebuilding their social causes. The third uses a counter-tale, in which residents dispute the meaning and ending of the events. Each design has eighteen chapters, the same siblings, the same winter, and the same final residents meeting. Only the retelling principle changes, so differences in effect can be traced to that principle.\n\nThe stairwell is the test case because it resembles a forest only at first glance. A forest in a tale often separates home from danger and suspends ordinary supervision. A stairwell also separates and connects, but it is inhabited, regulated, cleaned, watched, and remembered. Neighbours hear footsteps through doors. A caretaker knows which light fails and which family avoids the lift. Children are rarely as alone there as a tale may require them to be. That density is not an obstacle to remove. It is the estate novel's chief source of tension and knowledge.\n\nPostmodern retellings often expose the gendered and ideological machinery inside inherited tales rather than polishing that machinery until it disappears [2]. A housing estate setting sharpens the exposure. If an older woman who guards the pantry becomes a witch figure without motive or history, the retelling imports suspicion of poor women into a new postcode. If a mother working nights becomes simply the parent who sends children away, shift work is converted into moral failure. The setting then punishes the very lives it claims to honour.\n\nStorytellers have always altered tales for particular listeners, rooms, and historical pressures [3]. The estate version should therefore be judged by the quality of its alterations, not by a false standard of purity. There is no single untouched tale waiting behind every variant. Still, alteration can be lazy or exact. Lazy alteration swaps a wolf for a security guard and stops thinking. Exact alteration asks why the guard has authority, whom the cameras protect, who fears the courtyard after dark, and whether the supposed wolf also waits for a repair that never comes.\n\nThe contribution of this article is a novel framework that separates prop, function, and cause in fairy-tale retelling. A prop is the visible object, such as a key, loaf, shoe, or locked door. A function is the narrative job, such as departure, trial, help, recognition, or return. A cause is the social reason the job becomes necessary, such as arrears, shift work, illness, or a repair backlog. The framework predicts that strong retellings may change props freely, preserve selected functions, and rebuild causes with local precision.\n\nThree questions follow from that distinction. First, how much recognisability is lost when famous props disappear? Second, how much estate specificity is gained when causes become social rather than magical? Third, who gains agency when neighbours stop serving as helpers in someone else's tale and begin contesting the tale itself? The comparison answers with six coded scales and six counts across eighteen invented chapters. The numbers do not measure real readers. They make the reasoning inspectable, so each judgement can be challenged at the point where it was made.\n\nThe result, stated early, is narrow but instructive. Structural transposition leads overall, the counter-tale leads in agency and intertextual tension, and direct substitution leads only in immediate recognisability. That pattern matters beyond one invented book. It suggests that a housing estate is not a modern forest with concrete trees. It is a social system whose stairs, debts, rotas, keys, and meetings can generate a tale from within. The following sections define the theory, the method, and the evidence for that claim.\n\nA further reason to choose a housing estate is that it refuses the tale's usual geography of inside and outside. Home is not one cottage but a flat among flats, reached through shared doors and contested landings. Danger does not wait only beyond the boundary; it can arrive as a letter, a rota, a locked pantry, or a lift that stops between floors. Safety likewise is collective and fragile. A neighbour's spare key, a caretaker's memory, and a meeting's decision can matter as much as any magical object. The geography therefore tests whether retelling can think in systems.\n\nThe invented winter also gives the tale a clock that is social rather than seasonal decoration. Cold raises heating costs, darkness shortens safe journeys, and school terms compress Lina's choices. Each week adds a small deadline: a payment date, a repair visit, a pantry opening, a meeting agenda. Fairy tales often compress time into three nights, three tasks, or one forbidden door. The estate novel can keep that compression without pretending that institutions move at tale speed. Waiting itself becomes a trial, and delay becomes a form of power."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Scholarship on the Grimms' tales shows how editorial choices, family ideals, and ideas of childhood shape what later readers call the original story [4]. That history weakens any simple fidelity test. A retelling cannot be faithful to every variant at once, because variants already disagree about cruelty, obedience, hunger, and reward. The relevant question is which relations a new version chooses to keep alive. In an estate novel, keeping a trail of crumbs may matter less than keeping the fear that home cannot feed everyone who returns to it.\n\nRetellings also enter a dialogue with criticism, since modern writers often answer scholarly accounts of gender, violence, and power as well as older tales [5]. A novelist who places siblings in a tower block knows that readers may bring feminist, psychoanalytic, and class readings with them. The text can ignore that knowledge, but it cannot make the knowledge vanish. A counter-tale design makes the dialogue explicit by letting residents argue over blame. A structural design hides the dialogue inside causality, where it may work more quietly and, at times, more persuasively.\n\nContemporary fiction has repeatedly used fairy tales to test realism rather than escape from it [6]. The tale supplies a stark pattern of lack, journey, danger, and transformation. Realist detail then asks whether the pattern still fits a world of contracts, benefits offices, school gates, and repair desks. That friction is productive when neither side wins too easily. If magic solves arrears, realism collapses into wish fulfilment. If bureaucracy explains every wonder away, the tale loses its pressure and becomes a case file with chapter breaks.\n\nAdaptation is repetition with difference, and audiences who know the earlier work read both layers at once [7]. In the invented estate novel, a reader who recognises a hungry sibling journey will watch each landing for a promised helper or threat. The pleasure lies in delayed and altered fulfilment. A neighbour may offer soup but demand a favour. A bright show flat may promise warmth while advertising a home the family cannot rent. Recognition therefore creates expectation, and difference creates judgement. Both movements need room in the design.\n\nAppropriation raises a sharper political question than adaptation because it asks who takes a story, for whom, and at whose expense [8]. Housing estates are often borrowed by fiction as ready-made signs of danger, resilience, or social decay. A fairy-tale frame can intensify that borrowing by turning residents into witches, wolves, helpers, and lost children. The ethical problem is not metaphor itself. Fiction needs metaphor. The problem begins when metaphor assigns fixed moral species to people whose lives the novel has not bothered to imagine from inside.\n\nA retelling can be read as a hypertext built over an earlier hypotext, with transformations ranging from playful imitation to serious transposition [9]. Direct substitution stays close to the surface of the hypotext. It preserves sequence and emblem while changing address. Structural transposition moves deeper, preserving relations while altering motives and institutions. The counter-tale turns the relation itself into a subject, so characters argue with the inherited pattern. These are not merely techniques. Each one distributes authority differently among tale, author, protagonist, and community.\n\nFolktale morphology directs attention to functions, the actions that move a story from lack through trial toward liquidation of lack [10]. That lens explains why a tale can survive radical changes of costume. A donor need not be a fairy; a retired bus driver with a spare key can perform the donor function. A villain need not cast spells; a manager who withholds repairs can create the trial. Yet function alone is not enough. If every neighbour exists only to help or hinder Lina, the estate becomes a board game arranged around one child.\n\nRecent adaptation research distinguishes faithful strategies from more activist ones that deliberately redirect a tale for a new culture and medium [11]. That distinction maps neatly onto the present designs. Direct substitution is faithful to surface sequence, while structural transposition is activist about cause. Neither label settles value by itself. Faithfulness can preserve a hard truth that activism might soften. Activism can expose a power relation that fidelity leaves natural. The estate novel must state, through its scenes, which kind of loyalty it is practising and why.\n\nContemporary reimaginings can also nest one tale inside another, sending a heroine downward through layers of story as well as place [12]. The counter-tale borrows that nesting when residents retell Lina's journey inside the meeting. Each inner version changes the outer novel's moral weather. Nesting is powerful because it shows interpretation happening, not merely being announced. It is risky because descent can become delay. In an estate, every retelling should cost time, trust, or access, so that interpretation remains an action with consequences.\n\nGender remains central because inherited tales often reward female patience, beauty, silence, or domestic skill [2]. Lina must not become worthy by cleaning other people's flats more cheerfully. Her competence should include reading a tenancy letter, challenging a rota, refusing an unsafe errand, and admitting when pride endangers Theo. Theo, likewise, should not exist as a small weight for his sister to carry. He can notice sounds through walls, remember which neighbour lies kindly, and make one decision that Lina would not have made.\n\nThe teller's position also matters, because tales change when the person who was once spoken about begins to speak [3]. In a counter-tale, the pantry keeper can explain that she locked the door after thefts and threats. The caretaker can describe impossible repair lists. The mother can reject the role of careless parent. Such speeches do not excuse every act. They prevent the novel from confusing a narrative function with a person's whole moral identity, which is a confusion fairy tales sometimes invite and good retellings should resist.\n\nSpace in the estate is layered rather than empty. A landing is public and private at once, a threshold where cooking smells, arguments, prams, and notices meet. The courtyard offers visibility without safety. The lift promises vertical travel but often delivers waiting and blame. The show flat is bright, warm, and false, a domestic image with no life inside it. These spaces can carry tale functions precisely because they already sort people by access. Keys, fobs, codes, and broken buzzers decide who may pass and who must plead.\n\nThe prop, function, and cause framework joins these insights into one test. A scene is weakly retold when only the prop changes. It is more strongly retold when a function survives under new pressure. It is strongest when the cause could arise only, or most sharply, in this estate and this household. That standard does not ban famous objects. A glass slipper could become a lost school shoe in the laundry. The question is whether the shoe merely signals a tale or reveals who washes, waits, pays, and is believed.\n\nThresholds deserve separate attention because both tales and estates are organised by permission to cross. A forest path, a cottage door, and a forbidden room sort characters into those who may enter and those who must wait. Estate thresholds do the same work with fobs, buzzers, office hours, and tenancy rules. The difference is that estate thresholds leave records. A refused entry can be appealed, witnessed, or repeated at a meeting. That record changes the moral shape of exclusion. What looked like fate in a tale can be named as a decision in a novel.\n\nObjects also change meaning when they enter a system of scarcity. Bread in a tale may mark a trail, a temptation, or a test of sharing. Bread in the estate novel carries a price, a queue, a date stamp, and a rule about who may take a second loaf. A key is never only a key; it implies a lock, a landlord, a copy held by someone else, and a fear of being charged for replacement. Strong retelling follows those implications. Weak retelling stops at resemblance and asks the object to do all the work."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical comparison of three designs for one declared invented novel. No empirical sample was recruited and no real housing estate was observed. The data source is the story kernel specified in this section, coded by the author under stated criteria. This procedure follows the logic of a design audit rather than a reader study. Its purpose is to compare structural consequences before any claim about reception could be tested [7]. Every score is therefore an argued judgement, not a measurement of an external population.\n\nThe fixed kernel contains eighteen chapters across one winter in four residential blocks. Lina, aged sixteen, cares for Theo, aged twelve, while their mother works nights. The family faces rent arrears, the lift in their block fails twice, and the community pantry opens irregularly after a dispute. A housing manager promotes a refurbished show flat while repairs wait. The climax is a residents meeting where pantry rules, repair priorities, and the family's arrears are discussed together. The ending keeps the family housed but not magically secure.\n\nStep one defines direct substitution by a strict selection rule. Each major tale element receives one estate equivalent, and the chapter sequence follows departure, wandering, temptation, danger, escape, and return. The forest becomes the stairwell, the edible house becomes the show flat with a stocked kitchen, and the pantry keeper becomes the threatening figure. Neighbours appear mainly as helpers or obstacles. This design maximises instant recognition. Its known risk is that social detail will be forced into moral roles inherited from the tale.\n\nStep two defines structural transposition by function and cause rather than by prop. The lack is food, heat, and secure tenure. Departure occurs when Lina must cross the estate for medicine, documents, and pantry access. Trials arise from locked doors, shift patterns, debt letters, and a lift that fails with Theo inside. Helpers act from mixed motives, and recognition occurs when residents see a pattern across separate complaints. The return home is altered because the rules governing home have begun to change.\n\nStep three defines the counter-tale by contested narration. Lina tells one version, the pantry keeper another, and a residents meeting challenges both. Chapters repeat key events with incompatible explanations of motive. The tale pattern remains visible, but no single narrator owns it. This design gives neighbours independent agency and makes intertextual tension explicit. Its risk is diffusion. If every event is disputed, Lina's journey may lose urgency, and the novel may become a debate about storytelling rather than a story with consequences.\n\nThe sample for coding is fifty-four invented chapter slots, eighteen for each design. The same six scales are applied to every design as a whole, using chapter evidence specified in the kernel. Selection criteria exclude scenes that would change the family, season, or final meeting. That exclusion keeps the comparison fair. It also creates a limit, because a real novelist could alter the kernel to suit one design. The protocol accepts that limit in exchange for a clearer view of each retelling principle.\n\nThree scales concern the tale and the place. Tale recognisability codes whether a reader could identify the inherited pattern without a cover note. Estate specificity codes whether scenes depend on this housing system rather than any poor neighbourhood. Intertextual tension codes whether the old tale and the new setting question each other. A score near five means the quality shapes most chapters. A score near three means it appears but often yields to exposition. A score near one means the quality is mostly asserted rather than dramatised.\n\nThree further scales concern people and closure. Character agency codes whether Lina, Theo, their mother, and neighbours make consequential choices. Social causality codes whether events arise from work, rent, repair, care, and access rules. Ending earnedness codes whether the final meeting resolves pressures prepared earlier without magical rescue. These criteria deliberately favour a literary novel over a puzzle of references. A different study, aimed at young children, might weight recognisability more heavily and reach a different ranking without any arithmetic error.\n\nCounts supplement the scales so that judgement does not float free of the chapter plan. The analysis counts explicit tale props, stairwell or landing scenes, neighbours with independent motives, decisions by Lina, scenes caused by rent, work, or repair, and contested versions of one event. Each count is out of eighteen chapters, except contested versions, which count repeated event tellings. The source for every count is the invented design specification. Compare the counts with the scales before trusting either, because a high count can still be dramatically thin [5].\n\nReview checks guard against three predictable biases. First, the author coded against direct substitution only after giving it the highest recognisability score. Second, the counter-tale received the highest agency score even though it did not win overall. Third, structural transposition was penalised where its tale pattern might become too faint for some readers. The method also records failure conditions. If recognisability fell below three, the book would be an estate novel with echoes, not a retelling. If social causality fell below three, the estate would be scenery.\n\nTwo sensitivity checks test whether the ranking depends on one generous score. If structural transposition lost 0.4 on recognisability, its mean would fall from 4.52 to about 4.45 and still lead. If the counter-tale gained 0.3 on ending earnedness through a tighter meeting scene, its mean would rise to about 4.43 and remain second. Direct substitution would need gains across causality, specificity, and agency to compete, which would change its defining rule. The ranking is therefore stable under small coding disagreements, although the margin between first and second remains honestly narrow.\n\nThe coding also separates chapter presence from chapter importance. A neighbour who appears in fourteen chapters but only opens doors does not count as having an independent motive. A tale prop mentioned in a joke does not count as an explicit prop unless it changes a choice. A socially caused chapter must turn on rent, work, repair, care, or access, not merely mention them. These distinctions keep the counts from rewarding decoration. They also explain why direct substitution can dominate prop counts while losing the composite comparison by a wide margin."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Across the six coded scales, structural transposition reaches a composite mean of 4.52. The counter-tale follows at 4.38, while direct substitution reaches 3.18. The gap between the first two designs is only 0.14, so the finding is not a rout. It is a preference under stated criteria for a novel that must sustain eighteen chapters. Direct substitution falls 1.34 points behind the leader because recognition cannot compensate for thin causality. Evidence from the counts supports the same ordering, with one important exception discussed below.\n\nTale recognisability is the one scale that direct substitution wins clearly, at 4.8 against 4.1 for structural transposition and 3.4 for the counter-tale. A stocked show flat, a trail of dropped tokens, and a threatening pantry keeper announce the pattern at once. That clarity has real value, especially for readers who enjoy spotting correspondences. Yet the pleasure can become a checklist. Once the reader has matched each object, the scene may have nothing left to discover. Recognition opens the door, but it cannot furnish the room [7].\n\nEstate specificity reverses the order. Structural transposition scores 4.7 and the counter-tale 4.8, while direct substitution scores 2.6. In the weaker design, arrears and repairs are background colour behind a familiar quest. In the stronger designs, a broken buzzer decides whether medicine arrives, and a pantry rota decides who eats with dignity. The estate is specific not because it contains concrete, graffiti, or slang [6]. It is specific because its rules distribute time, access, shame, and help in ways no forest could.\n\nCharacter agency shows the counter-tale at its best, with 4.7 against 4.4 for structural transposition and 3.1 for direct substitution. When the pantry keeper narrates, she stops being a lock with a face. When Theo disputes Lina's version, sibling love includes disagreement rather than mere protection. The mother also gains agency when her night work is shown as planning, fatigue, humour, and refusal. Agency does not require every character to be likeable. It requires choices that alter what other people can do next.\n\nSocial causality is where structural transposition demonstrates its clearest advantage, scoring 4.8 against 4.2 for the counter-tale and 2.4 for direct substitution. A debt letter can be as frightening as a spell when it threatens the home. A shift swap can strand a child more plausibly than a parent's cruelty. A repair backlog can turn a lift into a vertical forest of waiting, noise, and blame. These causes do not make the tale smaller. They show how enchantment often names power whose paperwork has been hidden.\n\nIntertextual tension belongs to the counter-tale, which scores 4.9 against 4.5 for structural transposition and 3.0 for direct substitution. Residents argue over whether Lina was brave, reckless, manipulated, or simply hungry. That argument mirrors the reader's own negotiation with the inherited tale. The design also prevents a single moral from settling too early. Its weakness appears in pacing. Eleven contested versions enrich the middle chapters but can delay the meeting that must resolve pantry and repair rules. Tension needs a clock, and the winter supplies only part of one [12].\n\nEnding earnedness favours structural transposition at 4.6, followed by the counter-tale at 4.3 and direct substitution at 3.2. In the structural design, the final meeting gathers separate lacks into one public decision. Pantry access, lift repair, and arrears advice are not treasure, but they change daily life. In direct substitution, escape from the threatening figure leaves the housing system untouched. The family returns to the same cold flat, so return feels like reset. A tale ending should alter the conditions that made departure necessary [8].\n\nThe counts make the trade-off visible in chapter terms. Direct substitution uses explicit tale props in 17 of 18 chapters, against 6 for structural transposition and 9 for the counter-tale. Structural transposition places 16 chapters on stairs or landings and lets rent, work, or repair cause 15 chapters. The counter-tale gives independent motives to neighbours in 17 chapters and repeats events in 11 contested versions. No design wins every count. The question is which abundance serves a novel rather than a reference hunt.\n\nConsider an invented seventh chapter in which the lift fails while Theo carries medicine upstairs. Direct substitution treats the dark stairwell as a forest path and the caretaker as a possible wolf. Structural transposition asks why the lift contract rewards delayed repair and why Lina must choose between school and the pharmacy queue. The counter-tale later lets the caretaker explain that he warned the manager three times. The same stairs support all three scenes. Only the second and third explain why the stairs keep becoming dangerous [11].\n\nThe show flat offers a sharper test of temptation. As a direct substitute for an edible house, it gleams with fruit, warm light, and a kitchen no resident may use. That image is strong but static. Structural transposition makes the flat part of a sales strategy that raises the estate's value while current tenants wait for repairs. Lina is tempted not by sweets but by a door that locks properly and a bath that fills hot. Desire becomes social knowledge. The reader understands the trap because the promised home is genuinely desirable.\n\nHelpers also change when causes are rebuilt. A magical donor gives an object and vanishes. A neighbour who lends a phone charger may expect help with a form, fear the manager, or resent Lina's mother. Such mixed motives do not weaken wonder; they relocate it. Wonder appears when people with little spare time still create a rota for checking on an older resident. The gift is not a golden key. It is repeated attention, which is harder to dramatise and more convincing when the novel earns it.\n\nThe antagonist problem requires particular care. Casting an older woman as a witch can reproduce the suspicion that poor, solitary, or strict women are dangerous by nature [2]. Structural transposition therefore distributes antagonism across a manager's targets, a contractor's delays, and a pantry rule that humiliates applicants. The pantry keeper can still act badly. She can favour friends and enjoy small power. The difference is that her power has a history and limits, so defeating her alone would not repair the estate.\n\nGender and care need the same precision. Lina's competence should not be proved by endless unpaid care, because that would restore the tale's old bargain in modern dress [3]. She needs scenes of refusal, study, anger, friendship, and rest. Her mother needs more than absence; night work can include skill, solidarity, and jokes told at dawn. Theo needs perception and error of his own. When care is shared by neighbours and challenged at the meeting, the novel stops treating a girl's exhaustion as the price of home.\n\nClass representation fails when poverty supplies atmosphere but not analysis. A cold flat, a food queue, and a broken lift can become misery props just as easily as a cottage and a forest. Social causality prevents that failure by naming decisions, budgets, contracts, and rights. It also allows pleasure that is not rescue: music through a wall, a shared joke on the landing, a plant thriving in a stairwell window. Residents are not waiting for a tale to give them inner life. The tale must catch up with the life already there.\n\nDirect substitution would be stronger in a short picture book, a pantomime, or a comic novel built on rapid recognition. The counter-tale would be stronger in a metafictional work about who owns a community's story. Those are not consolation prizes. They are different literary contracts with different readers. The present ranking holds for an eighteen-chapter realist novel that asks the estate to carry causality. Change the length, audience, or promise on the cover, and the criteria should change before the scores are reused.\n\nThe most promising hybrid keeps a structural spine and borrows two counter-tale chapters. Lina's journey remains urgent, while the pantry keeper and Theo each contest one key event. Explicit props appear sparingly, perhaps in six chapters, as echoes rather than instructions. That hybrid is a recommendation, not a fourth coded design, so it receives no invented score. The evidence demonstrates a principle rather than a recipe. Preserve the pressure, rebuild the cause, and let the people who live with the consequences answer back.\n\nThe meeting climax shows why causality and agency must be judged together. In direct substitution, residents gather mainly to witness Lina expose the threatening figure. In structural transposition, they bring separate evidence: a repair log, a pantry list, a shift pattern, and three arrears letters with the same error. Recognition becomes collective because the pattern is larger than one family's shame. In the counter-tale, the same evidence is disputed before it is believed. That dispute is slower, but it shows how truth becomes usable in a community that has reasons to distrust official paper.\n\nTheo's role separates the designs more sharply than a first reading suggests. Direct substitution makes him the smaller child who must be rescued, so his fear mainly measures Lina's courage. Structural transposition gives him knowledge gained from listening through walls and waiting in the laundry. He knows which neighbour hums when lying and which corridor echoes before the lights fail. The counter-tale lets him correct Lina's heroic version of one night. Each gain matters because sibling tales often hide an unequal distribution of narrative attention inside an apparently shared journey.\n\nThe mother is the other hidden test. A tale pattern may cast her as the parent whose absence starts the danger, and direct substitution accepts that casting too easily. Structural transposition shows night cleaning as skilled, tiring work that keeps the home possible while also making supervision thin. Her absence is therefore both care and cost, not a moral defect. The counter-tale lets her reject the meeting's pity and name the rota that no one else will cover. That refusal protects the novel from turning working poverty into a lesson for more comfortable readers.\n\nSound offers a quieter form of estate specificity that the scales reward only indirectly. Pipes knock, lifts sigh, doors slam, and a television leaks through the wall during homework. Lina learns the block by ear before she understands it by rule. Such detail matters because a forest tale also teaches listening: twigs, birds, wind, and a distant axe. Transposed listening keeps the tale's alertness while changing its object. The child who survives by hearing the place correctly is recognisable, even when no wolf ever appears on the landing."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A fairy tale can live in a housing estate, but it cannot simply move in with its old furniture. Direct substitution proves that recognition is easy to buy and expensive to maintain. Structural transposition shows a better bargain for the invented eighteen-chapter novel. It keeps lack, departure, trial, help, recognition, and return while letting rent, work, repair, and access supply the causes. The counter-tale remains close behind because it gives residents authority over meaning. Its challenge to the leading design should not be treated as a footnote.\n\nThe prop, function, and cause framework is the article's main contribution. It gives writers and critics a precise way to locate weakness in a retelling. If a scene fails, ask whether only the prop changed. If a character feels flat, ask whether a function has swallowed a person. If the estate feels decorative, ask which rule, debt, rota, or repair actually forces the next event. Those questions travel beyond housing estates to schools, hospitals, ships, and digital platforms where old tales are repeatedly rehoused.\n\nPractical guidance follows from the comparison. Choose functions before objects, and let famous props appear only when they reveal local relations. Give helpers mixed motives and antagonists institutional support or limits. Make thresholds social, so doors and stairs sort people by permission as well as by courage. Let the ending change a rule, a rota, a debt plan, or a repair order, not merely a mood. Above all, allow residents to disagree with the tale that claims to describe them [5].\n\nThe limits are clear. The novel is invented, the coding is the author's, and no reader response was measured. Scores near five express fit to stated criteria, not universal literary value. A study with real readers could test whether structural transposition remains recognisable without cover copy. Interviews with residents could challenge the estate details, although such work would need consent and care. Comparative coding by independent readers would also show where the scales hide disagreement behind a single decimal.\n\nFuture work could compare the same framework across a school, a night bus route, and a messaging group. Each setting sorts access differently, so each would rebuild tale causality in a distinct way. A second study could vary chapter length to find where direct substitution stops being charming and starts repeating itself. A third could examine endings, asking when collective repair satisfies readers raised on individual rescue. Such studies would test the framework rather than merely illustrating it again with new scenery.\n\nThe stairwell is not a forest, and that is its gift to the tale. It is lit unevenly, heard through doors, cleaned by somebody, and governed by keys that do not fit every hand. A retelling that honours those facts can keep the old hunger and danger without turning neighbours into species of helper and wolf [1]. Lina does not need a palace at the end. She needs a home whose door, lift, pantry, and meeting no longer conspire against return.\n\nFor teachers and reading groups, the framework offers a discussion that does not begin with spotting references. Readers can ask which causes were rebuilt, which functions survived, and which props were allowed to fade. They can argue about whether the meeting ending satisfies the hunger created by earlier chapters. They can also test the counter-tale's claim that no single narrator should own a community story. Those arguments honour the tale by treating it as a living pattern, not as a museum label attached to a new address.\n\nThe final judgement is therefore conditional and usable. For a short, playful, or very young audience, direct substitution may be the right contract. For a metafictional novel about ownership of stories, the counter-tale may deserve first place. For the eighteen-chapter realist novel specified here, structural transposition earns its lead. It lets the estate generate danger, help, and return from its own rules. The tale remains visible, but it no longer stands outside the block, pointing at residents as if they were figures in someone else's forest."
+    }
+  ],
+  "slug": "fairy-tale-retelling-housing-estate-stairwell-forest-novel-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by retelling design in the declared invented housing estate fairy-tale novel model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Direct substitution",
+          "Structural transposition",
+          "Counter-tale"
+        ],
+        [
+          "Tale recognisability",
+          "4.8",
+          "4.1",
+          "3.4"
+        ],
+        [
+          "Estate specificity",
+          "2.6",
+          "4.7",
+          "4.8"
+        ],
+        [
+          "Character agency",
+          "3.1",
+          "4.4",
+          "4.7"
+        ],
+        [
+          "Social causality",
+          "2.4",
+          "4.8",
+          "4.2"
+        ],
+        [
+          "Intertextual tension",
+          "3.0",
+          "4.5",
+          "4.9"
+        ],
+        [
+          "Ending earnedness",
+          "3.2",
+          "4.6",
+          "4.3"
+        ],
+        [
+          "Composite mean",
+          "3.18",
+          "4.52",
+          "4.38"
+        ]
+      ],
+      "source": "Author's coding of the declared invented housing estate novel model."
+    },
+    {
+      "caption": "Table 2. Counts per eighteen chapters in the declared invented housing estate fairy-tale novel model.",
+      "rows": [
+        [
+          "Count in eighteen chapters",
+          "Direct substitution",
+          "Structural transposition",
+          "Counter-tale"
+        ],
+        [
+          "Chapters with explicit tale props",
+          "17",
+          "6",
+          "9"
+        ],
+        [
+          "Stairwell or landing scenes",
+          "9",
+          "16",
+          "14"
+        ],
+        [
+          "Neighbours with independent motives",
+          "4",
+          "13",
+          "17"
+        ],
+        [
+          "Consequential decisions by Lina",
+          "5",
+          "14",
+          "12"
+        ],
+        [
+          "Chapters caused by rent, work, or repair",
+          "3",
+          "15",
+          "11"
+        ],
+        [
+          "Contested versions of one event",
+          "0",
+          "2",
+          "11"
+        ]
+      ],
+      "source": "Author's counting of the declared invented housing estate novel model."
+    }
+  ],
+  "title": "The Stairwell Instead of the Forest: Fairy-Tale Retelling, Housing Estate Space, and Social Causality in an Invented Novel"
+}
