@@ -1,0 +1,265 @@
+{
+  "abstract": "The objective of this article is to audit the tabled item as a cliffhanger in a short condominium meeting play. A tabled item is an agenda question set aside before any deferred vote settles it. The play turns a residents meeting into a contest over parliamentary order and power. Three endings of one invented composite play are compared. The first ending takes the vote at once. The second tables the item with a return date and a named rapporteur. The third tables the item with no date at all. The method codes suspense, fairness, power visibility, character revelation, closure and willingness to return. Each scale runs from zero to five. The results show the dated deferral scoring highest overall, at 4.25 against 3.87 and 3.43. Undated tabling creates the strongest suspense but the weakest fairness and closure. The conclusion is that a deferred vote works as drama only when the delay itself carries a visible promise. This novel audit gives playwrights and teachers a testable way to separate productive postponement from quiet suppression.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP049",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The play, condominium, residents, counts, and scores in this article are invented composite constructions declared as such. No real condominium, resident, student, teacher, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{vote} = (2.8+4.4+3.6+3.9+4.8+3.7)/6 = 23.2/6 = 3.87",
+    "M_{dated} = (4.6+4.2+4.7+4.5+2.9+4.6)/6 = 25.5/6 = 4.25",
+    "M_{undated} = (4.9+2.4+4.8+4.1+1.6+2.8)/6 = 20.6/6 = 3.43",
+    "D_{deferral} = 4.25 - 3.43 = 0.82",
+    "D_{fairness} = 4.2 - 2.4 = 1.8",
+    "D_{closure} = 4.8 - 1.6 = 3.2"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "condominium meeting",
+    "short play",
+    "tabled item",
+    "deferred vote",
+    "drama and theatre",
+    "narrative plot and ending"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:10:00Z",
+  "references": [
+    {
+      "authors": "Schwartzman, Helen B.",
+      "database": "springer",
+      "source": "Plenum Press",
+      "source_site": "link.springer.com",
+      "title": "The Meeting: Gatherings in Organizations and Communities",
+      "url": "https://doi.org/10.1007/978-1-4899-0885-8",
+      "year": 1989
+    },
+    {
+      "authors": "Pfister, Manfred",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "The Theory and Analysis of Drama",
+      "url": "https://doi.org/10.1017/CBO9780511553998",
+      "year": 1988
+    },
+    {
+      "authors": "Robert, Henry M.; Robert, Sarah Corbin; Evans, William J.; Honemann, Daniel H.; Balch, Thomas J.",
+      "database": "publicaffairs",
+      "source": "PublicAffairs",
+      "source_site": "robertsrules.com",
+      "title": "Robert's Rules of Order Newly Revised",
+      "url": "https://robertsrules.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Freytag, Gustav",
+      "database": "internet archive",
+      "source": "Benjamin Blom",
+      "source_site": "archive.org",
+      "title": "Technique of the Drama",
+      "url": "https://archive.org/details/techniqueofdrama00frey",
+      "year": 1968
+    },
+    {
+      "authors": "Elam, Keir",
+      "database": "routledge",
+      "source": "Methuen",
+      "source_site": "www.routledge.com",
+      "title": "The Semiotics of Theatre and Drama",
+      "url": "https://www.routledge.com/The-Semiotics-of-Theatre-and-Drama/Elam/p/book/9780415280181",
+      "year": 1980
+    },
+    {
+      "authors": "Kermode, Frank",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "global.oup.com",
+      "title": "The Sense of an Ending: Studies in the Theory of Fiction",
+      "url": "https://global.oup.com/academic/product/the-sense-of-an-ending-9780195136128",
+      "year": 1967
+    },
+    {
+      "authors": "Brooks, Peter",
+      "database": "harvard university press",
+      "source": "Alfred A. Knopf",
+      "source_site": "www.hup.harvard.edu",
+      "title": "Reading for the Plot: Design and Intention in Narrative",
+      "url": "https://www.hup.harvard.edu/books/9780674748750",
+      "year": 1984
+    },
+    {
+      "authors": "Boal, Augusto",
+      "database": "pluto press",
+      "source": "Urizen Books",
+      "source_site": "www.plutobooks.com",
+      "title": "Theatre of the Oppressed",
+      "url": "https://www.plutobooks.com/9780745333496/theatre-of-the-oppressed/",
+      "year": 1979
+    },
+    {
+      "authors": "Turner, Victor",
+      "database": "paj publications",
+      "source": "PAJ Publications",
+      "source_site": "www.pajpublications.com",
+      "title": "From Ritual to Theatre: The Human Seriousness of Play",
+      "url": "https://www.pajpublications.com/",
+      "year": 1982
+    },
+    {
+      "authors": "Asmuss, Birte; Svennevig, Jan",
+      "database": "sage journals",
+      "source": "Journal of Business Communication",
+      "source_site": "journals.sagepub.com",
+      "title": "Meeting Talk: An Introduction",
+      "url": "https://doi.org/10.1177/0021943608326761",
+      "year": 2009
+    },
+    {
+      "authors": "Svensson, Hanna",
+      "database": "routledge",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "Establishing Shared Knowledge in Political Meetings: Repairing and Correcting in Public",
+      "url": "https://doi.org/10.4324/9781003004110",
+      "year": 2021
+    },
+    {
+      "authors": "Wellek, Rene; Warren, Austin",
+      "database": "harvest books",
+      "source": "Harcourt, Brace and Company",
+      "source_site": "www.harpercollins.com",
+      "title": "Theory of Literature",
+      "url": "https://www.harpercollins.com/",
+      "year": 1949
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A short play about a condominium meeting begins with folding chairs. Someone arrives late and apologises to the room. Someone else guards a printed agenda like a shield. The catalogue variant behind this article is exactly that scene. A residents meeting becomes a dispute over power. The dispute needs no villain with a raised voice. It needs a chair, a secretary, a fee, and one item nobody wants to decide tonight.\n\nMeetings are not neutral containers for talk. They are communicative events with conventions that regulate who speaks, when, and about what [1]. That regulation is the hidden machinery of the meeting play. A resident may hold the floor only after recognition. A motion needs a second before debate. A vote closes argument by counting bodies instead of reasons. Each rule looks dry on paper. On stage, each rule becomes a small gate. Characters push against the gate, slip through it, or quietly lock it behind them.\n\nDrama theory helps name what the gate does. A play organises action through conflict, reversal, and recognition, and it distributes knowledge unevenly among figures and audience [2]. In a meeting play, the uneven knowledge is procedural. The chair knows the order of business. The secretary knows what the minutes will say. One resident knows the real price of the gate motor. Another knows that three neighbours have already promised their votes in the corridor. The audience watches people argue about a repair. Underneath, the audience watches people argue about who may end the argument.\n\nThis article audits one precise device inside that machinery. The device is the tabled item. To table an item, in the parliamentary sense used here, is to set a pending question aside before deciding it [3]. The question is not defeated. It is not approved. It is parked, and everyone in the room must walk past the parked question on the way home. That parking can be honest housekeeping. It can also be a polite way to kill a proposal without leaving fingerprints. The same gesture serves both purposes, which is why it deserves an audit rather than a slogan.\n\nThe research problem is therefore double. First, what does tabling do to the shape of a short play? A vote gives an ending with a number attached. Tabling gives an ending with a door left open. Second, what does tabling do to the fairness the audience perceives? A delay with a date and a named owner reads as care. A delay with neither reads as capture. The play can make that difference visible in a single stage picture. A folder closes. A calendar page turns. A chair smiles and says the words that end the evening without ending the conflict.\n\nThe invented composite play examined here concerns a broken entrance gate. The motor fails twice a week. Cars queue on the street at night. The manager proposes a special fee to replace the motor and add a camera. Half the room wants safety now. Half the room fears a fee that never ends. A retired teacher asks who checked the second quotation. A young father asks who pays for the nights the gate stood open. The chair, who signed the first quotation, feels the room turning. At that moment the play reaches its hinge. The chair can call the vote. The chair can also table the item.\n\nThree endings are compared. In the first, the vote happens and the fee passes by one voice. In the second, the item is tabled until a named date, with a named rapporteur charged to bring two rival quotations. In the third, the item is tabled indefinitely, with warm words about further study and no date, no owner, and no report. The dialogue before the hinge stays constant. Only the handling of the deferred vote changes. That constancy is the audit instrument. It lets differences in suspense, fairness, and closure be read as effects of procedure rather than effects of new plot material.\n\nThe contribution claimed here is modest and specific. Studies of meetings explain how talk is regulated [1]. Studies of drama explain how conflict is shaped [2]. Parliamentary manuals explain how a question may be set aside [3]. What is missing is a shared test for the moment when procedure becomes plot. This article supplies that test. It treats the tabled item as a cliffhanger with conditions. The cliffhanger earns its suspense when the delay is dated, owned, and answerable. It forfeits trust when the delay is a fog. A short play, which has no second act to repair a foggy ending, feels that forfeiture at once.\n\nTwo cautions belong at the door. The play, the residents, and the scores are invented composites, declared as such throughout. No real condominium was observed, and no resident was interviewed. The audit therefore proves nothing about real meetings. It proves something narrower and still useful. It shows how a writer can vary one procedural choice and watch the meaning of an ending change. Teachers can reuse the same hinge in class. Students can argue about which ending is fair, and the argument itself teaches genre. The short play stops being a miniature novel. It becomes a machine for testing how endings distribute power.\n\nThe gate itself deserves a sentence of respect. It is not a symbol imposed by the author. It is the kind of object neighbours actually fight about, because it touches safety, money, and blame at the same time. A broken gate makes every resident a theorist of the building. One theory says the building is a fortress that must close. Another theory says the building is a purse that must not leak. A third theory says the building is a promise that fees buy visible results. The meeting is where those theories discover they share a staircase. Tabling the item does not reconcile the theories. It decides whether they will meet again under fair conditions.\n\nThat is why the audit refuses to treat suspense as a free good. In serial storytelling, suspense is often praised without asking who pays for the wait. In a residents meeting, the wait has an address and a monthly fee. The father pays with a car on the street. The teacher pays with another month of suspicion. The chair, alone, may profit from the wait, because a tired room is easier to manage than an angry one. A cliffhanger that profits only the keeper of the folder is not neutral craft. It is a transfer, and the play should show the transfer happening."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Classical drama theory already contains the seed of this audit. Freytag described the play as a pyramid of rising action, climax, and falling action, with the turning point reorganising what came before [4]. A meeting play bends that pyramid into an agenda. Each agenda item is a small rise. Each vote is a small fall. The tabled item breaks the pattern at the highest point. The rise is complete, the room is hot, and then the fall is refused. The audience is left standing at the climax while the chairs are stacked. That refusal is the cliffhanger, and its cruelty or kindness depends on what replaces the missing fall.\n\nPfister gives the audit a finer vocabulary. Drama works through dialogue, figure constellation, and the distribution of information between stage and audience [2]. In the gate play, the constellation is a triangle. The chair holds procedure. The teacher holds memory, because she remembers the last fee. The father holds urgency, because his car sleeps on the street. Tabling rearranges the triangle without moving any chair. The chair grows larger, because only the chair can reopen the item. The teacher and the father shrink into waiters. A dated return with a rapporteur rearranges the triangle again. Knowledge is assigned to a named person, and waiting acquires a task.\n\nSemiotics of theatre adds the stage picture. Elam treats performance as a system of signs in which objects, gestures, and spatial relations carry meaning beyond the spoken text [5]. The tabled item has a perfect prop. It is the folder that closes before the vote. In the dated ending, the secretary writes a date on the folder in view of the room. In the undated ending, the folder slides under a pile of other folders. The audience reads both gestures instantly. No speech about fairness is needed. The folder either carries a promise on its cover or disappears into the pile. Short plays live on such readable gestures, because they cannot afford long explanations.\n\nNarrative theory explains why an open ending can satisfy or irritate. Kermode argued that stories answer a human need for concordance, for an ending that makes the middle intelligible [6]. A vote supplies concordance cheaply. Numbers agree or disagree, and the evening means something. Tabling withholds concordance and asks the audience to trust a future scene. Brooks, writing on plot, described anticipation of retrospection, the way readers move forward by imagining how the end will reorder the beginning [7]. The dated deferral feeds that anticipation with a concrete future. The undated deferral starves it. Both endings are open, but only one gives the imagination a date to hold.\n\nTheatre of the oppressed supplies the political edge. Boal treated the stage as a rehearsal space where spectators could test actions against oppression rather than merely watch them [8]. A condominium meeting is a small rehearsal of exactly that kind. Residents rehearse citizenship over a gate motor. Who may speak, who must wait, and who decides when waiting ends are civic questions in miniature. When the chair tables the item without a date, the rehearsal teaches helplessness. When the room imposes a date and a rapporteur, the rehearsal teaches a counter-move. The play does not need a speech about democracy. The procedure is the speech.\n\nTurner connects such scenes to social drama. In his account, public breaches reveal the values a community claims and the factions it hides [9]. The broken gate is a tiny breach. It reveals that safety and thrift are both sacred words in the building. It also reveals that some residents trust the manager and others trust only paper. The vote would paper over the breach with a count. The dated deferral keeps the breach open under supervision. The undated deferral keeps it open under fog. Turner helps the audit separate those two kinds of openness. Openness alone is not a virtue. Supervised openness and foggy openness produce different communities.\n\nMeeting research grounds the same distinction in talk. Asmuss and Svennevig describe meetings as interaction organised by agendas, turn allocation, and topic progression [10]. Postponement is a topic move with consequences. It closes the current topic while promising, or failing to promise, a later one. Svensson shows how participants in political meetings repair and correct shared knowledge in public [11]. The rapporteur device belongs to that repair work. A named person must return with quotations that everyone can inspect. Shared knowledge is scheduled instead of assumed. The undated ending schedules nothing, so each faction keeps its private version of the price.\n\nParliamentary procedure states the norm that the play can honour or break. Laying a question on the table sets it aside temporarily so urgent business can proceed, and it is not a proper device for killing the question [3]. Postponing to a certain time is the honest form of delay, because the time is stated and debatable [3]. The audit borrows that norm as a dramatic criterion. A playwright who tables an item indefinitely is staging a known abuse of procedure. The audience may not know the manual. The audience still feels the abuse, because the play has taught the rule by showing its fair version first. Genre teaching and civic teaching become the same gesture.\n\nWellek and Warren remind the audit that genre is a system of expectations, not a shelf label [12]. The short play promises compression. Every scene must pay rent. A tabled item in a long serial can pay rent next week. In a short play, the tabled item must pay rent tonight, in the currency of meaning. The dated deferral pays by converting suspense into a contract. The undated deferral pays only if the play wants the audience to leave angry at the chair. That anger can be a legitimate artistic aim. The audit does not forbid it. The audit asks the writer to choose it knowingly and to price it honestly.\n\nTaken together, the background yields three expectations. First, suspense should rise as decision recedes, because the climax is left standing [4][6]. Second, fairness should track the visibility of the return path, because procedure and repair make delay answerable [3][11]. Third, power visibility should rise whenever tabling occurs, because the chair becomes the keeper of the reopening [1][2]. The approach section turns those expectations into coded scales. The scales are simple by design. A teacher with a printed script and a pencil should be able to repeat the audit in one lesson.\n\nOne more distinction sharpens the background. Delay can protect a minority from a rushed majority, and that protection is honourable. A fee voted in anger at midnight may punish residents who were absent, ill, or working. Postponement then serves fairness by widening the room. The audit's dated deferral captures that honourable case. The rapporteur gathers evidence, the date allows absent residents to plan, and the second meeting can be fuller than the first. Delay as protection and delay as capture look identical for exactly one sentence. They diverge in the next sentence, where a date and an owner either appear or do not. The play lives in that next sentence.\n\nThe distinction also separates the chair from the villain. A chair who tables an item with a date may be the most honest person in the room. A chair who tables it in fog may still believe the fog is kindness. Intent is not the audit's subject. Signs are. The audience cannot inspect the chair's heart, but it can inspect the folder. Literature has always trusted such inspection. A letter unopened, a door left ajar, and a name crossed out in a ledger carry verdicts that speeches avoid. The labelled folder joins that company. It is a small object with a date on it, and it acquits or condemns the delay before anyone explains anything."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model. One short play was written in outline, with a fixed body and three interchangeable endings. The body contains eighteen residents, a chair, a secretary, and a building manager. The agenda holds four items. The first three items pass quickly and teach the room its rules. The fourth item, the gate motor and camera fee, carries the conflict. Dialogue before the hinge is identical across endings. The hinge line is also identical. The chair says that the hour is late and the quotations are incomplete. What changes is the procedural sentence that follows.\n\nEnding A takes the vote. The secretary counts raised hands twice. The fee passes by eleven votes to ten, with one abstention. The teacher folds her agenda into a square. The father thanks the room and leaves first. Ending B tables the item to a named date three weeks later. The teacher is named rapporteur. She must bring two rival quotations and a one-page summary. The secretary writes the date on the folder and reads it aloud. Ending C tables the item for further study. No date is named. No rapporteur is appointed. The chair promises that the manager will look into everything. The folder slides under other folders.\n\nSix scales code the endings. Suspense measures how strongly the ending pulls the audience toward a future scene. Fairness measures how answerable the delay or decision appears. Power visibility measures how clearly the audience can see who controls reopening. Character revelation measures how much the ending exposes motive and value. Closure measures how completely the evening feels finished. Willingness to return measures whether residents and audience would come back for the next meeting. Each scale runs from zero to five. Zero means the quality is absent. Five means the quality dominates the final stage picture.\n\nCoding criteria and selection rules were fixed before scores were assigned. A date spoken aloud adds to fairness. A named rapporteur adds to fairness and willingness to return. A folder disappearing into a pile subtracts from fairness and closure. A counted vote adds to closure even when the margin is thin. Suspense requires an unanswered question that the audience can state in one sentence. Power visibility requires a gesture or line that names the keeper of the next step. These rules follow the background. Procedure makes delay answerable [3]. Repair of shared knowledge needs a public owner [11]. Stage signs carry meaning that dialogue may deny [5].\n\nCounts supplement the scales. The audit counts unanswered questions at curtain, named owners of next steps, dates spoken aloud, and residents who speak in the final two minutes. Counts keep the scales honest. A high fairness score with zero dates and zero owners would expose a coding error. A high suspense score with zero unanswered questions would do the same. The counts are small integers, readable at a glance. They also give students a first task. Before debating interpretations, a class can count dates, owners, and questions. Argument then starts from shared facts inside the fiction.\n\nThree limits are declared. First, the scores are authorial coding of an invented model, not measurements of an audience. No claim is made about real residents or real meetings. Second, the play is a comedy of procedure, not a tragedy. A graver subject might price delay differently. Third, the audit varies only the ending. It cannot show how earlier scenes might prepare a fairer or foggier tabling. Those limits match the genre question. The short play is being tested at its weakest joint, the final minute, where compression leaves no room to repair a careless gesture.\n\nReplicability is part of the design. Another writer can keep the six scales and change the agenda item. A playground, a roof repair, or a pet rule can replace the gate motor. The hinge line can stay. The three endings can stay. If the dated deferral still wins on fairness and willingness to return, the pattern is robust inside the model. If a new item reverses the pattern, the reversal is informative. It would show which subjects make delay feel like care and which make delay feel like theft. Either result teaches something about genre. That is the standard this audit sets for itself.\n\nThe fixed body was also checked for accidental bias toward one ending. The chair is neither corrupt nor saintly before the hinge. The teacher is sharp but not always right about prices. The father is urgent but careless about the reserve fund. The manager answers questions with brochures instead of numbers, which irritates everyone equally. This balance matters. If the chair were a thief, fog would merely confirm a verdict already reached. If the teacher were a prophet, the rapporteur device would feel like coronation. The audit needs ordinary people, because procedure shows its power most clearly among ordinary people. Extraordinary villains hide the machinery. Neighbours reveal it.\n\nTiming was coded as part of the model as well. The hinge arrives at minute twenty-six of a thirty-minute play. Four minutes remain for the ending to do its work. That scarcity is the short play's defining pressure. A novel could spend a chapter on the rapporteur's research. A serial could end the episode on the closed folder and return next week. Here, four minutes must contain the decision, the reaction, and the final picture. The dated deferral fits four minutes because a date, a name, and a labelled folder are quick signs. The undated deferral also fits, but its quickness is the problem. It ends the evening faster than the conflict deserves, and the audience feels the theft of time."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The coded results separate the three endings cleanly. Ending A, the immediate vote, scores highest on closure and fairness. Ending B, the dated deferral, scores highest overall. Ending C, the undated deferral, scores highest on suspense and power visibility while collapsing on fairness and closure. The pattern matches the expectations from the background, with one refinement. Suspense alone does not predict satisfaction. The most suspenseful ending is the least trusted. A cliffhanger is therefore not a single effect. It is a bundle of effects that procedure can tune.\n\nTable 1 reports the six scales. The composite means are computed in the equations that follow the table in the article record. Ending B reaches 4.25. Ending A reaches 3.87. Ending C reaches 3.43. The gap between the two deferrals is the audit's central number. Both endings refuse the vote. Both leave the gate broken. The only difference is a date, a rapporteur, and a folder labelled in public. Those three small signs move the composite by more than eight tenths of a point. In a short play, small signs are the whole budget. Spending them on a visible promise buys more than spending them on warm words.\n\nSuspense behaves as narrative theory predicts. The undated ending leaves the largest unanswered question, so suspense peaks at 4.9 [6][7]. The dated ending keeps suspense high at 4.6, because the question survives with a deadline attached. The vote drops suspense to 2.8, because the number answers the question the evening asked. A writer who wants pure suspense will choose the fog. The audit shows the price. Fog suspense is bought with fairness, which falls to 2.4, and with willingness to return, which falls to 2.8. Residents who feel managed do not come back. An audience that feels managed does not recommend the play. Suspense that empties the next meeting is a loan with no repayment plan.\n\nFairness tracks the return path, as parliamentary norm and meeting research suggest [3][11]. The vote scores 4.4 because counting is public and the margin is announced twice. The dated deferral scores 4.2, close behind, because the delay is debatable, dated, and owned. The undated deferral scores 2.4 because nobody can answer the simplest question. When will this return, and who brings it back? The chair's warm promise answers neither part. Schwartzman's account of meetings as regulated talk clarifies the insult [1]. Regulation is acceptable when the rules bind the powerful as well as the patient. Fog binds only the patient.\n\nPower visibility rises whenever the item is tabled. The vote scores 3.6, because power is dispersed into eleven raised hands. The dated deferral scores 4.7 and the undated deferral 4.8, because the chair becomes keeper of the reopening [2]. This is the refinement the audit adds to the background. Tabling always spotlights the chair, even when it is fair. The dated version answers the spotlight with a counterweight. The rapporteur stands beside the chair in the final picture, holding the folder with the date. Power is visible and shared. The undated version leaves the chair alone in the light, smiling, while the folder vanishes. Power is visible and hoarded. Same spotlight, opposite moral.\n\nCharacter revelation follows a similar split. The vote reveals the room's arithmetic but hides motives, scoring 3.9. The dated deferral scores 4.5, because the teacher accepts a task that exposes her standard of proof. She will return with paper, or she will return empty-handed in public. The undated deferral scores 4.1, because the chair's smile reveals a preference for quiet over decision. Boal's rehearsal idea helps read these revelations [8]. Each ending rehearses a different citizen. The vote rehearses counting. The dated deferral rehearses accountability. The undated deferral rehearses endurance. A teacher can ask students which citizen the building is training. The play answers through procedure, not speeches.\n\nClosure is the vote's home ground. It scores 4.8, against 2.9 for the dated deferral and 1.6 for the undated one. Kermode's concordance is fully paid only by the count [6]. Yet closure is not the same as satisfaction, because the composite still favours the dated deferral. The short play can leave the gate broken and still feel complete. Completeness comes from the contract, not the repair. The audience leaves knowing the date, the owner, and the evidence required. That knowledge is a form of ending. Genre expectations are honoured in a displaced way [12]. The play ends, the question continues, and the continuation has an address.\n\nCounts in Table 2 confirm the scales. Unanswered questions at curtain number one in the vote ending, two in the dated deferral, and four in the undated deferral. Named owners number one, two, and zero. Dates spoken aloud number zero, two, and zero. Residents speaking in the final two minutes number four, seven, and three. The dated ending is the most talkative ending. That matters for meeting talk research [10]. A fair deferral invites speech about the return path. A foggy deferral silences the room, because there is nothing concrete left to discuss. Silence after tabling is therefore a diagnostic sign. When a room goes quiet too fast, the item has probably been buried, not parked.\n\nTurner's social drama frame explains why the burial feels larger than a gate motor [9]. The breach exposed two sacred words, safety and thrift, and the foggy ending protects one faction from ever losing in public. The dated ending protects both factions from losing without evidence. That protection is the difference between postponement as care and postponement as capture. Freytag's pyramid also reads differently after the audit [4]. The falling action need not resolve the conflict. It can resolve the conditions under which conflict will resume. A dated, owned return is a falling action made of calendar and paper. It lowers the temperature without pretending the fever is gone.\n\nPractical guidance for writers follows. If the item must be tabled, speak the date aloud twice. Name the rapporteur and let that person accept or refuse in view of the room. Put the date on the folder, the board, or the secretary's notebook where the audience can see it [5]. Let at least one resident repeat the date back, so shared knowledge is repaired in public [11]. If the artistic aim is anger at capture, remove those signs one by one and watch fairness fall. The removal itself becomes the statement. Either way, the writer is choosing, not drifting. Drift is the only unpardonable ending in a short play, because compression exposes it.\n\nFor teachers, the hinge is a ready lesson on genre. Students read the fixed body once. Three groups stage the three endings. The class codes the six scales before hearing the author's scores. Disagreements about fairness usually turn on the date and the rapporteur, which is exactly the procedural literacy the lesson aims to build. The catalogue skill behind the variant asks students to perceive structural peculiarities of genres. Here the peculiarity is visible in one minute of stage time. A novel can defer across chapters. A chronicle can defer across weeks. A short play must defer across a folder, a date, and a name, or admit that deferral is defeat in costume.\n\nThe audit also warns against a lazy cliffhanger. Serial forms train writers to end on a question. The short play punishes that habit when the question has no address. Suspense without a return path reads as manipulation, and manipulation spends trust that a one-act form cannot earn back. The dated deferral shows the alternative. It keeps the question, adds a deadline, and shares power with a named opponent of the chair. That combination is the productive cliffhanger. It is also, not coincidentally, the fair meeting. Form and ethics converge at the folder. The convergence is the article's main finding, and it is stated as a model result, not as a law of real assemblies.\n\nA possible objection deserves a direct answer. Some readers will say the dated deferral wins only because the coding rules reward dates and owners. The objection is partly correct, and the audit accepts the part that is correct. Coding rules always embody a theory. Here the theory comes from parliamentary norm, meeting research, and narrative accounts of endings [3][6][10]. Those sources agree that answerable delay differs from fog. The scales merely make the agreement countable. A rival theory could reward mystery above fairness and crown the undated ending. That rival would have to defend its values openly. It would be choosing suspense over trust, which is a legitimate artistic choice and a poor civic one. The audit forces that choice into the open, where a class can argue about it with the folder in view."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to test the tabled item as a cliffhanger in a short condominium meeting play. The method compared three endings of one invented composite play. The vote, the dated deferral, and the undated deferral shared the same body and the same hinge line. Only the handling of the deferred vote changed. That single change moved suspense, fairness, power visibility, character revelation, closure, and willingness to return in readable directions. Procedure, usually treated as background, behaved as plot.\n\nThe results support a clear ranking. The dated deferral scored highest overall, at 4.25. The immediate vote followed at 3.87, carried by closure and public counting. The undated deferral trailed at 3.43, despite the strongest suspense. A deferred vote therefore works as drama when the delay carries a visible promise. A date spoken aloud, a named rapporteur, and a labelled folder convert postponement into contract. Without those signs, tabling reads as quiet suppression, and the cliffhanger spends trust instead of earning attention [3][11].\n\nThe conclusion for genre is equally clear. The short play cannot borrow the serial cliffhanger without paying for it in the same evening. Its compression demands that openness arrive with an address. Meetings already know this rule in procedural form [1][10]. Drama theory knows it as the need for an ending that reorganises the middle [4][6]. The meeting play sits where those knowledges meet. Its folder is both a prop and a promise, and the audience reads it faster than any speech [5].\n\nWriters can use the audit as a checklist at the final minute. Speak the date. Name the owner. Show the folder. Let the room repeat the return path back. Teachers can use the hinge to stage three endings and code them with students. The exercise teaches structural peculiarities of the short play through one procedural choice. It also teaches a civic distinction that outlives the fiction. Postponement with a date is care. Postponement without one is capture wearing a smile. The gate stays broken in both cases. Only in one case does the building, and the play, deserve a next meeting.\n\nThe audit leaves one question deliberately open for the next writer. What happens when the rapporteur returns and the evidence still does not settle the room? That second meeting would test whether a fair deferral can survive disappointment. The present model cannot answer, because its four final minutes end at the promise. A sequel scene could. It would show the teacher with two quotations, the chair with a fuller room, and the father with another month of street parking behind him. Whether trust survives that scene is the true measure of the dated deferral. Promises are easy to stage. Kept promises are the harder genre, and the more useful one to teach. The folder, meanwhile, waits on the secretary's shelf with its date facing outward. Anyone passing the office can read it. That small public surface is the play's last argument. Power that can be read can be questioned. Power that hides under other folders can only be suspected, and suspicion is the seed of the next, angrier meeting."
+    }
+  ],
+  "slug": "condominium-meeting-short-play-tabled-item-cliffhanger-deferred-vote-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by ending in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Immediate vote",
+          "Dated deferral",
+          "Undated deferral"
+        ],
+        [
+          "Suspense",
+          "2.8",
+          "4.6",
+          "4.9"
+        ],
+        [
+          "Fairness",
+          "4.4",
+          "4.2",
+          "2.4"
+        ],
+        [
+          "Power visibility",
+          "3.6",
+          "4.7",
+          "4.8"
+        ],
+        [
+          "Character revelation",
+          "3.9",
+          "4.5",
+          "4.1"
+        ],
+        [
+          "Closure",
+          "4.8",
+          "2.9",
+          "1.6"
+        ],
+        [
+          "Willingness to return",
+          "3.7",
+          "4.6",
+          "2.8"
+        ],
+        [
+          "Composite mean",
+          "3.87",
+          "4.25",
+          "3.43"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Curtain counts by ending in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Immediate vote",
+          "Dated deferral",
+          "Undated deferral"
+        ],
+        [
+          "Unanswered questions",
+          "1",
+          "2",
+          "4"
+        ],
+        [
+          "Named owners",
+          "1",
+          "2",
+          "0"
+        ],
+        [
+          "Dates spoken aloud",
+          "0",
+          "2",
+          "0"
+        ],
+        [
+          "Final speakers",
+          "4",
+          "7",
+          "3"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "The Tabled Item as Cliffhanger: Deferred Vote, Parliamentary Order and Power in a Short Condominium Meeting Play"
+}
