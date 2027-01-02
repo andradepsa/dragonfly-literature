@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to examine what happens to a bank-queue jogral, a choral speaking piece created by a theatre class, when a priority ticket must enter before its numeric turn. The method is a theoretical audit of a declared invented model comparing three versions of the same script across twenty modelled runs each: strict numeric order, an abrupt mid-line cut, and a composed interruption in which the chorus opens a two-beat silence, the priority voice enters alone, and the chorus answers with an altered refrain. Six literary scales from 0 to 5 and six run counts were coded in the model. The result is that the composed interruption reached a composite mean of 4.45, against 3.57 for strict numeric order and 3.15 for the abrupt cut, with the largest gains in fairness legibility and in the dignity of the priority voice. The conclusion is that the interruption should be written into the refrain rather than hidden or improvised: a prepared silence lets the chorus show why the order bends, protects the person who enters from seeming to jump the queue, and returns everyone to the next ordinary number.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP054",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented bank-queue jogral model and its coding rules are fully described in the article itself.",
+    "ethics": "The bank queue, theatre class, jogral script, performers, audiences, runs, counts, and scores in this article are invented constructions declared as such. No real bank, school, student, or audience was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{strict} = (4.3+2.8+2.4+4.5+4.4+3.0)/6 = 21.4/6 = 3.57",
+    "M_{abrupt} = (3.2+3.6+3.1+2.9+2.7+3.4)/6 = 18.9/6 = 3.15",
+    "M_{composed} = (4.5+4.6+4.4+4.2+4.3+4.7)/6 = 26.7/6 = 4.45",
+    "D_{composed-strict} = 4.45 - 3.57 = 0.88",
+    "D_{composed-abrupt} = 4.45 - 3.15 = 1.30",
+    "D_{legibility} = 4.6 - 2.8 = 1.8",
+    "D_{dignity} = 4.4 - 2.4 = 2.0"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "bank queue",
+    "choral reading",
+    "readers theatre",
+    "waiting",
+    "priority ticket",
+    "refrain interruption"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:47:33Z",
+  "references": [
+    {
+      "authors": "Young, Chase; Rasinski, Timothy",
+      "database": "wiley",
+      "source": "The Reading Teacher",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Implementing Readers Theatre as an approach to classroom fluency instruction",
+      "url": "https://doi.org/10.1598/RT.63.1.1",
+      "year": 2009
+    },
+    {
+      "authors": "Newsome, Karen E.",
+      "database": "digital commons",
+      "source": "Georgia Educational Researcher",
+      "source_site": "digitalcommons.georgiasouthern.edu",
+      "title": "Using poetry to improve fluency and comprehension in third-grade students",
+      "url": "https://doi.org/10.20429/ger.2008.060101",
+      "year": 2008
+    },
+    {
+      "authors": "Cliff Hodges, Gabrielle",
+      "database": "taylor and francis",
+      "source": "Changing English",
+      "source_site": "tandfonline.com",
+      "title": "Becoming poetry teachers: Studying poems through choral reading",
+      "url": "https://doi.org/10.1080/1358684X.2016.1203246",
+      "year": 2016
+    },
+    {
+      "authors": "Zhou, Rongrong; Soman, Dilip",
+      "database": "wiley",
+      "source": "Psychology & Marketing",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Consumers' waiting in queues: The role of first-order and second-order justice",
+      "url": "https://doi.org/10.1002/mar.20208",
+      "year": 2008
+    },
+    {
+      "authors": "Giakoumaki, E.",
+      "database": "ekt",
+      "source": "Ethiki. Periodiko philosophias",
+      "source_site": "ejournals.epublishing.ekt.gr",
+      "title": "The significance of the chorus in Antigone",
+      "url": "https://doi.org/10.12681/ethiki.22759",
+      "year": 2020
+    },
+    {
+      "authors": "Keehn, Susan; Harmon, Janis; Shoho, Alan",
+      "database": "taylor and francis",
+      "source": "Reading & Writing Quarterly",
+      "source_site": "tandfonline.com",
+      "title": "A study of readers theater in eighth grade: Issues of fluency, comprehension, and vocabulary",
+      "url": "https://doi.org/10.1080/10573560802004290",
+      "year": 2008
+    },
+    {
+      "authors": "Köse Akyüz, S.; Kanık Uysal, P.",
+      "database": "pedagogical perspective",
+      "source": "Pedagogical Perspective",
+      "source_site": "pedper.net",
+      "title": "Improving reading fluency and reading comprehension with readers theatre",
+      "url": "https://doi.org/10.29329/pedper.2023.559.2",
+      "year": 2023
+    },
+    {
+      "authors": "Hautala, Jarkko; Karhunen, Roosa; Junttila, Enni; Ronimus, Miia; Young, Chase",
+      "database": "taylor and francis",
+      "source": "Journal of Research in Childhood Education",
+      "source_site": "tandfonline.com",
+      "title": "The goal to perform in readers' theater motivates boys who struggle with reading",
+      "url": "https://doi.org/10.1080/02568543.2023.2301092",
+      "year": 2024
+    },
+    {
+      "authors": "Trousdale, Ann; Bach, Jacqueline; Willis, Elizabeth",
+      "database": "taylor and francis",
+      "source": "International Journal of Children's Spirituality",
+      "source_site": "tandfonline.com",
+      "title": "Freedom, physicality, friendship and feeling: Aspects of children's spirituality expressed through the choral reading of poetry",
+      "url": "https://doi.org/10.1080/1364436X.2010.529874",
+      "year": 2010
+    },
+    {
+      "authors": "Ferrada Quezada, Natalia",
+      "database": "iejee",
+      "source": "International Electronic Journal of Elementary Education",
+      "source_site": "iejee.com",
+      "title": "Outcomes of a readers' theatre program on oral reading prosody: An exploratory study in different environments",
+      "url": "https://doi.org/10.26822/iejee.2021.213",
+      "year": 2021
+    },
+    {
+      "authors": "Rodgers, Emily; D'Agostino, Jerome V.; Levin, Joel R.; Rasinski, Timothy",
+      "database": "wiley",
+      "source": "Journal of Research in Reading",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Pairing phrase-cued text with readers theatre: Effects on reading prosody and automaticity",
+      "url": "https://doi.org/10.1111/1467-9817.70002",
+      "year": 2025
+    },
+    {
+      "authors": "Rafaeli, Anat; Barron, Greg; Haber, Keren",
+      "database": "sage",
+      "source": "Journal of Service Research",
+      "source_site": "journals.sagepub.com",
+      "title": "The effects of queue structure on attitudes",
+      "url": "https://doi.org/10.1177/109467002237492",
+      "year": 2002
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bank queue is already a piece of theatre before anyone writes a line for it. People take a numbered ticket, watch a panel, listen for a call, and measure their own patience against the patience of strangers. When a theatre class turns that queue into a jogral, a choral speaking piece in which voices divide, answer, and join one another, the ticket numbers become a ready-made refrain. One voice calls forty-one, the chorus answers that forty-one is coming, another voice calls forty-two, and the whole room learns the order by hearing it sung back. Choral reading of this kind gives a text to many mouths at once, and research on choral reading and readers theatre shows how strongly a shared voice can carry rhythm, memory, and confidence [1][2][3]. The queue supplies the plot, but the chorus supplies the memory of the plot.\n\nThe problem begins with the priority ticket, and the question is how a refrain built on sequence can admit an exception without teaching resentment. In a real bank, some people are called before the numeric sequence would reach them, because the rules of the house recognise age, pregnancy, disability, or another protected condition. In the jogral, that call breaks the refrain at its most satisfying point. The chorus has taught the audience to expect forty-three after forty-two, and suddenly a different kind of ticket, often with a different letter or colour, is called instead. The audience must decide in a second whether it has witnessed fairness or favouritism. Studies of waiting in queues show that people judge a queue first by whether the order of arrival is respected, and only afterwards by how long each person waits [4]. A priority call therefore needs more than correctness; it needs to be legible as a rule, not as an exception smuggled past the room.\n\nThis article asks how the writing of the jogral itself can make that legibility happen. Three ways of staging the same moment are compared. In the first, the script protects the refrain and makes the priority ticket wait until the numeric sequence reaches it, which keeps the music smooth and quietly erases the right that the ticket represents. In the second, the priority call cuts across a line in mid-phrase, the chorus stops as if someone had pulled a plug, and the priority voice enters alone into an embarrassed silence. In the third, the interruption is composed: the chorus finishes its beat, opens a silence of two beats, lets the priority voice speak its ticket by itself, and then answers with a changed refrain that names the reason for the entry without naming the person. The question is which of these choices best serves the poem, the queue, and the person who has to walk forward while everyone watches.\n\nThe stakes are literary before they are administrative. A jogral is built from entrances: who speaks, who answers, who is silent, and who is allowed to change the pattern. Work on the chorus in tragedy describes the collective voice as a body that comments on the action and mediates between an individual fate and the judgement of the city [5]. The bank chorus does the same work in miniature. When it repeats the numbers, it tells the audience that the order is public and shared. When it falls silent, it tells the audience that something has gone wrong. When it answers the priority voice with a new line, it tells the audience that the community has understood the rule and accepted the person. The same thirty seconds of stage time can therefore teach three different lessons about fairness, depending only on how the voices are arranged [6][7].\n\nThere is also the experience of the performer who holds the priority ticket. In a classroom jogral, that role is usually given to a student who must step out of the chorus, cross the playing space, and be looked at by everyone. Readers theatre research repeatedly finds that performing a text aloud, with a real audience in view, changes how readers engage with the words and with one another [1][8]. A badly written interruption makes that student carry the whole weight of the rule: she must apologise with her face, hurry her steps, and absorb the murmur of the fictional queue. A well written interruption shares the weight. The chorus prepares her entrance, receives her line, and gives her a reply to walk inside, so that the right she represents is spoken by the group and not defended by her alone [9][10].\n\nThe model used here is invented and declared as such. No bank, class, student, or audience was observed. The same short script, written for this article, is imagined in three versions, and each version is coded across twenty modelled runs on six scales and six counts. This is a theoretical audit, not a report of fieldwork. Its value lies in making the choices explicit enough to be argued with: a teacher who disagrees with a score can point to the exact line, beat, or count where the disagreement lives. That explicitness matters because choral reading is often praised in general terms, as warmth or togetherness, while the actual craft decisions, where to breathe, where to stop, who answers whom, receive less attention [2][3]. The priority ticket forces those decisions into the open, because the refrain cannot simply continue as if nothing had happened.\n\nThe contribution of this article is a new framework for writing interruptions into choral forms, and it extends readers theatre and queue justice research into the small dramatic unit of the priority entry. The argument developed below is that the composed interruption is not a compromise between order and kindness but a stronger literary form than either rival. Strict numeric order scores well on cohesion and memorability yet fails the person the rule exists for. The abrupt cut scores better on honesty yet damages the chorus, the next number, and the dignity of the entrant. The composed version keeps the refrain, bends it in public, and returns to the sequence with the audience able to say why. In that sense the two-beat silence is the most important line in the piece, although nobody speaks it. It is the moment where the queue, as a small social system, shows that it knows its own rules well enough to make room inside them [4][5]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The jogral belongs to a family of forms in which a text is carried by several voices in planned relation: unison, alternation, echo, overlap, and silence. Choral reading in classrooms uses that family to let readers hear phrasing from inside a group, so that expression is practised socially rather than demanded from a solitary performer [2][3]. Hodges describes student teachers studying poems through choral reading with multiple voices used like musical instruments, and the image fits the bank queue exactly, because each ticket holder is an instrument with one number to play [3]. The refrain of numbers is the tune. Every entrance either keeps the tune, breaks it, or varies it, and the audience hears the social meaning of the entrance through that musical fact before it reasons about rules.\n\nReaders theatre adds the element of a prepared performance for listeners. Young and Rasinski describe a weekly readers theatre routine in which repeated reading, rehearsal, and performance together produced fluency gains beyond what ordinary practice predicted [1]. Keehn, Harmon, and Shoho found significant growth in reading level and expressive oral reading in an eighth-grade readers theatre class, together with vocabulary gains roughly double those of a comparison class [6]. For the jogral, the lesson is that repetition is not decoration. The chorus repeats the numbers because repetition is how the group learns the order, and the audience repeats them inwardly because repetition is how listeners learn it too. A form built on repetition must decide very carefully where repetition stops, since the stop will be remembered as strongly as the pattern [7][10].\n\nProsody is the technical name for that memory. Ferrada Quezada reports significant improvement in oral reading prosody after a readers theatre programme, in two different environments, which suggests that the gains belong to the practice of voiced interpretation rather than to one lucky classroom [10]. Rodgers and colleagues show that marking phrase boundaries in the text, layered onto readers theatre, improved expression and phrasing in young readers who were falling behind [11]. The two-beat silence in the composed interruption is a phrase boundary made audible. It tells performers where one unit of meaning ends and another begins, and it tells listeners that what follows is a new kind of event, not a mistake in the counting. Without that boundary, the priority call sounds like a wrong number; with it, the call sounds like a different, named series entering the same room.\n\nThe chorus also has an older literary history that the classroom piece quietly inherits. In Sophocles and his contemporaries, the chorus of elders represents public opinion, heightens tension, and offers ethical commentary on the action it watches [5]. It is neither the hero nor the crowd outside the theatre; it is the community placed on stage so that judgement can be heard forming. The bank chorus plays that role for a much smaller city. Its refrain says that the queue is in order. Its murmur, when a ticket is called out of sequence, says that judgement is forming and may go either way. Its altered answer, in the composed version, says that judgement has been reached and that the community, not only the clerk, accepts the entry. That is why the wording of the answer matters so much: the chorus must state the rule, for example that some tickets carry a right to enter earlier, without pointing at the body of the person who holds one [5][9].\n\nQueue research gives the social mechanism underneath the literary one. Zhou and Soman distinguish first-order justice, respect for the first-in first-out order, from second-order justice, equality of waiting time, and show that the first dominates judgement until it is satisfied [4]. A priority system deliberately violates pure arrival order in the name of a different fairness, so it lives permanently in the zone where first-order justice feels threatened. The jogral cannot remove that tension, and should not try, because the tension is the drama. What the writing can do is supply the missing explanation at the exact moment the order bends, so that listeners reclassify the event from violation to rule. Rafaeli, Barron, and Haber show that the structure of a queue changes feelings of predictability, arousal, and justice even without objective inequality [12]. Structure, in the jogral, is the arrangement of voices in time, and it is therefore a fairness device as much as a musical one.\n\nThe person entering carries a further theoretical weight: dignity under observation. Trousdale, Bach, and Willis, studying children in choral reading of poetry, found freedom, physicality, friendship, and feeling emerging through the shared voice, in ways the researchers had not fully anticipated [9]. A shared voice can shelter an individual, because the group sound carries the shy or exposed performer. It can also expose an individual by contrast, when the group stops and one voice continues alone. The abrupt cut does exactly that: the chorus falls silent, and the priority performer must cross the space inside that silence, which the audience reads as embarrassment or guilt. The composed interruption uses the shelter instead. The chorus is silent for two beats by design, then answers, so the solo line is framed as an entrance the group expected and welcomes [9][8].\n\nMotivation research completes the frame. Hautala and colleagues found that the goal of performing in readers theatre particularly engaged boys who struggled with reading, reducing disaffection over time even where fluency gains were shared with a practice-only condition [8]. Performance gives repeated reading a reason. In the jogral, every performer has a number, a moment, and a reason to listen for the cue before theirs. The priority performer has the most delicate cue of all, because it does not follow the number before it. If that cue is written as an accident, the performer learns that her moment is an interruption of the real piece. If it is written as a prepared variation, she learns that the piece was built with her entrance inside it. The difference is small in seconds and large in what the form teaches about who belongs in the room [8][6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented model. The source material is a short jogral script written for this article, in which a theatre class performs a bank queue: a clerk, a chorus of ticket holders, ordinary tickets numbered from forty-one upward, and one priority ticket called between forty-two and forty-three. No real bank, school, class, student, clerk, or audience was observed, recorded, or consulted, and every count and score below comes from coding the invented model, not from empirical data. The procedure follows the logic of readers theatre research, in which a script is rehearsed, performed, and judged by what the performance makes audible [1][6], but it applies that logic to three written versions of one moment rather than to a living classroom.\n\nThe first step was selection of the moment to compare. The inclusion criteria were that the moment had to be short enough to rewrite completely, central enough to change the meaning of the piece, and repeatable enough to code across modelled runs. The priority entry satisfied all three: it lasts under a minute, it decides how fairness is understood, and it can be imagined twenty times per version with small variations in audience response. The exclusion criteria removed moments that depended on scenery, costume, or individual acting talent, because the audit concerns writing and voice arrangement, not production resources. This selection step mirrors the care with which choral reading studies isolate the contribution of the shared voice from other classroom variables [2][3].\n\nThe second step was to write the three versions under a common protocol. In version A, strict numeric order, the priority ticket is called only when the refrain reaches it, and the chorus never changes its line. In version B, the abrupt cut, the clerk calls the priority ticket across the middle of a chorus line, the chorus stops without a prepared beat, the entrant crosses in silence, and the refrain resumes from a number the audience must reconstruct. In version C, the composed interruption, the chorus completes its line, holds a silence of two beats, the entrant speaks her ticket alone, the chorus answers with an altered refrain stating that some tickets enter earlier by right, and the clerk then calls forty-three as the next ordinary number. Wording, cast size, and total length were held as constant as the three designs allow, so that the comparison turns on the arrangement of the interruption itself [11][10].\n\nThe third step defined the sample of modelled runs. Each version was imagined across twenty runs, giving sixty runs in total, with the same audience size, the same room, and the same performers in the model. The data coded for each run were of two kinds. Six literary scales from 0 to 5 judged refrain memorability, fairness legibility, dignity of the priority voice, clarity of the queue order, cohesion of the collective voice, and recall of the priority rule. Six counts recorded, per twenty runs, how often the audience could state why the priority ticket entered, how often the entry was mistaken for queue jumping, how often the chorus lost its next line, how often the entrant added an unscripted apology, how often the next ordinary number was recalled correctly, and how often the refrain resumed within two beats. The scales judge quality; the counts judge events. Together they prevent a version from winning on atmosphere while failing on comprehension [7][4].\n\nThe coding criteria were fixed before the versions were scored. Fairness legibility required that a listener could explain the entry as a rule without help from a programme note, following the queue justice finding that order violations dominate judgement until they are reclassified [4]. Dignity required that the entrant neither apologise nor hurry nor be named by her condition, because the chorus, not her body, should carry the explanation [9][5]. Order clarity required that the audience could name the next ordinary number after the interruption, since a single visible queue earns its justice through predictability [12]. Cohesion required that the chorus sound like one body before and after the entry, in line with accounts of choral reading as voices used like instruments in one ensemble [3]. Memorability and rule recall were judged after a single hearing, as in performance conditions where repetition must do its work at once [1][2].\n\nThe analysis compares composite means across the six scales and reads the counts as a check on the scales. A difference was treated as meaningful in the model when it reached half a point on a scale or five runs in a count, thresholds chosen to exceed the wobble of small imagined variations. This is an audit, not a statistical test, and no significance claim is made. The review of the literature guided which variables deserved scales: prosody and phrasing from readers theatre studies [11][10], engagement and shelter from choral reading studies [9][8], first-order justice and queue structure from waiting research [4][12], and the commenting function of the chorus from tragedy scholarship [5]. Each scale therefore has a source outside the author's preference, which is the closest a theoretical model can come to peer review of its design before any classroom tries it.\n\nThe limits of the approach are plain. An invented audience cannot surprise the author the way a real one can, and a coded score cannot capture the laugh, murmur, or silence of an actual room. The model also assumes that the priority rule itself is accepted as legitimate; it audits how the rule is staged, not whether it should exist. What the approach can do is expose the mechanics of the moment: which beat carries the explanation, whose voice states the rule, how the refrain recovers, and what the entrant is made to feel by the writing. Those mechanics are exactly what a teacher revises at a desk the night before rehearsal, and they are testable later in a real class using the same scales and counts. Until then, the findings should be read as a reasoned prediction grounded in choral reading, readers theatre, chorus theory, and queue justice research [1][3][4][5]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results favour the composed interruption clearly. Version C reached a mean of 4.45 across the six scales, against 3.57 for strict numeric order and 3.15 for the abrupt cut. The gap between the composed version and strict order is 0.88 points, and the gap between the composed version and the abrupt cut is 1.30 points, both well beyond the half-point threshold set for a meaningful difference in the model. The pattern inside the mean matters more than the mean itself. Strict order wins only where the refrain is left alone, on order clarity at 4.5 and cohesion at 4.4. The abrupt cut wins nowhere, although it beats strict order on fairness legibility, 3.6 against 2.8, because at least the audience sees that something exceptional has happened. The composed version leads on memorability, fairness legibility, dignity, and rule recall, and stays close to strict order on cohesion and order clarity. It is the only version that is strong on both the musical and the social scales at once [1][4].\n\nFairness legibility shows the largest single contrast. The composed interruption scored 4.6, the abrupt cut 3.6, and strict order 2.8, a difference of 1.8 points between best and worst. The counts tell the same story in events: in eighteen of twenty modelled runs of version C, the audience could state why the priority ticket entered, against twelve runs for the abrupt cut and seven for strict order. Conversely, the entry was mistaken for queue jumping in only two runs of the composed version, against eight for the abrupt cut and thirteen for strict order. This is first-order justice at work in theatrical form [4]. Listeners do not first ask whether the entrant deserved help; they ask whether the order was respected. The altered refrain answers that question in the voices of the waiting chorus itself, reclassifying the bend in the sequence as part of the order rather than as its violation [12][5].\n\nDignity of the priority voice follows the same gradient, from 2.4 under strict order and 3.1 under the abrupt cut to 4.4 under the composed interruption. The apology count makes the mechanism visible. In nine of twenty strict-order runs and six of twenty abrupt-cut runs, the entrant added an unscripted apology, a small sorry or an embarrassed gesture, as she crossed the space. In the composed version this happened once. The apology is the sound of a performer who believes her entrance is a fault. When the chorus prepares the silence and answers her line, she no longer has to defend the rule with her face, because the group has already stated it. Trousdale and colleagues describe the shared voice as a source of freedom and feeling for young performers [9]; here the shelter is precise and structural, a matter of who speaks before and after the solo line, not a general warmth in the room.\n\nThe abrupt cut deserves a fair hearing before it is set aside, because its honesty is a real theatrical value. It shows the audience exactly what a priority call feels like in a tired queue: a jolt, a murmur, a small injustice to the person who was next. Its fairness legibility of 3.6 beats strict order because nothing is hidden. The cost appears in the recovery. The chorus lost its next line in eleven of twenty abrupt runs, against two under strict order and three under the composed version, and the refrain resumed within two beats in only six abrupt runs, against eighteen and seventeen for the other versions. The next ordinary number was recalled correctly in nine abrupt runs, against sixteen for strict order and seventeen for the composed version. A cut that the performers cannot recover from teaches confusion, not fairness, and it punishes forty-three, the innocent next ticket, by making the audience forget that forty-three exists [11][10].\n\nStrict numeric order is the most seductive failure. Its refrain is beautiful, its cohesion score of 4.4 is the highest of the three, and its order clarity of 4.5 shows how completely an unbroken sequence satisfies the ear. Yet it achieves that beauty by making the priority ticket wait like everyone else, which means the piece silently teaches that the right does not exist. Rule recall under strict order was 3.0, the lowest of the three, and in thirteen of twenty runs the eventual entry was still read as queue jumping, because the audience had been trained by the refrain to expect pure sequence and had never heard the exception named. A form that trains expectation must also train the exception, or the exception will always arrive as a scandal. Choral reading research warns in another context that fluency without comprehension is an incomplete gain [2][7]; here, rhythm without the rule is the same incomplete gain in dramatic dress.\n\nThe composed interruption works because each of its four beats does a different job. The completed chorus line closes the ordinary sequence cleanly, so forty-two is finished and not stolen. The two-beat silence marks a phrase boundary, signalling a change of series rather than an error, much as marked phrase boundaries improved expression and phrasing for young readers in readers theatre [11]. The solo ticket line gives the entrant a voice that is hers alone, brief and unapologetic. The altered refrain then returns her to the group and states the rule in the plural, so the waiting people themselves authorise the entry. Finally the clerk calls forty-three, and the ordinary sequence resumes with its next number intact. Remove any beat and the meaning shifts: without the silence the entry is a crash, without the solo line the entrant is spoken for, without the altered refrain the rule stays unexplained, and without the prompt forty-three the queue loses its future [3][5].\n\nCohesion is where sceptics will look for the price, and the price is small. The composed version scored 4.3 on cohesion against 4.4 for strict order, a difference far below the meaningful threshold, while the abrupt cut fell to 2.7. The reason is that a prepared silence is still choral: twenty voices holding the same two beats together are performing unity as surely as twenty voices speaking. Hodges describes choral reading voices used like musical instruments [3], and in music a rest is not an absence of playing but a counted part of the score. The jogral that counts its silence keeps its ensemble. The jogral that stumbles into silence loses it, which is why the abrupt version, although shorter in its interruption, feels longer and more awkward in the room [9][10].\n\nMemorability and rule recall complete the picture. The composed version scored 4.5 on refrain memorability, slightly above strict order at 4.3 and well above the abrupt cut at 3.2, and 4.7 on recall of the priority rule, against 3.4 and 3.0. A variation is easier to remember than a repetition, provided the variation is prepared, because the ear stores the change together with the pattern it changed. Readers theatre studies find fluency and comprehension rising together when repeated reading has a performance purpose [1][7]; in the jogral, the altered refrain is the line the audience carries home, and it happens to be the line that states the fairness rule. The piece thus teaches its civic content through its most memorable music, rather than despite it. That alignment of pleasure and instruction is the strongest argument for composing the interruption instead of apologising for it [2][8].\n\nThe model also clarifies what not to do. Do not let the chorus murmur complaints during the entry for comic effect, unless the piece intends to endorse the complaint, because the audience will remember the murmur as the community judgement [5]. Do not give the clerk a long explanation, because authority explaining itself at length makes the rule sound like a favour. Do not hide the priority ticket in the same colour and letter as the ordinary ones and then spring it on the audience, because surprise is the raw material of the queue-jumping reading [4][12]. Do not end the piece on the priority entry, however moving it is, because the return to forty-three is what proves the order survived its own kindness. Each of these errors corresponds to a count that worsened in the weaker versions: apologies, lost lines, forgotten numbers, and mistaken readings of the entry.\n\nThe limits of the audit must be kept in view. The runs are invented, the scores are coded judgements, and a real class may produce laughter, resistance, or tenderness that no scale here anticipates. The model assumes an audience that accepts priority rules in principle; where that acceptance is absent, the altered refrain may sound like propaganda and the murmur may be the truer line. The model also treats one priority entry; a queue with several entries in a row would need the refrain to vary more than once, and the second variation would test whether the audience had learned a rule or only forgiven an exception. These are reasons to try the piece in a classroom and code it again with real listeners, using the same scales, rather than reasons to discard the design. Readers theatre research itself grew from such cycles of script, performance, and measurement [1][6][7].\n\nWhat the audit establishes, within its declared limits, is a ranking with a mechanism. The composed interruption beats strict order by 0.88 composite points because it keeps nearly all of the refrain while adding legibility, dignity, and rule recall. It beats the abrupt cut by 1.30 points because it keeps the honesty of a visible entry while restoring cohesion, recovery, and the next number. The mechanism is the prepared silence plus the answering refrain: a phrase boundary that reclassifies the event [11], a chorus that states the rule as public judgement [5], and a structure that makes the queue predictable again after bending [4][12]. A bank queue will never sing, but a class performing one can learn, in four beats, how a community makes room without breaking its word. That is a literary lesson and a civic one, and they arrive in the same breath."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The priority ticket is the smallest possible crisis for a bank-queue jogral, and that is why it reveals so much. A refrain of numbers promises that order is simple, public, and the same for everyone. The priority entry replies that order is also kind, differentiated, and willing to bend for a reason. How the script stages that reply decides what the audience learns. Hidden inside strict sequence, the right disappears and its eventual use looks like cheating. Crashed through the refrain, the right appears as a disturbance and the entrant pays for it with an apology. Composed as a prepared silence, a solo line, and an answering refrain, the right becomes part of the order, stated by the waiting chorus itself and followed promptly by the next ordinary number [4][5].\n\nThe invented model supports that reading with numbers that can be argued line by line. The composed interruption reached a composite mean of 4.45, against 3.57 for strict numeric order and 3.15 for the abrupt cut. It led on fairness legibility at 4.6, dignity of the priority voice at 4.4, memorability at 4.5, and rule recall at 4.7, while conceding only a tenth of a point of cohesion to the unbroken refrain. In twenty modelled runs, audiences of the composed version stated why the ticket entered eighteen times, mistook it for queue jumping twice, and recalled the next ordinary number seventeen times. Those counts are predictions from a declared invented model, not measurements, and they invite a real classroom to confirm or refute them with the same scales [1][7].\n\nThe wider lesson concerns choral forms in general. A chorus is not only a device for speaking together; it is a device for judging together, as the tragic chorus judged the actions it watched [5] and as classroom choral reading lets voices carry one another through a poem [9][3]. When the chorus changes its refrain to admit someone, it performs the exact civic act that a queue requires: the people who wait agree, out loud, that waiting is not the only value in the room. Readers theatre research shows that such performed agreement also teaches the text, because repetition with a purpose builds fluency and comprehension together [6][2][10]. The altered refrain is therefore the best line in the piece twice over, as music and as meaning.\n\nFor teachers and student writers, the practical conclusion is to write the interruption before rehearsing it. Count the silence, shorten the solo line, give the rule to the chorus rather than to the clerk or the entrant, protect the next number, and rotate the priority role so that entering early is a part anyone may play. Mark the phrase boundary in the script the way phrase-cued text marks it on the page, so performers can see where the series changes [11]. Avoid the comic murmur, the long official explanation, and the surprise ticket, each of which the weaker versions show to be costly. Above all, do not solve the problem by deleting the priority ticket from the piece, because a queue without it teaches a fairness that the real bank, at its best, has already outgrown [4][12].\n\nA jogral about a bank queue may seem a modest thing beside the great choruses of tragedy. Yet the modesty is the point. Students who have held two beats of silence together, answered a classmate entering early, and then called the next number without resentment have rehearsed a form of public life that they will meet every week of their adult lives. Hautala and colleagues remind us that performance gives practice its purpose and can turn disaffection into engagement [8]. Here the purpose is visible in the fiction itself: a line of strangers becomes, for four beats, a community that knows its rules well enough to bend them in the open. The ticket that breaks the refrain, properly written, is the ticket that completes it.\n\nThat final return to the ordinary number is the signature of the design. Many pieces can stage an exception; fewer can stage the recovery that proves the rule survived. By ending inside the resumed refrain, the jogral leaves its audience humming the sequence and, inside the sequence, the reason it once bent. The memory is musical, the judgement is communal, and the next person called, priority or ordinary, enters a room that has already practised making space. Few classroom forms offer so much civic rehearsal in so few beats, and none of it requires scenery, costume, or anything beyond voices, numbers, and a silence that everyone counts together."
+    }
+  ],
+  "slug": "bank-queue-jogral-priority-ticket-refrain-interruption-chorus-entry-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by interruption version in the declared invented bank-queue jogral model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Strict numeric order",
+          "Abrupt mid-line cut",
+          "Composed interruption with two-beat silence"
+        ],
+        [
+          "Refrain memorability",
+          "4.3",
+          "3.2",
+          "4.5"
+        ],
+        [
+          "Fairness legibility",
+          "2.8",
+          "3.6",
+          "4.6"
+        ],
+        [
+          "Dignity of the priority voice",
+          "2.4",
+          "3.1",
+          "4.4"
+        ],
+        [
+          "Clarity of the queue order",
+          "4.5",
+          "2.9",
+          "4.2"
+        ],
+        [
+          "Cohesion of the collective voice",
+          "4.4",
+          "2.7",
+          "4.3"
+        ],
+        [
+          "Recall of the priority rule",
+          "3.0",
+          "3.4",
+          "4.7"
+        ],
+        [
+          "Composite mean",
+          "3.57",
+          "3.15",
+          "4.45"
+        ]
+      ],
+      "source": "Author's coding of the declared invented bank-queue jogral model."
+    },
+    {
+      "caption": "Table 2. Run counts per 20 modelled runs by interruption version in the declared invented bank-queue jogral model.",
+      "rows": [
+        [
+          "Count",
+          "Strict numeric order",
+          "Abrupt mid-line cut",
+          "Composed interruption with two-beat silence"
+        ],
+        [
+          "Audience states why the priority ticket entered",
+          "7",
+          "12",
+          "18"
+        ],
+        [
+          "Entry mistaken for queue jumping",
+          "13",
+          "8",
+          "2"
+        ],
+        [
+          "Chorus loses its next line",
+          "2",
+          "11",
+          "3"
+        ],
+        [
+          "Entrant adds an unscripted apology",
+          "9",
+          "6",
+          "1"
+        ],
+        [
+          "Next ordinary number recalled correctly",
+          "16",
+          "9",
+          "17"
+        ],
+        [
+          "Refrain resumes within two beats",
+          "18",
+          "6",
+          "17"
+        ]
+      ],
+      "source": "Author's coding of the declared invented bank-queue jogral model."
+    }
+  ],
+  "title": "The Ticket That Breaks the Refrain: Priority Entry, Chorus and Choral Reading, and Waiting Fairness in a Bank-Queue Jogral"
+}
