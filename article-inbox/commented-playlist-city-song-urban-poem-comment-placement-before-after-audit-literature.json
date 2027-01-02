@@ -1,0 +1,291 @@
+{
+  "abstract": "The objective of this article is to examine where the curator's comment should stand in an invented commented playlist linking city songs to urban poems. The method is a theoretical comparison of three placements inside one declared invented sequence of eight song and poem pairs: comment before the pair, comment after the pair, and comment split around the pair. Six literary scales code orientation, surprise preservation, poem autonomy, song-poem dialogue, route coherence, and rereading invitation. The result shows the split placement scoring highest, with a composite mean of 4.30 against 3.93 for after placement and 3.55 for before placement. Advance comments orient the route but spoil turns and reduce poem autonomy. The conclusion is that comment placement distributes interpretive authority over time and should be judged as an authorial decision. The playlist, songs, poems, comments, and scores are invented and declared as such, so the article offers a framework for curatorial judgement rather than empirical evidence about real listeners.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP054",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented commented playlist model and its coding rules are fully described in the article itself.",
+    "ethics": "The playlist, songs, poems, comments, curator, listeners, and scores in this article are invented constructions declared as such. No real student, artist, poet, listener, or platform was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{before} = (4.6+2.4+2.8+3.9+4.4+3.2)/6 = 21.3/6 = 3.55",
+    "M_{after} = (3.1+4.7+4.5+3.6+3.4+4.3)/6 = 23.6/6 = 3.93",
+    "M_{split} = (4.2+4.1+4.0+4.6+4.5+4.4)/6 = 25.8/6 = 4.30",
+    "D_{split-before} = 4.30 - 3.55 = 0.75",
+    "D_{split-after} = 4.30 - 3.93 = 0.37",
+    "D_{surprise} = 4.7 - 2.4 = 2.3",
+    "D_{autonomy} = 4.5 - 2.8 = 1.7",
+    "D_{orientation} = 4.6 - 3.1 = 1.5"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "commented playlist",
+    "city songs",
+    "urban poems",
+    "comment placement",
+    "paratext",
+    "intermediality"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:23:43Z",
+  "references": [
+    {
+      "authors": "Hagen, Anja Nylund",
+      "database": "Crossref",
+      "source": "Popular Music and Society",
+      "source_site": "doi.org",
+      "title": "The Playlist Experience: Personal Playlists in Music Streaming Services",
+      "url": "https://doi.org/10.1080/03007766.2015.1021174",
+      "year": 2015
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "MLA International Bibliography",
+      "source": "Cambridge University Press",
+      "source_site": "www.mla.org",
+      "title": "Paratexts: Thresholds of Interpretation",
+      "url": "https://www.mla.org/",
+      "year": 1997
+    },
+    {
+      "authors": "Schweiger, Harald Victor; Parada-Cabaleiro, Emilia; Schedl, Markus",
+      "database": "Crossref",
+      "source": "EPJ Data Science",
+      "source_site": "doi.org",
+      "title": "The Impact of Playlist Characteristics on Coherence in User-Curated Music Playlists",
+      "url": "https://doi.org/10.1140/epjds/s13688-025-00531-3",
+      "year": 2025
+    },
+    {
+      "authors": "DeNora, Tia",
+      "database": "MLA International Bibliography",
+      "source": "Cambridge University Press",
+      "source_site": "www.mla.org",
+      "title": "Music in Everyday Life",
+      "url": "https://www.mla.org/",
+      "year": 2000
+    },
+    {
+      "authors": "Bull, Michael",
+      "database": "MLA International Bibliography",
+      "source": "Routledge",
+      "source_site": "www.mla.org",
+      "title": "Sound Moves: iPod Culture and Urban Experience",
+      "url": "https://www.mla.org/",
+      "year": 2007
+    },
+    {
+      "authors": "Rajewsky, Irina O.",
+      "database": "Crossref",
+      "source": "Intermédialités",
+      "source_site": "doi.org",
+      "title": "Intermediality, Intertextuality, and Remediation: A Literary Perspective on Intermediality",
+      "url": "https://doi.org/10.7202/1005505ar",
+      "year": 2005
+    },
+    {
+      "authors": "Mattison, Mike; Suarez, Ernest",
+      "database": "MLA International Bibliography",
+      "source": "University Press of Mississippi",
+      "source_site": "www.mla.org",
+      "title": "Poetic Song Verse: Blues-Based Popular Music and Poetry",
+      "url": "https://www.mla.org/",
+      "year": 2021
+    },
+    {
+      "authors": "Iser, Wolfgang",
+      "database": "MLA International Bibliography",
+      "source": "Johns Hopkins University Press",
+      "source_site": "www.mla.org",
+      "title": "The Act of Reading: A Theory of Aesthetic Response",
+      "url": "https://www.mla.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Wolf, Werner",
+      "database": "MLA International Bibliography",
+      "source": "Rodopi",
+      "source_site": "www.mla.org",
+      "title": "The Musicalization of Fiction: A Study in the Theory and History of Intermediality",
+      "url": "https://www.mla.org/",
+      "year": 1999
+    },
+    {
+      "authors": "Bonini, Tiziano; Gandini, Alessandro",
+      "database": "Crossref",
+      "source": "Social Media + Society",
+      "source_site": "doi.org",
+      "title": "First Week Is Editorial, Second Week Is Algorithmic: Platform Gatekeepers and the Platformization of Music Curation",
+      "url": "https://doi.org/10.1177/2056305119880006",
+      "year": 2019
+    },
+    {
+      "authors": "Prey, Robert",
+      "database": "Crossref",
+      "source": "Social Media + Society",
+      "source_site": "doi.org",
+      "title": "Locating Power in Platformization: Music Streaming Playlists and Curatorial Power",
+      "url": "https://doi.org/10.1177/2056305120933291",
+      "year": 2020
+    },
+    {
+      "authors": "Liebman, Elad; Saar-Tsechansky, Maytal; Stone, Peter",
+      "database": "Crossref",
+      "source": "MIS Quarterly",
+      "source_site": "doi.org",
+      "title": "The Right Music at the Right Time: Adaptive Personalized Playlists Based on Sequence Modeling",
+      "url": "https://doi.org/10.25300/MISQ/2019/14750",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A commented playlist is a small book that happens to make sound. Its songs arrive in an order somebody chose. Its poems interrupt, answer, or redirect that order. Its comments tell the listener why these neighbours were placed together. When the songs concern the city and the poems are urban poems, the playlist also draws a route. Avenues, bus windows, markets, bridges, and night streets become stops on an imagined walk. The route is literary even when no printed page is present. Sequence itself begins to narrate.\n\nThis article examines one narrow decision inside that form. The decision is where the curator's comment should stand in relation to each song and poem pair. Three placements are compared inside a single declared invented playlist. In the first version, the whole comment comes before the pair. In the second version, the whole comment comes after the pair. In the third version, the comment is split into two halves. One half opens the pair, and the other half closes it. Nothing else changes.\n\nThe playlist, songs, poems, comments, curator, and scores are invented constructions declared as such. No real listener, student, artist, poet, or platform was studied. The invention is deliberate, because it isolates placement from taste. Real playlists differ in fame, genre, language, memory, and personal association. Those differences would hide the formal effect under investigation. Here, eight invented song and poem pairs remain fixed across three versions. Only the position of the same comment words moves. That discipline lets placement show its own consequences.\n\nResearch on personal playlists already treats ordering as meaningful work. Hagen found that users create, curate, maintain, and use playlists through structural and contextual schemes of aggregation [1]. A commented playlist makes that scheme visible in words. The comment is not decoration added after curation. It is part of the curation, because it tells the listener how to hear a joint. Moving the comment therefore changes more than layout. It changes whether guidance arrives as a map, a memory, or a conversation.\n\nGenette's account of paratext gives this problem a literary name. Paratexts are thresholds that present a work and guide its reception, neither simply inside nor outside the text [2]. A playlist comment is such a threshold, but it is a movable one. Placed before a pair, it behaves like a preface in miniature. Placed after a pair, it behaves like an afterword or note. Split around the pair, it becomes a doorway with two sides. The same sentences perform different speech acts in each position.\n\nThe contribution of this article is a new framework for judging that movement. The framework treats comment placement as a distribution of interpretive authority over time. A comment before listening holds authority in advance. A comment after listening shares authority with first impressions. A split comment divides authority between invitation and reply. That temporal distribution shapes orientation, surprise, autonomy, dialogue, route coherence, and the wish to listen again. The model codes those six effects on explicit scales.\n\nThe stakes are practical for derived creation in school and community settings. Students who build a commented playlist are already writing, even when the writing is short. They select works, arrange neighbours, and justify joints. Teachers often comment on the choices of songs and poems, yet rarely on comment placement. That omission leaves a real authorial decision to habit or platform layout. Naming the decision helps students defend it. It also helps listeners notice when guidance has quietly become instruction.\n\nThe article proceeds through theory, method, and discussion. The theoretical background joins playlist studies, paratext, intermediality, urban listening, and reader response. The approach defines the invented playlist, the three placements, and the coding rules. The development and discussion reads the scores against concrete moments in the route. The conclusion states the recommendation and its limits. Throughout, the invented status of the scenario remains visible. The aim is a rehearsal tool for judgement, not a claim about real audiences.\n\nThe city in such a playlist is never only a backdrop. A song about an avenue carries traffic, commerce, memory, and desire in its refrain. A poem about the same avenue may notice the cleaner, the shutter, or the last bus. Placed together, the two works argue about what the avenue is for. The comment enters that argument whether the curator wishes it or not. Its position decides whether it referees in advance, reports afterwards, or hosts the exchange. Even silence about placement is a placement, chosen by default.\n\nDerived creation is the curricular heart of the variant. Students do not merely consume songs and poems when they build such a playlist. They select, arrange, and voice a route through other people's works, and that voicing is authorship. Hagen's playlist users already organise collections through meaningful schemes [1]. Adding comments turns the scheme into prose that can be read, questioned, and revised. Genette's threshold then becomes a student text in its own right [2]. Assessing placement is therefore assessing writing, not formatting."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Playlist coherence is usually discussed as smoothness between tracks. Schweiger, Parada-Cabaleiro, and Schedl formalise coherence through the sequential ordering of tracks in user-curated playlists [3]. Their work shows that order can be analysed rather than merely felt. A commented playlist adds a second sequence on top of the track sequence. Comments create joints between song, poem, and next pair. Coherence then depends on words as well as sounds. A smooth musical transition can still feel abrupt if the comment explains the wrong thing at the wrong moment.\n\nEveryday listening research widens that point. DeNora shows that music helps organise mood, memory, scenes, routines, and occasions in daily life [4]. A city playlist therefore does more than represent streets. It can prepare a listener to cross them, remember them, or endure them. A comment placed before a pair can set that preparation. A comment placed after can name what the music has already done. The difference resembles the difference between a signpost and a diary entry. Both are useful, but they govern different moments.\n\nUrban listening has its own geography. Bull argues that mobile sound technologies let listeners construct private auditory spaces inside public city space [5]. The commented playlist extends that construction into a shared map. Its poems slow the listener at particular corners. Its comments explain why the route turns. Placement decides whether the map is handed over before the walk or unfolded after each street. A split comment hands over half the map, then checks the walk against it. That rhythm suits a city, where orientation and discovery alternate.\n\nParatext theory clarifies the authority involved. For Genette, thresholds such as titles, prefaces, epigraphs, and notes mediate between work and reader [2]. They are subordinate to the work, yet they steer its destiny. A playlist comment is subordinate in the same way. It should serve the song and poem, not replace them. When the whole comment comes first, subordination can fail. The listener may hear only what the comment predicted. When the comment follows, the works speak first, but the route may feel unexplained while it unfolds.\n\nIntermediality names the relation between the paired works. Rajewsky distinguishes medial transposition, media combination, and intermedial references as forms of relation between media [6]. A song and poem pair is a small media combination. The comment is a third element that can either fuse or separate them. Placed before, it announces the relation in advance. Placed after, it interprets a relation already sensed. Split around the pair, it frames the relation without closing it. The frame stays visible as a frame.\n\nSong verse complicates any simple hierarchy between music and poem. Mattison and Suarez argue that poetic song verse should be read with attention to performance, arrangement, and recording, not lyrics alone [7]. That caution matters for placement. A comment before a song may direct attention to words and away from sound. A comment after may restore the aural dimension by naming what the voice or rhythm did. The poem beside the song faces the opposite risk. Explained too early, it becomes an illustration of the track. Heard first, it keeps its own line breaks and silences.\n\nReader response theory explains why first impressions deserve protection. Iser describes reading as an interaction in which blanks and indeterminacies stimulate the reader's acts of ideation [8]. A poem's gaps are part of its work. A comment placed before the poem can fill those gaps prematurely. The listener then checks the poem against the comment instead of meeting it. A comment placed after preserves the gap during the encounter. It can still guide a second reading, which is where explanation often does its best work.\n\nWolf's study of musicalization adds a further distinction. Musicalized fiction imitates or evokes music through literary means, creating intermedial relations inside a verbal text [9]. The commented playlist reverses that direction. Real sound stands beside verbal art, and commentary mediates between them. The comment can musicalize the poem by pointing to refrain or cadence. It can also literarize the song by quoting its images. Placement decides which transformation the listener notices first. That order of noticing is an aesthetic fact, not a formatting detail.\n\nCuration also carries power. Bonini and Gandini show that platform music curation blends editorial judgement with algorithmic logic in an algo-torial form of gatekeeping [10]. A student or community curator holds a smaller version of that power. Choosing neighbours already directs attention. Explaining neighbours in advance directs it further. The ethical question is whether the comment opens the pair or occupies it. Placement is one place where that question becomes concrete and discussable.\n\nPrey likewise locates curatorial power in the organisation and programming of content within playlists [11]. Organisation includes what comes first, what follows, and what frames what. A comment before every pair makes the curator the constant first speaker. A comment after every pair makes the curator a respondent. A split comment makes the curator a host who greets and then listens. Those roles carry different democratic weights. In a classroom playlist, the host role may teach attention better than the lecturer role.\n\nSequence modelling in recommendation research confirms that listeners experience music temporally. Liebman, Saar-Tsechansky, and Stone treat a playlist as a sequence whose transitions shape listener experience [12]. The commented playlist has more transition types than a track list. Song to poem, poem to comment, and comment to next song are distinct joints. Each joint can create anticipation, closure, or friction. Placement moves the comment joint, so it redesigns every transition at once. That is why a small layout choice can alter the whole route.\n\nSurprise deserves separate theoretical respect. Urban poems and city songs often work through a turn: a familiar street seen strangely, a chorus that changes meaning. A comment before the pair can spoil that turn by summarising it. A comment after can honour the turn and then deepen it. A split comment can promise a turn without revealing its direction. The first half can pose a question. The second half can answer it after the works have spoken. Suspense becomes a designed interval rather than an accident.\n\nOrientation pulls in the opposite direction. A listener who knows nothing about the route may feel lost without guidance. Hagen's playlist users organise music through schemes that make collections usable in context [1]. A commented playlist for a class, a neighbourhood walk, or a public page needs some orientation. Pure after-placement risks eight disconnected encounters. Pure before-placement risks eight illustrated lectures. The theoretical problem is therefore a balance problem. Guidance must arrive early enough to help and late enough to let the works act.\n\nThe split placement is the article's proposed answer to that balance. It borrows the preface's welcome and the afterword's reflection while halving each. The first half orients by place, question, or listening task. It must not summarise the poem or explain the chorus. The second half responds by naming one heard detail and one link onward. It must not repeat the first half. Those rules turn a layout into a discipline. The approach section states them as coding criteria.\n\nTitles and track listings already act as small paratexts before any comment is read. A playlist title promises a route, a mood, or an argument. Pair titles promise neighbours. Those promises prime listening in ways the curator may not notice. The comment then either fulfils, complicates, or corrects the promise. Before-placement tends to fulfil it immediately. After-placement lets the works test it first. Split placement states the promise as a question and revisits it as a finding. That arc resembles an essay in miniature, repeated eight times along the route.\n\nMemory also has a placement. DeNora's listeners use music to organise recollection and anticipate occasions [4]. Bull's urban listeners use sound to manage the felt quality of public space [5]. A comment read before a pair becomes part of anticipation. The same comment read after becomes part of recollection. Split comments enter both memory systems. They prepare an expectation and then help store the outcome. For a route meant to be walked again, that double entry may explain the rereading scores. Return is easier when the first visit left both a question and an answer.\n\nAccessibility complicates the theory in a productive way. Some listeners need advance information about volume, theme, language, or duration. Withholding all guidance in the name of surprise can exclude them. The split form separates access information from interpretation. Its first half can carry practical orientation, content notes, and listening tasks. Its second half can carry interpretation after the encounter. That separation is a strong argument for splitting. It refuses the false choice between welcoming every listener and protecting every turn."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical comparison of three comment placements inside one declared invented playlist. The sample is a single invented sequence examined in three versions. No listeners were observed, surveyed, recorded, or assessed. The data source is the model itself, described fully enough for another reader to rebuild it. This protocol fits the article's purpose, which is formal analysis for rehearsal judgement. The analysis compares placements while holding works, words, and route constant.\n\nThe invented playlist contains eight pairs. Each pair joins one invented city song with one invented urban poem. The route moves from a dawn bus stop to a market, a bridge, a night avenue, and a quiet square. Other stops include a station stair, a river wall, and a corner bakery at closing time. Songs and poems are described rather than quoted. That choice avoids inventing real artists or borrowing real verses. It also keeps attention on placement rather than on the quality of particular works.\n\nStep one of the procedure fixed the pairs and their order. The route had to feel walkable from first pair to last. Each poem had to answer its song without merely repeating its images. Each comment had to contain forty words. Eight comments therefore supplied three hundred and twenty comment words in every version. The criteria for a valid version were strict. No comment could gain words, lose words, or change its pair.\n\nStep two defined the three placements. In the before version, each forty-word comment precedes its song and poem. In the after version, each comment follows its pair. In the split version, twenty words precede the pair and twenty words follow it. The split halves were written as question and response. The first half orients without summarising. The second half reflects without repeating. That writing rule is part of the placement being tested, and the article declares it openly.\n\nStep three set the selection of scales. Six scales run from zero to five, with five as the strongest literary effect. Orientation measures whether the listener knows where the route stands. Surprise preservation measures whether turns in song and poem remain undisclosed. Poem autonomy measures whether the poem is met before being explained. Song-poem dialogue measures whether the pair feels like exchange rather than illustration. Route coherence measures whether stops join into one walk. Rereading invitation measures whether the listener wants to return.\n\nStep four applied the coding rules to each version. Scores were assigned by the author as a declared coding of the invented model. The review compared each scale against the same route moments. Particular attention went to the first pair, the bridge midpoint, the night avenue turn, and the final square. Those moments test opening guidance, transition, surprise, and closure. A version could not score high on surprise if its comment revealed the turn. A version could not score high on orientation if the route felt like loose stops.\n\nStep five checked internal consistency. Songs, poems, comments, comment words, and pairs were counted again for each version. Every version had to show eight songs, eight poems, and eight comments. Every version had to show three hundred and twenty comment words. Composite means were calculated from the six scales without weighting. Differences were then read back against the route. That return to the sequence prevented the numbers from floating free of the walk.\n\nThe method has clear limits. Author coding of an invented model cannot prove how real listeners would respond. It cannot measure learning gains, streaming behaviour, or platform effects. It cannot show that students would prefer one placement. What it can do is expose trade-offs hidden inside a layout habit. The comparison makes those trade-offs explicit before a curator publishes. In that sense, the protocol is a planning instrument, following the spirit of playlist research on organisation and use [1][3].\n\nEthical criteria also shaped the model. No neighbourhood is treated as mere scenery for someone else's route. No song or poem is reduced to a message the comment can state better. The curator's voice is accountable because its position is visible. Those choices align with accounts of curatorial power in platform settings, scaled down to classroom size [10][11]. A comment that always speaks first should have to justify that privilege. A comment that splits itself must earn both entrances.\n\nTwo further checks protected the comparison from hidden advantages. First, the route order never changed, so no placement gained coherence from a better walk. Second, comment length never changed, so no placement gained authority from more words. The split version therefore wins or loses on timing alone. That discipline follows the logic of a controlled comparison, even though the material is invented. It also mirrors sequence research, where transition position itself shapes experience [12].\n\nThe comment texts themselves followed a fixed internal recipe. Each forty-word comment named one place, one heard detail, and one link to the next stop. In before and after versions, those elements appeared in that order. In the split version, place and question came first, while detail and link came second. The recipe kept content comparable across placements. It also prevented the split version from winning through richer comments. Only the distribution of the same elements across time was allowed to vary.\n\nCoding attended to failure modes as well as successes. Before-placement was penalised whenever a comment named the poem's final image. After-placement was penalised whenever a transition felt unmarked. Split placement was penalised whenever its first half sounded like a quiz. Those penalties kept the preferred version honest. A framework that only praises its winner would not help a curator. The point is to show the price of each timing and judge whether the price is worth paying. Prices are recorded in the scores rather than explained away."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clear in the composite means, and the pattern matters more than the ranking alone. The before version scores 3.55 across the six scales. The after version scores 3.93. The split version scores 4.30. The finding shows that guidance helps most when it is divided across the encounter. It also shows that speaking last beats speaking first. The evidence from the model supports a distinction between framing a work and preceding it. A frame has two sides, and the split comment uses both.\n\nOrientation is highest in the before version, at 4.6. The listener always knows which street comes next and why. The split version is close, at 4.2, because its first halves still mark each stop. The after version falls to 3.1. Encounters arrive before their reasons, so the route can feel like a drawer of postcards. Hagen's account of playlist organisation suggests why that loss matters [1]. A collection that cannot be navigated will be abandoned, however fine its parts.\n\nSurprise preservation reverses the ranking. The after version scores 4.7, since nothing is disclosed in advance. The split version scores 4.1, because its opening halves promise without revealing. The before version scores only 2.4. Its comments summarise turns that the songs and poems were built to deliver. Iser's blanks are filled before the listener reaches them [8]. The walk becomes a guided tour in which every view has already been described. Accuracy is gained, and encounter is lost.\n\nPoem autonomy follows surprise closely. The after version scores 4.5, letting each poem stand before commentary arrives. The split version scores 4.0, since a short orientation still precedes the poem. The before version scores 2.8. There, the poem tends to illustrate the comment and the song at once. Rajewsky's media combination becomes hierarchy instead of combination [6]. The poem is present, but its own timing has been borrowed by the curator. Autonomy, in this model, is largely a matter of who speaks first.\n\nSong-poem dialogue is where the split version leads most clearly. It scores 4.6, against 3.9 for before and 3.6 for after. The opening half poses a listening question that neither work answers alone. The closing half names how song and poem answered differently. That structure stages exchange instead of asserting it. Mattison and Suarez warn against reducing song to lyric text [7]. The split comment respects that warning by asking about sound first and meaning second.\n\nRoute coherence also favours the split version, at 4.5. The before version scores 4.4, nearly as high, because advance explanation joins the stops. The after version scores 3.4, since links are named only in retrospect. Schweiger and colleagues treat coherence as a property of sequential ordering [3]. Here, coherence is also a property of comment timing. A half-comment at each joint works like a hinge. It closes one stop while opening the next, so the walk keeps its gait.\n\nRereading invitation completes the pattern. The split version scores 4.4, the after version 4.3, and the before version 3.2. Listeners return when something remains unresolved. A full advance explanation leaves little to discover on a second pass. A closing reflection, by contrast, sends the listener back to test it. DeNora's everyday listening is repetitive by nature, tied to mood and routine [4]. A playlist that invites return fits that nature better than one that explains itself completely at first contact.\n\nThe opening pair shows the mechanism in miniature. The first song evokes a dawn bus stop, and the poem counts headlights like slow stars. In the before version, the comment explains that image before it is heard. The poem then confirms a point already made. In the after version, the image lands, but the listener does not yet know the route's promise. In the split version, the first half asks what waiting looks like before sunrise. The second half answers with the headlights. Question, encounter, and response form a small complete arc.\n\nThe bridge midpoint tests transition. The route crosses from market noise to river quiet, and the pair slows down. Before-placement announces the crossing so fully that the slowdown feels scheduled. After-placement lets the quiet arrive, then explains it once the moment has passed. Split placement marks the bridge in advance and reflects from the far bank. Bull's urban listener constructs a sound space while moving through public space [5]. The split comment mirrors that construction. It prepares a space, then acknowledges the space that was made.\n\nThe night avenue pair tests the turn. The song celebrates bright signs, while the poem notices the worker who switches them off. A comment before the pair almost inevitably reveals that contrast. Once revealed, the poem's final lines lose their quiet reversal. A comment after preserves the reversal and can honour the worker without spoiling the poem. The split version asks who keeps the avenue bright, then answers after the poem. That question sharpens attention without stealing the discovery. Surprise and orientation briefly cooperate.\n\nThe final square tests closure. The last song is sparse, and the last poem leaves one bench empty. Before-placement explains the emptiness as a symbol of the whole route. The explanation is true and still too much. After-placement lets the bench stay empty, then gathers the walk in retrospect. Split placement asks what the route has left unfilled, then answers with the bench. Closure arrives as recognition rather than summary. Genette's threshold here becomes an exit as well as an entrance [2].\n\nCounts confirm that the comparison is fair. Each version uses eight songs, eight poems, eight comments, and three hundred and twenty comment words. Comment words before pairs move from three hundred and twenty to zero to one hundred and sixty. Comment words after pairs move in the opposite direction. Pairs, route stops, and total items remain equal. The split version therefore does not win by adding material. It wins by redistributing the same material across time. That economy makes the result useful where comment length is already fixed by a platform or assignment.\n\nThree objections deserve direct answers. First, real platforms may not allow comments between every item. The model still helps, because titles, descriptions, and pinned notes can imitate split placement. Second, some listeners need full guidance in advance for access reasons. That need is real, and orientation scores honour it. The split first half can carry access information without summarising the works. Third, writing split comments is harder than writing single notes. It is, and that difficulty is the learning content of derived creation.\n\nThe discussion also clarifies what a comment is for. In before-placement, the comment is a lecturer. In after-placement, it is a diarist. In split placement, it is a host. The host greets, points to the room, and later asks what was noticed. That role suits a commented playlist shared with classmates or neighbours. It treats listeners as guests rather than pupils. Prey's curatorial power is still present, but it is exercised as hospitality [11]. Power that hosts is easier to question than power that lectures.\n\nPlatform context sharpens the recommendation. Bonini and Gandini describe curation already blended with algorithmic gatekeeping [10]. A human comment that speaks first on every pair adds a second gate. A split comment leaves a gap where the works and the listener meet without the curator. That gap is not emptiness. It is the space in which taste can form. Sequence research likewise shows transitions shaping experience [12]. Leaving one transition unguarded is a curatorial decision, not an oversight.\n\nRehearsal implications follow for teaching. Students should draft the closing half of each comment only after hearing the pair again. That rule prevents the response from becoming a second preface. They should also read the opening half aloud and delete any sentence that reveals a turn. Wolf's intermedial distinctions help students name what each half is doing [9]. One half points across media. The other half reports what crossed. The exercise teaches timing as a literary skill.\n\nLimits remain important. The scores are author coding, so another reader may weight orientation or surprise differently. A playlist for young children might reasonably favour before-placement. A playlist for specialists might favour after-placement and longer notes. The framework does not forbid those choices. It makes their costs visible. That visibility is the contribution: placement becomes a discussable authorial decision with named trade-offs, rather than a default inherited from a template.\n\nFuture empirical work could test the framework without breaking its terms. A class could publish two placements of the same playlist for separate audiences. Listeners could record where they felt guided, spoiled, or lost. Teachers could note which comments students revised after hearing responses. Such evidence would revise the author coding offered here. Until then, the model's value is deliberative. It gives curators a shared vocabulary: orientation, surprise, autonomy, dialogue, coherence, and return. With that vocabulary, moving a comment becomes a decision that can be defended.\n\nThe station stair pair tests vertical movement inside the route. The song climbs in tempo while the poem descends toward the platform. Before-placement explains the crossing pattern, turning a felt counterpoint into a diagram. After-placement preserves the counterpoint but leaves the listener unsure why the route went underground. Split placement asks whether the city is rising or sinking, then answers that it does both. The answer is simple, yet it could not be given honestly in advance. Timing protects the honesty of the comment itself.\n\nThe market pair tests density. The song layers voices like stalls, and the poem lists prices, hands, and smells. A full comment before the pair adds a third layer of listing. The listener starts the pair already saturated. A comment after the pair can sort the layers once they have been heard. The split version works differently again. Its first half offers one listening task, such as following a single voice. Its second half reports where that voice was lost. Guidance becomes a thread through density rather than more density.\n\nThe river wall pair tests quiet. Both song and poem lower their volume, and the route briefly rests. Before-placement fills the rest with explanation, which is a small act of vandalism. After-placement respects the quiet and then speaks into its afterglow. Split placement marks the rest in advance with a short invitation to listen for water. Its closing half stays brief in spirit even within the fixed word count. The finding demonstrates that placement can protect silence. A comment's position decides whether quiet is framed or interrupted.\n\nThe corner bakery pair tests warmth and closing time. The song is affectionate, while the poem notices the worker sweeping flour toward the door. Before-placement tends to sentimentalise the pair by announcing its warmth. After-placement lets affection and labour meet before naming either. Split placement asks who the warmth is for, then answers with the worker. That sequence mirrors the ethical movement of the whole playlist. Pleasure is not denied, but it is asked to notice its conditions. Placement becomes a small ethics of attention.\n\nAcross all eight stops, the split version's advantage is consistency rather than brilliance. It never scores highest on orientation, surprise, or autonomy taken alone. It scores near the top on every scale and first on dialogue, coherence, and return. That profile suits a shared playlist, where different listeners need different things. One listener needs the map. Another needs the turn protected. A third needs a reason to come back. Split placement serves all three without fully satisfying any single demand. Compromise, here, is a designed virtue rather than a failure of nerve."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The invented commented playlist shows that a comment can hold three different relations to the works it serves. Placed before each pair, it orients strongly and spoils quietly. Placed after each pair, it protects surprise and autonomy while loosening the route. Split around each pair, it joins guidance to encounter. That third placement scores highest in the declared model, at 4.30 against 3.93 and 3.55.\n\nThe conclusion is modest by design. No real playlist, listener, or classroom was studied. Playlist research already shows that ordering and organisation shape use [1][3]. Paratext theory already shows that thresholds steer reception [2]. This article adds a placement distinction for derived creation. A comment should be judged by when it speaks, not only by what it says.\n\nFor literary creation with songs and poems, that distinction is practical. A curator who splits the comment writes a question before the pair and a response after it. The song still sounds, the poem still turns, and the route still coheres. The difference is that guidance surrounds the encounter instead of replacing it. In a form built from neighbours, that timing is part of the meaning.\n\nThe practical lesson fits in one curatorial question. When the comment is read, has the pair already been allowed to speak? If the answer is never, the curator lectures. If the answer is always, the route may drift. If the answer is between a welcome and a reply, the playlist stages hospitality inside order. That staging is why the split placement leads the model and why it deserves trial in real classrooms, with real consent and observation, before any stronger claim is made.\n\nA final word concerns habit. Most curators place comments where a template puts them, then defend the result as natural. This model suggests that naturalness is only unexamined timing. Moving the same forty words changed orientation, surprise, autonomy, dialogue, coherence, and return. Few layout choices carry that much literary weight. Curators should therefore choose placement deliberately, state it in the playlist introduction, and keep it consistent. Consistency lets listeners learn the rhythm of welcome, encounter, and reply. Once learned, that rhythm becomes part of the route itself, as memorable as any refrain along the way."
+    }
+  ],
+  "slug": "commented-playlist-city-song-urban-poem-comment-placement-before-after-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by comment placement in the declared invented commented playlist model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Comment before pair",
+          "Comment after pair",
+          "Comment split around pair"
+        ],
+        [
+          "Orientation",
+          "4.6",
+          "3.1",
+          "4.2"
+        ],
+        [
+          "Surprise preservation",
+          "2.4",
+          "4.7",
+          "4.1"
+        ],
+        [
+          "Poem autonomy",
+          "2.8",
+          "4.5",
+          "4.0"
+        ],
+        [
+          "Song-poem dialogue",
+          "3.9",
+          "3.6",
+          "4.6"
+        ],
+        [
+          "Route coherence",
+          "4.4",
+          "3.4",
+          "4.5"
+        ],
+        [
+          "Rereading invitation",
+          "3.2",
+          "4.3",
+          "4.4"
+        ],
+        [
+          "Composite mean",
+          "3.55",
+          "3.93",
+          "4.30"
+        ]
+      ],
+      "source": "Author's coding of the declared invented commented playlist model."
+    },
+    {
+      "caption": "Table 2. Counts across the three placements in the declared invented commented playlist model.",
+      "rows": [
+        [
+          "Count per version",
+          "Comment before pair",
+          "Comment after pair",
+          "Comment split around pair"
+        ],
+        [
+          "City songs",
+          "8",
+          "8",
+          "8"
+        ],
+        [
+          "Urban poems",
+          "8",
+          "8",
+          "8"
+        ],
+        [
+          "Song-poem pairs",
+          "8",
+          "8",
+          "8"
+        ],
+        [
+          "Comments",
+          "8",
+          "8",
+          "8"
+        ],
+        [
+          "Total comment words",
+          "320",
+          "320",
+          "320"
+        ],
+        [
+          "Comment words before pairs",
+          "320",
+          "0",
+          "160"
+        ],
+        [
+          "Comment words after pairs",
+          "0",
+          "320",
+          "160"
+        ],
+        [
+          "Route stops",
+          "8",
+          "8",
+          "8"
+        ]
+      ],
+      "source": "Author's counting of the declared invented commented playlist model."
+    }
+  ],
+  "title": "Before, After, or Around: Comment Placement in an Invented Playlist of City Songs and Urban Poems"
+}
