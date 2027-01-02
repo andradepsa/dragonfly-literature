@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to examine how readers notice a changing cloth pattern when an African tale returns four times to the same textile market stall. The method is a theoretical audit of a declared invented model comparing three protocols for twenty-four modelled readers: name first, pattern first, and stripe tracking with a pause at each return. The result shows that stripe tracking gives the highest composite score, 4.45 on a five-point scale, against 3.62 and 3.78 for the other protocols. The conclusion is that a small pattern variation becomes literary evidence only when reading slows down enough to compare each return with the remembered cloth. The contribution is a new framework for motif variation in market tales, joining cloth names, proverb meanings, and narrative repetition. The audit also states safeguards against exotic description, invented cultural claims, and treating a fictional stall as field evidence. It specifies when the name should enter, when pauses help, and when they damage suspense or wonder.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP052",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented stripe tracking model and its coding rules are fully described in the article itself.",
+    "ethics": "The tale, cloth, cloth name, market, readers, scores, and counts in this article are invented constructions declared as such. No real student, teacher, seller, buyer, or market was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{name} = (3.4+2.8+4.5+3.6+3.9+3.5)/6 = 21.7/6 = 3.62",
+    "M_{pattern} = (4.3+3.7+3.4+3.8+3.6+3.9)/6 = 22.7/6 = 3.78",
+    "M_{tracking} = (4.7+4.6+4.2+4.3+4.4+4.5)/6 = 26.7/6 = 4.45",
+    "D_{tracking-name} = 4.45 - 3.62 = 0.83",
+    "D_{tracking-pattern} = 4.45 - 3.78 = 0.67",
+    "D_{variation} = 4.6 - 2.8 = 1.8",
+    "D_{proverb} = 4.5 - 3.4 = 1.1"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "African tale",
+    "textile market",
+    "cloth pattern",
+    "motif variation",
+    "stripe tracking",
+    "literary reading"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:41:14Z",
+  "references": [
+    {
+      "authors": "Ollennu, Y. A. A.; Owulah, F. T.; Obeng, P.",
+      "database": "crossref",
+      "source": "Journal of Critical Studies in Language and Literature",
+      "source_site": "doi.org",
+      "title": "A Sociolinguistic Analysis of Cloth Names among the Ga and Dangme People of Ghana",
+      "url": "https://doi.org/10.46809/jcsll.v3i4.161",
+      "year": 2022
+    },
+    {
+      "authors": "Armah, Linda; Adjei, Daniel Akuoko; Menetey, Bismark Kwadwo; William, Kudesey Divine",
+      "database": "crossref",
+      "source": "Art and Design Review",
+      "source_site": "doi.org",
+      "title": "Emblematic Interpretation of the Designs of Selected Kente Fabrics among Ashanti People of Ghana",
+      "url": "https://doi.org/10.4236/adr.2023.113020",
+      "year": 2023
+    },
+    {
+      "authors": "Ayesu, Solomon Marfo; Anokye, David; Fobiri, George Kwame; Acquaye, Richard; Godomey, Bernard",
+      "database": "crossref",
+      "source": "Textile & Leather Review",
+      "source_site": "doi.org",
+      "title": "Aesthetic and Philosophical Meanings of Indigenous Asante Kente",
+      "url": "https://doi.org/10.31881/TLR.2021.12",
+      "year": 2021
+    },
+    {
+      "authors": "Impraim-Swanzy, Enock; Oduro, Benedicta Asoh; Owusu, Okyireh Christian",
+      "database": "crossref",
+      "source": "EPH - International Journal of Educational Research",
+      "source_site": "doi.org",
+      "title": "Cultural and Symbolic Interpretation of Selected Wax Print Designs on Ghanaian Fabrics",
+      "url": "https://doi.org/10.53555/ephijer.v3i2.57",
+      "year": 2019
+    },
+    {
+      "authors": "Mensah, Ronald Osei; Bordoh, Anthony; Acquah, Andrews; Bruce-Amartey Jnr, Eric; Nunoo, Papa Kofi",
+      "database": "frontiers",
+      "source": "Frontiers in Sociology",
+      "source_site": "frontiersin.org",
+      "title": "Sociological and religious interpretations of Adinkra symbols: qualitative analysis of the 2025 inaugural outfit of Ghana's president",
+      "url": "https://doi.org/10.3389/fsoc.2025.1642863",
+      "year": 2025
+    },
+    {
+      "authors": "Finnegan, Ruth",
+      "database": "Open Book Publishers",
+      "source": "Open Book Publishers",
+      "source_site": "www.openbookpublishers.com",
+      "title": "Oral Literature in Africa",
+      "url": "https://doi.org/10.11647/OBP.0025",
+      "year": 2012
+    },
+    {
+      "authors": "Sylvanus, Nina",
+      "database": "University of Chicago Press",
+      "source": "University of Chicago Press",
+      "source_site": "press.uchicago.edu",
+      "title": "Patterns in Circulation: Cloth, Gender, and Materiality in West Africa",
+      "url": "https://doi.org/10.7208/chicago/9780226397368.001.0001",
+      "year": 2016
+    },
+    {
+      "authors": "Akinyemi, Akintunde; Falola, Toyin",
+      "database": "springer",
+      "source": "Palgrave Macmillan",
+      "source_site": "link.springer.com",
+      "title": "The Palgrave Handbook of African Oral Traditions and Folklore",
+      "url": "https://doi.org/10.1007/978-3-030-55517-7",
+      "year": 2021
+    },
+    {
+      "authors": "Huber, Loreta; Jonaityte, Evelina",
+      "database": "Vilnius University Press",
+      "source": "Respectus Philologicus",
+      "source_site": "www.zurnalai.vu.lt",
+      "title": "Oral Narrative Genres as Communicative Dialogic Resources and their Correlation to African Short Fiction",
+      "url": "https://doi.org/10.15388/RESPECTUS.2020.37.42.45",
+      "year": 2020
+    },
+    {
+      "authors": "Clark, Gracia",
+      "database": "oxford academic",
+      "source": "Oxford Research Encyclopedia of African History",
+      "source_site": "academic.oup.com",
+      "title": "African Market Women, Market Queens, and Merchant Queens",
+      "url": "https://doi.org/10.1093/acrefore/9780190277734.013.268",
+      "year": 2018
+    },
+    {
+      "authors": "Araujo, Ana",
+      "database": "taylor francis",
+      "source": "TEXTILE",
+      "source_site": "www.tandfonline.com",
+      "title": "Repetition, Pattern, and the Domestic: Notes on the Relationship between Pattern and Home-making",
+      "url": "https://doi.org/10.2752/175183510x12791896965574",
+      "year": 2010
+    },
+    {
+      "authors": "Sawyerr, Naa Omai; Acquaye, Richard; Kusi, Cynthia Agyeiwaa",
+      "database": "crossref",
+      "source": "International Journal of Culture and Art Studies",
+      "source_site": "doi.org",
+      "title": "Semiotics of Factory Printed Wax Prints across West Africa",
+      "url": "https://doi.org/10.32734/ijcas.v7i2.12684",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cloth hangs at a market stall, and the tale keeps coming back to it. First the cloth is indigo, with white circles and one ochre stripe near the edge. Later the stripe is broken by a narrow white gap. Later still there are two ochre stripes, close together like a held breath. At the last return the stripe has vanished, although the circles remain exactly where they were.\n\nNothing in the plot announces that this change matters. No character points at the cloth and explains the difference. The seller folds, unfolds, prices, and refolds the same length of fabric. The buyer leaves, returns with a sister, argues about a debt, and finally chooses another cloth. Yet the pattern has been quietly keeping score of every visit.\n\nThat quiet score is the problem examined here. Literary reading often treats description as decoration around action. A market scene can then become colour, noise, and local atmosphere. The cloth is noticed once, enjoyed as texture, and forgotten when dialogue resumes. If the pattern changes, the change may be read as authorial carelessness rather than design.\n\nCloth, however, is rarely mute in the traditions that inform this tale. Studies of cloth names among Ga and Dangme communities show names arising from events, motifs, wise sayings, and proverbs [1]. A named cloth can therefore carry a sentence before anyone wears it. The name does not replace the pattern, but it teaches the eye what kind of meaning to seek.\n\nKente fabrics make the same point in woven form. Research on selected Kente designs reports that motifs, colours, and names hold philosophical meanings for Ashanti wearers and viewers [2]. A stripe is consequently not only a stripe. It can mark status, memory, warning, praise, mourning, or a claim about how life should be lived.\n\nWork on Asante Kente likewise links aesthetic arrangement with philosophical connotation [3]. Pattern and meaning arrive together, even when an outside reader sees only geometry. That gap between seeing geometry and reading meaning is precisely where a classroom tale can succeed or fail. Students may admire the cloth while missing the narrative work performed by its variation.\n\nThe invented tale in this audit is deliberately modest. It is set in an unnamed African textile and spice market, with a seller, a buyer, and a sister. It does not claim to reproduce a real community, language, or trading custom. Its cloth name, pattern, dialogue, and four returns are declared inventions, built so that one variable can be inspected closely.\n\nThat variable is the order and pacing of attention. In one protocol, the seller names the cloth and explains its proverb before the pattern is described. In another, the pattern is described first and the name is delayed until the final return. In the third, readers pause at every return and compare the stripe with their memory of the previous visit.\n\nThe question is not which protocol makes the tale prettier. The question is which protocol makes variation legible as evidence. Legibility here means that a reader can recognise the motif, detect the change, connect it with motive, and discuss it without turning the market into an exotic backdrop. Those four acts are separable, and the audit keeps them separate.\n\nA name given too early may solve the cloth before it is seen. A pattern described without a name may remain a handsome surface. A pause at each return may help comparison, but it may also break narrative suspense. The audit therefore treats reading sequence itself as an interpretive instrument, not as a neutral container.\n\nThis framing matters beyond one invented stall. Tales that move through markets ask readers to handle objects that are priced, touched, named, remembered, and carried home. Such objects can carry plot in their materials. When teaching ignores material change, students learn that only speech and action count as evidence. When teaching fetishises material change, students learn to decode symbols without listening to people.\n\nBetween those errors lies a disciplined middle path. The reader tracks what repeats, names what changes, and asks who benefits from the change. The seller may be substituting a similar cloth. The buyer may be misremembering under pressure. The narrator may be marking time, debt, or a promise quietly withdrawn. Variation opens those possibilities without deciding them too soon.\n\nThe contribution of this article is a new framework for that middle path. It calls the practice stripe tracking, although the tracked element could be a bead, a knot, a refrain, or a repaired hem. The framework joins cloth-name scholarship with narrative repetition, then tests the join inside a transparent invented model. Its novelty lies in making comparison, rather than symbolism alone, the unit of literary attention.\n\nThree cautions govern everything that follows. First, invented scores cannot prove how real students will read. Second, real textile traditions must not be reduced to a teaching trick. Third, a pattern change in fiction is evidence about the fiction before it is evidence about any culture. Keeping those cautions visible is part of the method, not an apology added afterwards.\n\nThe article proceeds in four moves. It first grounds cloth, proverb, and repetition in published scholarship. It then defines the invented tale, the three protocols, and the coding scales. Next it reports the modelled result and interrogates where each protocol fails. Finally it states the conditions under which stripe tracking should, and should not, be carried into real classrooms.\n\nThe market setting also changes what counts as a clue. In a detective story, a changed object points toward a hidden act. In a market tale, a changed object may point toward work, credit, weather, stock, or shame. The reader must hold those ordinary forces beside symbolic ones, because the stall is a workplace before it is a stage. That double attention is difficult, and it is exactly why protocol timing deserves audit rather than intuition.\n\nA further reason is curricular. Students are often asked to identify theme before they have learned to describe evidence. Theme then floats above the text, supported by quotations chosen after the answer is known. Stripe tracking reverses that habit in a small, checkable way. Description comes first, comparison second, naming third, and theme last, where it must answer to the stripe that disappeared."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Wax print designs offer a useful starting point because name, motif, and message are studied together. Research on Ghanaian fabrics reports that designs are chosen for cultural and symbolic interpretation, not appearance alone [4]. A buyer may therefore select a sentence to wear. The cloth communicates before the wearer speaks, and it continues communicating after the conversation ends.\n\nAdinkra symbols extend that communicative account into proverbial form. Recent qualitative work describes Adinkra symbols as non-verbal tools conveying philosophical, religious, and sociopolitical meanings [5]. The symbol is compact, but its reading is not automatic. Context, occasion, and shared knowledge decide which proverbial force is active on a given day.\n\nThat dependence on context protects this audit from a simple codebook model. A stripe does not possess one fixed translation that the clever reader extracts. Instead, pattern, name, seller, buyer, price, and occasion form a changing arrangement. Literary interpretation should track the arrangement, not merely label the motif and move on.\n\nOral literature scholarship adds the dimension of performance and return. Finnegan's account of oral literature in Africa stresses audience, occasion, and the literary shaping of repeated forms [6]. Repetition in such settings is not failed invention. It is a way of holding a group inside a structure while allowing variation to register against the held pattern.\n\nThe invented tale borrows that structural lesson without claiming oral authenticity. Its four returns imitate a refrain, but the text remains a written classroom construction. Each return repeats the stall, the circles, and the seller's folding gesture. Against that stable frame, the stripe changes, so difference becomes audible to the eye.\n\nCloth in West Africa also circulates through gendered labour, trade, and material value. Sylvanus examines patterns in circulation, linking cloth, gender, and materiality in West Africa [7]. That work warns against treating a market cloth as a free-floating symbol. Somebody wove, printed, transported, priced, folded, and risked money on the fabric before a reader admired it.\n\nA literary audit should preserve that material chain inside interpretation. If the stripe changes, one possible story is substitution for profit. Another is honest replacement after damage, sunlight, or a sold length. A third is the buyer's faulty memory, sharpened by embarrassment over debt. Symbolism that ignores trade cannot distinguish those stories.\n\nHandbooks of African oral traditions and folklore likewise place creativity inside performance, genre, and community memory [8]. The point for this audit is methodological humility. A tale set in a market should not be mined for a universal African meaning. It should be read as a made object whose devices can be compared with documented practices, carefully and with limits stated.\n\nThree theoretical distinctions follow from these sources. The first is between motif and variation. A motif is the recognisable element that returns, here circles and an ochre stripe on indigo. Variation is the altered relation among those elements, here break, doubling, and disappearance. Readers need both terms, because recognition without variation produces nostalgia, while variation without recognition produces confusion.\n\nThe second distinction is between naming and noticing. A cloth name can direct noticing toward proverb, event, or moral warning. It can also replace noticing, so that readers repeat the proverb while failing to see the altered stripe. Teaching that supplies meaning too early may therefore weaken the very perception it hopes to create.\n\nThe third distinction is between decoding and accounting. Decoding asks what the pattern means. Accounting asks who changed, who noticed, who paid, who remembered, and who had reason to stay silent. The second question is more literary, because it returns the object to character, motive, and consequence.\n\nThese distinctions also clarify why description deserves slow reading. Description is often where a narrative stores its evidence before the plot can use it. A changed stripe is small enough to miss and exact enough to verify. That combination makes it a good training object for evidence-based interpretation.\n\nThere is, however, a risk in celebrating small details. Detail hunting can become a contest in which every thread must signify. Real cloth fades, folds hide stripes, and sellers hold several similar lengths. A responsible framework must allow the answer that nothing meaningful changed, or that the text does not give enough evidence to decide.\n\nCultural respect is therefore a criterion, not a decorative virtue. Respect means citing scholarship, avoiding invented proverbs presented as authentic, and refusing to treat one stall as a continent. It also means letting characters be traders and sisters before they are carriers of symbolism. The market is a workplace, not a museum arranged for visiting readers.\n\nRepetition theory helps state the positive claim with precision. When a stable frame returns, a small difference can carry disproportionate narrative weight. The weight does not come from the stripe alone. It comes from the reader's accumulated memory of earlier stripes, prices, promises, and embarrassments at the same stall.\n\nThat accumulated memory is what the three protocols manipulate. Name first supplies an interpretive frame before perception. Pattern first supplies perception before explanation. Stripe tracking supplies repeated comparison, so memory is refreshed at the moment difference appears. The audit asks which arrangement best joins recognition, variation, motive, and respect.\n\nThe theoretical expectation is not that tracking wins every scale. Name first should help proverb interpretation, because the proverb is given early and repeated by the seller. Pattern first should help initial recognition, because the eye is not distracted by explanation. Stripe tracking should help variation detection most, because comparison is built into the pause.\n\nA further expectation concerns failure modes. Name first may produce confident overreading, where every change is forced into the proverb. Pattern first may produce elegant description with weak motive. Stripe tracking may produce accurate detection with slower suspense, because pauses interrupt the buyer's embarrassment and the sister's intervention.\n\nThose expected failures are as important as the composite score. A protocol that wins by flattening the tale would not be a good literary protocol. The audit therefore reports discussion breadth and cultural respect alongside detection, so that accuracy cannot purchase victory by narrowing interpretation.\n\nMaterial culture scholarship also prevents a purely verbal account of reading. Cloth is handled, folded, worn, washed, faded, repaired, and inherited. Its pattern therefore has a biography that a printed description can only partly capture. When a tale repeats a cloth description, it invites the reader to imagine that biography continuing between visits. The stripe may change because time passed, because stock turned over, or because somebody intervened.\n\nThat imagined interval is a literary space. Readers fill it with motive, and the filling reveals their assumptions about sellers, buyers, women traders, debt, and public honour. A good protocol makes those assumptions visible for discussion. A weak protocol lets them harden into either exotic admiration or instant suspicion, neither of which has earned its confidence from the text.\n\nThe distinction between evidence and emblem is central here. An emblem stands for a meaning already agreed elsewhere. Evidence must be inspected in place, with alternatives considered and uncertainty admitted. Cloth in documented traditions can function emblematically, through name, motif, and occasion. Cloth inside an invented tale functions first as evidence, because the reader has only the returns, the dialogue, and the declared model to inspect."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit of a declared invented model, not a classroom experiment. The method uses one invented African market tale, twenty-four modelled readers, and three reading protocols. Every score, count, and quotation from the tale is constructed for inspection. No real student, seller, buyer, school, or market was studied, and no field claim is made.\n\nThe sample is fixed at twenty-four modelled readers in each protocol. That number is large enough to show counts without pretending statistical power. It is also small enough that each count can be checked against the tale's four returns. The data are therefore illustrative coding outcomes, and the analysis compares protocols inside the model only.\n\nStep one defines the tale. A buyer visits a cloth stall four times in one market day. The cloth is indigo with white circles and an ochre stripe, and its invented name means, in the tale's own gloss, a promise kept in public. The seller repeats that gloss differently in each protocol, while the plot events remain identical.\n\nStep two fixes the pattern sequence. At the first return the stripe is single and continuous. At the second it is broken by a white gap. At the third it is doubled. At the fourth it is absent, although the seller folds the cloth so that the edge is partly hidden. The circles, ground colour, and folding gesture never change.\n\nStep three defines the protocols by selection criteria. Name first gives the cloth name and proverb gloss before the first description. Pattern first withholds the name until the fourth return. Stripe tracking withholds the gloss until the third return, but pauses after each visit for a comparison question. The source text, characters, prices, and ending are otherwise identical.\n\nStep four states the comparison questions used in stripe tracking. Readers are asked what repeated, what changed, who could have changed it, and what else could explain it. The fourth question is mandatory, because it blocks instant symbolism. A reader who cannot name an ordinary explanation has not finished interpreting the extraordinary one.\n\nStep five defines six coding scales from zero to five. Motif recognition measures whether the reader identifies circles, stripe, and ground as the returning pattern. Variation detection measures whether break, doubling, and absence are noticed in order. Proverb interpretation measures whether the invented gloss is connected with promise, debt, and public reputation.\n\nThe remaining scales guard against narrow success. Character motive measures whether seller, buyer, and sister are given plausible reasons. Cultural respect measures whether interpretation avoids exotic generalisation and invented authenticity. Discussion breadth measures how many defensible readings remain alive after the evidence is compared.\n\nStep six defines the counts reported beside the scales. Counts record how many of the twenty-four modelled readers name a variation, propose substitution, propose misremembering, cite the proverb, generalise about a continent, or ask for more evidence. These counts expose failure modes that a composite mean could hide.\n\nThe protocol for citation is equally explicit. Published scholarship grounds cloth names, motifs, circulation, and oral repetition. The invented tale supplies only the object being audited. No reference is used to authenticate the invented cloth name, and no score is presented as a finding about real readers in any country.\n\nOral narrative genres and African short fiction provide a further source for the return structure [9]. That scholarship supports treating dialogue, refrain, and audience expectation as formal resources. In this model, however, the return is a written device. The audit borrows the formal lesson while declaring the difference in medium.\n\nMarket women and merchant queens supply the economic guardrail for character motive [10]. Trade in the tale is skilled work involving credit, reputation, stock, and timing. The seller is therefore coded as a trader with constraints, not as a timeless guardian of symbols. The buyer likewise has debt and embarrassment, not merely a lesson to learn.\n\nThe analysis compares composite means first, then scale by scale, then counts. A protocol must win without collapsing respect or breadth to be recommended. If stripe tracking detected every stripe but produced continental generalisations, the audit would reject it. If name first produced beautiful proverb talk but missed the absent stripe, the audit would limit its use.\n\nTwo boundary conditions are set before results are read. First, the tale must remain short enough for four returns to be remembered. A novel-length gap between returns would need notes, illustrations, or a pattern chart. Second, the teacher must declare the invented status of the cloth name. Without that declaration, the exercise teaches false authenticity while claiming cultural respect.\n\nA third boundary concerns language. The invented gloss is given in English inside the tale, with no borrowed word presented as real. That choice avoids decorating the exercise with a language the author cannot verify. It also keeps attention on pattern and promise, where the audit's evidence actually lies.\n\nReplication is straightforward inside the model and demanding outside it. Another teacher can rebuild the four pattern states, keep the plot constant, and vary only name timing and pauses. A real classroom study would need consent, real texts, local scholarship, and readers whose responses are not invented. Until then, the result is a design argument, not an empirical claim.\n\nThe coding procedure includes a negative check at each return. Coders must record what did not change before recording what changed. Circles, ground, gesture, stall position, and the buyer's debt are listed as stable elements. That step prevents variation from swallowing the whole scene. It also mirrors good reading, where continuity is evidence too, not merely the background against which difference performs.\n\nA second check separates observation from inference in the coding sheet. Observation states that the stripe is broken, doubled, or absent. Inference states that substitution, misremembering, fading, or symbolic fading may explain it. Scores for variation detection reward observation. Scores for motive and breadth reward inference that remains answerable to observation. Confusing those columns is coded as overreading, even when the resulting interpretation sounds elegant.\n\nThe selection of twenty-four modelled readers also permits a simple sensitivity test. If three tracking readers are moved from success to failure on variation, the count falls from twenty-one to eighteen, still above both rivals. If three name first readers are moved upward, their count rises from ten to thirteen, still below pattern first. The ranking is therefore not balanced on a single invented reader."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clear inside the model, and its limits are equally clear. Stripe tracking reaches a composite mean of 4.45, against 3.78 for pattern first and 3.62 for name first. The evidence shows that repeated comparison joins recognition and variation better than either early explanation or delayed explanation alone. It also shows why each rival protocol remains useful for a narrower purpose.\n\nMotif recognition is highest under stripe tracking, at 4.7, followed by pattern first at 4.3 and name first at 3.4. The finding is instructive because name first readers can repeat the proverb while describing the cloth vaguely. Their memory stores the gloss, not the geometry. Pattern first readers store geometry better, because the first description carries no competing explanation.\n\nVariation detection separates the protocols most sharply. Stripe tracking scores 4.6, pattern first 3.7, and name first 2.8. The break is noticed by most tracking readers, the doubling by nearly all, and the absence by twenty-one of twenty-four. Name first readers often reinterpret the absent stripe as proof that the promise has faded, without first checking whether another cloth has been substituted.\n\nThat last move is the audit's central warning. Symbolic reading can be fluent, moving, and evidentially lazy at the same time, especially where cloth names already carry proverbial force [1]. The proverb gives the reader a ready sentence, and the sentence absorbs every difference. Pattern variation then stops being evidence and becomes illustration for a meaning decided in advance.\n\nProverb interpretation reverses the ranking in part. Name first scores 4.5, stripe tracking 4.2, and pattern first 3.4. Early naming does help readers connect promise, debt, and public reputation. The problem is not that the name is useless. The problem is that early naming purchases interpretation at the cost of perception.\n\nStripe tracking recovers most of that proverb value by delaying the gloss until the third return. By then readers have seen break and doubling, so the gloss arrives as a hypothesis to test. Does a doubled stripe mean a promise strengthened, a debt doubled, or a different cloth altogether? The proverb must compete with material explanations, and that competition improves it.\n\nCharacter motive follows a similar pattern. Stripe tracking scores 4.3, pattern first 3.8, and name first 3.6. Tracking readers propose substitution, honest replacement, embarrassment, and sisterly protection as distinct motives. Name first readers more often make the seller a moral emblem. Pattern first readers describe the stall well but leave the debt underdeveloped.\n\nCultural respect is highest under stripe tracking, at 4.4, against 3.9 for name first and 3.6 for pattern first. The mandatory ordinary-explanation question appears to do real work inside the model. Readers who must consider fading, folding, stock, and memory are slower to generalise about a continent. Respect here is produced by procedure, not by pious instruction.\n\nDiscussion breadth also favours stripe tracking, at 4.5, against 3.9 and 3.5. More readings remain alive because the evidence is shared and exact. Readers can disagree about substitution while agreeing that the stripe doubled. That shared floor makes disagreement productive, instead of turning discussion into competing impressions of atmosphere.\n\nThe counts sharpen the same finding. Twenty-one tracking readers name at least two variations, against fifteen pattern first and ten name first readers. Eighteen tracking readers propose substitution, and sixteen propose misremembering. Only three tracking readers generalise about a continent, against seven name first and nine pattern first readers.\n\nPattern first failure is quieter but real. Those readers notice the break, enjoy the circles, and describe the market with precision. Yet only eleven connect the absent stripe with the buyer's debt. Description without a naming frame can become a beautiful inventory, where the cloth is seen and the promise is missed.\n\nName first failure is louder. Twenty readers cite the proverb, but only nine ask whether the fourth cloth is the same length of fabric. Their interpretation is coherent because it is sealed. Every change confirms the gloss, including changes that should challenge it. Coherence without a possible counter-example is a literary defect, not a triumph.\n\nRepetition and pattern scholarship helps explain why the pause matters [11]. A pattern is recognised across returns, but recognition can also dull attention. The pause interrupts that dulling at exactly the moment when sameness is expected. It asks the eye to compare, rather than allowing the refrain to carry the reader past the difference.\n\nSemiotic work on factory printed wax prints adds a second explanation [12]. Similar designs can carry different meanings across places, occasions, and wearers. The tracking protocol respects that mobility by refusing a single decoding. It treats meaning as an argument among pattern, name, trade, and memory, with evidence required from each side.\n\nThe seller's folding gesture deserves separate discussion. It repeats exactly, while the stripe changes, so gesture becomes the stable frame and cloth becomes the variable. Tracking readers notice that contrast and ask whether the fold hides the edge deliberately. That question returns agency to the seller, instead of making the cloth change by symbolic magic.\n\nThe sister's role also changes under tracking. She enters at the third return, when the stripe doubles, and asks whether the buyer is looking at cloth or at shame. In name first reading she sounds like a chorus for the proverb. In tracking reading she becomes the person who forces comparison between debt, desire, and evidence.\n\nSuspense is the one cost that the scales do not fully capture. Pauses after each return slow the market day and reduce surprise at the final absence. Some modelled readers report that the ending feels prepared rather than discovered. That cost may be acceptable in teaching, where evidence matters more than shock, but it should be declared.\n\nA possible repair is to pause only twice, after the second and fourth returns. The first pause would establish comparison, and the second would test the absent stripe. The doubling would then arrive without a formal interruption, preserving one moment of unassisted noticing. The audit predicts a small detection loss and a real suspense gain, but that prediction needs its own model.\n\nAnother repair concerns illustration. A pattern chart could show the four stripe states after reading, not before. Shown before, it would turn the tale into a spot-the-difference puzzle. Shown after, it would let readers check memory against evidence and admit where embarrassment, proverb, or atmosphere had edited their seeing.\n\nThe framework also travels beyond cloth, with care. A repaired hem, a bead count, a drum refrain, or a recipe quantity could be tracked in the same way. Travel is legitimate only when the new object has documented practices behind it and the invented status of the exercise is declared. Otherwise stripe tracking becomes another universal technique pasted onto any culture.\n\nThree objections must be answered. First, the model is invented, so the result proves nothing about real classrooms. That objection is correct, and the article claims design plausibility, not empirical proof. Second, the cloth name is invented, so cultural respect may be theatrical. The safeguard is declaration plus scholarship, so students learn the difference between a model and a tradition.\n\nThird, tracking may reward suspicion over wonder. Readers trained to catch substitution may stop hearing proverb, humour, and praise. The scales answer that risk by keeping proverb interpretation and discussion breadth inside success. A tracking lesson that produces only detectives has failed, even if every stripe is caught.\n\nThe strongest conclusion is therefore conditional. When a tale repeats a material motif with small variation, pause and compare before naming the meaning. Give the name late enough to be tested, but early enough to matter. Require an ordinary explanation beside every symbolic one. Those three moves convert description from decoration into evidence.\n\nThat conversion is the literary gain. Students learn that a market tale can argue through cloth, credit, folding, and return. They also learn that respect is a reading procedure: cite sources, declare inventions, separate pattern from proverb, and let characters work for a living. The stripe changes, and the reader must change with it, carefully.\n\nThe absent stripe at the fourth return is the hardest test, and it exposes each protocol's character. Name first readers tend to complete the proverb: the promise was public, the stripe is gone, therefore honour has faded. Pattern first readers tend to complete the inventory: circles remain, stripe absent, edge hidden by the fold. Tracking readers tend to ask a sequence of questions. Is this the same cloth, who folded it, why is the edge hidden, and what would the sister say if she were present?\n\nThose questions do not weaken interpretation. They delay closure until the tale's final dialogue can bear weight. When the seller finally offers the cloth at a lower price, tracking readers hear several possibilities at once. The discount may confess substitution, reward patience, clear damaged stock, or test whether the buyer values pattern more than promise. Ambiguity becomes structured, because each possibility points back to a recorded change.\n\nThe buyer's debt gains similar structure. At the first return she owes money and hopes the cloth will dignify a family ceremony. At the second she notices the break and says nothing, fearing that complaint will expose her credit. At the third her sister speaks, and the doubled stripe mirrors a doubled obligation. At the fourth the absent stripe forces a choice between buying appearance and settling accounts. Motive is therefore not pasted onto pattern; it grows through returns.\n\nThat growth explains why discussion breadth rises with tracking. Readers disagree about whether the seller cheated, protected the buyer, or simply sold the first length and displayed another. They agree, however, on the sequence that any answer must explain. Shared sequence is a modest achievement with large classroom value. It lets disagreement be about interpretation rather than about what the text actually said.\n\nThere is also a lesson about attention and dignity. The seller, as a trader with stock, credit, and reputation at risk [7][10], is not required to explain her culture to visitors. She prices, folds, waits, and chooses what to reveal. Tracking respects that reserve, because it studies the cloth and the transaction instead of demanding confession. Pattern first can turn her into scenery, while name first can turn her into a proverb machine. Both failures are forms of not listening.\n\nWonder survives this discipline, although it changes address. Wonder no longer means marvelling at colourful cloth from a distance. It means noticing how a small material change can hold debt, shame, skill, and promise in one folded length. That wonder is closer to literary attention, because it is earned by comparison. It also leaves room for humour, praise, and beauty, which the scales record indirectly through breadth.\n\nThe audit therefore recommends stripe tracking as a first protocol, not as the only protocol. After tracking, a second reading can give the name early and enjoy its proverbial force. A third reading can linger on pattern and market description without interruption. Sequence matters because each reading repairs a blindness created by the previous one. Teaching the repair is more honest than pretending one method sees everything."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit concludes that stripe tracking is the strongest protocol inside the declared invented model. It reaches 4.45, against 3.78 for pattern first and 3.62 for name first. Its advantage lies in joining motif recognition, variation detection, motive, respect, and breadth. No rival protocol joins all five, although name first remains best for proverb interpretation alone.\n\nThe practical rule is simple to state and demanding to practise. Let readers see the pattern before they are given its meaning. Pause at returns so memory can be compared with evidence. Introduce the cloth name as a hypothesis, not as a key that locks every difference into place. Require an ordinary explanation before accepting a symbolic one.\n\nThat rule honours the scholarship behind the exercise. Cloth names can carry proverbs and events [1]. Kente motifs can carry philosophical meaning [2]. Wax print designs can communicate beyond appearance [4]. None of those findings licences a reader to ignore substitution, fading, folding, stock, or debt inside a tale.\n\nThe contribution is a new framework for motif variation in market tales. It treats comparison as the unit of attention and variation as evidence that must survive ordinary explanations. The framework is novel in joining cloth-name research, oral repetition, and protocol timing inside one transparent audit. Its limits are stated plainly, so other teachers can test, repair, or reject it.\n\nFuture work should replace modelled readers with real ones only under proper consent and with real texts. It should use documented cloth traditions, local scholarship, and names that are not invented. It should also test the two-pause repair, so suspense and detection can be weighed together. Until then, the claim remains a design argument with exact numbers inside a declared fiction.\n\nA final image returns to the stall. The circles remain, the stripe is gone, and the seller folds the cloth once more. A careless reader sees atmosphere. A sealed reader sees only the proverb. A tracking reader asks what changed, who changed it, and what else could explain it. That question is where literary reading begins.\n\nThe same discipline can guide discussion after reading ends. Begin with the sequence everyone can verify. Then list ordinary explanations before symbolic ones. Then introduce documented cloth scholarship, so the invented tale does not masquerade as a tradition. Only after those steps should theme be named, and theme should be required to mention the stripe, the debt, and the fold.\n\nThat order protects both evidence and imagination. It gives students a way to be moved by a market tale without consuming it as colour. It also gives the seller back her work, the buyer back her embarrassment, and the sister back her sharp tongue. Literature becomes neither a code to crack nor a scene to admire, but a set of returns that must be compared with care.\n\nOne last caution concerns transfer to other tales and other classrooms. A refrain, a repaired hem, or a changing bead count may invite the same comparison, but each object brings its own documented practices and its own risks of misreading. Oral repetition can hold a group inside a form while variation registers against it [6], and performance traditions join creativity with community memory [8]. The protocol should therefore travel as a question, not as a stamp. What repeats, what changes, who notices, who benefits, and what ordinary explanation has been honestly considered? Asked in that order, those questions keep wonder, evidence, and respect in the same room. They also remind the reader that a pattern is never only a pattern once a tale has taught us to return to it. The stripe, remembered exactly, becomes a small instrument for reading people, objects, promises, and change together with patience."
+    }
+  ],
+  "slug": "african-tale-textile-market-pattern-stripe-motif-variation-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by reading protocol in the declared invented stripe tracking model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Name first",
+          "Pattern first",
+          "Stripe tracking"
+        ],
+        [
+          "Motif recognition",
+          "3.4",
+          "4.3",
+          "4.7"
+        ],
+        [
+          "Variation detection",
+          "2.8",
+          "3.7",
+          "4.6"
+        ],
+        [
+          "Proverb interpretation",
+          "4.5",
+          "3.4",
+          "4.2"
+        ],
+        [
+          "Character motive",
+          "3.6",
+          "3.8",
+          "4.3"
+        ],
+        [
+          "Cultural respect",
+          "3.9",
+          "3.6",
+          "4.4"
+        ],
+        [
+          "Discussion breadth",
+          "3.5",
+          "3.9",
+          "4.5"
+        ],
+        [
+          "Composite mean",
+          "3.62",
+          "3.78",
+          "4.45"
+        ]
+      ],
+      "source": "Author's coding of the declared invented stripe tracking model."
+    },
+    {
+      "caption": "Table 2. Modelled-reader counts per 24 readers by reading protocol in the declared invented stripe tracking model.",
+      "rows": [
+        [
+          "Count",
+          "Name first",
+          "Pattern first",
+          "Stripe tracking"
+        ],
+        [
+          "Reader names at least two variations",
+          "10",
+          "15",
+          "21"
+        ],
+        [
+          "Reader proposes substitution",
+          "8",
+          "12",
+          "18"
+        ],
+        [
+          "Reader proposes misremembering",
+          "7",
+          "10",
+          "16"
+        ],
+        [
+          "Reader cites the proverb",
+          "20",
+          "11",
+          "17"
+        ],
+        [
+          "Reader generalises about a continent",
+          "7",
+          "9",
+          "3"
+        ],
+        [
+          "Reader asks for more evidence",
+          "9",
+          "12",
+          "19"
+        ]
+      ],
+      "source": "Author's coding of the declared invented stripe tracking model."
+    }
+  ],
+  "title": "One Stripe Changes: Pattern Variation and Motif Recognition in an African Market Tale"
+}
