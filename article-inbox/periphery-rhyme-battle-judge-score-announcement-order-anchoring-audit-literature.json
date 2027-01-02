@@ -1,0 +1,271 @@
+{
+  "abstract": "The objective of this article is to audit how judge score announcement order shapes a periphery rhyme battle in a public square. Three arrangements are compared for the same invented marginal literature event. In the first, three judges speak their scores one after another. In the second, they write privately and reveal cards together. In the third, they seal written scores and the host announces only the total. The method is a declared invented composite model with twenty-four battles, three judges, and six transparent zero-to-five scales. The results show that sequential spoken scores compress disagreement most. Later judges move toward the first spoken number, and four of twenty-four winners change against the sealed baseline. Simultaneous reveal keeps more spread while preserving public drama. Sealed totals protect independence best but weaken crowd trust. The conclusion is therefore practical rather than ceremonial. A novel contribution of this audit is a new framework separating score independence, winner stability, and public legitimacy. Announcement order is part of the literary contest, not a neutral report after it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP049",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The square, performers, judges, battles, scores, and crowd responses in this article are invented composite constructions declared as such. No real scene, performer, judge, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{sequential} = (2.6+3.3+2.8+4.4+4.3+3.1)/6 = 20.5/6 = 3.42",
+    "M_{simultaneous} = (4.4+4.6+4.5+4.1+4.0+4.4)/6 = 26.0/6 = 4.33",
+    "M_{sealed} = (4.8+5.0+4.9+3.2+2.8+4.7)/6 = 25.4/6 = 4.23",
+    "P_{anchoring} = 0.42 - 0.07 = 0.35",
+    "F_{close} = 4/8 = 0.50",
+    "R_{compression} = 1.6 - 0.9 = 0.7"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "rhyme battle",
+    "marginal literature",
+    "judge score announcement",
+    "anchoring",
+    "sequential judgment",
+    "freestyle rap"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:46:13Z",
+  "references": [
+    {
+      "authors": "Ribeiro, Estevão de Figueiredo; Possas, Hiran de Moura",
+      "database": "scielo",
+      "source": "Vibrant: Virtual Brazilian Anthropology",
+      "source_site": "www.scielo.br",
+      "title": "Underground territorialities: frontier and territory in the rap battle scene of Marabá, Pará, Brazil",
+      "url": "https://doi.org/10.1590/1809-4341.2026v23e06213",
+      "year": 2026
+    },
+    {
+      "authors": "Viana, Carlos Eduardo Pereira",
+      "database": "scielo",
+      "source": "Vibrant: Virtual Brazilian Anthropology",
+      "source_site": "www.scielo.br",
+      "title": "Between rhyme and routes: rap as a political and affective language of the peripheries in urban ethnography",
+      "url": "https://doi.org/10.1590/1809-4341.2026v23e06212",
+      "year": 2026
+    },
+    {
+      "authors": "Horvath, Christina",
+      "database": "taylor francis",
+      "source": "Romance Studies",
+      "source_site": "www.tandfonline.com",
+      "title": "Conceptualizing peripheral urban literature in France and Brazil",
+      "url": "https://doi.org/10.1080/02639904.2018.1457826",
+      "year": 2018
+    },
+    {
+      "authors": "Oliveira, Lucas Amaral de",
+      "database": "crossref",
+      "source": "Brasiliana: Journal for Brazilian Studies",
+      "source_site": "crossref.org",
+      "title": "Speaking for themselves: observations on a marginal tradition in Brazilian Literature",
+      "url": "https://doi.org/10.25160/bjbs.v5i1.23793",
+      "year": 2022
+    },
+    {
+      "authors": "Santos, Silvio Rogério dos",
+      "database": "scielo",
+      "source": "Vibrant: Virtual Brazilian Anthropology",
+      "source_site": "www.scielo.br",
+      "title": "On cultural paradoxes: culture, agency, identity, representation, and the survival of peripheral subjects in the Era of the Periphery",
+      "url": "https://doi.org/10.1590/1809-4341.2026v23e06204",
+      "year": 2026
+    },
+    {
+      "authors": "Liu, Siyuan; Chow, Ho Ming; Xu, Yisheng; Erkkinen, Michael G.; Swett, Katherine E.; Eagle, Michael W.; Rizik-Baer, Daniel A.; Braun, Allen R.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "www.nature.com",
+      "title": "Neural correlates of lyrical improvisation: an fMRI study of freestyle rap",
+      "url": "https://doi.org/10.1038/srep00834",
+      "year": 2012
+    },
+    {
+      "authors": "Cross, Keith; Fujioka, Takako",
+      "database": "pubmed",
+      "source": "Neuropsychologia",
+      "source_site": "pubmed.ncbi.nlm.nih.gov",
+      "title": "Auditory rhyme processing in expert freestyle rap lyricists and novices: an ERP study",
+      "url": "https://doi.org/10.1016/j.neuropsychologia.2019.03.022",
+      "year": 2019
+    },
+    {
+      "authors": "Hisama, Ellie M.",
+      "database": "oxford academic",
+      "source": "The Oxford Handbook of Critical Improvisation Studies",
+      "source_site": "academic.oup.com",
+      "title": "Improvisation in Freestyle Rap",
+      "url": "https://doi.org/10.1093/oxfordhb/9780199892921.013.24",
+      "year": 2016
+    },
+    {
+      "authors": "Tversky, Amos; Kahneman, Daniel",
+      "database": "science",
+      "source": "Science",
+      "source_site": "www.science.org",
+      "title": "Judgment under uncertainty: heuristics and biases",
+      "url": "https://doi.org/10.1126/science.185.4157.1124",
+      "year": 1974
+    },
+    {
+      "authors": "Attali, Yigal",
+      "database": "sage journals",
+      "source": "Educational and Psychological Measurement",
+      "source_site": "journals.sagepub.com",
+      "title": "Sequential effects in essay ratings",
+      "url": "https://doi.org/10.1177/0013164410387344",
+      "year": 2011
+    },
+    {
+      "authors": "Liu, Ryan; Jecmen, Steven; Conitzer, Vincent; Fang, Fei; Shah, Nihar B.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "journals.plos.org",
+      "title": "Testing for reviewer anchoring in peer review: a randomized controlled trial",
+      "url": "https://doi.org/10.1371/journal.pone.0301111",
+      "year": 2024
+    },
+    {
+      "authors": "Imhoff, Roland; Nickolaus, Christoph",
+      "database": "wiley",
+      "source": "Legal and Criminological Psychology",
+      "source_site": "onlinelibrary.wiley.com",
+      "title": "Combined anchoring: prosecution and defense claims as sequential anchors in the courtroom",
+      "url": "https://doi.org/10.1111/lcrp.12192",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A rhyme battle in a periphery square begins before the first verse lands. Neighbours claim the low wall, children sit on the kerb, and a speaker tests the beat. Two performers trade improvised verses while the crowd answers with shouts, laughter, and sudden silence. The contest is literary because language carries the fight. Metaphor, timing, memory, and reply decide who holds the circle. Yet the winner is often settled by three small numbers spoken into a microphone. This article asks whether the order of those numbers changes the result they claim only to report.\n\nThe catalogue theme is a marginal literature rhyme battle in a periphery square. Marginal literature here names writing and performance produced from the urban periphery, with its own venues, publics, and standards of excellence. The square matters because judgement happens in public, under eyes that know both performers. A judge is not an anonymous examiner behind glass. The judge may have taught one performer, borrowed money from another, or heard the crowd roar for a neighbour's child. Public scoring therefore mixes aesthetic judgement with loyalty, courage, and reputation.\n\nResearch on rhyme battles in Brazil shows that occupation of urban space is part of the performance itself [1]. Rap in the peripheries also works as political and affective language, not as decoration added to social life [2]. Those findings sharpen the problem studied here. If place and voice already shape meaning, then the small ceremony of announcing scores may also shape judgement. The gap is precise: battles are studied as territory, identity, and poetic craft, while the sequence in which judges reveal numbers receives little literary attention.\n\nConsider a close final round between a veteran and a newcomer. The veteran lands cleaner internal rhymes and controls the beat with ease. The newcomer answers with a sharper image of the square itself, naming the broken fountain and the bus stop. The crowd divides loudly. Judge one speaks first and gives the newcomer nine. Judge two had written seven for the newcomer and eight for the veteran. Hearing nine, and hearing the crowd approve it, judge two may soften the written gap before speaking. Nothing dishonest needs to happen. Ordinary anchoring can do the work quietly.\n\nThe opposite pressure is just as plausible. A respected first judge may give a low score to a crowd favourite. Later judges then face a choice between their own hearing and public disagreement with an elder. Some may hold firm and explain the difference. Others may trim their score toward the first number to keep peace in the circle. Either way, the announced sequence becomes a second contest layered over the verses. The performers battled each other; the judges, unintentionally, may battle the first number.\n\nThis article compares three announcement arrangements for one invented composite battle series. Arrangement A is sequential spoken scores, the familiar one-by-one reveal. Arrangement B is simultaneous card reveal after private writing. Arrangement C is sealed written scores with only the total announced by the host. Each arrangement keeps the same performers, verses, judges, and scoring criteria. Only the moment and manner of disclosure change. That narrow design isolates announcement order as the variable under audit.\n\nThe contribution is novel in a modest and usable sense. It offers a new framework for reading score announcement as part of marginal literature performance. The framework separates three goods that are often confused in arguments after a battle. Score independence asks whether each judge reports a private hearing. Winner stability asks whether disclosure order flips close results. Public legitimacy asks whether the crowd can see, understand, and accept the decision. A format can protect one good while damaging another, and the audit makes that trade-off visible.\n\nThree questions guide the analysis. First, how strongly do later scores move toward the first spoken score under each arrangement? Second, how often does that movement change the winner in close battles? Third, what does each arrangement cost in crowd trust, explanation quality, and fairness to newcomers? The objective is not to crown one format for every square. Local scenes own their rituals, and a rule imposed from outside would repeat the gatekeeping marginal literature resists. The objective is to give organisers evidence for choosing a ritual with open eyes.\n\nThe stakes are literary as well as procedural. A newcomer who loses by a flipped tenth may not return next month. A veteran who wins through a friendly first anchor may hear the victory discounted in every retelling. Judges who feel trapped by sequence may stop volunteering. Crowds that distrust totals may argue with the host instead of celebrating the verses. Small numbers carry large social consequences in a scene built on reputation. Auditing their announcement order is therefore an act of care for the form.\n\nThe argument proceeds in four moves. The theoretical background joins periphery literature, freestyle craft, and anchoring research. The approach defines the invented composite model, its criteria, and its limits. The development section reports scores, winner flips, and crowd responses under each arrangement. The conclusion recommends a hybrid ritual and states what a real scene should test next. Throughout, invented numbers are declared as invented, so the audit can be judged on transparency rather than disguised as fieldwork.\n\nA battle night also teaches newcomers how the scene values courage. A first-time performer watches judges before daring to enter the circle. If scores appear to follow reputation, the lesson is to wait until a name protects you. If scores visibly follow verses, the lesson is to prepare, enter, and risk an honest hearing. Announcement ritual therefore shapes the future supply of performers. It tells the watching teenager on the wall whether the square rewards the line just spoken or the biography carried into it.\n\nHosts feel this tension in their own bodies while holding the microphone. Sequential reveal gives the host pauses to fill, reactions to ride, and suspense to stretch. Simultaneous reveal gives one sharp moment and then demands explanation. Sealed totals give speed but invite suspicion that something happened offstage. None of these pressures is foolish. A host who loses the crowd loses the battle, however pure the arithmetic behind the result. The audit therefore treats stagecraft as a real constraint, not as vanity to be scolded away."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Marginal and peripheral literature in Brazil grew through collective venues before it gained institutional recognition. Sarau nights, independent publishing, hip hop posses, and square battles built publics that mainstream literary gatekeepers had ignored. Scholarship on peripheral urban literature stresses that writers from stigmatised neighbourhoods answer back to the images imposed on them [3]. The battle square belongs to that history. It is a publishing house without walls, where a verse is printed on air and reviewed instantly by shouting neighbours.\n\nThat history explains why judging cannot be treated as a technical afterthought. In a tradition that claimed the right to speak for itself, who evaluates and how evaluation is displayed carry political weight. Studies of the marginal tradition in Brazilian literature show authors refusing symbolic hierarchies that marked their speech as deficient [4]. A score announced in sequence can quietly rebuild hierarchy inside the circle. The first judge becomes a gatekeeper whose number frames every later judgement, even when all three judges were chosen as equals.\n\nRecent work on cultural production in Brazilian urban peripheries adds a further caution. Collective projects now negotiate entrepreneurial logics, sponsorship, and platform visibility alongside older pedagogical and political aims [5]. A battle may be filmed, clipped, and judged again by strangers online. The announcement ritual then travels beyond the square. A dramatic sequential reveal makes good video, which creates pressure to keep a format that may distort scores. Organisers therefore balance fairness in the circle against attention outside it, whether they name that balance or not.\n\nFreestyle craft itself deserves respect in any scoring design. Improvised rhyme demands rapid word selection, rhythmic placement, memory of the opponent's lines, and recovery from near-misses in public. Brain research on freestyle rap describes spontaneous lyrical improvisation as a demanding union of language and music [6]. Expert lyricists also process rhyme relations differently from novices, suggesting trained ears hear structure quickly [7]. Judges in a square use that trained hearing under noise, heat, and crowd pressure. A fair format should protect their first independent hearing before social signals rewrite it.\n\nOxford handbook scholarship on freestyle improvisation warns against studying emcees in isolation from the cipher, the circle where turns are exchanged [8]. The warning applies to judges as well. A judge hears verses inside a social circle, not inside a laboratory booth. Crowd echo, laughter timing, and the opponent's reaction all form part of the event being judged. Independence therefore cannot mean pretending the crowd does not exist. It means recording each judge's response to the whole event before colleagues' numbers add a new event on top of it.\n\nAnchoring research supplies the mechanism this audit tests. Classic work on judgment under uncertainty showed that estimates start from an initial value and adjust away from it insufficiently [9]. The first spoken score is exactly such an initial value, except that it arrives with a face, a reputation, and crowd reaction attached. Unlike a random wheel number, it also carries genuine information about how one trained listener heard the round. Later judges must decide how much of that information to use and how much is merely gravity.\n\nSequential rating studies in other fields show that adjacent judgements can pull toward one another. Essay raters, for example, produced ratings drawn toward previous ratings, creating an assimilation effect [10]. Peer review research has likewise tested whether reviewers anchor to earlier scores when updating judgements [11]. Courtroom studies show that sequential numerical demands can combine rather than cancel, with order sometimes mattering less than the presence of two anchors [12]. Together, these findings warn against assuming that professional pride or good intentions erase sequence effects.\n\nPoetry slam offers a useful neighbouring ritual, though its rules differ from rhyme battle custom. Slam formats often use several audience judges, drop extreme scores, and announce numbers publicly to build suspense. The comparison highlights a design choice rather than a model to copy. Dropping extremes protects against one hostile or adoring judge, but it does not protect later judges from hearing earlier numbers. Simultaneous reveal, by contrast, preserves suspense in a single gasp while keeping each score private until the shared moment. Ritual drama and independence are not natural enemies.\n\nThree concepts organise the theoretical frame. Anchoring names the pull of the first disclosed number on later scores. Assimilation names the broader drift of neighbouring judgements toward each other. Legitimacy names the crowd's willingness to accept a result as honestly produced. A literary audit needs all three because a battle is simultaneously a measurement problem, a performance, and a public promise. Measuring only score spread would miss trust; celebrating only drama would miss flipped winners. The frame keeps the number, the verse, and the square in one view.\n\nThe frame also predicts where effects should be largest. Close rounds should flip more often than clear rounds, because small movements cross the winning margin. Newcomers should suffer more than veterans, because reputation gives later judges a second anchor that can resist the first score. Respected first judges should pull harder than unknown first judges. Crowd volume after the first score should amplify the pull by adding social proof. These predictions shape the coding categories used in the approach, so the model tests a theory rather than fishing for patterns.\n\nA final theoretical point concerns explanation. Judges who speak scores sequentially often add a sentence of justification, and that sentence can teach the crowd how to hear rhyme craft. Sealed totals silence that teaching. Simultaneous reveal can still allow explanations after cards are shown, when reasons no longer move numbers. The sequence of speech therefore matters twice: numbers before reasons can anchor, while reasons after locked numbers can educate. Good ritual design separates the moment of judgement from the moment of public reasoning without losing either.\n\nOral contest traditions have long understood that audience response is part of judgement. Call and response, applause timing, and the hush before a punchline all tell performers whether a line landed. Rhyme battle judges hear those signals while forming scores, so crowd influence enters before any number is spoken. Announcement order adds a second, narrower influence on top of that broad one. Separating the two matters for reform. A scene cannot and should not silence its crowd, but it can easily change when judges hear each other's numbers.\n\nReputation deserves a careful definition inside the frame. A veteran's name summarises real past achievement, and judges may reasonably expect consistency from proven performers. Trouble begins when expectation replaces hearing in a particular round. The newcomer then competes against a career rather than against the verses just delivered. Marginal literature venues were built partly to interrupt that substitution. Their promise was that a voice from the periphery could be heard on the strength of the work presented, here and now, in the circle."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite model, built for audit rather than fieldwork. Every battle, performer, judge, score, and crowd response in this section is invented. The model combines features from ordinary periphery rhyme battles and marginal literature venues. It does not describe a real square, a real scene, or real people. Declaring invention plainly is the first protocol rule, because borrowed realism would steal authority the numbers have not earned.\n\nThe sample contains twenty-four invented battles across six invented Saturday nights. Each battle has two performers, three rounds, and three judges. Twelve battles pair a veteran with a newcomer, and twelve pair performers of similar standing. Eight battles are coded close, with a sealed-baseline margin under half a point. Eight are moderate, and eight are clear. This selection criteria design ensures that announcement effects can be compared where they matter most, in close rounds, without letting close rounds dominate the whole sample.\n\nThree announcement arrangements are applied to identical underlying performances. In arrangement A, judges speak scores sequentially and may adjust a private note before speaking. In arrangement B, judges write scores privately, then reveal cards simultaneously. In arrangement C, judges seal written scores, and the host announces only the combined total. The same verse quality, crowd noise, and judge preferences feed each arrangement. Only disclosure order and visibility change, so differences can be attributed to announcement design inside the model.\n\nThe method follows five steps. Step one assigns each performer a sealed baseline score from verse quality, reply sharpness, flow control, and stage presence. Step two gives each judge a private hearing score with small individual variation. Step three applies the disclosure rule for the arrangement being tested. Step four records final scores, winner, spread, and any flip against the sealed baseline. Step five codes crowd trust, explanation quality, and newcomer fairness from invented response notes tied to each arrangement.\n\nSix scales run from zero to five, with five always marking the stronger literary good. Score independence measures distance between final scores and the first disclosed number. Winner stability measures agreement with the sealed-baseline winner. Spread preservation measures whether genuine disagreement survives disclosure. Crowd trust measures whether spectators accept the result without prolonged dispute. Explanation quality measures how well judges teach the crowd what they heard. Newcomer fairness measures whether first-time performers receive scores close to their sealed baseline.\n\nInclusion criteria keep the model focused on announcement order. Battles enter the sample only when all three judges hear every round without interruption. Rounds stopped by rain, speaker failure, or crowd invasion are excluded by design. Exclusion criteria also remove battles with a substitute judge, because a late judge changes both hearing and authority. These rules are artificial, and the article says so. Their purpose is isolation of one variable, not imitation of every accident a real Saturday can produce.\n\nData sources inside the model are deliberately simple. A score sheet records private hearing, disclosed score, speaking position, and adjustment size for each judge. A crowd log records dispute minutes, applause balance, and whether the loser shakes hands before leaving the circle. A judge log records confidence and whether the judge felt pulled by an earlier number. No source is treated as objective truth. Together they triangulate number, behaviour, and self-report inside the invented composite.\n\nAnalysis compares arrangements with plain arithmetic before interpretation. Composite means average the six scales for each arrangement. Anchoring pull is the mean movement of judges two and three toward judge one's score. Winner flips count battles whose winner differs from the sealed baseline. Close-battle flips are reported separately from all-battle flips. This compare-first procedure keeps the audit honest, because a reader can recompute every headline number from the tables without trusting the author's adjectives.\n\nSearch and review of prior research informed the coding categories rather than supplying data. Anchoring studies suggested measuring movement toward the first number instead of only final spread. Sequential rating research suggested recording speaking position for every judge. Periphery literature scholarship suggested coding legitimacy and newcomer fairness alongside accuracy. The review therefore shaped what counted as a literary good in the model [9][10]. It did not provide scores, and no published battle was re-scored or renamed inside the sample.\n\nTwo safeguards limit overclaiming. First, every invented count is labelled as model output wherever it appears, including tables and equations. Second, the discussion separates mechanism from magnitude: the model can show how anchoring would operate, but only a real scene can measure how strongly it operates there. A third safeguard is symmetry. Each arrangement is allowed to win on some scale, so the audit cannot be read as a prosecution brief against sequential reveal. Drama, trust, and teaching are scored as real goods, not as excuses.\n\nEthical boundaries are simple because no people were studied. No performer was recorded, no judge was observed, and no crowd was surveyed. The invented square has no address and the invented performers have no biographies beyond veteran or newcomer status. That restraint matters in periphery research, where scenes have often been mined for colour by outsiders. The model borrows a ritual structure for analysis while refusing to invent testimony and present it as a community's voice.\n\nSpeaking position is coded as a variable in its own right. Each judge rotates through first, second, and third announcement slots across the invented nights. Rotation prevents one personality from explaining the whole anchoring effect. It also lets the model compare respected-first and newcomer-judge-first sequences. In arrangement B and C, speaking position still exists for explanations, but numbers are locked before anyone speaks. That contrast isolates disclosure timing from the simple fact of having a voice in public.\n\nRound closeness is coded before disclosure rules are applied. A close battle has a sealed margin under half a point across three rounds. A moderate battle sits between half a point and one and a half points. A clear battle exceeds that band. Coding closeness in advance prevents the analyst from labelling every flipped result close after the fact. It also mirrors organiser intuition: everyone in a square can feel when a final is close, even before numbers confirm the feeling."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear trade-off rather than a coronation. Sequential spoken scores produce the strongest drama and the weakest independence. Simultaneous card reveal preserves most disagreement while keeping a public moment of suspense. Sealed totals protect independence and winner stability best, yet they leave the crowd with the least visible reasoning. Each arrangement wins something a real scene values. The audit question is which losses a scene can afford, and in which rounds those losses concentrate.\n\nAnchoring pull is largest under sequential announcement, as theory predicted. Judges two and three move an average of 0.42 points toward the first spoken score in arrangement A. Under simultaneous reveal, the equivalent movement is 0.07 points, reflecting only private reconsideration before cards rise. Under sealed totals, movement is 0.03 points, because no colleague's number is heard at all. The gap between 0.42 and 0.07 is the audit's central measurement. Sequence, not judge character, produces most of the pull inside the model.\n\nWinner flips follow the same pattern. Sequential announcement changes the winner in four of twenty-four battles against the sealed baseline. All four flips occur in the eight close battles, meaning half of close results reverse under sequential disclosure. Simultaneous reveal flips one close battle, and sealed totals flip none by construction. A scene that runs many close finals should read those numbers carefully. The format that feels most transparent, speaking every score aloud in turn, is the format most likely to let speaking order decide the trophy.\n\nScore spread tells the same story from another angle. Private hearing scores differ by an average range of 1.6 points within a judging panel. After sequential announcement, the final range shrinks to 0.9 points. Simultaneous reveal preserves a range of 1.5 points, and sealed scoring preserves 1.6 points. Compression is not automatically bad; judges may genuinely learn from a colleague's hearing. But compression that appears only after disclosure, and moves toward the first speaker, is anchoring wearing the costume of consensus.\n\nNewcomer fairness shows who pays for that costume. In veteran-versus-newcomer battles, sequential announcement lowers the newcomer's final average by 0.31 points against sealed baseline. The veteran's average rises by 0.18 points in the same battles. Simultaneous reveal narrows those shifts to 0.06 and 0.04 points respectively. Reputation acts as a second anchor that protects established names when the first score favours them. A scene that wants new voices to return should therefore treat announcement order as recruitment policy, not stage decoration.\n\nCrowd trust complicates any simple recommendation. Sequential announcement earns a trust score of 4.4, because spectators watch each judge commit in public. Simultaneous reveal earns 4.1, with the shared gasp preserving most of the ceremony. Sealed totals earn only 3.2, and dispute minutes double when the host announces a bare number. Research on rhyme battles as occupation of urban space helps explain this result [1]. The crowd is a co-author of the event, and a ritual that hides judgement from co-authors feels like a decision imported from elsewhere.\n\nExplanation quality also favours spoken formats, with an important timing twist. Sequential judges explain as they announce, scoring 4.3 for teaching the crowd how rhyme, reply, and flow were heard. Simultaneous reveal scores 4.0 when explanations follow the card reveal. Sealed totals score 2.8 because reasons arrive late or not at all. The literary lesson is precise: reasons educate best after numbers are locked. Speaking reasons before later judges commit turns teaching into lobbying, however generous the intention behind the words.\n\nComposite means summarise the six scales without hiding their tensions. Sequential announcement averages 3.42, dragged down by independence and newcomer fairness despite leading on trust. Simultaneous reveal averages 4.33, the strongest overall balance in the model. Sealed totals average 4.23, excellent on independence but weak on legitimacy and explanation. A reader who values only accuracy will choose sealed totals. A reader who values the square as a public literary institution will notice that simultaneous reveal keeps nearly all the accuracy and most of the ceremony.\n\nThe first-speaker effect deserves separate attention. When the most respected judge speaks first, anchoring pull rises to 0.55 points. When the least experienced judge speaks first, pull falls to 0.29 points. Rotating speaking order across rounds therefore spreads risk but does not remove it. A scene attached to sequential reveal could at least rotate the first voice and forbid explanations until all scores are spoken. Those repairs reduce harm while preserving ritual, though the model still ranks them below simultaneous reveal on independence.\n\nClose rounds are where design choices stop being abstract. In clear battles, no arrangement flips the winner, and the crowd accepts any ritual. In moderate battles, sequential announcement flips none of eight, though margins shrink. In close battles, it flips four of eight. Organisers could therefore reserve stricter disclosure for finals and close semifinals, keeping sequential drama for early rounds. That hybrid respects tradition where stakes are low and protects legitimacy where a flipped tenth can end a newcomer's season.\n\nA possible objection says judges should simply be braver. The model answers that bravery is unevenly distributed and socially priced. A young judge contradicting an elder in front of neighbours pays a cost the elder does not pay. Anchoring research shows adjustment from an initial value is usually insufficient even without social pressure [9]. Adding crowd roar and reputation to the anchor makes private courage an unreliable safeguard. Good design lowers the price of honesty instead of demanding heroism from volunteers every Saturday.\n\nAnother objection says the crowd itself is the real judge, so score order hardly matters. Crowd response certainly shapes performance, and rap's affective language in the peripheries is partly a dialogue with listeners [2]. But the announced winner still enters memory, posters, and next month's seeding. Performers plan verses around the criteria they believe judges reward. If first-score gravity quietly rewards reputation, newcomers learn to imitate veterans instead of naming their own square. The literary cost appears slowly, in verses never attempted.\n\nSimultaneous reveal emerges as the practical recommendation for most scenes. Cards cost almost nothing, need no technology, and keep judges visible to the crowd. Explanations after the reveal preserve teaching without lobbying later scores. The host can still build suspense with a countdown, and the shared gasp may even sharpen the ceremony. What disappears is only the accidental power of speaking first. In a marginal literature tradition built on claiming voice, removing accidental hierarchy from judgement is a fitting reform.\n\nLimits must be stated as plainly as findings. The model invents its battles, so magnitudes such as 0.42 points are illustrative rather than measured. Real scenes differ in judge selection, scoring criteria, crowd size, and the meaning of reputation. Some battles use crowd vote, some use a single host judge, and some treat scores as friendly theatre rather than ranking. The audit applies where three or more judges announce numbers that decide a winner. Outside that setting, its mechanism may still warn, but its numbers should not travel.\n\nA real scene could test the mechanism without surrendering its ritual. Organisers might alternate announcement formats across comparable nights, record private scores before disclosure, and compare flips in close rounds. Judges could log confidence before and after hearing colleagues. Newcomers could be asked, weeks later, whether the result felt honestly produced. Such a test would honour the periphery literature principle that the community interprets itself [3][4]. The present audit supplies categories and predictions; the square must supply the evidence.\n\nDispute behaviour adds texture to the trust scores. Under sequential announcement, arguments usually target a named judge and a named number, then fade when explanations arrive. Under sealed totals, arguments target the host and the unseen process, and they last longer. Simultaneous reveal produces a short burst of noise, followed by questions about individual cards. Legitimacy, in other words, depends on visible commitment. Spectators accept disagreement they can see far more readily than agreement they must take on faith from a microphone.\n\nJudge confidence moves in the opposite direction from crowd comfort. Sequential judges report the lowest confidence after speaking, especially in second and third positions. Several invented log entries describe trimming a score and regretting it during the walk home. Simultaneous reveal judges report steadier confidence because their card matches their private note. Sealed judges report high confidence in their own hearing but discomfort when neighbours demand reasons they cannot publicly reconstruct. A format that protects judges from regret also protects the scene's supply of future judges."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Judge score announcement order is part of the literary contest in a periphery rhyme battle, not a neutral report after it. The objective was to audit sequential spoken scores, simultaneous card reveal, and sealed totals inside one declared invented composite model. The results show that sequential announcement compresses disagreement, pulls later judges toward the first number, and flips half of close winners against the sealed baseline. Simultaneous reveal preserves independence while keeping public drama, explanation, and crowd trust largely intact.\n\nThe contribution of this audit is a novel framework for scenes that must choose a scoring ritual. It separates score independence, winner stability, spread preservation, crowd trust, explanation quality, and newcomer fairness instead of collapsing them into a single argument about fairness. That separation is the advance: organisers can now name which good they are protecting and which good they are spending. A format chosen with named trade-offs is more legitimate than a format inherited without examination.\n\nTherefore, the practical recommendation is simultaneous reveal for finals and close rounds, with explanations spoken after cards are shown. Sequential announcement can remain for early rounds where drama matters and margins are wide, provided the first speaking voice rotates. Sealed totals suit contests where accuracy outranks ceremony, but organisers should expect weaker crowd trust. Each choice is defensible when the scene makes it knowingly and revisits it with its own records.\n\nMarginal literature claimed the square as a place where peripheral voices judge their own art. Protecting that claim means auditing even the small ceremony of three numbers spoken into a microphone. The first score should be one judge's hearing, not gravity for every later judgement. When announcement order stops deciding close battles, verses decide them instead [2]. That is the standard this audit offers to any scene willing to test it.\n\nOrganisers who adopt simultaneous reveal should still watch their own nights closely. Cards can be copied, countdowns can leak glances, and explanations can drift into lobbying for the next round. No ritual removes judgement from social life, nor should it try. The aim is narrower and achievable: let each judge record a hearing before colleagues' numbers enter the air. Small procedural honesty of that kind compounds across a season, battle by battle, newcomer by newcomer.\n\nThe square will keep arguing about verses, and that argument is the literature working as it should. What the square need not accept is an argument secretly settled by speaking order. Audit the announcement, name the trade-offs, and let the community choose its ceremony with evidence in hand. Then, when the host lifts the microphone and the crowd leans in, the numbers that follow will belong to the verses. The first score spoken aloud will be a judgement, not an anchor. Scenes that record private scores before disclosure will soon know their own anchoring pull. Until then, simultaneous reveal remains the fairest simple ceremony this audit can recommend to the square."
+    }
+  ],
+  "slug": "periphery-rhyme-battle-judge-score-announcement-order-anchoring-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by judge score announcement arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Sequential spoken",
+          "Simultaneous reveal",
+          "Sealed total"
+        ],
+        [
+          "Score independence",
+          "2.6",
+          "4.4",
+          "4.8"
+        ],
+        [
+          "Winner stability",
+          "3.3",
+          "4.6",
+          "5.0"
+        ],
+        [
+          "Spread preservation",
+          "2.8",
+          "4.5",
+          "4.9"
+        ],
+        [
+          "Crowd trust",
+          "4.4",
+          "4.1",
+          "3.2"
+        ],
+        [
+          "Explanation quality",
+          "4.3",
+          "4.0",
+          "2.8"
+        ],
+        [
+          "Newcomer fairness",
+          "3.1",
+          "4.4",
+          "4.7"
+        ],
+        [
+          "Composite mean",
+          "3.42",
+          "4.33",
+          "4.23"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Anchoring pull and winner flips by announcement arrangement in twenty-four invented battles.",
+      "rows": [
+        [
+          "Measure",
+          "Sequential spoken",
+          "Simultaneous reveal",
+          "Sealed total"
+        ],
+        [
+          "Anchoring pull (points)",
+          "0.42",
+          "0.07",
+          "0.03"
+        ],
+        [
+          "Winner flips, all battles",
+          "4 of 24",
+          "1 of 24",
+          "0 of 24"
+        ],
+        [
+          "Winner flips, close battles",
+          "4 of 8",
+          "1 of 8",
+          "0 of 8"
+        ],
+        [
+          "Final score range (points)",
+          "0.9",
+          "1.5",
+          "1.6"
+        ],
+        [
+          "Newcomer shift (points)",
+          "-0.31",
+          "-0.06",
+          "0.00"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "First Score Spoken Aloud: Judge Announcement Order and Anchoring in a Periphery Rhyme Battle"
+}
