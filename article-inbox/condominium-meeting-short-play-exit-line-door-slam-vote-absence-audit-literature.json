@@ -1,0 +1,271 @@
+{
+  "abstract": "The objective of this article is to audit exit lines, a slammed door, and vote absence in a short play about a condominium meeting. Three endings of one invented meeting play are compared. In the first ending, every resident stays until the vote on repairing the entrance gate. In the second ending, three opponents leave before the vote and slam the hall door. In the third ending, the same three residents leave, then return after the secretary reads their written objection aloud. The method is a declared invented composite model with transparent zero-to-five scales. It codes vote legitimacy, suspense, sympathy for leavers, chair power, comic timing, and memory of the motion. The results show a sharp trade-off between procedure and theatre. Staying gives the strongest legitimacy, at 4.6, but the weakest suspense, at 2.7. Slamming gives the strongest suspense, at 4.8, yet legitimacy falls to 2.4. Returning gives the best composite mean, 4.15, against 3.78 for staying and 3.67 for slamming. The conclusion is therefore that absence can govern a scene without ending its democracy. This original contribution offers a novel audit of departure as dramatic action. Who leaves, who returns, and who reads the absent words decide whose condominium the vote represents.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP049",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The play, building, residents, exit lines, counts, and scores in this article are invented composite constructions declared as such. No real condominium, meeting, resident, chair, secretary, or vote was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{staying} = (4.6+2.7+3.4+4.5+3.1+4.4)/6 = 22.7/6 = 3.78",
+    "M_{slamming} = (2.4+4.8+4.2+2.6+4.7+3.3)/6 = 22.0/6 = 3.67",
+    "M_{returning} = (4.3+4.1+4.6+3.4+3.9+4.6)/6 = 24.9/6 = 4.15",
+    "D_{legitimacy} = 4.6 - 2.4 = 2.2",
+    "D_{suspense} = 4.8 - 2.7 = 2.1",
+    "D_{mean} = 4.15 - 3.67 = 0.48"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "condominium meeting",
+    "short play",
+    "exit line",
+    "theatre",
+    "drama",
+    "homeowner participation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:41:22Z",
+  "references": [
+    {
+      "authors": "Węgrzyn, Joanna; Najbar, Katarzyna",
+      "database": "crossref",
+      "source": "Real Estate Management and Valuation",
+      "source_site": "doi.org",
+      "title": "Condominium co-owners and their typology based on their engagement in the process of decision-making",
+      "url": "https://doi.org/10.2478/remav-2022-0011",
+      "year": 2022
+    },
+    {
+      "authors": "Szondi, Peter",
+      "database": "CiNii Books",
+      "source": "University of Minnesota Press",
+      "source_site": "ci.nii.ac.jp",
+      "title": "Theory of the Modern Drama: A Critical Edition",
+      "url": "https://ci.nii.ac.jp/ncid/BA00605763?l=en",
+      "year": 1987
+    },
+    {
+      "authors": "Brecht, Bertolt",
+      "database": "Bloomsbury",
+      "source": "Methuen",
+      "source_site": "www.bloomsbury.com",
+      "title": "Brecht on Theatre: The Development of an Aesthetic",
+      "url": "https://www.bloomsbury.com/ca/brecht-on-theatre-9781472558626/",
+      "year": 1964
+    },
+    {
+      "authors": "Lehmann, Hans-Thies",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "Postdramatic Theatre",
+      "url": "https://www.routledge.com/Postdramatic-Theatre/Lehmann/p/book/9780415268134",
+      "year": 2006
+    },
+    {
+      "authors": "Ubersfeld, Anne",
+      "database": "project muse",
+      "source": "University of Toronto Press",
+      "source_site": "muse.jhu.edu",
+      "title": "Reading Theatre",
+      "url": "https://muse.jhu.edu/book/105146",
+      "year": 1999
+    },
+    {
+      "authors": "Pavis, Patrice",
+      "database": "project muse",
+      "source": "University of Toronto Press",
+      "source_site": "muse.jhu.edu",
+      "title": "Dictionary of the Theatre: Terms, Concepts, and Analysis",
+      "url": "https://muse.jhu.edu/book/110058",
+      "year": 1998
+    },
+    {
+      "authors": "Carlson, Marvin",
+      "database": "University of Michigan Press",
+      "source": "University of Michigan Press",
+      "source_site": "press.umich.edu",
+      "title": "The Haunted Stage: The Theatre as Memory Machine",
+      "url": "https://press.umich.edu/Books/T/The-Haunted-Stage",
+      "year": 2001
+    },
+    {
+      "authors": "Oliveira, Lígia Souza de",
+      "database": "scielo",
+      "source": "Revista Brasileira de Estudos da Presença",
+      "source_site": "www.scielo.br",
+      "title": "A Voz do Texto: recursos de oralidade em três dramaturgias brasileiras",
+      "url": "https://doi.org/10.1590/2237-2660138644vs01",
+      "year": 2025
+    },
+    {
+      "authors": "Krüger, Cauê",
+      "database": "scielo",
+      "source": "Revista Brasileira de Estudos da Presença",
+      "source_site": "www.scielo.br",
+      "title": "Anthropology of Performance or Anthropology of Contemporary Theatre?: ethnographic remarks on companhia brasileira de teatro and PROJETO bRASIL",
+      "url": "https://doi.org/10.1590/2237-2660102508",
+      "year": 2021
+    },
+    {
+      "authors": "Cardenuto, Reinaldo",
+      "database": "scielo",
+      "source": "Varia Historia",
+      "source_site": "www.scielo.br",
+      "title": "Mais humor, menos política: Uma certa tendência no drama contemporâneo brasileiro",
+      "url": "https://doi.org/10.1590/0104-87752016000200003",
+      "year": 2016
+    },
+    {
+      "authors": "Yau, Yung",
+      "database": "crossref",
+      "source": "Sustainability",
+      "source_site": "doi.org",
+      "title": "Tripartite Efficacy Beliefs and Homeowner Participation in Multi-Owned Housing Governance",
+      "url": "https://doi.org/10.3390/su10093338",
+      "year": 2018
+    },
+    {
+      "authors": "Cavalheiro, Débora de Camargo; Abiko, Alex Kenya",
+      "database": "springer",
+      "source": "Journal of Housing and the Built Environment",
+      "source_site": "link.springer.com",
+      "title": "Condominium management in a low-income housing project: the case of the Conjunto Rubens Lara in Cubatão/São Paulo",
+      "url": "https://doi.org/10.1007/s10901-022-09949-x",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A condominium meeting rarely promises theatre. It promises a borrowed hall, plastic chairs, a printed agenda, and complaints about the gate. Yet a short play about such a meeting can turn procedure into power. The chair recognises speakers. The secretary records words. The treasurer guards numbers that few neighbours fully understand. Every small rule decides who sounds reasonable and who sounds difficult.\n\nThe catalogue theme behind this article is a short play in which a condominium meeting becomes a dispute over power. The new angle is an audit of departure. Most readings follow speeches, interruptions, alliances, and the final vote. This article follows the door instead. Who leaves before voting? Who slams that door? Who returns, and under what condition? Absence becomes the scene within the scene.\n\nThe problem is that leaving looks like the end of participation. A resident who walks out seems to surrender the argument. The remaining neighbours may then vote with less resistance. But theatre complicates that simple reading. An exit can accuse the room more loudly than a speech. A slammed door can steal the climax from the chair. Silence after the slam can expose how thin the majority really is.\n\nResearch on condominium decision-making shows that voting habits divide co-owners into engaged, dormant, promising, and non-voting groups [1]. A play compresses those groups into bodies in one room. The engaged resident brings a folder. The dormant resident arrives late and checks a phone. The promising resident almost speaks twice. The non-voter leaves before the count begins. Each habit becomes visible as blocking.\n\nModern drama theory helps explain why such ordinary dialogue can carry conflict. Szondi treated drama as interpersonal action expressed through dialogue in a present-tense sequence [2]. A condominium meeting fits that form almost too well. Neighbours must speak to one another because the building forces them together. They cannot easily exit the shared roof, stairs, gate, and monthly charge. Even departure from the hall leaves the shared building waiting outside.\n\nThe research question is direct. How do exit lines, a slammed door, and vote absence change power in a short condominium meeting play? A second question concerns balance. Which ending best supports legitimacy, suspense, sympathy, chair restraint, comic timing, and memory? The objective is not to praise walking out as a civic habit. The objective is to measure what departure does to the fiction.\n\nThree endings structure the comparison. In ending A, all nine invented residents stay until the gate-repair vote. In ending B, three opponents leave before the vote and slam the door. In ending C, those three residents leave, hear their written objection read aloud, and return. The motion, room, cast, and earlier quarrel remain constant across endings. Only departure and return change.\n\nThe invented play concerns a broken entrance gate in a small residential building. The chair proposes an emergency repair paid from the reserve fund. A retired teacher supports the repair after two nights without a working lock. A delivery rider opposes the cost during a month of rising charges. A young mother wants a cheaper temporary chain. An elderly resident fears that any delay invites theft.\n\nNine residents attend the meeting in the invented composite model. Five favour the repair, three oppose its price, and one remains undecided. That arithmetic matters because departure changes more than mood. If the three opponents leave, the vote becomes five to one. If everyone stays, the likely result is five to four or six to three. If the opponents return, their objection enters the minutes before counting.\n\nExit lines give each leaver one final sentence at the door. The rider says that safety bought with hunger is not safety. The young mother says that a chain can hold until payday. The elderly opponent says that the building has learned to charge before listening. Those lines are short enough to remember. They also risk turning complex neighbours into slogans.\n\nThe slammed door answers those sentences without words. It punctuates protest, frightens the undecided resident, and silences the chair for four seconds. Comedy and anger share that sound. A door slammed too early looks childish. A door slammed after a precise exit line looks like a verdict. Timing therefore becomes part of the argument, not decoration after it.\n\nThis article makes an original contribution to short-play analysis. It offers a novel audit framework for departure, absence, and return in meeting drama. The new framework separates staying, slamming, and returning instead of merging them into participation. That separation matters because each ending rewards different goods. Legitimacy, suspense, sympathy, and memory do not rise together automatically.\n\nThe contribution also extends genre study toward procedure. A short play is often praised for compression, surprise, and a final reversal. Here, compression comes from an agenda item. Surprise comes from an empty chair. Reversal comes when absent words are read aloud by an opponent of their authors. The genre lesson is precise: bureaucracy can supply plot when every rule touches a body.\n\nSeveral cautions frame the argument from the start. The play, building, residents, exit lines, counts, and scores are invented composite constructions. They are declared as invented here and in the declarations. No real condominium, meeting, resident, chair, or vote was studied. The numbers test a model and expose its logic. They must not be quoted as fieldwork.\n\nThat honesty strengthens rather than weakens the exercise. A declared model can be inspected, criticised, and rebuilt by other readers. Its coding rules are stated openly. Its arithmetic can be checked line by line. A future staging or classroom reading could replace every invented score with observed responses. The framework would survive that replacement, even if the rankings changed.\n\nThe article proceeds in four moves. The theoretical background joins drama theory, theatre semiotics, Brazilian dramaturgy, and condominium participation research. The approach defines the invented play, three endings, and six coding scales. The development and discussion compare results, counts, and failure modes. The conclusion restates which ending serves which literary and civic purpose.\n\nA concrete moment clarifies the stakes. Imagine the chair asking whether anyone still objects to the repair price. In ending A, three hands rise and the argument continues. In ending B, three chairs scrape back and the door answers. In ending C, the secretary reads the objection while its authors stand outside. The same motion produces three different buildings.\n\nThe building itself deserves a brief portrait before the vote. Its gate motor fails whenever rain reaches the exposed cable. Its hall smells of cleaning fluid, coffee, and old paper notices. A corkboard carries lost-key warnings beside a faded football poster. Those details keep the dispute local and slightly comic. Nobody is defending an empire, only a gate, a budget, and the right to sleep without listening for strangers.\n\nThat smallness is the genre gift. A short play cannot hide behind subplots, journeys, or a large cast. Every chair placed onstage must earn its position. Every pause must change what spectators think about the next line. When three residents leave, the stage picture changes completely. The audience sees majority power as a physical arrangement, not an abstract percentage.\n\nImagine instead the undecided resident watching the empty chairs. Staying lets her hear both sides before choosing. Slamming pressures her to punish rudeness or reward courage. Returning lets her see whether the room can absorb criticism without expelling critics. Her final vote therefore records more than gate repair. It records what kind of neighbour the meeting has taught her to be."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Szondi described modern drama through dialogue, present action, and interpersonal conflict [2]. A condominium meeting play pushes that description toward its limit. Dialogue is not only expression in the hall. Dialogue is also procedure, because recognised speech can become a motion. An unrecognised shout may move hearts yet change no decision. The play lives in that gap between feeling and validity.\n\nThat gap explains why departure matters so much. A resident who leaves abandons recognised speech but gains a theatrical sign. The body crosses the room. The chair stops talking. Other residents turn their heads together. For a few seconds, the leaver controls attention without holding the floor. Procedure loses, while staging wins.\n\nBrecht offers a contrasting lens for that victory. His epic theatre sought critical distance rather than simple emotional absorption [3]. A slammed door can create such distance when it interrupts identification. Spectators suddenly notice the chair, the agenda, and the counting rule. They ask whether a five-to-one vote after departure deserves obedience. The familiar meeting becomes strange enough to judge.\n\nYet distance can also become mere noise. Brechtian interruption works when spectators can connect gesture with social relations [3]. A slam connected to price, safety, and exclusion carries meaning. A slam used only for a laugh empties the protest. The audit therefore codes comic timing separately from legitimacy. Laughter may help memory while harming trust.\n\nLehmann argued that postdramatic theatre loosens the dominance of plot and character [4]. The condominium play remains plot-driven, but its strongest sign is not a speech. It is a door, a pause, and three empty chairs. Sound and absence briefly outweigh dialogue. That shift lets a modest short play borrow postdramatic energy without abandoning its meeting plot.\n\nUbersfeld treated theatrical text and performance as linked systems of signs [5]. Her approach helps separate the written exit line from its staged force. On the page, one sentence looks brief. In performance, footsteps, chair noise, breath, and door weight extend it. The secretary later reading that sentence changes its sign again. Absent speech becomes official record.\n\nPavis likewise gives theatre analysis a vocabulary for space, gesture, dialogue, and reception [6]. The hall door belongs to all four categories at once. It marks space between meeting and corridor. It turns gesture into sound. It ends dialogue for the leavers. It forces reception to continue in their absence. Few props carry so many functions so cheaply.\n\nCarlson showed that theatre recycles memories of earlier texts, bodies, productions, and places [7]. A condominium hall carries its own recycled memories. Spectators recall school assemblies, union meetings, family arguments, and building disputes. The slammed door awakens those memories before analysis begins. That haunting can deepen sympathy or trigger instant judgement against leavers.\n\nBrazilian dramaturgy scholarship stresses how written plays invite voice, rhythm, and bodily performance [8]. Exit lines test that invitation under severe compression. Each leaver has one breath to sound like a person, not a position. Rhythm matters because the door must not swallow the final word. A line ending on a hard consonant survives the slam better than a fading clause.\n\nContemporary Brazilian theatre research also warns against treating drama as a closed literary object [9]. Performance, context, and dispute over meaning remain part of the work. A meeting play makes that warning literal. Residents dispute the gate, the charge, and the meaning of leaving. Spectators then dispute whether departure was courage, rudeness, or strategy. Meaning stays contested after the vote.\n\nCardenuto traced a tendency toward more humour and less explicit politics in Brazilian contemporary drama adaptations [10]. The condominium play sits near that tendency without surrendering to it. Its jokes arise from agendas, chairs, and a stubborn door. Its politics arise from who pays, who decides, and who can afford safety. Humour opens the ear, while procedure keeps the wound visible.\n\nCondominium research supplies the civic counterweight to theatre theory. Voting habits among co-owners are uneven, and meeting attendance does not equal equal engagement [1]. A resident may attend yet never speak. Another may speak yet refuse the final count. The play turns those differences into entrances, exits, and empty seats. Fiction makes participation patterns easier to see.\n\nHomeowner participation also depends on beliefs about personal and group efficacy [11]. Residents join when they think action can matter. They withdraw when managers, chairs, or majorities seem immovable. An exit line can signal lost efficacy. A return after being read aloud can restore a measure of efficacy. The secretary voice becomes an unexpected bridge.\n\nMaintenance research in low-income condominium housing shows that building upkeep creates both material risk and satisfaction disputes [12]. A broken gate is therefore never only a symbol. It affects sleep, fear, deliveries, children, and the monthly budget. The play gains gravity because the object under dispute touches daily life. Nobody can treat the vote as abstract for long.\n\nGenre peculiarities sharpen the comparison. A chronicle could narrate the meeting afterward with irony. A poem could compress the slam into one image. A novel could follow each resident home after departure. The short play must decide everything in the hall, before witnesses. Its brevity makes absence louder because no narrator explains the corridor.\n\nPower in the scene has at least four sources. The chair controls recognition and the order of voting. The secretary controls the written memory of objections. The majority controls arithmetic when opponents leave. The leavers control attention at the moment of exit. A good ending redistributes those powers without pretending that one gesture solves the building.\n\nAbsence also has an ethics. Empty chairs can honour protest, but they can also erase renters, cleaners, doormen, and children. Those figures may suffer the gate decision without holding a vote. The invented play keeps one chair empty from the start for the night doorman. That chair prevents departure by owners from monopolising the meaning of absence.\n\nThe exit line also belongs to the old rhetoric of the parting shot. A parting shot seeks the last word while escaping reply. In a meeting, that escape has procedural cost because the speaker abandons the count. In theatre, that escape has visual profit because movement commands attention. The audit holds cost and profit together. Neither civic theory nor stage theory alone can price the gesture.\n\nSilence after departure deserves equal attention. Silence can signal shock, contempt, relief, or calculation. The chair who speaks too quickly reveals fear of the empty chairs. The chair who waits too long lets absence accuse the room. A secretary who writes during silence turns emotion into record. Timing, handwriting, and breath become political instruments in miniature.\n\nThe theoretical claim is therefore modest and testable within the model. Departure is dramatic action, not a pause between actions. Its value depends on what the room does next. If the chair rushes the vote, absence becomes exclusion. If the secretary reads the objection, absence becomes testimony. If leavers return, testimony can become negotiation again."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model, built for comparison rather than fieldwork. Its data source is one invented short play with nine residents and one gate-repair motion. The selection criteria keep the cast, agenda, room, and quarrel constant across endings. Only the final departure arrangement changes. That control lets the audit compare staging choices without inventing three unrelated plays.\n\nThe procedure has five steps. First, the play outline fixes five supporters, three opponents, and one undecided resident. Second, three endings are written from the same objection scene. Third, each ending receives scores on six transparent scales. Fourth, counts record speeches, interruptions, silent seconds, and remembered phrases. Fifth, the analysis compares means, gaps, and failure modes across endings.\n\nEnding A is called staying. All nine residents remain seated until the chair calls the vote. Opponents repeat their price objection in shorter form. The undecided resident asks about a temporary chain. The chair accepts a review date, then counts six votes in favour and three against. Nobody slams anything, although one folder closes with unnecessary force.\n\nEnding B is called slamming. The three opponents stand after the chair refuses a cheaper temporary option. Each speaks one exit line at the door. The last leaver slams the door, and silence lasts four seconds. The chair then calls the vote among six remaining residents. The repair passes five to one, with the undecided resident voting against the procedure.\n\nEnding C is called returning. The opponents leave with the same exit lines, but the door closes without a slam. The secretary reads their written objection aloud, including the request for a temporary chain. The chair pauses the vote for two minutes. The three residents return, accept a review date, and lose the final count six to three.\n\nSix scales code the literary and civic goods at stake. Vote legitimacy measures whether the result looks binding and fair. Suspense measures uncertainty before the count. Sympathy for leavers measures whether opponents remain persons rather than obstacles. Chair power measures control over recognition, timing, and interpretation. Comic timing measures whether laughter clarifies or merely interrupts. Memory of the motion measures what spectators would retain afterward.\n\nEach scale runs from zero to five. Zero means the quality is absent or actively damaged. Three means the quality is present but unremarkable. Five means the ending makes that quality unmistakable. Half points mark mixed cases, such as strong suspense with weak fairness. The criteria are judgement rules for a model, not measurements from an audience.\n\nCounts supplement the scales with visible quantities. The model records final speeches, interruptions, silent seconds, empty chairs, votes cast, and phrases likely to be remembered. Those counts prevent a single dramatic impression from hiding arithmetic. A five-to-one victory after departure differs from a six-to-three victory after return. Both pass the repair, yet they create different obligations.\n\nInclusion and exclusion rules keep the model honest. Included are residents present in the hall, the written objection, and the empty doorman chair. Excluded are later corridor conversations, private messages, and the next monthly bill. Those exclusions matter because real buildings continue after meetings. The short play, however, must be judged by what its final scene can show.\n\nSource selection for theory followed the exact theme rather than general theatre prestige. Condominium voting research grounds the participation problem [1]. Drama and theatre theory ground dialogue, interruption, signs, and reception [2][3][4][5][6][7]. Brazilian dramaturgy sources ground voice, performance, and humour near politics [8][9][10]. Housing participation and maintenance sources ground efficacy and upkeep stakes [11][12].\n\nThe analysis compares composite means first, then inspects trade-offs. A high mean cannot excuse a legitimacy collapse. A memorable slam cannot excuse turning opponents into clowns. The review therefore reads each scale beside the counts. It also asks who gains power in each ending. Chair, secretary, majority, leavers, and undecided resident receive separate attention.\n\nThree failure modes receive explicit checks. The first is melodrama, where the slam replaces reasons. The second is procedural flatness, where staying produces minutes without drama. The third is false reconciliation, where returning pretends that being heard equals winning. Each ending risks one failure more than the others. Naming the risk keeps praise from becoming advertising.\n\nReplicability is limited but real within the declared model. Another reader can rebuild the cast, change one score, and recompute every mean. A classroom could stage the three endings and collect audience rankings. A director could test a softer door, a longer pause, or a secretary who refuses to read. The protocol survives those changes because its variables are named.\n\nEthical limits also shape the approach. The model does not recommend walking out of real assemblies. It does not treat absence as consent. It does not claim that a written objection repairs exclusion by itself. Those cautions follow from the participation literature on efficacy and uneven engagement [1][11]. Theatre may illuminate a meeting without becoming its rulebook.\n\nThe sample is deliberately small. Nine residents fit a short play and a borrowed hall. A tower with two hundred units would need proxies, queues, and a microphone. Those devices would change the drama and the audit. Smallness is therefore a genre condition, not a claim about all condominiums. The model studies intimacy under procedure.\n\nScore assignment followed a conservative rule for mixed evidence. When an ending produced a strong effect through a questionable act, both scales kept their separate values. Suspense could rise while legitimacy fell. Comic timing could rise while sympathy fell. The model refuses to average away moral discomfort before discussion. Readers can therefore see exactly where theatrical success and civic failure coincide.\n\nLanguage choices receive the same discipline. Exit lines avoid insults, threats, and private accusations. Each line names a public reason: hunger, payday, or listening. That restraint lets sympathy survive disagreement. It also lets the secretary read the objection without turning the scene into exposure. Civility becomes a dramatic resource rather than mere politeness."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show that staying protects legitimacy better than it protects attention. Ending A scores 4.6 for vote legitimacy and 4.4 for memory of the motion. Everyone hears the price objection, the temporary-chain question, and the review date. The six-to-three result looks binding because opponents remain present to lose. Procedure completes its work in public.\n\nStaying nevertheless scores only 2.7 for suspense. Once the undecided resident accepts the review date, the count feels settled. Chair power rises to 4.5 because the chair absorbs every objection into agenda language. Sympathy for leavers is not applicable as departure, so the model codes opponent sympathy at 3.4. Comic timing reaches 3.1 through small folder and chair jokes.\n\nThe composite mean for staying is 3.78. That number hides a respectable but airless ending. Spectators remember the motion, yet they may forget the people. The retired teacher fear, rider budget, and mother chain proposal blur into positions. A short play can survive such clarity, but it rarely haunts anyone afterward. Carlson memory machine needs a sharper recycled image [7].\n\nSlamming reverses the profile. Ending B scores 4.8 for suspense and 4.7 for comic timing. Three exit lines, scraping chairs, and one door sound reorganise the room in seconds. The four-second silence becomes the loudest speech in the play. Even spectators who dislike the leavers lean forward. Absence seizes the stage exactly as theatre semiotics would predict [5][6].\n\nLegitimacy in ending B falls to 2.4. The repair passes five to one, but three opponents never cast votes. The undecided resident votes against, not because she rejects repair, but because she rejects haste. Chair power drops to 2.6 during the slam, then rebounds through control of the count. That rebound looks opportunistic rather than authoritative.\n\nSympathy for leavers reaches 4.2 in the slamming ending. Their lines name hunger, payday, and listening before the door closes. Memory of the motion, however, falls to 3.3. Spectators remember the slam more clearly than the reserve-fund condition. The ending therefore wins the moment and weakens the decision. Brechtian distance appears, but it risks becoming spectacle [3].\n\nThe composite mean for slamming is 3.67, below staying despite greater theatrical force. That gap is the audit central warning. A short play about power should not confuse intensity with justice. If departure lets the majority win faster, protest has improved the majority arithmetic. The leavers gain an image and lose a vote. Their opponents gain both decision and deniability.\n\nReturning produces the strongest balance. Ending C scores 4.3 for legitimacy, 4.1 for suspense, and 4.6 for sympathy. The secretary reading the objection changes absence into testimony. Opponents outside the door hear their own words in an official voice. Their return does not reverse the result, yet it restores their presence before counting.\n\nChair power in ending C is 3.4, lower than staying and higher than the slam moment. The chair must pause, listen, and accept a review date in public. Comic timing reaches 3.9 when the returning rider asks whether the door missed him. Memory of the motion rises to 4.6 because objection, pause, and vote form one sequence. The composite mean is 4.15.\n\nCounts clarify why returning works. Ending A has 18 final speeches, 5 interruptions, 1 silent second, and 9 votes cast. Ending B has 11 final speeches, 8 interruptions, 4 silent seconds, and 6 votes cast. Ending C has 16 final speeches, 6 interruptions, 3 silent seconds, and 9 votes cast. Return keeps most speech while preserving a meaningful pause.\n\nEmpty chairs tell a parallel story. Staying has one empty chair, reserved for the absent doorman. Slamming has four empty chairs at the vote, including that same chair. Returning briefly has four empty chairs, then returns to one. The brief multiplication matters because spectators see exclusion before repair. A permanently full room can hide who was never invited.\n\nThe undecided resident is the model moral instrument. In staying, she chooses repair after hearing the review date. In slamming, she votes against haste and becomes the lone recorded dissent. In returning, she supports repair while insisting that the objection enter the minutes. Her movement shows that legitimacy is not majority size alone. It is also the story a wavering neighbour can defend at home.\n\nSecretary power emerges as the quiet surprise. In staying, the secretary records a normal defeat. In slamming, the secretary records absence without reasons unless exit lines are transcribed. In returning, the secretary becomes the voice of absent neighbours. That act redistributes authorship inside the meeting. Written words cross the door before bodies do.\n\nThis finding extends Ubersfeld text-performance link into civic procedure [5]. The objection is a text, the reading is performance, and the minutes become a second text. Each transfer changes authority. Authors lose control of tone when the secretary reads. They gain institutional presence in exchange. The play makes that bargain visible instead of treating records as neutral.\n\nOliveira emphasis on orality and bodily entry into written dramaturgy also fits the return scene [8]. The objection begins as paper, gains breath through the secretary, and pulls bodies back into chairs. Voice does not merely express a prior decision. Voice creates the condition for return. A short play can stage that creation with one page and one pause.\n\nKruger caution against closed drama helps resist a tidy moral [9]. Returning is better in the model, but it is not harmony. Opponents still lose six to three. The gate repair still charges residents who fear the bill. The chair still controls recognition after the pause. Better procedure softens power without abolishing it.\n\nCardenuto humour-politics tension appears in the returning rider joke [10]. The laugh releases tension after the objection reading. It also risks letting the room forgive itself too quickly. Timing decides the effect. If the joke comes before the review date, it dodges cost. If it comes after, it marks re-entry without surrender.\n\nParticipation research explains why efficacy matters in that re-entry [11]. Opponents return because their written words produced a pause and a review date. They did not win, yet action visibly mattered. That visible effect can sustain future attendance. By contrast, slamming may raise emotion while lowering belief that meetings listen. Exit can become habit when return brings nothing.\n\nMaintenance stakes prevent the ending from floating into abstraction [12]. The gate still needs repair before nightfall. A temporary chain, review date, and reserve-fund charge remain material choices. Returning does not solve scarcity. It gives scarcity a fairer hearing. That distinction keeps the play honest about buildings, where symbolism never locks a gate.\n\nFailure modes remain visible in every ending. Staying risks procedural flatness and chair absorption. Slamming risks melodrama and majority opportunism. Returning risks false reconciliation if the pause changes nothing. The audit therefore recommends return only with a concrete concession. In the model, that concession is the review date plus the recorded objection.\n\nDirectors could test three variations without changing the motion. A softer door would lower suspense but raise sympathy. A secretary who reads mockingly would destroy legitimacy. A chair who counts during the pause would expose bad faith. Each variation moves power to a different body. The framework predicts those movements before rehearsal begins.\n\nTeachers could use the endings to teach genre peculiarities. Students can mark where dialogue becomes procedure, where gesture replaces speech, and where absence becomes testimony. They can rewrite one exit line without insult or slogan. They can also defend the ending they dislike. That exercise joins literary form to civic imagination without turning the play into a civics lecture.\n\nThe empty doorman chair also changes across endings, although it never moves. During staying, it looks like a minor oversight. During slamming, it joins three fresh absences and suggests a building that decides without workers. During returning, it remains as a rebuke after owners reclaim their seats. That single chair prevents the happiest ending from claiming full inclusion. Somebody still guards the gate without voting on its repair.\n\nA second look at chair power complicates the ranking further. Staying gives the chair high control, but control is not always abuse. A firm chair can protect a shy speaker from interruption. Slamming weakens the chair briefly, yet may strengthen later resentment. Returning limits the chair through pause and record, which is healthier than humiliation. The best ending disciplines power without pretending that meetings need no order.\n\nThe evidence therefore supports a ranked but conditional judgement. Returning is strongest when absence is answered by record, pause, and concession. Staying is strongest when the main need is a binding count. Slamming is strongest when the play wants protest to expose a rotten procedure. No ending is universally best. Each ending reveals a different theory of power."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit exit lines, a slammed door, and vote absence in a short condominium meeting play. The method compared staying, slamming, and returning inside one declared invented composite model. Six scales coded legitimacy, suspense, sympathy, chair power, comic timing, and memory. Counts tracked speeches, interruptions, silence, empty chairs, and votes cast.\n\nThe results show that departure is never empty. Staying gives legitimacy 4.6 but suspense only 2.7. Slamming gives suspense 4.8 but legitimacy only 2.4. Returning gives the best composite mean, 4.15, because absence becomes testimony before the count. The secretary reading, the pause, and the review date turn exit into negotiation.\n\nThe conclusion is therefore that a door can govern a short play without ending its democracy. Who leaves matters, but what the room does next matters more. A rushed vote converts protest into majority advantage. A recorded objection converts absence into presence. A return with concession converts presence into a fairer defeat.\n\nThis original contribution offers a novel framework for reading meeting drama through departure. It extends short-play analysis beyond speeches and interruptions toward chairs, doors, pauses, and records. It also connects theatre signs with condominium participation, efficacy, and maintenance stakes [1][11][12]. The framework can be rebuilt by directors, teachers, and readers with different scores.\n\nThe three endings also teach different lessons about losing. Staying teaches opponents to lose inside the record. Slamming teaches them to win an image while losing the count. Returning teaches them to lose after being heard, which is harder and more durable. A building needs residents who can lose without disappearing. It also needs majorities who can win without enjoying exclusion.\n\nFor writers, the practical lesson is to choreograph absence as carefully as dialogue. Decide who stands first, who touches the door, and who looks back. Decide whether the secretary writes, reads, or freezes. Decide how long silence lasts before procedure resumes. Those choices are not stage decoration. They are the argument made visible.\n\nFor readers, the lesson is to distrust any vote that looks clean too quickly. Ask who left, who was never invited, and whose words entered the minutes. Ask whether laughter released tension or buried a cost. Ask whether the chair paused because of fairness or fear. Such questions turn a small meeting play into training for democratic attention.\n\nThe gate will be repaired in every ending, yet the building differs each time. One building obeys a complete count. One building obeys a count after protest. One building obeys a count after testimony and return. Literature lives in that difference, because the same decision can carry three kinds of legitimacy. The slammed door matters most when the room learns how to answer it.\n\nFuture work could stage the three endings before separate audiences. It could vary door volume, secretary tone, and chair haste. It could ask spectators which result they would obey at home. Those responses would replace invented scores with observed judgement. Until then, the model remains a transparent fiction about a real civic form: neighbours deciding together, or failing to."
+    }
+  ],
+  "slug": "condominium-meeting-short-play-exit-line-door-slam-vote-absence-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary and civic scales by ending in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Staying",
+          "Slamming",
+          "Returning"
+        ],
+        [
+          "Vote legitimacy",
+          "4.6",
+          "2.4",
+          "4.3"
+        ],
+        [
+          "Suspense",
+          "2.7",
+          "4.8",
+          "4.1"
+        ],
+        [
+          "Sympathy for opponents",
+          "3.4",
+          "4.2",
+          "4.6"
+        ],
+        [
+          "Chair power",
+          "4.5",
+          "2.6",
+          "3.4"
+        ],
+        [
+          "Comic timing",
+          "3.1",
+          "4.7",
+          "3.9"
+        ],
+        [
+          "Memory of the motion",
+          "4.4",
+          "3.3",
+          "4.6"
+        ],
+        [
+          "Composite mean",
+          "3.78",
+          "3.67",
+          "4.15"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Scene counts by ending in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Staying",
+          "Slamming",
+          "Returning"
+        ],
+        [
+          "Final speeches",
+          "18",
+          "11",
+          "16"
+        ],
+        [
+          "Interruptions",
+          "5",
+          "8",
+          "6"
+        ],
+        [
+          "Silent seconds",
+          "1",
+          "4",
+          "3"
+        ],
+        [
+          "Empty chairs at vote",
+          "1",
+          "4",
+          "1"
+        ],
+        [
+          "Votes cast",
+          "9",
+          "6",
+          "9"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Exit Lines and the Slammed Door: Absence, Vote and Power in a Short Play about a Condominium Meeting"
+}
