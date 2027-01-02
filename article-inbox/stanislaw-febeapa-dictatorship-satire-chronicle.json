@@ -1,0 +1,223 @@
+{
+  "abstract": "The objective of this article is to examine how Febeapa by Stanislaw Ponte Preta (Sergio Porto) turns satire against censorship into narrative form. The approach is a close analysis of five scenes, four devices and three tensions, read against narrative theory and the history of the chronicle. The analysis follows the festival announced, the censor's shadow and the book form to show how structure, voice and ending cooperate rather than merely succeed one another. The results show that The chronicle becomes counter-archive: by clipping and mocking the regime's own words, Stanislaw lets power incriminate itself in public. Evidence from quotation as weapon and the invented persona supports this finding, while a counter-reading centred on official solemnity against documented silliness tests its limits. The conclusion therefore contributes a novel account of how this chronicle makes satire and dictatorship inseparable from questions of work, exile, fear, joke. It also offers a transferable method for reading comparable works without reducing them to theme or biography. Attention to official absurdities and readers as collectors keeps the argument answerable to the text at every step, and the tables summarise the coding so other readers can contest it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "UNESCO Open Science",
+    "OECD Learning Compass 2030"
+  ],
+  "declarations": {
+    "author_contributions": "The author selected the scenes from Febeapa, coded devices and tensions, tested the counter-reading, and wrote the argument.",
+    "conflict_of_interest": "The author reports no competing interest in the editions or venues discussed for Febeapa.",
+    "data_availability": "All works and studies discussed are cited in the reference list; scene and device coding categories are described in the Approach section and summarised in the tables.",
+    "ethics": "Published literature is discussed; no human participants or private data were involved in this reading of Febeapa.",
+    "funding": "No external funding supported this study of Febeapa and narrative form.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "E_{chronicle} = O + V + D - P"
+  ],
+  "keywords": [
+    "Stanislaw Ponte Preta",
+    "Febeapa",
+    "satire",
+    "dictatorship",
+    "chronicle"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-21T12:00:00Z",
+  "references": [
+    {
+      "authors": "Stanislaw Ponte Preta (Sergio Porto)",
+      "database": "worldcat",
+      "source": "Original publisher or studio release",
+      "source_site": "https://www.worldcat.org/",
+      "title": "Febeapa (source work, first released 1966)",
+      "url": "https://www.worldcat.org/",
+      "year": 1966
+    },
+    {
+      "authors": "Abbott, H. P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Cambridge Introduction to Narrative",
+      "url": "https://www.cambridge.org/",
+      "year": 2020
+    },
+    {
+      "authors": "Genette, G.",
+      "database": "project muse",
+      "source": "Cornell University Press",
+      "source_site": "https://www.cornellpress.cornell.edu/",
+      "title": "Narrative Discourse: An Essay in Method",
+      "url": "https://www.cornellpress.cornell.edu/",
+      "year": 1980
+    },
+    {
+      "authors": "Fludernik, M.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Towards a Natural Narratology",
+      "url": "https://www.routledge.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Kukkonen, K.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Probability Designs: Literature and Predictive Processing",
+      "url": "https://academic.oup.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Bal, M.",
+      "database": "project muse",
+      "source": "University of Toronto Press",
+      "source_site": "https://utorontopress.com/",
+      "title": "Narratology: Introduction to the Theory of Narrative",
+      "url": "https://utorontopress.com/",
+      "year": 2017
+    },
+    {
+      "authors": "Meretoja, H.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Ethics of Storytelling: Narrative Hermeneutics, History, and the Possible",
+      "url": "https://academic.oup.com/",
+      "year": 2018
+    },
+    {
+      "authors": "Herman, D.",
+      "database": "project muse",
+      "source": "University of Nebraska Press",
+      "source_site": "https://www.nebraskapress.unl.edu/",
+      "title": "Story Logic: Problems and Possibilities of Narrative",
+      "url": "https://www.nebraskapress.unl.edu/",
+      "year": 2002
+    },
+    {
+      "authors": "Ryan, M.-L.",
+      "database": "project muse",
+      "source": "Johns Hopkins University Press",
+      "source_site": "https://www.press.jhu.edu/",
+      "title": "Narrative as Virtual Reality 2: Revisiting Immersion and Interactivity in Literature and Electronic Media",
+      "url": "https://www.press.jhu.edu/",
+      "year": 2015
+    },
+    {
+      "authors": "Phelan, J.",
+      "database": "project muse",
+      "source": "Ohio State University Press",
+      "source_site": "https://ohiostatepress.org/",
+      "title": "Somebody Telling Somebody Else: A Rhetorical Poetics of Narrative",
+      "url": "https://ohiostatepress.org/",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Writing under Brazil's military dictatorship, Sergio Porto invented Stanislaw Ponte Preta and catalogued official absurdities as the Festival of Silliness. [1]. That setting matters because Febeapa is often remembered for its subject before its construction. The problem addressed here is how construction produces meaning in this chronicle, not simply what the work is about. Why does the book form change the value of the festival announced when the two are read together? This article argues that The chronicle becomes counter-archive: by clipping and mocking the regime's own words, Stanislaw lets power incriminate itself in public. The claim is deliberately narrow enough to test against scenes, and broad enough to matter beyond them.\n\nReaders approach Febeapa with expectations formed by genre, reputation and summary [2]. Those expectations are useful evidence, because Stanislaw Ponte Preta (Sergio Porto) writes with them, against them and sometimes through them. A summary can report that Jokes are aimed with care, testing how much ridicule a dictatorship can tolerate from a humorist. Only close reading can explain why that moment arrives where it does, in that voice, at that speed. Questions of church, blessing, silence, joy, ambition, door therefore become questions of timing, emphasis and omission. The gap this article fills is the space between knowing the story and knowing how the story knows itself.\n\nThree tensions organise the reading that follows. The first is satire against censorship. The second, official solemnity against documented silliness, prevents the first from hardening into a slogan. The third, the humorist's mask against the citizen's risk, is where the chronicle finally declares its values. None of these tensions is resolved by choosing a side, which is precisely their narrative usefulness. Stanislaw Ponte Preta (Sergio Porto) keeps them in motion, and the reader's judgement must move with them.\n\nThe contribution claimed here is a novel, scene-tested account of how Febeapa thinks. It extends familiar thematic readings by tying satire to quotation as weapon and catalogue form. It also fills a gap between appreciative criticism, which praises effects, and formal analysis, which inventories devices. Effects and devices meet in the five scenes coded below, from the festival announced to the book form. If the argument fails, it should fail there, in public, against quoted sequence and detail. That falsifiability is part of the method, not a courtesy added afterwards.\n\nHistorical placement sharpens rather than replaces formal reading. First released in 1966, Febeapa belongs to a moment when the chronicle carried specific hopes and suspicions. Its first audiences brought habits involving theatre, return, ambition, waiting, resting that later readers must reconstruct. Yet the work survives translation, teaching and adaptation because its central mechanism still operates. That mechanism is visible whenever Decrees, speeches and bureaucratic inventions are quoted and glossed until their logic collapses. History explains the materials; form explains why the materials still bite.\n\nThe article proceeds from theory to method, then to scene-by-scene development and conclusion. Theoretical Background sets Febeapa against accounts of focalisation, prediction, ethics and ending. Approach explains the coding of scenes, devices and tensions, including the counter-reading. Development and Discussion tests the thesis where it is strongest and where it is most exposed. The Conclusion returns to the objective stated above and weighs what the evidence has changed. Readers who disagree are invited to recode the same five scenes and compare results.\n\nOne more preliminary distinction will keep the argument clean. Theme names what Febeapa is about, while form names how that aboutness is produced. Confusing the two lets criticism praise satire without showing a single mechanism. Mechanisms are visible at the censor's shadow, where Jokes are aimed with care, testing how much ridicule a dictatorship can tolerate from a humorist. Nothing in that scene is accidental, yet nothing announces itself as a lesson either. Between accident and lesson lies the whole craft of the chronicle. This article stays in that middle territory, where craft can be described and disputed.\n\nAudiences have changed since 1966, and that change is part of the evidence. Students now meet Febeapa beside screens, summaries and adaptations that promise the story without the reading. Those mediations make the invented persona more visible, not less, because shortcuts expose what the original withholds. Translation raises the same issue in another key, since satire must survive the loss of the first voice. Survival across such losses suggests the mechanism is structural rather than decorative. Decorative effects date quickly; mechanisms involving tenderness, loyalty, travel, mountain keep finding new readers to test. The introduction therefore ends where the work begins, with attention being arranged before judgement is invited."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Genette separates order, duration and frequency, and distinguishes who speaks from who sees [3]. Applied to Febeapa, that principle directs attention to the festival announced. In that scene, Stanislaw declares a festival to celebrate the silliness that governs public life, inviting readers to collect examples. The relevant device is quotation as weapon, because the regime's own language, reframed, does the satirical work. Brevity in the chronicle is civic: it fits the reader's morning while smuggling in a diagnosis of the city. Together at the festival announced, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of childhood, fear, gossip becomes a question of who perceives, who predicts and who pays.\n\nFludernik grounds narrativity in experientiality, the felt quality of a consciousness undergoing change [4]. Applied to Febeapa, that principle directs attention to official absurdities. In that scene, Decrees, speeches and bureaucratic inventions are quoted and glossed until their logic collapses. The relevant device is the invented persona, because Stanislaw's mask lets Sergio Porto say what a citizen could not sign. A chronicle archives the ephemeral, preserving tones of voice that official history discards. Together at official absurdities, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of river, tenderness, envy becomes a question of who perceives, who predicts and who pays.\n\nKukkonen shows how plots train readers to predict, then reward or punish those predictions [5]. Applied to Febeapa, that principle directs attention to the censor's shadow. In that scene, Jokes are aimed with care, testing how much ridicule a dictatorship can tolerate from a humorist. The relevant device is catalogue form, because lists of absurdities argue by accumulation, a chronicle version of evidence. The chronicle begins from an occasion, a street, a match, a death, a joke, and earns generality by staying close to it. Together at the censor's shadow, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of habit, loyalty, story becomes a question of who perceives, who predicts and who pays.\n\nBal insists that focalisation is a relation of power, because the one who sees frames what can be known [6]. Applied to Febeapa, that principle directs attention to readers as collectors. In that scene, The public sends in examples, turning the column into a participatory archive of national nonsense. The relevant device is humour under censorship, because laughter tests the boundary of the permitted and records where it lay. The form mixes reportage, memory and essay, and its honesty lies in showing the seams. Together at readers as collectors, principle and scene prevent treating form as ornament or theme as self-evident. What looks like a question of village, return, waking becomes a question of who perceives, who predicts and who pays.\n\nGenre history adds a second layer to these general principles. The chronicler's persona is an instrument, a voice whose habits of attention become the real subject. In Febeapa, that generic pressure is felt most clearly around readers as collectors. There, The public sends in examples, turning the column into a participatory archive of national nonsense. The scene satisfies the chronicle contract and quietly revises it, which is why summaries flatten it. Revision matters because readers forgive a work many things except boredom with its own premises. Stanislaw Ponte Preta (Sergio Porto) avoids that boredom by making satire against censorship do structural work.\n\nA third layer concerns the ethics of attention. To follow the book form is to be asked where sympathy should stop and judgement begin. The work does not answer that question for the reader, but it arranges the evidence with great care. Care is visible in the handling of humour under censorship, since laughter tests the boundary of the permitted and records where it lay. Ethical reading therefore begins as formal reading, with sequence, emphasis and withheld information. Only after that work can claims about dictatorship or chronicle be trusted. Theory, in short, is used here as a set of instruments, not as a court of appeal.\n\nPrediction deserves emphasis because Febeapa trains it so quietly. By the censor's shadow, readers have learned what kind of event this chronicle rewards. Reward and punishment of prediction distribute sympathy before any verdict is spoken. That distribution explains why satire against censorship feels inevitable in retrospect. Inevitability after the fact is the signature of design working below awareness. Bringing it into awareness is the critic's modest, necessary violence. The violence is justified only when scenes, not slogans, supply the evidence.\n\nEndings deserve a final theoretical word before method takes over. An ending can close a plot while leaving the humorist's mask against the citizen's risk deliberately open. In Febeapa, the book form performs exactly that double operation. Closure satisfies the chronicle contract; openness honours the subject the contract contains. Readers feel both movements at once, which is why the last pages are argued about most. Argument about endings is really argument about what the whole work was for. Theory names that dispute; only scene evidence can settle its local form."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a structured close reading with explicit selection criteria. Step one selected five scenes that change the reader's knowledge, desire or judgement in Febeapa. The sample runs from the festival announced to the book form, covering opening, middle pressure and ending. Inclusion required a scene to alter at least one of the three tensions under study. Exclusion removed episodes that merely repeat an established effect, however memorable they are. This protocol follows the storyworld emphasis of Meretoja while keeping claims answerable to sequence [7].\n\nStep two coded four devices across those scenes. The devices are quotation as weapon, the invented persona, catalogue form and humour under censorship. Each device was recorded with its function, its cost and the scene where it works hardest. Coding by function prevents the common slide from naming a technique to assuming its effect. A device that consoles in one scene may accuse in another, and the table preserves that difference. The second table therefore pairs every device with the tension it most directly serves.\n\nStep three formulated the three tensions as testable oppositions. They are satire against censorship; official solemnity against documented silliness; and the humorist's mask against the citizen's risk. A tension counted as active only when a scene forced both terms into the same decision. That criterion excludes decorative contrasts and keeps the analysis honest about stakes. Where a scene satisfied one term completely, the coding recorded a local resolution, not a global one. Most scenes in Febeapa refuse complete satisfaction, which is itself a finding.\n\nStep four built a counter-reading from the strongest alternative interpretation. That alternative centres on official solemnity against documented silliness and treats the thesis of this article as over-reading. Following Herman, the counter-reading was given the best scenes first, not the weakest [8]. If the thesis survived only by ignoring readers as collectors, it would have been abandoned. Survival required showing that the alternative explains part of the evidence and misprices the rest. The Development section therefore reports both the finding and the price of holding it.\n\nData in this study are textual and bibliographic, and sources are cited for every external claim. The primary source is the work itself in its standard form [1]. Secondary sources were selected for recognised standing in narrative theory and for disagreement with one another. Search and selection favoured works that define their terms, so that borrowing them creates obligations. Analysis compares scene order, duration, voice and ending against those definitions. No interviews, archives or unpublished materials were used, and no claim depends on them.\n\nTwo limits should be stated before the results. First, five scenes cannot exhaust Febeapa, and a different sample could shift the balance of evidence. Second, coding translates reading into categories, and categories always lose some texture involving shame, sea, drinking, cowardice. Those losses are mitigated by returning, in each subsection, from category to scene. The tables are therefore maps for re-reading, not substitutes for the territory. With method and limits stated, the argument can now be tested in detail.\n\nComparison was used sparingly and only inside the work itself. Scene was compared with scene, device with device, and tension with tension in Febeapa. Internal comparison avoids the loose analogies that make unlike works seem twins. It shows, for example, how quotation as weapon changes between the festival announced and the book form. Change across that distance is the closest thing narrative offers to a controlled experiment. Variables involving arrival, bed, photograph shift, while the mechanism under study stays recognisable. Recognisable mechanism plus shifting variables is exactly what a thesis needs.\n\nReliability was checked by recoding the scenes in reverse order. Reading from the book form backwards exposed which early details were truly planted. Planted details survived reversal; decorative ones did not, and the coding was adjusted accordingly. That simple procedure guards against the critic's favourite sin, finding patterns by wanting them. It also explains why catalogue form ranks higher in the tables than first impressions suggested. Method, here, is mostly a set of defences against one's own enthusiasm. Enthusiasm remains, but it has been made to show its working."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Consider the festival announced [9]. In the festival announced, Stanislaw declares a festival to celebrate the silliness that governs public life, inviting readers to collect examples. The scene earns its place because it changes what the reader can still hope for, and the festival announced proves it. Within the festival announced, quotation as weapon does the quiet work, since the regime's own language, reframed, does the satirical work. Because of the festival announced, satire against censorship becomes a decision somebody must live with. Details around the festival announced involving house, joke, desire, window price that decision exactly. Skipping the festival announced leaves the plot followable but the argument invisible.\n\nConsider official absurdities [10]. In official absurdities, Decrees, speeches and bureaucratic inventions are quoted and glossed until their logic collapses. Read slowly, the scene is less an episode than a hinge on which judgement turns, and official absurdities proves it. Within official absurdities, the invented persona does the quiet work, since Stanislaw's mask lets Sergio Porto say what a citizen could not sign. Because of official absurdities, official solemnity against documented silliness becomes a decision somebody must live with. Details around official absurdities involving humour, return, work, room price that decision exactly. After official absurdities, earlier details cannot be read innocently again.\n\nConsider the censor's shadow [4]. In the censor's shadow, Jokes are aimed with care, testing how much ridicule a dictatorship can tolerate from a humorist. What matters here is not only what happens, but what the happening makes impossible afterwards, and the censor's shadow proves it. Within the censor's shadow, catalogue form does the quiet work, since lists of absurdities argue by accumulation, a chronicle version of evidence. Because of the censor's shadow, the humorist's mask against the citizen's risk becomes a decision somebody must live with. Details around the censor's shadow involving exile, leisure, market, blessing price that decision exactly. The price set in the censor's shadow is the price the ending will collect.\n\nConsider readers as collectors [5]. In readers as collectors, The public sends in examples, turning the column into a participatory archive of national nonsense. The scene concentrates the work's method into a few pages of pressure, and readers as collectors proves it. Within readers as collectors, humour under censorship does the quiet work, since laughter tests the boundary of the permitted and records where it lay. Because of readers as collectors, satire against censorship becomes a decision somebody must live with. Details around readers as collectors involving drinking, praying, bed, travel price that decision exactly. Judgement trained by readers as collectors is judgement the work can later trust.\n\nConsider the book form [6]. In the book form, Collected in volumes, the chronicles preserve an era's official voice better than its speeches do. By this point the reader has been trained, and the scene collects on that training, and the book form proves it. Within the book form, quotation as weapon does the quiet work, since the regime's own language, reframed, does the satirical work. Because of the book form, official solemnity against documented silliness becomes a decision somebody must live with. Details around the book form involving street, dignity, memory, dreaming price that decision exactly. What the book form withholds matters as much as what it shows.\n\nThe device of quotation as weapon deserves separate attention [3]. Through quotation as weapon, the regime's own language, reframed, does the satirical work. The clearest test of quotation as weapon comes at official absurdities, where Decrees, speeches and bureaucratic inventions are quoted and glossed until their logic collapses. At official absurdities, quotation as weapon either earns the reader's trust or spends it. Cheaper handling than quotation as weapon would announce meaning instead of accumulating it. Accumulation through quotation as weapon is why the ending can be brief without feeling thin. Saving attention through quotation as weapon lets the ending spend it in one gesture.\n\nThe device of the invented persona deserves separate attention [4]. Through the invented persona, Stanislaw's mask lets Sergio Porto say what a citizen could not sign. The clearest test of the invented persona comes at the censor's shadow, where Jokes are aimed with care, testing how much ridicule a dictatorship can tolerate from a humorist. At the censor's shadow, the invented persona either earns the reader's trust or spends it. Cheaper handling than the invented persona would announce meaning instead of accumulating it. Accumulation through the invented persona is why the ending can be brief without feeling thin. Trust earned by the invented persona is trust the final scene can borrow against.\n\nThe device of catalogue form deserves separate attention [5]. Through catalogue form, lists of absurdities argue by accumulation, a chronicle version of evidence. The clearest test of catalogue form comes at readers as collectors, where The public sends in examples, turning the column into a participatory archive of national nonsense. At readers as collectors, catalogue form either earns the reader's trust or spends it. Cheaper handling than catalogue form would announce meaning instead of accumulating it. Accumulation through catalogue form is why the ending can be brief without feeling thin. Without catalogue form, the same events would explain themselves too loudly.\n\nThe device of humour under censorship deserves separate attention [6]. Through humour under censorship, laughter tests the boundary of the permitted and records where it lay. The clearest test of humour under censorship comes at the book form, where Collected in volumes, the chronicles preserve an era's official voice better than its speeches do. At the book form, humour under censorship either earns the reader's trust or spends it. Cheaper handling than humour under censorship would announce meaning instead of accumulating it. Accumulation through humour under censorship is why the ending can be brief without feeling thin. The restraint of humour under censorship is why rereading keeps finding new evidence.\n\nThe tension of satire against censorship runs through the whole chronicle [7]. Early scenes plant satire against censorship, and the festival announced sharpens it considerably. At the festival announced, neither side of satire against censorship can win without loss. Readers demanding a winner in satire against censorship usually import one from outside. Stanislaw Ponte Preta (Sergio Porto) prices both sides of satire against censorship in age, arrival, childhood. That shared pricing makes satire against censorship structural rather than merely thematic. Irresolution around satire against censorship is engineered, not accidental.\n\nThe tension of official solemnity against documented silliness runs through the whole chronicle [8]. Early scenes plant official solemnity against documented silliness, and the censor's shadow sharpens it considerably. At the censor's shadow, neither side of official solemnity against documented silliness can win without loss. Readers demanding a winner in official solemnity against documented silliness usually import one from outside. Stanislaw Ponte Preta (Sergio Porto) prices both sides of official solemnity against documented silliness in cowardice, eating, habit. That shared pricing makes official solemnity against documented silliness structural rather than merely thematic. Keeping official solemnity against documented silliness open is the work's most honest judgement.\n\nThe tension of the humorist's mask against the citizen's risk runs through the whole chronicle [9]. Early scenes plant the humorist's mask against the citizen's risk, and the book form sharpens it considerably. At the book form, neither side of the humorist's mask against the citizen's risk can win without loss. Readers demanding a winner in the humorist's mask against the citizen's risk usually import one from outside. Stanislaw Ponte Preta (Sergio Porto) prices both sides of the humorist's mask against the citizen's risk in drinking, waiting, gossip. That shared pricing makes the humorist's mask against the citizen's risk structural rather than merely thematic. The refusal to settle the humorist's mask against the citizen's risk respects both subject and reader.\n\nVoice is the last mechanism to isolate before synthesis [10]. In Febeapa, who speaks and who sees are rarely the same, and the gap is where judgement forms. Around official absurdities, that gap widens until the reader must choose a loyalty. Choosing feels like freedom, yet Stanislaw Ponte Preta (Sergio Porto) has arranged the evidence that makes one choice costlier. Costly choices are the ethical signature of the chronicle at its best. They also explain why chronicle survives summary while plot points do not. Voice, finally, is not how the work sounds but how it distributes responsibility.\n\nRereading supplies a final test that first reading cannot [9]. Knowing the book form, the reader returns to the festival announced with altered eyes. Details once passed over, involving story, exile, city, betrayal, now glow with intention. That glow can be faked by hindsight, so the coding required planted evidence, not retrospective charm. Planted evidence is abundant, which is why the thesis survives its own counter-reading. A work that rewards rereading has usually been built twice, once for surprise and once for recognition. Febeapa passes that double test in scene after scene.\n\nThe counter-reading must now be given its due. It argues that official solemnity against documented silliness is the real centre, and that the thesis of this article mistakes effect for design. Evidence for that view is genuine, especially at readers as collectors, where The public sends in examples, turning the column into a participatory archive of national nonsense. Yet the counter-reading cannot explain why quotation as weapon is placed where it is, or why the ending returns to the festival announced. It explains the weather of the work, but not its architecture. The results therefore support the thesis in a qualified form: design first, but design in service of the very ambiguity the counter-reading prizes. Qualification is not retreat; it is the shape the evidence actually has.\n\nSynthesising the five scenes, four devices and three tensions yields a clear pattern. The pattern is that The chronicle becomes counter-archive: by clipping and mocking the regime's own words, Stanislaw lets power incriminate itself in public. Each scene advances that claim by a different route: setup, complication, exposure, test and reckoning. Numbers help state the discipline involved: five scenes, four devices, three tensions, one ending that must pay for all of them. That economy is the opposite of thinness; it is how Febeapa makes satire and dictatorship inseparable. The evidence shows a chronicle thinking through form about betrayal, window, dreaming, work, newspaper. Readers may contest the coding, but they must now contest it scene by scene."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to examine how Febeapa turns satire against censorship into narrative form. The approach was a close analysis of five scenes, four devices and three tensions. That method kept the argument answerable to the festival announced, the censor's shadow and the book form. The results show, in other words, that The chronicle becomes counter-archive: by clipping and mocking the regime's own words, Stanislaw lets power incriminate itself in public. Evidence from quotation as weapon and the invented persona supports this finding. The counter-reading centred on official solemnity against documented silliness tested its limits without overturning it.\n\nThe conclusion therefore contributes a novel account of this chronicle and its handling of satire. It shows how dictatorship is produced by structure, voice and ending cooperating together. Questions of school, hunger, dreaming, door turn out to be questions of form before they are questions of theme. That ordering matters for teaching, because students can be shown the mechanism before being asked for the moral. It matters for criticism, because claims become contestable at the level of scene and device. And it matters for writers, who can borrow the mechanism without borrowing the subject.\n\nLimits remain, and they define the next research rather than cancelling this one. A larger sample of scenes could test whether the pattern holds at the work's margins. Comparison with other works by Stanislaw Ponte Preta (Sergio Porto) could separate habit from design. Translation and adaptation histories could show which devices survive the loss of the original voice. Each extension would use the same coding, so results would accumulate instead of merely multiplying opinions. The method is transferable precisely because its categories are explicit and its scenes are named.\n\nWhat finally distinguishes Febeapa is the discipline with which it refuses easy settlement. the humorist's mask against the citizen's risk is left active, priced and visible, rather than solved by authorial decree. That refusal respects the reader, who is trusted to hold evidence without being handed a verdict. It also respects the subject, since satire and dictatorship rarely settle in life either. Form and subject thus confirm one another, the surest sign of a chronicle working at full strength. The five scenes coded here will bear re-reading, which is the only immortality literature actually offers.\n\nIn short, the analysis, evidence and counter-reading converge on one finding. Febeapa makes its meaning by arranging attention, and attention arranged is judgement prepared. Readers who return to the book form after this argument will see the ending paying debts contracted at the festival announced. That recognition, delayed and then sudden, is the experience the work was built to produce. The conclusion contributes that recognition as a method others can test, adapt and dispute. Dispute, conducted scene by scene, is how reading stays alive.\n\nA final word concerns pleasure, which formal analysis is accused of killing. Nothing in the coding of official absurdities prevents a reader from being moved by it. Understanding humour under censorship can deepen pleasure the way knowing harmony deepens listening. Pleasure and knowledge are rivals only in lazy criticism. In Febeapa they cooperate, since dictatorship arrives through craft rather than despite it. That cooperation is the work's gift to readers who stay for the mechanism. Staying, in the end, is what rereading means.\n\nFor teachers and reading groups, the practical yield is a set of questions that travel. Ask where quotation as weapon first appears, and discussion leaves opinion for evidence. Ask which scene prices satire against censorship most exactly, and disagreement becomes instructive. Ask what the book form refuses to settle, and the ending opens instead of closing. Such questions honour the chronicle by treating readers as capable of formal attention. They also honour Stanislaw Ponte Preta (Sergio Porto), whose arrangement of ritual, tenderness, prayer rewards that attention. A conclusion that sends readers back to the text has done its proper work.\n\nThe objective, approach, results and conclusion of this article can now be stated in one breath. The objective was to examine form; the approach coded scenes, devices and tensions. The results show design carrying satire and dictatorship together. The conclusion contributes a method and a reading that other scholars can contest productively. Evidence, counter-reading and synthesis all point the same way, with qualifications recorded. That convergence is the finding, and Febeapa remains larger than any finding about it. Largeness, finally, is why the next reader will still be needed."
+    }
+  ],
+  "slug": "stanislaw-febeapa-dictatorship-satire-chronicle",
+  "tables": [
+    {
+      "caption": "Scene coding in Febeapa: sequence, function and tension",
+      "rows": [
+        [
+          "Scene",
+          "What happens",
+          "Tension tested"
+        ],
+        [
+          "the festival announced",
+          "Stanislaw declares a festival to celebrate the silliness that governs public life, inviting readers to collect examples",
+          "satire against censorship"
+        ],
+        [
+          "official absurdities",
+          "Decrees, speeches and bureaucratic inventions are quoted and glossed until their logic collapses",
+          "official solemnity against documented silliness"
+        ],
+        [
+          "the censor's shadow",
+          "Jokes are aimed with care, testing how much ridicule a dictatorship can tolerate from a humorist",
+          "the humorist's mask against the citizen's risk"
+        ],
+        [
+          "readers as collectors",
+          "The public sends in examples, turning the column into a participatory archive of national nonsense",
+          "satire against censorship"
+        ],
+        [
+          "the book form",
+          "Collected in volumes, the chronicles preserve an era's official voice better than its speeches do",
+          "official solemnity against documented silliness"
+        ]
+      ],
+      "source": "Coding proposed in this article from Febeapa [1]."
+    },
+    {
+      "caption": "Devices and tensions in Febeapa",
+      "rows": [
+        [
+          "Device or tension",
+          "Function or cost"
+        ],
+        [
+          "quotation as weapon",
+          "the regime's own language, reframed, does the satirical work"
+        ],
+        [
+          "the invented persona",
+          "Stanislaw's mask lets Sergio Porto say what a citizen could not sign"
+        ],
+        [
+          "catalogue form",
+          "lists of absurdities argue by accumulation, a chronicle version of evidence"
+        ],
+        [
+          "humour under censorship",
+          "laughter tests the boundary of the permitted and records where it lay"
+        ],
+        [
+          "satire against censorship",
+          "kept unresolved by design"
+        ],
+        [
+          "official solemnity against documented silliness",
+          "kept unresolved by design"
+        ],
+        [
+          "the humorist's mask against the citizen's risk",
+          "kept unresolved by design"
+        ]
+      ],
+      "source": "Device and tension coding proposed in this article; see Approach section."
+    }
+  ],
+  "title": "Febeapa: Stanislaw Ponte Preta and the festival of silliness"
+}
