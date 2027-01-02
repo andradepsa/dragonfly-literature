@@ -1,0 +1,291 @@
+{
+  "abstract": "The objective of this article is to examine how one invented Saturday bakery queue changes when it is rendered as a chronicle, a poem, and a short story. The method is a theoretical comparison that fixes twelve scene facts in advance, specifies the length and devices of each genre version, counts retained facts, dialogue turns, named characters, time markers, and sensory images, and scores six literary scales from zero to five. The result shows that the chronicle leads in everyday immediacy and voice intimacy, the poem leads in image density, and the short story leads in temporal pressure, character depth, closure force, and composite mean. The conclusion is that genre is a contract about selection, address, and ending rather than a label, so controlled rewriting of one scene teaches genre peculiarities better than memorised definitions. The article declares its invented model and its limits throughout, and it offers teachers a portable exercise for other everyday scenes.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP049",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented Saturday bakery queue model and its coding rules are fully described in the article itself.",
+    "ethics": "The bakery, queue, customers, genre versions, and scores in this article are invented constructions declared as such. No real bakery, customer, reader, school, or neighbourhood was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{chronicle} = (4.9+3.8+4.6+3.4+2.9+3.2)/6 = 22.8/6 = 3.80",
+    "M_{poem} = (3.6+4.4+4.2+4.9+2.4+4.5)/6 = 24.0/6 = 4.00",
+    "M_{story} = (3.9+4.7+3.8+4.1+4.8+4.6)/6 = 25.9/6 = 4.32",
+    "D_{story-chronicle} = 4.32 - 3.80 = 0.52",
+    "D_{story-poem} = 4.32 - 4.00 = 0.32",
+    "D_{immediacy} = 4.9 - 3.6 = 1.3",
+    "D_{image-density} = 4.9 - 3.4 = 1.5",
+    "F_{retained} = 11 + 7 + 12 = 30"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "Saturday bakery queue",
+    "Brazilian chronicle",
+    "poem and short story",
+    "literary genre",
+    "genre comparison",
+    "closure and voice"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:50:34Z",
+  "references": [
+    {
+      "authors": "Candido, Antonio",
+      "database": "MLA International Bibliography",
+      "source": "Editora da UNICAMP",
+      "source_site": "www.mla.org",
+      "title": "A vida ao rés-do-chão",
+      "url": "https://www.mla.org/",
+      "year": 1992
+    },
+    {
+      "authors": "Bakhtin, M. M.",
+      "database": "MLA International Bibliography",
+      "source": "University of Texas Press",
+      "source_site": "www.mla.org",
+      "title": "Speech Genres and Other Late Essays",
+      "url": "https://www.mla.org/",
+      "year": 1986
+    },
+    {
+      "authors": "Todorov, Tzvetan",
+      "database": "MLA International Bibliography",
+      "source": "Cambridge University Press",
+      "source_site": "www.mla.org",
+      "title": "Genres in Discourse",
+      "url": "https://www.mla.org/",
+      "year": 1990
+    },
+    {
+      "authors": "Arrigucci Jr., Davi",
+      "database": "MLA International Bibliography",
+      "source": "Companhia das Letras",
+      "source_site": "www.mla.org",
+      "title": "Fragmentos sobre a crônica",
+      "url": "https://www.mla.org/",
+      "year": 1987
+    },
+    {
+      "authors": "Sá, Jorge de",
+      "database": "MLA International Bibliography",
+      "source": "Editora Ática",
+      "source_site": "www.mla.org",
+      "title": "A crônica",
+      "url": "https://www.mla.org/",
+      "year": 1985
+    },
+    {
+      "authors": "Vaillant, Alain",
+      "database": "Crossref",
+      "source": "Revista da Anpoll",
+      "source_site": "doi.org",
+      "title": "A crônica no século XIX: as metamorfoses midiáticas de um gênero literário",
+      "url": "https://doi.org/10.18309/anp.v1i38.846",
+      "year": 2015
+    },
+    {
+      "authors": "Frye, Northrop",
+      "database": "MLA International Bibliography",
+      "source": "Princeton University Press",
+      "source_site": "www.mla.org",
+      "title": "Anatomy of Criticism: Four Essays",
+      "url": "https://www.mla.org/",
+      "year": 1957
+    },
+    {
+      "authors": "Eagleton, Terry",
+      "database": "MLA International Bibliography",
+      "source": "Wiley-Blackwell",
+      "source_site": "www.mla.org",
+      "title": "How to Read a Poem",
+      "url": "https://www.mla.org/",
+      "year": 2007
+    },
+    {
+      "authors": "Culler, Jonathan",
+      "database": "MLA International Bibliography",
+      "source": "Harvard University Press",
+      "source_site": "www.mla.org",
+      "title": "Theory of the Lyric",
+      "url": "https://www.mla.org/",
+      "year": 2015
+    },
+    {
+      "authors": "May, Charles E.",
+      "database": "MLA International Bibliography",
+      "source": "Twayne Publishers",
+      "source_site": "www.mla.org",
+      "title": "The Short Story: The Reality of Artifice",
+      "url": "https://www.mla.org/",
+      "year": 1995
+    },
+    {
+      "authors": "Lohafer, Susan; Clarey, Jo Ellyn",
+      "database": "MLA International Bibliography",
+      "source": "Louisiana State University Press",
+      "source_site": "www.mla.org",
+      "title": "Short Story Theory at a Crossroads",
+      "url": "https://www.mla.org/",
+      "year": 1989
+    },
+    {
+      "authors": "Smith, Barbara Herrnstein",
+      "database": "MLA International Bibliography",
+      "source": "University of Chicago Press",
+      "source_site": "www.mla.org",
+      "title": "Poetic Closure: A Study of How Poems End",
+      "url": "https://www.mla.org/",
+      "year": 1968
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "On a Saturday morning, a bakery queue is one of the smallest public theatres a neighbourhood can offer. Nobody has bought a ticket, nobody has agreed to perform, and yet everyone present is briefly visible to everyone else. A woman counts coins before she reaches the counter. A boy rehearses an order he is afraid of forgetting. An older man reads the price board as if it might have changed overnight. The scene lasts perhaps eleven minutes, and then it dissolves into paper bags, warm bread, and separate streets. Precisely because it is so ordinary, such a queue makes a demanding test for literary form. It contains waiting, appetite, money, courtesy, embarrassment, and a small daily negotiation about who goes first. A genre that can hold those elements without inflating them has done real literary work.\n\nThe Brazilian chronicle has long claimed exactly this territory of the everyday. Antonio Candido defended the chronicle as a form that stays close to ground level, finding literary dignity in minor occasions rather than in monumental subjects [1]. That defence matters here because the bakery queue is not important in the way a battle or a coronation is important. Its importance is distributive. It is shared by people who may share nothing else, and it recurs every week with slightly different faces. A chronicle can honour that recurrence by treating the queue as a recognisable slice of common life. It does not need to invent a crisis. The small delay before the bread arrives is already a social fact, and the narrator can stand inside it as one more hungry citizen.\n\nYet the same queue can also become a poem, and it can also become a short story. Those possibilities are not decorative alternatives. Each genre asks the scene a different question, and each question changes what counts as a relevant detail. The chronicle asks what this morning reveals about how neighbours live together. The poem asks which images and rhythms remain when the morning is compressed into a voice. The short story asks what changes, however quietly, between joining the queue and leaving it. Genre, in this sense, is not a shelf label applied after writing. It is a set of expectations that guides selection, pacing, address, and ending from the first line onward. Mikhail Bakhtin treated speech genres as relatively stable types of utterance shaped by spheres of activity [2]. A bakery queue belongs to no single sphere, which is why three genres can plausibly claim it.\n\nTzvetan Todorov likewise argued that a genre is a codification of discursive properties, recognised by readers through recurrent features [3]. That recognition is practical rather than abstract. Readers know, usually without being told, whether they are being offered a newspaper chronicle, a lyric poem, or a short story. They adjust their patience accordingly. They forgive the chronicle its digressions, they listen for the poem's turns of image, and they wait for the story to tighten around a change. The contribution of this article is to make those adjustments visible by holding one invented scene constant across three genres. The scene is declared as invented, its facts are fixed in advance, and the three renderings are compared on shared scales. The novelty lies not in the queue itself, which is deliberately common, but in the controlled comparison.\n\nThis design also guards against a familiar classroom shortcut. Students are often told that a chronicle is short and everyday, that a poem has verses, and that a short story has characters and a plot. Those statements are not false, but they are too thin to explain real reading. A chronicle can contain a plot, a poem can tell a story, and a short story can be built from a single image. The interesting differences appear only when the same material is forced through different formal pressures. What survives compression into twenty-eight lines? What must be added when a story needs a turn? What does the chronicle keep that the other two forms discard as noise? Those questions turn genre from a definition to memorise into a decision to examine, and they fit the curricular aim of perceiving structural and stylistic peculiarities across literary genres.\n\nThere is also a question of scale that the queue makes unusually clear. Literary education often moves quickly from short forms to novels, as if length were a measure of ambition. A bakery queue resists that hierarchy. It is complete in eleven minutes, yet it contains a whole ethics of waiting, fairness, appetite, and recognition. Short forms are not merely preparations for longer ones. They are instruments tuned to occasions that longer forms would overbuild. The chronicle, the poem, and the short story each respect the smallness of the occasion in a different way. One accompanies it, one compresses it, and one turns it. Comparing them at the scale of a queue therefore teaches proportion, which is itself a literary judgement worth practising before students face larger books.\n\nThe article therefore proceeds as a theoretical audit rather than as a report of fieldwork. No real bakery, customer, or neighbourhood was observed, and no reader was interviewed. The queue, its nine people, and its three textual versions are constructed models, described in enough detail for another reader to repeat the coding. That honesty about invention is a strength for the question being asked. Because the facts are fixed, differences among the versions can be attributed to genre rather than to a changing world. Because the scores are declared as the author's coding, they invite disagreement on stated grounds. A teacher could rerun the exercise with a bus stop, a pharmacy counter, or a school gate, and the framework would still apply. The queue is an example, but the method is portable."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Genre theory begins with a tension between stability and change. Readers need enough stability to recognise a form, yet writers continually bend forms toward new occasions. Bakhtin's account of speech genres captures that tension by linking utterance types to recurring situations of communication [2]. A chronicle addressed to newspaper readers on a Saturday is a different utterance from a poem read aloud in a classroom, even when both describe warm bread. The addressee is built into the form. The chronicler writes for a contemporary who might be standing in a similar queue that same morning. The poet writes for a listener who may return to the lines next year. The storyteller writes for a reader who expects the invented world to close, at least partly, before the final paragraph. These different addressees explain many surface differences that a simple checklist of features cannot.\n\nTodorov's formulation adds that genres codify properties at several levels at once, including theme, composition, and style [3]. That multi-level view is essential for the present comparison. The three versions share a theme, so thematic coding alone cannot distinguish them. They differ instead in composition: the chronicle moves by association and observation, the poem by line and image, and the story by causal and emotional sequence. They also differ in style: conversational address, compressed figuration, and narrated scene with dialogue. A reader who looks only at subject matter will see one queue three times. A reader who attends to composition and style will see three different contracts about how meaning will be made. The audit scales used later in this article are built to separate those levels rather than collapse them into a single judgement of quality.\n\nThe Brazilian chronicle has a specific history that sharpens the comparison. Davi Arrigucci Jr. traced the word chronicle to the notion of time and described the modern form through its bond with the newspaper and the passing day [4]. That bond gives the chronicle a built-in expiration date that it constantly negotiates. It is written for today, yet the best examples survive their occasion. Jorge de Sá similarly presented the chronicle as a genre that recreates the everyday with art while keeping the reader close to lived experience [5]. In a bakery queue, that closeness is literal. The narrator is not above the scene or behind a pane of glass. The narrator is sixth in line, holding money, hoping the cheese bread has not sold out. The chronicle's authority comes from that shared position rather than from expertise.\n\nAlain Vaillant examined how the nineteenth-century chronicle changed as media conditions changed, showing that the genre's identity has always depended on its support and circulation [6]. That historical point protects the present exercise from treating genre as timeless essence. A chronicle printed in a Saturday newspaper, a chronicle posted on a phone screen, and a chronicle read in a school anthology are related but not identical objects. Their readers arrive with different expectations about length, topicality, and voice. The invented chronicle in this model is imagined as a short newspaper or school-magazine piece of about six hundred words. It assumes a reader who knows bakeries, queues, and Saturday errands from inside. It can therefore leave much unsaid, spending its words on tone, observation, and a closing reflection that sends the reader back to the street.\n\nNorthrop Frye placed genre inside a larger anatomy of literary forms, distinguishing modes of presentation such as lyric, epic, and drama by the relation between writer, audience, and subject [7]. That relational view helps explain why the poem version feels different even when its facts overlap with the chronicle. In the poem, the queue is overheard as much as described. The speaker's attention becomes the organising principle, and other people appear as images, gestures, and fragments of speech. Frye's framework also warns against ranking the three versions on a single ladder of seriousness. A lyric concentration is not a failed narrative, and a chronicle's lightness is not a failed lyric. Each form has its own centre of gravity. The composite means reported later should therefore be read as profiles of emphasis, not as a championship table.\n\nReading a poem requires attention to how form produces meaning, not merely to what the poem says. Terry Eagleton emphasised tone, rhythm, imagery, and the pressure of language itself as central to poetic reading [8]. In the queue poem, the line break can do work that no paragraph can do. A break after the word waiting lets the reader feel the pause before the counter. A short line naming the warm bag can land with the weight of a small reward. Repetition can mimic the shuffle forward, step by step, as each customer is served. These effects are not ornaments added to a message about patience. They are the way the poem thinks. Eagleton's approach therefore supports scoring image density and temporal pressure separately, because a poem may be thin in facts and still be dense in felt time.\n\nJonathan Culler argued that lyric poetry should not be reduced to the expression of a speaker's feelings, since lyric also performs public acts of address, praise, blame, and reflection [9]. That argument matters for a poem about a queue, which might otherwise be dismissed as a private mood. The invented poem does not merely confess hunger. It addresses the stranger ahead, blesses the baker's hands, and turns a shared wait into a small civic ritual. Its speaker is a participant, but its address reaches beyond the bakery door. Culler helps us see that the poem's brevity is not a lack of social content. Compression can intensify address by removing explanation and letting the scene resonate. The poem keeps fewer of the twelve fixed facts than the other versions, yet it may keep the facts that carry the strongest charge.\n\nThe short story brings a different pressure: the pressure of a shaped change. Charles E. May described the short story through its artifice, its concentration on a moment in which meaning gathers beyond the literal event [10]. A queue offers such a moment if the story can find a turn inside the waiting. Perhaps the narrator, annoyed by a woman counting coins, realises that she is buying bread for a neighbour who cannot leave home. Perhaps the boy who rehearses his order finally speaks it clearly and is treated, for the first time, as a customer in his own right. The event remains small, but its meaning reorganises the scene. May's account explains why the story version needs more words than the chronicle. It must plant the turn early enough for the ending to feel earned rather than pasted on.\n\nSusan Lohafer and Jo Ellyn Clarey gathered short-story theory at a moment when critics were questioning inherited definitions and attending to readerly closure [11]. Their volume is a reminder that endings are not only written but also recognised. Readers sense where a story could end, and that sense shapes how they read the final lines. In the queue story, several plausible endings exist: the narrator reaches the counter, the bread sells out, the coin-counting woman leaves, or the boy succeeds. Choosing one ending retrospectively defines what the story was about. That choice is the story's most consequential genre decision. The chronicle can end with a reflection that leaves the queue still moving. The poem can end with an image that suspends time. The story, by contrast, must usually let its chosen change settle into a final recognition.\n\nBarbara Herrnstein Smith studied poetic closure as the experience of finality produced when formal and thematic expectations are satisfied or artfully frustrated [12]. Her work, although centred on poems, illuminates all three endings in this model. The chronicle closes by returning to the street and the day ahead, a soft closure that reopens ordinary life. The poem closes with the warm bag held against the chest, an image that gathers heat, hunger, and relief into one gesture. The story closes when the narrator, now served, holds the door for the next person and understands the queue differently. Each ending feels final in a different way. Smith's framework prevents the audit from treating closure as a single trick, such as a twist. Closure is a relation between what a form has promised and what its last lines deliver.\n\nA final theoretical distinction concerns the status of the narrator in each version. In the chronicle, the narrator is a witness whose credibility depends on being ordinary and present. In the poem, the speaker is a voice whose credibility depends on intensity of attention rather than on factual completeness. In the short story, the narrator is a character whose credibility can change, because the story may show the narrator misjudging another person and then revising that judgement. These are three different epistemologies of the same queue. The chronicle knows by sharing, the poem knows by concentrating, and the story knows by revising. Naming those ways of knowing gives students a vocabulary that goes beyond plot, verse, and everyday theme. It also explains why the same sentence about counting coins can feel like observation in one genre, music in another, and evidence in a third.\n\nTogether, these sources suggest a new framework for classroom genre comparison: fix the facts, vary the form, and score the profile. The framework is new in its combination rather than in any single concept. Candido, Arrigucci, and Sá ground the chronicle in everyday time and shared position [1][4][5]. Bakhtin and Todorov explain genre as recognised codification tied to situation and address [2][3]. Frye, Eagleton, and Culler clarify the poem's relational and linguistic concentration [7][8][9]. May, Lohafer and Clarey, and Smith clarify narrative turn and closure [10][11][12]. Vaillant adds the historical warning that media and circulation reshape every genre [6]. The audit that follows simply puts those insights into countable form, so that disagreement can be precise instead of impressionistic."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical comparison built around one declared invented scene. The scene is fixed before any genre version is described, so that selection effects can be seen clearly. It takes place at ten past seven on a Saturday morning in a neighbourhood bakery. Nine people are waiting, and the narrator is sixth in line. A woman ahead counts coins twice before ordering. A boy of about ten rehearses his order under his breath. The smell of cheese bread comes from the back of the shop. The price board lists bread, milk, and coffee. A delivery rider waits near the door with an empty thermal bag. The narrator wants six rolls and hopes to be home before a family breakfast. Those details, together with the warm bag and the held door at the end, form a list of twelve fixed facts.\n\nEach genre version is then specified by length, structure, and permitted devices. The chronicle version is set at about six hundred and twenty words, in short paragraphs, with a first-person narrator who observes, jokes gently, and closes with a reflection. The poem version is set at twenty-eight lines and about two hundred and ten words, with a speaking participant, repeated forward movement, and a final image of warmth. The short-story version is set at about one thousand four hundred and fifty words, with named characters, dialogue, a planted misunderstanding about the coin-counting woman, and a closing recognition. These lengths are not claimed as universal rules for the genres. They are sample parameters chosen to reflect common school and newspaper scales. A longer story or a prose poem would change the profile, and the protocol makes that dependence explicit.\n\nSelection criteria for the twelve facts were stated in advance. A fact had to be observable in the queue, capable of appearing in all three genres, and neutral enough not to force a single interpretation. Facts that only one genre could use were excluded from the fixed list. The woman's reason for counting coins, for example, is not a fixed fact, because the story may invent it while the poem may leave it mysterious. Her counting itself is fixed, since every version can show it. This distinction between fixed fact and genre-added inference is central to the analysis. It prevents the story from being rewarded merely for inventing more plot, and it prevents the poem from being punished for refusing explanation. Each version is scored on what it does with shared material and on what its form legitimately adds.\n\nSix literary scales, each from zero to five, structure the coding. Everyday immediacy measures how strongly the version feels rooted in a recognisable shared morning. Temporal pressure measures how waiting, delay, and forward movement are felt. Voice intimacy measures the closeness of the speaking or narrating presence. Image density measures the concentration of sensory and figurative detail. Character depth measures how far people exceed their queue positions. Closure force measures how completely the ending gathers the version's promises. The criteria were chosen from the theoretical sources rather than from taste alone. Immediacy follows the chronicle tradition, image density follows poetic reading, character depth and closure follow short-story theory, and temporal pressure follows the queue itself [1][8][10][12].\n\nThe coding procedure has four steps. First, each version is described against the twelve fixed facts, and retained facts are counted. Second, countable features are recorded, including words, dialogue turns, named characters, time markers, and sensory images. Third, the six scales are scored with written reasons tied to those counts and to the theory. Fourth, composite means and pairwise differences are calculated, and the results are compared across genres. This review of counts before scores is deliberate. It keeps the analysis honest by showing where a high score rests on many dialogue turns or many images, and where it rests on a judgement about tone. Another reader can accept the counts and dispute the scores, which is exactly the kind of disagreement a classroom should practise.\n\nA further step in the protocol is a negative check against genre stereotypes. Before scoring, each version is searched for features that contradict its label, such as narrative turns inside the chronicle, explanatory prose inside the poem, or lyrical suspension inside the story. Those counter-features are recorded rather than hidden, because real genres overlap and students should see the overlap. In this model, the chronicle contains a small turn when the narrator confesses impatience, the poem contains a quoted order that behaves like dialogue, and the story contains a lyrical pause at the smell of cheese bread. Recording those crossings keeps the audit from manufacturing purity. The scales then measure dominant tendencies, not essences, and the comparison remains faithful to how literary forms actually behave in reading and in the classroom.\n\nSeveral safeguards limit overclaiming. The scene is invented and declared, so no conclusion is drawn about real bakeries or real readers. The scores are one author's coding, not measurements from an instrument. The lengths differ by genre, so raw counts are interpreted as profiles rather than as efficiency contests. The comparison also avoids treating the composite mean as a verdict on literary value. A version can score lower overall and still be the best choice for a particular purpose, such as a Saturday newspaper column or a five-minute classroom reading. The data source is therefore the model itself, fully described in the article. That transparency follows the principle that a theoretical article should show its construction clearly enough for others to test, adapt, or refute it [3][11]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns fact retention, and it shows that genre selection begins before style. The chronicle retains eleven of the twelve fixed facts, dropping only the delivery rider's empty thermal bag as a distraction. The poem retains seven facts, keeping the coins, the boy's rehearsal, the smell of cheese bread, the forward shuffle, and the warm bag, while letting the price board and the breakfast deadline fall away. The short story retains all twelve facts and adds motives, names, and a small misunderstanding. This finding demonstrates that compression is not simply shortening. The poem does not keep a random seven facts. It keeps the facts that can become images or gestures. The chronicle keeps almost everything because its contract is with the shared morning. The story keeps everything because each fact can be recruited into the turn.\n\nEveryday immediacy is highest in the chronicle, scored at 4.9 against 3.9 for the story and 3.6 for the poem. The evidence lies in address and assumption. The chronicle speaks as if the reader also knows Saturday queues, coin counting, and the fear that the best bread will sell out. It does not explain the bakery, because explanation would break the companionship. The story also feels everyday, but its invented motives pull attention toward particular people and away from the common ritual. The poem, while vivid, lifts the queue toward emblem and address, so the morning becomes slightly less ordinary. This result supports Candido's defence of the chronicle's ground-level stance [1]. Immediacy is not a lack of art. It is an art of shared position, in which the narrator's place in line becomes a credential.\n\nTemporal pressure reverses the order. The story scores 4.7, the poem 4.4, and the chronicle 3.8. The story builds pressure through a deadline, a misunderstanding, and the fear that the cheese bread will run out before the narrator is served. Each dialogue turn either delays or advances that outcome. The poem builds pressure differently, through line breaks, repetition, and the repeated step forward. Waiting becomes rhythm rather than plot. The chronicle, by contrast, relaxes time. Its narrator has room to observe the price board, remember other Saturdays, and joke about hunger. That relaxation is a virtue for a newspaper reader with coffee in hand, but it lowers the felt urgency. Arrigucci's link between chronicle and the passing day helps explain the difference [4]. The chronicle accompanies time, while the story and poem tighten it.\n\nVoice intimacy is strongest in the chronicle at 4.6, followed by the poem at 4.2 and the story at 3.8. The chronicler speaks directly, admits impatience, and confesses to judging the coin-counting woman too quickly. That confession creates companionship because readers recognise their own uncharitable thoughts in queues. The poem's voice is intimate in another register. It blesses, addresses, and compresses feeling into image, following the public lyric address that Culler describes [9]. The story's narrator is present but partly displaced by other characters and dialogue. Intimacy is shared across the cast rather than concentrated in one voice. This finding shows why voice should not be equated with first person alone. All three versions can use a participant narrator, yet genre decides how much of the scene that voice is allowed to own.\n\nImage density is the poem's clearest victory, scored at 4.9 against 4.1 for the story and 3.4 for the chronicle. The counts support the score: eleven sensory images in about two hundred and ten words, compared with thirteen in the much longer story and eight in the chronicle. Eagleton's attention to the pressure of language is visible here [8]. In the poem, steam, coins, warm paper, and the boy's whispering lips carry meanings that prose would need sentences to explain. The story also uses images well, but they serve character and turn. The chronicle uses fewer images because observation and comment do more of its work. This result demonstrates a central genre trade-off. The poem sacrifices facts and character depth, yet it gains a concentration that makes the queue memorable after a single hearing.\n\nCharacter depth belongs to the story, scored at 4.8 against 2.9 for the chronicle and 2.4 for the poem. The story names four characters, gives the coin-counting woman a reason, lets the boy succeed or falter in his order, and shows the narrator changing judgement. May's account of short-story artifice explains why those additions matter [10]. Depth is not produced by biography alone. It appears when a small action reveals a relation that was hidden at the start. The chronicle deliberately keeps people as neighbours glimpsed in passing, which suits its ethics of companionship without intrusion. The poem keeps figures as gestures and images, which suits lyric address. Neither choice is a failure. The audit simply makes visible that only the story is obliged to turn queue positions into persons with interior change.\n\nClosure force is highest in the story at 4.6, close to the poem at 4.5, and lower in the chronicle at 3.2. Smith's theory of closure helps distinguish the two high scores [12]. The story closes by recognition: the narrator holds the door and understands the wait differently. The poem closes by image: the warm bag against the chest gathers hunger, patience, and relief without explaining them. The chronicle closes by release: the narrator steps into the street, breakfast is still ahead, and the day continues. That softer ending is honest to the form, since the queue will form again next Saturday. Lohafer and Clarey's attention to readerly closure is also relevant [11]. Readers feel the story and poem end, while they feel the chronicle pause. Both experiences are legitimate, but they are not the same.\n\nThe composite means summarise the profiles without settling the question of value. The story reaches 4.32, the poem 4.00, and the chronicle 3.80. The story leads because it performs strongly across pressure, depth, and closure while remaining reasonably immediate and imagistic. The poem follows through concentration, despite low character depth. The chronicle trails on this particular scale set because depth and closure, two story-centred criteria, weigh heavily. That bias must be declared. If the purpose were a Saturday column read before breakfast, immediacy and voice might count double, and the chronicle would lead. If the purpose were memorisation and recitation, image density and closure might dominate, favouring the poem. The evidence therefore demonstrates profile difference rather than a universal ranking. Genre choice is a choice about which excellences to pursue.\n\nCounts of dialogue and naming reinforce the same interpretation. The chronicle has six dialogue turns and two named or nicknamed figures, enough to flavour the scene without building a cast. The poem has one quoted fragment, the boy's rehearsed order, and no proper names. The story has fourteen dialogue turns and four named characters. Those numbers show how genre distributes attention. Dialogue in the chronicle is overheard colour. Dialogue in the poem is a found refrain. Dialogue in the story is action, because speaking changes relations among people. Bakhtin's view of utterance and address clarifies the point [2]. The same spoken words, such as an order for six rolls, perform different work depending on the genre that frames them. Counting turns alone would miss that difference, which is why counts and theory must be read together.\n\nTime markers tell a similar story. The chronicle uses five markers, including Saturday, ten past seven, and references to other mornings. The poem uses two, mainly the early light and the step forward. The story uses seven, tying the queue to a breakfast deadline and to the moment when the tray empties. Vaillant's historical account reminds us that such markers also signal circulation and occasion [6]. A chronicle dated by its Saturday belongs to a weekly rhythm. A poem with few markers can be reread on any morning. A story with many markers binds its characters to one unrepeatable sequence. The finding is useful for teaching because students can locate time markers on the page. Abstract claims about chronicle topicality or lyric timelessness become visible as countable choices.\n\nThe most instructive result may be what each genre does with the coin-counting woman. In the chronicle, she remains a neighbour whose slowness tests the narrator's patience and humour. In the poem, her coins become a small music of metal and hesitation. In the story, she becomes a person buying for someone else, and the narrator's judgement is corrected. Each treatment carries an ethics. The chronicle practises tolerance without prying. The poem practises attention without explanation. The story practises revision of judgement through knowledge. Sá's account of the chronicle recreating everyday life supports the first ethics [5]. Culler's lyric address supports the second [9]. May's story artifice supports the third [10]. A classroom that compares only definitions would miss these ethical differences, yet they are where genre becomes a way of treating other people.\n\nRereading yield, although not one of the six scored scales, emerged as a useful secondary observation. The chronicle rewards rereading mainly through tone, since its facts are familiar after one pass and its pleasure lies in companionship. The poem rewards rereading through pattern, because repeated steps, coin sounds, and the final warmth reorganise earlier lines. The story rewards rereading through planted detail, because the coin counting and the boy's rehearsal mean more once the ending is known. This observation connects the three genres to different reading tempos in school life. A chronicle suits a single shared reading aloud, a poem suits return and memorisation, and a story suits discussion after silent reading. Genre choice therefore also chooses a classroom rhythm, not only a textual shape.\n\nLimitations remain clear. One invented queue cannot represent all chronicles, poems, or stories. A prose poem, a micro-story, or a lyrical chronicle would blur the profiles, and that blurring would itself be instructive. Scores depend on the chosen lengths and on the author's coding. Readers from another city or generation might weight immediacy differently. The model also excludes illustration, performance, and digital circulation, all of which can reshape genre expectations. Those limits do not invalidate the audit. They define its proper use as a teaching and thinking tool rather than as a measurement of literary worth. The framework invites replication with other scenes, such as a bus window, a condominium meeting, or a rhyme battle, where the same fixed-fact discipline can reveal new profiles [3][7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The same Saturday bakery queue becomes three different literary objects when genre changes. As a chronicle, it offers companionship, immediacy, and a voice that stands in line with the reader [1][5]. As a poem, it offers concentration, image, and an ending that gathers feeling into warmth [8][9][12]. As a short story, it offers character depth, temporal pressure, and a recognition that revises judgement [10][11]. None of these versions is the queue itself. Each is a contract about selection, address, and closure, recognised by readers through codified properties [2][3]. The audit makes those contracts comparable by fixing twelve facts and scoring six scales.\n\nThe contribution of the audit is modest but transferable. It does not prove that stories are better than chronicles or that poems are denser than prose in every case. It shows, with declared facts and countable features, how three recognised contracts redistribute attention across the same morning. That redistribution is the real object of genre study. When students can name what a form kept, dropped, compressed, or invented, they are reading structurally rather than merely labelling. They are also better prepared to write, because revision becomes a choice among contracts instead of a search for a single correct shape. The queue will form again next Saturday, and each genre will be waiting to claim it differently.\n\nFor teaching, the practical conclusion is to replace definition memorisation with controlled rewriting. Give students one scene, require three genres, and ask what each version kept, dropped, and invented. The counts will start the discussion, and the theory will deepen it. Students will see that a chronicle's lightness, a poem's compression, and a story's turn are decisions with consequences. They will also see that historical circulation matters, since a Saturday newspaper piece and a classroom poem reach readers differently [6]. That is a richer understanding of genre than any checklist can provide, and it honours the everyday material from which literature so often begins."
+    }
+  ],
+  "slug": "saturday-bakery-queue-scene-chronicle-poem-short-story-genre-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by genre version in the declared invented Saturday bakery queue model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Chronicle",
+          "Poem",
+          "Short story"
+        ],
+        [
+          "Everyday immediacy",
+          "4.9",
+          "3.6",
+          "3.9"
+        ],
+        [
+          "Temporal pressure",
+          "3.8",
+          "4.4",
+          "4.7"
+        ],
+        [
+          "Voice intimacy",
+          "4.6",
+          "4.2",
+          "3.8"
+        ],
+        [
+          "Image density",
+          "3.4",
+          "4.9",
+          "4.1"
+        ],
+        [
+          "Character depth",
+          "2.9",
+          "2.4",
+          "4.8"
+        ],
+        [
+          "Closure force",
+          "3.2",
+          "4.5",
+          "4.6"
+        ],
+        [
+          "Composite mean",
+          "3.80",
+          "4.00",
+          "4.32"
+        ]
+      ],
+      "source": "Author's coding of the declared invented Saturday bakery queue model."
+    },
+    {
+      "caption": "Table 2. Counts across the three genre versions in the declared invented Saturday bakery queue model.",
+      "rows": [
+        [
+          "Count per version",
+          "Chronicle",
+          "Poem",
+          "Short story"
+        ],
+        [
+          "Words",
+          "620",
+          "210",
+          "1450"
+        ],
+        [
+          "Lines or paragraphs",
+          "9 paragraphs",
+          "28 lines",
+          "18 paragraphs"
+        ],
+        [
+          "Fixed facts retained of 12",
+          "11",
+          "7",
+          "12"
+        ],
+        [
+          "Dialogue turns",
+          "6",
+          "1",
+          "14"
+        ],
+        [
+          "Named characters",
+          "2",
+          "0",
+          "4"
+        ],
+        [
+          "Time markers",
+          "5",
+          "2",
+          "7"
+        ],
+        [
+          "Sensory images",
+          "8",
+          "11",
+          "13"
+        ],
+        [
+          "People in queue",
+          "9",
+          "9",
+          "9"
+        ]
+      ],
+      "source": "Author's counting of the declared invented Saturday bakery queue model."
+    }
+  ],
+  "title": "Same Queue, Three Genres: A Saturday Bakery Chronicle, Poem and Short Story Audit"
+}
