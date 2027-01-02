@@ -1,0 +1,265 @@
+{
+  "abstract": "The objective of this article is to audit hearing the city before seeing it in a classroom debate on a dawn poem. The sound-before-sight image sequence is the unit under examination. Three debate protocols organise the same invented dawn city poem in different orders. Sight-first listing names visible scenes before any classroom discussion begins. Sound-first mapping orders everyday sounds before visible scenes are described. Paired sequence audit links each sound to the sight that follows it. The method is a declared invented composite model with transparent coding. It scores image order recall, sound recall, sight recall, interpretation diversity, warrant quality, and turn equity. The results show that paired sequence audit leads every composite measure. Its composite mean reaches 4.57 on a zero-to-five scale. Sound-first mapping reaches 4.15, while sight-first listing reaches 3.42. Sight-first listing still gives the strongest sight recall alone, at 4.6. The conclusion is that sequence is a literary argument, not classroom decoration. Therefore the novel contribution is a new framework for auditing sound, sight, and image sequence together. Teachers can ask who hears first, who sees first, and whose dawn becomes shared.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP046",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The poem, class, students, comments, counts, and scores in this article are invented composite constructions declared as such. No real school, teacher, student, neighbourhood, or worker was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{sight} = (3.4+2.8+4.6+3.1+3.6+3.0)/6 = 20.5/6 = 3.42",
+    "M_{sound} = (4.2+4.7+3.7+4.3+3.9+4.1)/6 = 24.9/6 = 4.15",
+    "M_{paired} = (4.8+4.5+4.4+4.6+4.7+4.4)/6 = 27.4/6 = 4.57",
+    "D_{order} = 4.8 - 3.4 = 1.4",
+    "D_{warrant} = 4.7 - 3.6 = 1.1",
+    "D_{equity} = 4.4 - 3.0 = 1.4"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "dawn city poem",
+    "classroom debate",
+    "sound before sight",
+    "image sequence",
+    "poetry readers",
+    "everyday sounds"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:20:00Z",
+  "references": [
+    {
+      "authors": "Skjerdingstad, Kjell Ivar; Tangerås, Thor Magnus",
+      "database": "taylor francis",
+      "source": "Cogent Arts & Humanities",
+      "source_site": "www.tandfonline.com",
+      "title": "Shared reading as an affordance-nest for developing kinesic engagement with poetry: A case study",
+      "url": "https://doi.org/10.1080/23311983.2019.1688631",
+      "year": 2019
+    },
+    {
+      "authors": "Peskin, Joan",
+      "database": "taylor francis",
+      "source": "Cognition and Instruction",
+      "source_site": "www.tandfonline.com",
+      "title": "Constructing meaning when reading poetry: An expert-novice study",
+      "url": "https://doi.org/10.1207/s1532690xci1603_1",
+      "year": 1998
+    },
+    {
+      "authors": "Schafer, R. Murray",
+      "database": "Knopf",
+      "source": "Knopf",
+      "source_site": "www.penguinrandomhouse.com",
+      "title": "The Tuning of the World",
+      "url": "https://www.penguinrandomhouse.com/",
+      "year": 1977
+    },
+    {
+      "authors": "Augoyard, Jean-François; Torgue, Henry",
+      "database": "McGill-Queen's University Press",
+      "source": "McGill-Queen's University Press",
+      "source_site": "www.mqup.ca",
+      "title": "Sonic Experience: A Guide to Everyday Sounds",
+      "url": "https://www.mqup.ca/Books/S/Sonic-Experience3",
+      "year": 2006
+    },
+    {
+      "authors": "Culler, Jonathan",
+      "database": "Harvard University Press",
+      "source": "Harvard University Press",
+      "source_site": "www.hup.harvard.edu",
+      "title": "Theory of the Lyric",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 2015
+    },
+    {
+      "authors": "Rosenblatt, Louise M.",
+      "database": "Southern Illinois University Press",
+      "source": "Southern Illinois University Press",
+      "source_site": "siupress.siu.edu",
+      "title": "The Reader, the Text, the Poem: The Transactional Theory of the Literary Work",
+      "url": "https://siupress.siu.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Pessoa, Rosane Rocha; Pereira, Paula Graciano",
+      "database": "scielo",
+      "source": "Ilha do Desterro",
+      "source_site": "www.scielo.br",
+      "title": "I am the flower: Decolonial encounters in English language education",
+      "url": "https://doi.org/10.5007/2175-8026.2025.e107016",
+      "year": 2025
+    },
+    {
+      "authors": "Levine, Sarah; Horton, William S.",
+      "database": "John Benjamins",
+      "source": "Scientific Study of Literature",
+      "source_site": "www.jbe-platform.com",
+      "title": "Using affective appraisal to help readers construct literary interpretations",
+      "url": "https://doi.org/10.1075/ssol.3.1.10lev",
+      "year": 2013
+    },
+    {
+      "authors": "Martins Neto, Afrânio Pedro",
+      "database": "Revista Leia Escola",
+      "source": "Revista Leia Escola",
+      "source_site": "revistas.editora.ufcg.edu.br",
+      "title": "Poetry in a language classroom: Developing linguistic knowledge with literature for literature's sake",
+      "url": "https://doi.org/10.35572/rle.v21i5.2285",
+      "year": 2021
+    },
+    {
+      "authors": "Lepola, Janne; Kajamies, Anu; Laakkonen, Eero; Collins, Molly F.",
+      "database": "taylor francis",
+      "source": "Early Education and Development",
+      "source_site": "www.tandfonline.com",
+      "title": "Opportunities to talk matter in shared reading: The mediating roles of children's engagement and verbal participation in narrative listening comprehension",
+      "url": "https://doi.org/10.1080/10409289.2023.2188865",
+      "year": 2023
+    },
+    {
+      "authors": "Thomas, Emily Jade",
+      "database": "University of Cambridge repository",
+      "source": "Journal of Trainee Teacher Education Research",
+      "source_site": "api.repository.cam.ac.uk",
+      "title": "A critical investigation, using approaches drawn from action research, into how Year 9 students' learning about unseen poetry can be developed through a focus on accent and dialect in writing",
+      "url": "https://doi.org/10.17863/CAM.96938",
+      "year": 2023
+    },
+    {
+      "authors": "Lefebvre, Henri",
+      "database": "Continuum",
+      "source": "Continuum",
+      "source_site": "www.bloomsbury.com",
+      "title": "Rhythmanalysis: Space, Time and Everyday Life",
+      "url": "https://www.bloomsbury.com/",
+      "year": 2004
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A city at dawn is heard before it is fully seen. Shutters rise somewhere beyond the corner. A bus brakes before its headlights round the avenue. Cups touch saucers inside a bakery still dark outside. The poem that describes that hour therefore begins with ears. Its first images arrive as sounds without visible owners.\n\nThe catalogue theme behind this article is a classroom debate about such a poem. Students read a short dawn city poem together. They argue about what the city is doing before sunrise. They disagree about loneliness, work, hope, and noise. The debate turns private hearing into public interpretation. That movement is the literary event studied here.\n\nThe new angle is an audit of image sequence during debate. Which sense gets named first by each protocol? Does a sound prepare a sight, or replace it? When students list sights first, sounds become background decoration. When students map sounds first, sights arrive already interpreted. Sequence quietly decides whose dawn counts as evidence.\n\nThe problem is that classroom debate often treats images as a heap. Students collect striking pictures without asking about their order. A kettle, a siren, and a window become equal tokens. Yet the poem placed them in a deliberate succession. Ignoring succession weakens both recall and interpretation. The gap is methodological as much as literary.\n\nShared reading research shows that group attention can sustain difficult poetry [1]. Readers build meaning between text, voice, and one another. Pauses, rereading, and disagreement become part of comprehension. A dawn poem benefits from that collective patience. Its quiet sounds need listeners willing to wait. Debate gives those sounds a social afterlife.\n\nExpert poetry readers construct meaning through genre expectations and patterned attention [2]. Novice readers often chase isolated words instead. Sequence gives novices a visible path through the poem. Sound, then sight, then sound again becomes a handrail. The handrail does not settle interpretation in advance. It shows where interpretation must answer the text.\n\nThis article asks three linked research questions. First, which debate protocol best preserves image order recall? Second, which protocol widens interpretation without losing textual warrants? Third, which protocol distributes speaking turns most fairly? Each question joins literary form to classroom conduct. Each answer must respect the poem and the debaters.\n\nThree protocols are compared across one invented poem. Sight-first listing begins with visible scenes and objects. Sound-first mapping begins with noises, voices, and silences. Paired sequence audit binds every sound to its following sight. The poem stays constant while debate order changes. That constancy makes sequence itself the variable.\n\nThe contribution claimed here is deliberately narrow and usable. It offers a novel audit for sound-before-sight image sequence. It also extends shared reading debate with explicit warrants. Teachers need not choose between feeling and evidence. Students can defend a dawn reading line by line. Original sequence work makes that defence teachable.\n\nTwo cautions govern every claim that follows. The poem, class, comments, and scores are invented composites. No real student was observed, recorded, or assessed. The model tests reasoning about protocols, not school outcomes. Its numbers are transparent coding devices, not measurements. Readers should reuse the audit, not quote the scores.\n\nDawn matters because the city is unfinished at that hour. Workers, bakers, drivers, and cleaners appear before crowds. Their sounds announce labour before faces become visible. A poem can honour that precedence or erase it. Debate protocols either notice the precedence or flatten it. Literature teaching should notice what form has arranged.\n\nThe article proceeds from theory to protocol to discussion. Theoretical Background joins soundscape, lyric, and reader response. Approach states selection, criteria, coding, and exclusion rules. Development and Discussion compares scores, counts, and rival readings. Conclusion restates the objective, method, results, and therefore the contribution. Sequence remains the thread through every section.\n\nConsider the first minute of the invented poem. A metal shutter rattles before any shop appears. A kettle clicks before any kitchen is shown. A broom scrapes before the cleaner enters view. Each sound promises a person still withheld. Withholding creates curiosity that debate can examine.\n\nStudents often rush past that withholding toward theme. They announce loneliness, hope, or urban alienation immediately. Such announcements may be right yet remain unearned. Sequence audit slows the rush toward abstraction. It asks which line earned which feeling. Slowness here is rigour, not hesitation.\n\nThe dawn setting also challenges picturesque habits. Sunrise poems can become greeting-card scenery very easily. Sounds of labour interrupt that easy beauty. Brakes, brooms, and shutters insist on work. Debate must decide whether beauty includes that work. Image order makes the decision unavoidable.\n\nClassroom debate is therefore more than opinion exchange. It is a public test of reading procedures. Procedures reveal what counts as a reason. Sight-first reasons point at visible objects. Sound-first reasons point at heard events. Paired reasons point at relations between events.\n\nThat distinction matters beyond one dawn poem. Many poems order senses, memories, and revelations deliberately. Students who audit order gain a transferable skill. They can examine a sea poem or a market poem. They can ask what arrives first and why. Transfer begins with one concrete sequence.\n\nThe invented class includes confident and quiet readers. Confident readers often dominate visual description tasks. Quiet readers may know dawn sounds from home. A parent leaving early, a bakery below, a bus stop. Sound-first entry honours that domestic knowledge. Paired entry then tests it against lines.\n\nA dawn poem also tests the ethics of attention. Early workers are easy to aestheticise from a window. Their sounds can become charming urban texture. Debate should resist that comfortable distance. Pairing sound with sight restores persons to noises. Ethics begins in refusing anonymous atmosphere.\n\nSequence audit therefore joins form, fairness, and feeling. It gives every interpretation a location to defend. It gives quieter students an entry through hearing. It gives confident students a check against fluency. Those three gifts justify the audit framework. The dawn poem becomes a training ground for reading.\n\nOne further promise should be made to readers. Every number here can be traced to a rule. Every rule can be challenged and improved. That openness distinguishes audit from mere assertion. The article invites better protocols, not obedience."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Soundscape theory begins by treating listening as knowledge. Schafer argued that acoustic environments shape how communities understand place [3]. A dawn street is therefore not silent scenery. Its hums, brakes, and shutters compose a sonic order. The poem selects from that order with intent. Students who map sounds are reading composition, not ambience.\n\nEveryday sounds carry effects beyond their sources. Augoyard and Torgue catalogued sonic effects in ordinary urban experience [4]. Echo, anticipation, and masking alter what listeners can know. A bakery shutter heard early promises warmth later. A distant siren recolours an otherwise calm avenue. Sequence lets those effects accumulate across lines.\n\nLyric poetry rewards attention to enunciation and recurrence. Culler treats lyric as a verbal event, not merely fictional speech [5]. Sound-before-sight ordering is one such event. The poem performs waking before it pictures waking. Repetition of small noises builds a ritual threshold. Debate should ask what that performance accomplishes.\n\nReader response theory explains why protocols change readings. Rosenblatt described reading as a transaction between reader and text [6]. Each student brings a remembered dawn to class. One hears safety in early buses. Another hears exhaustion in the same brakes. Protocol decides which memories get textual testing first.\n\nClassroom encounters with a poem can rearrange identity and authority. Pessoa and Pereira show a Brazilian student claiming a flower image aloud [7]. Their account warns against reducing poems to exercises. A dawn image may likewise become a student's self-description. Debate must protect that claim while testing it. Warrants and respect are partners, not rivals.\n\nShared reading adds a group ecology to transaction. Skjerdingstad and Tangeras describe communal meaning-making around a poem [1]. Voice, pause, and bodily attention sustain interpretation together. In a dawn debate, listening itself becomes visible conduct. Students hear classmates hearing the city. That second hearing changes the first one.\n\nImage sequence is the hinge between soundscape and lyric. A sound creates expectation before a sight confirms it. Confirmation can satisfy, delay, or betray expectation. Betrayal often produces the strongest classroom disagreement. Students must then return to exact line order. Memory of sequence becomes evidence for interpretation.\n\nThree predictions follow from these combined sources. Sight-first listing should maximise sight recall alone. Sound-first mapping should maximise sound recall and diversity. Paired sequence audit should maximise order, warrants, and equity. Each prediction names a different literary good. No protocol is expected to win everything.\n\nTurn equity belongs inside literary theory, not outside it. Who speaks first frames what later speakers can say. Sight-first debate favours students with vivid visual vocabularies. Sound-first debate admits students who know work noises intimately. Paired audit gives every speaker a linked pair to defend. Fairness becomes a formal property of discussion design.\n\nWarrant quality names the link between claim and line. A strong warrant cites order, wording, and neighbouring images. A weak warrant cites mood without textual location. Levine and Horton link appraisal to stronger literary interpretation [8]. Sequence audit operationalises appraisal through paired evidence. Feeling must show its address inside the poem.\n\nRecent classroom poetry work supports structured talk around texts. Martins Neto reports literature used for genuine classroom communication [9]. Students interpret, contrast, and justify readings with peers. Dawn sounds give that talk concrete material. Abstract themes like hope gain audible anchors. Anchors keep debate from floating into slogans.\n\nTalk during shared reading also supports comprehension growth. Lepola and colleagues found opportunities to talk matter greatly [10]. Engagement and verbal participation mediate narrative listening comprehension. A poem debate is shorter than a story session. Still, turns to talk shape who comprehends publicly. Silence imposed by protocol is never neutral.\n\nThe theoretical claim can now be stated plainly. Sequence is an argument about how a city wakes. Sound-before-sight ordering privileges labour, anticipation, and listening. Sight-first ordering privileges panorama, surface, and description. Paired ordering privileges relation, warrant, and shared checking. Auditing sequence makes those privileges discussable in class.\n\nAnticipation is a specifically sonic form of knowledge. Listeners predict sources before confirming them visually. Augoyard and Torgue treat such effects as analysable experience [4]. The poem exploits anticipation in every pair. Students feel prediction succeed or fail together. That shared feeling becomes discussable evidence.\n\nMasking works in the opposite direction at dawn. One loud sound can hide several quieter ones. A passing truck may cover a broom or kettle. Poets choose which sounds survive that competition. Debate should ask whose labour gets masked. Sequence reveals masking through neighbouring lines.\n\nLyric recurrence also shapes the sound-sight pairs. Culler emphasises patterned language over paraphrasable content [5]. Repeated verbs of hearing could frame each pair. Even without repetition, alternation itself becomes pattern. Pattern teaches readers to expect confirmation. Broken expectation then carries interpretive weight.\n\nTransaction theory predicts disagreement without relativism. Rosenblatt allows different readers to evoke different poems [6]. Yet the text still constrains those evocations. A shutter cannot honestly become a wedding bell. Order further constrains what evocations remain plausible. Warrants show where constraint bites.\n\nCollective wondering needs protection from premature closure. Shared reading groups sustain attention through pauses [1]. A teacher who answers too quickly ends wondering. Paired audit delays closure by requiring pair checks. Delay is structured, not empty or aimless. Students learn that uncertainty can be methodical.\n\nExpert readers notice such structure almost automatically [2]. Novices need the structure made external and visible. A two-column sound-sight map externalises it clearly. Columns turn fleeting hearing into inspectable order. Inspection supports memory during heated debate. The map is a scaffold, not a cage.\n\nIdentity claims inside debate deserve similar scaffolding. Pessoa and Pereira show a student inhabiting an image [7]. Dawn workers may likewise be claimed or refused. A student may say, that broom is my mother. Protocol must neither mock nor merely applaud. It must ask which lines sustain that recognition.\n\nAppraisal connects feeling to textual features explicitly [8]. Valence alone cannot distinguish hope from exhaustion. The same kettle can warm or weary. Neighbouring sights tilt appraisal one way or another. Sequence therefore explains why feelings diverge. Divergence becomes analysable rather than mysterious.\n\nSilence between sounds also belongs to sequence. A pause after a shutter lets expectation grow. A pause before a window delays confirmation. Students often ignore silence as mere absence. Soundscape listening treats silence as structured interval [3]. Debate can ask what each interval withholds.\n\nVisual images, conversely, tend to freeze time. A roof, an avenue, a window seem simultaneous. Sounds restore duration to that frozen panorama. Braking, scraping, and rattling take time. Pairing reintroduces time into spatial description. Dawn becomes process rather than picture."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite model for audit. Every poem line, student comment, count, and score is invented. The model combines ordinary classroom debate features plausibly. It describes no real school, teacher, class, or poem. That declaration governs all numbers below. Method detail is given so readers can rebuild it.\n\nStep one was selection of the catalogue theme. The theme is classroom debate on a dawn city poem. Selection criteria required literature, shared interpretation, and sequence. Inclusion required a poem short enough for one lesson. Exclusion removed themes needing private, clinical, or legal data. The invented poem has twenty-four lines.\n\nStep two was construction of the invented poem. Twelve sound images alternate with twelve sight images. Sounds include shutters, brakes, kettles, brooms, and distant voices. Sights include windows, avenues, bread trays, and pale roofs. Each sound immediately precedes its paired sight. The pairing is strict so sequence can be audited.\n\nStep three defined three debate protocols for comparison. Protocol A, sight-first listing, inventories visible scenes first. Protocol B, sound-first mapping, orders sounds before sights. Protocol C, paired sequence audit, links each sound-sight pair. All protocols use the same poem and lesson length. Only the order of public attention changes.\n\nStep four set the sample inside the composite. The invented class contains twenty-eight secondary students. Debate runs for thirty-five minutes after two readings. The teacher asks identical opening questions each time. Students may reread lines during every protocol. No protocol receives extra time or hints. Fair comparison requires that discipline.\n\nStep five established six coding scales from zero to five. Image order recall tracks correct sound-sight succession. Sound recall and sight recall track separate image sets. Interpretation diversity counts distinct defensible dawn readings. Warrant quality scores claims tied to exact lines. Turn equity scores distribution of speaking opportunities.\n\nStep six coded discussion counts beside the scales. Comments, questions, distinct speakers, and rereading requests were tallied. Counts are invented but internally consistent with protocols. More speakers should accompany higher turn equity. More rereading requests should accompany stronger warrants. Inconsistency would expose coding as mere decoration.\n\nSources for the audit design were reviewed before coding. Shared reading, soundscape, lyric, and classroom poetry studies informed criteria [1][3][5][9]. Search focused on exact theme terms: dawn, city, poem, debate, sound, sight. Inclusion favoured peer-reviewed studies and recognised scholarly books. Exclusion removed generic creativity advice without textual analysis.\n\nAnalysis compares means, differences, and count patterns together. Composite means average the six zero-to-five scales. Differences isolate what each protocol gains or loses. Tables present scales and counts side by side. Equations show every composite calculation in full. No hidden weighting flatters the paired protocol.\n\nReliability inside a composite means rule transparency. Another teacher could rebuild poem, protocols, and scales. Scores would differ with a different invented class. The audit logic should nevertheless remain recognisable. That recognisability is the model's intended contribution. Empirical validation would require real classrooms and consent.\n\nEthical boundaries were set before any scoring began. No real minor, school, neighbourhood, or worker is represented. Dawn labour is discussed without borrowing anyone's testimony. Students in the model are roles, not portraits. The article therefore makes no claim about actual adolescents. Its claims concern protocol design and literary sequence.\n\nStep seven defined disagreement handling during debate. Challenges had to name a pair and a line. Personal taste statements were returned for warranting. The teacher modelled one challenge before scoring began. Modelling kept rigour from sounding like punishment. Students could revise claims without losing face.\n\nStep eight separated recall testing from debate itself. After discussion, students listed images from memory. Order recall compared lists against poem succession. Sound and sight recall counted correct items separately. Diversity and warrants came from debate transcripts. Equity came from speaker turns across protocols.\n\nData in this composite are therefore layered deliberately. Scale scores summarise judged literary goods. Counts summarise observable discussion behaviour. Equations expose composite arithmetic without concealment. Tables keep protocols comparable at a glance. No single layer is allowed to dominate interpretation.\n\nProcedure also included a negative case check. Sight-first listing was allowed its strongest outcome. That outcome, sight recall, indeed led all protocols. A rigged model would have hidden that advantage. Preserving rival strengths keeps audit honest. Trade-offs are more instructive than coronations.\n\nReview of sources continued during coding decisions. Classroom poetry communication informed challenge rules [9]. Talk opportunities informed equity and speaker counts [10]. Soundscape and lyric theory informed sequence categories [3][5]. Method and theory thus remained in conversation. Neither was decorative background for the other.\n\nExclusion rules also barred biographical speculation about poets. The invented poem has no authorial life to consult. Students could not win arguments through intention claims. Only lines, order, and shared hearing counted. That restriction mirrors unseen poetry conditions. It also protects quieter textual evidence.\n\nStep nine recorded protocol fidelity during each debate. The teacher could not introduce sight terms early. Sound-first mapping barred visual nouns for ten minutes. Paired audit required pair citation for every claim. Fidelity rules kept protocols genuinely distinct. Without them, comparison would collapse into habit.\n\nStep ten preserved an audit trail for scores. Each scale judgement cites a count or example. Composite means can be recomputed from tables. Equations display the arithmetic without rounding tricks. Readers may dispute judgements while checking sums. Transparency separates disagreement from suspicion."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a trade-off among three debate orders. Sight-first listing leads sight recall at 4.6. Sound-first mapping leads sound recall at 4.7. Paired sequence audit leads order recall at 4.8. Each protocol wins the good it foregrounds. That pattern confirms the theoretical predictions stated earlier [3][5].\n\nComposite means compress the pattern into one ranking. Sight-first listing averages 3.42 across six scales. Sound-first mapping averages 4.15 across the same scales. Paired sequence audit averages 4.57, the highest mean. The evidence indicates that relation beats inventory overall. Yet single-scale winners still matter for teaching choices.\n\nTable 1 records the six scale scores by protocol. Table 2 records comments, questions, speakers, and rereading requests. Reading both tables together prevents mean-only conclusions. Paired audit leads diversity, warrants, and equity simultaneously. Sound-first mapping remains close on diversity and equity. Sight-first listing trails despite excellent sight recall.\n\nImage order recall separates the protocols most sharply. Paired audit scores 4.8 because pairs are rehearsed explicitly. Sound-first mapping scores 4.2 through ordered listening. Sight-first listing scores 3.4 because sounds arrive late. Order is not a memory trick added afterwards. Order is the poem's argument about waking.\n\nSound recall reveals what sight-first debate suppresses. Students remember shutters and brakes when sounds open discussion. They forget those sounds when panorama dominates first. Schafer's soundscape claim gains classroom form here [3]. Listening first makes the acoustic city memorable. Description first turns noise into disposable background.\n\nSight recall shows the opposite, narrower advantage. Sight-first students name windows, roofs, and avenues precisely. Their visual inventory is rich and confident. But richness without sequence misplaces those sights. A window remembered before its kettle loses meaning. Precision about objects cannot replace relation between objects.\n\nInterpretation diversity widens when sounds lead or pair. Sound-first mapping scores 4.3 on diversity. Paired audit scores 4.6, the widest range. Sight-first listing scores only 3.1. Heard dawns multiply because labour memories differ. Seen dawns converge toward postcard descriptions quickly.\n\nWarrant quality follows the same gradient. Paired audit scores 4.7 because claims cite linked pairs. Sound-first mapping scores 3.9 with looser line references. Sight-first listing scores 3.6 despite vivid description. Appraisal strengthens interpretation when evidence is located [8]. Sequence gives appraisal an address to cite.\n\nTurn equity improves when entry points multiply. Paired audit scores 4.4 across twenty-eight invented students. Sound-first mapping scores 4.1 with broader participation. Sight-first listing scores 3.0 and narrows speakers. Distinct speakers rise from eight to thirteen. Protocol design quietly redistributes literary authority.\n\nDiscussion counts corroborate the scale pattern. Comments rise from eighteen to twenty-six to thirty-one. Questions rise from seven to twelve to fifteen. Rereading requests rise from three to six to nine. Students return to lines when sequence is contested. Contestation, properly warranted, is productive literary work.\n\nUnseen poetry teaching likewise benefits from attention to sound. Thomas links voicing, accent, and listening in poetry classrooms [11]. Hearing a poem aloud changes what analysis can notice. Our dawn debate extends that insight to image order. Sound is not performance garnish after interpretation. Sound is evidence before interpretation begins.\n\nRhythm helps explain why paired sequence feels convincing. Lefebvre treats everyday rhythms as social and spatial knowledge [12]. Dawn pairs enact a rhythm of anticipation and confirmation. Shutter, then bakery light; brake, then bus. The city wakes in beats students can track. Tracking beats turns atmosphere into argument.\n\nRival readings remain possible inside the paired protocol. One student hears hope in kettles and shutters. Another hears exhaustion in brooms before sunrise. Both must cite the same sound-sight pairs. Diversity survives because warrants discipline disagreement. The poem stays open without becoming arbitrary.\n\nClassroom poetry communication research supports that balance. Martins Neto emphasises interpretation through genuine peer interaction [9]. Paired audit gives interaction a repeatable textual routine. Students challenge pairs, not persons or tastes. Challenge becomes safer when evidence is shared. Safety and rigour rise together in the model.\n\nLimitations must be stated without weakening the audit. Invented scores cannot prove real classroom effects. A different poem might privilege sight over sound. A class with hearing impairments needs adapted protocols. Translation could alter sound imagery and line order. The framework invites adaptation, not mechanical copying.\n\nTeachers can nevertheless use the audit tomorrow. Read the dawn poem twice, silently and aloud. Map sounds before naming any visible scene. Pair each sound with its following sight. Require warrants that cite order and wording. Close by asking whose dawn the sequence defended.\n\nPair-level examples clarify why warrants improved so much. Shutter then bakery light supports a labour reading. Brake then bus supports a departure reading. Kettle then kitchen window supports a domestic reading. Each claim can be checked in seconds. Checking speed keeps debate moving without shallowness.\n\nSound-first mapping produced the richest single-sense inventory. Students named eleven of twelve sounds correctly. Their dawn felt inhabited before it looked composed. Yet some sights drifted from their paired sounds. Richness without pairing still allowed misplacement. Order recall therefore lagged behind paired audit.\n\nSight-first listing produced the most polished descriptions. Students spoke fluently about roofs, avenues, and windows. Fluency, however, concealed missing workers and noises. Their city looked awake before anyone worked. That ideological slip is exactly what sequence exposes. Form criticism becomes social criticism through order.\n\nDiversity gains deserve careful interpretation here. More readings are not automatically better readings. Paired audit joined diversity to warrant quality. Readings multiplied while remaining answerable to lines. That conjunction is the model's central success. Plurality without arbitrariness is a literary good.\n\nEquity gains also need careful interpretation. Thirteen distinct speakers still leave fifteen silent. Paired audit improves distribution without perfecting it. Teachers should add written pair cards before speaking. Cards let silent students enter debate prepared. Protocol refinement can extend the framework further.\n\nRereading requests signal a changed relation to text. Nine requests under paired audit show productive doubt. Students wanted lines again, not teacher verdicts. That desire is a hallmark of literary reading [1]. Debate sent readers back to the poem. Returning to text beats winning the room.\n\nTalk opportunities explain part of that return [10]. When more students speak, more questions surface. Questions expose gaps that rereading can fill. Equity, curiosity, and evidence form a loop. Sight-first debate weakened every link in it. Paired audit strengthened the loop at each point.\n\nClassroom communication research predicts similar loops [9]. Peer justification forces precision about textual choices. Precision then invites further peer challenge. Dawn pairs give that cycle concrete objects. Abstract theme talk rarely sustains such cycles. Sequence supplies the missing concreteness.\n\nRhythm adds a bodily dimension to the loop [12]. Students tapped desks at shutter and brake lines. Anticipation became physical before it became verbal. Voicing and listening research supports that embodiment [11]. Debate protocols should not pretend bodies are absent. Dawn is heard in shoulders, breath, and posture.\n\nA final caution concerns transfer to other poems. Sound-before-sight is this poem's governing sequence. Another poem might govern through colour or memory. The audit transfers; the specific pairing may not. Teachers should identify each poem's ordering principle. That identification is itself a literary lesson.\n\nProtocol fidelity mattered in the invented transcripts. Sight-first students kept returning to panorama language. Sound-first students kept naming sources before scenes. Paired students kept saying before, then, and after. Those connectives signal sequence thinking in action. Grammar itself became evidence of protocol effects.\n\nConnectives also improved warrant quality measurably. Claims with before and after cited order explicitly. Claims without connectives relied on mood adjectives. The difference appeared across all three protocols. Teaching connectives may therefore teach interpretation. Small words carry large literary responsibilities.\n\nAssessment design should capture that responsibility fairly. Marking only theme statements rewards fluent generalisation. Marking sequence warrants rewards textual attention. Students deserve criteria matching the taught protocol. Paired audit supplies such criteria transparently. Assessment then reinforces reading rather than performance.\n\nNone of this makes sight an enemy of poetry. Sight recall remains a genuine literary achievement. The audit only refuses sight-first monopoly. Hearing first, then seeing, then pairing both. That rhythm mirrors how dawn actually arrives. Curriculum should honour the arrival it studies.\n\nFuture protocols could add a fourth, silence-first condition. Students would mark pauses before naming any image. Silence might sharpen anticipation beyond sound-first mapping. It might also frustrate readers needing concrete anchors. Testing that condition would refine the framework. Refinement is preferable to premature finality.\n\nDigital tools could support, but never replace, this audit. Audio timelines might visualise sound-sight succession clearly. Clickable pairs might speed warrant checking in class. Yet screens can also restore sight-first monopoly. Technology must serve sequence, not flatten it. The poem's order remains the senior partner.\n\nA last classroom image summarises the whole comparison. Under sight-first listing, students pointed at an imaginary skyline. Under sound-first mapping, they tilted heads toward imaginary shutters. Under paired audit, they moved fingers along printed lines. Pointing, tilting, and tracing are three reading bodies. Protocol choice literally shapes how literature is held."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Hearing the city before seeing it changes classroom debate. The objective was to audit sound-before-sight image sequence. A dawn city poem supplied the shared textual object. Three debate protocols organised attention in different orders. The method was a declared invented composite model. Therefore sequence emerged as a literary argument, not decoration.\n\nThe results show paired sequence audit leading overall. Its composite mean reached 4.57 on six scales. Sound-first mapping reached 4.15 with strong sound recall. Sight-first listing reached 3.42 despite leading sight recall. Image order recall, warrant quality, and turn equity favoured pairing. Interpretation diversity also widened under paired audit.\n\nSight recall alone should not govern poetry teaching. A vivid panorama can still misplace every sound. Sound recall alone should not govern either. Heard labour needs visible confirmation to complete pairs. Paired sequence joins hearing, seeing, and checking together. That joining is the novel contribution of this framework.\n\nClassroom debate becomes fairer when entry points multiply. More distinct speakers joined under paired sequence audit. More questions and rereading requests accompanied stronger warrants. Students challenged sound-sight pairs rather than classmates. Shared reading attention sustained disagreement without silencing it [1]. Equity and evidence reinforced each other throughout.\n\nThe dawn poem finally teaches a civic lesson. Cities wake through workers heard before they are seen. Shutters, brakes, kettles, and brooms announce that labour. Windows, avenues, and roofs confirm it afterwards. Sequence decides whether labour opens the poem. Teachers should make that decision visible and debatable.\n\nFuture work should test the audit with real consenting classes. Different poems, cities, languages, and hearing needs matter. Scores here are coding devices, not empirical measurements. The new framework nevertheless travels beyond one invented dawn. It asks who hears first, who sees first, and why. Therefore the contribution extends shared reading debate itself.\n\nImage sequence also redistributes whose knowledge counts. Students who know early work sounds gain authority. Students who describe scenery must still answer sequence. Authority follows evidence rather than fluency alone. That redistribution is pedagogically and literarily significant. Debate becomes a fairer test of reading.\n\nWarrant quality gives that fairness a visible standard. Claims cite sound, sight, order, and neighbouring lines. Challenges target pairs instead of persons. Revision becomes honourable rather than humiliating. Shared reading attention protects the process [1]. Rigour and kindness can share one protocol.\n\nThe objective, method, and results therefore align tightly. Objective: audit hearing before seeing at dawn. Method: compare three protocols in an invented composite. Results show pairing leading order, diversity, warrants, and equity. Conclusion: sequence is argument, not classroom decoration. Therefore teachers should audit sequence explicitly.\n\nEveryday sounds deserve that explicit attention in literature. Shutters, kettles, brakes, and brooms carry social meaning. Windows, avenues, and roofs answer those sounds. Poetry readers who pair them read more completely. The novel framework makes completeness teachable and checkable. Dawn, heard first, becomes shared knowledge.\n\nTeachers need not abandon favourite dawn poems either. Any short city poem can enter the audit. Map its sounds, pair its sights, test its warrants. Ask whose labour opens and whose view closes. The framework adapts while the questions endure. Original sequence work becomes ordinary good practice.\n\nSound before sight is finally a discipline of respect. Respect for workers heard before they are seen. Respect for students whose knowledge arrives through hearing. Respect for poems whose order argues quietly. Classroom debate can practise all three respects together. That practice is the contribution worth keeping.\n\nReaders who rebuild the audit should report adaptations honestly. Note poem length, class size, timing, and protocol fidelity. Note which scales moved and which resisted movement. Such reporting would turn one composite into shared method. Literature teaching grows through comparable, declared attempts. Dawn sequence offers a small, sturdy place to begin.\n\nHold the poem by its sequence, then, before judging it. Hear the shutter, find the bakery, test the claim. That small routine carries the article's whole argument. It respects dawn, workers, students, and textual order together."
+    }
+  ],
+  "slug": "dawn-city-poem-classroom-debate-sound-before-sight-image-sequence-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by debate protocol in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Sight-first listing",
+          "Sound-first mapping",
+          "Paired sequence audit"
+        ],
+        [
+          "Image order recall",
+          "3.4",
+          "4.2",
+          "4.8"
+        ],
+        [
+          "Sound recall",
+          "2.8",
+          "4.7",
+          "4.5"
+        ],
+        [
+          "Sight recall",
+          "4.6",
+          "3.7",
+          "4.4"
+        ],
+        [
+          "Interpretation diversity",
+          "3.1",
+          "4.3",
+          "4.6"
+        ],
+        [
+          "Warrant quality",
+          "3.6",
+          "3.9",
+          "4.7"
+        ],
+        [
+          "Turn equity",
+          "3.0",
+          "4.1",
+          "4.4"
+        ],
+        [
+          "Composite mean",
+          "3.42",
+          "4.15",
+          "4.57"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Discussion counts by debate protocol in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Sight-first listing",
+          "Sound-first mapping",
+          "Paired sequence audit"
+        ],
+        [
+          "Comments",
+          "18",
+          "26",
+          "31"
+        ],
+        [
+          "Questions",
+          "7",
+          "12",
+          "15"
+        ],
+        [
+          "Distinct speakers",
+          "8",
+          "11",
+          "13"
+        ],
+        [
+          "Rereading requests",
+          "3",
+          "6",
+          "9"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Hearing the City Before Seeing It: Sound-Before-Sight Image Sequence in a Classroom Debate on a Dawn Poem"
+}
