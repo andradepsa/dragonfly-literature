@@ -1,0 +1,242 @@
+{
+  "abstract": "Objective: this theoretical article examines reading in bed as a literary practice with two faces. The same chapter can close the day, quiet the mind and carry the reader toward sleep, or it can hold the eyes open long after the body has asked to stop. Method: the article synthesises a randomised trial of reading a book in bed, surveys of media used as a sleep aid, research on bedtime routines, narrative transportation and fiction as social simulation, and studies of evening light, phones, bedtime procrastination, pre-sleep arousal, stimulus control and habit formation. Results: the book itself is rarely the whole explanation. What matters is the meeting of text, light, place, timing and stopping rule. A familiar, moderately absorbing printed book read for a bounded time can work as a threshold ritual. A gripping plot, a bright screen, an open ended feed or a bed that has become an office works in the opposite direction. Conclusion: good night reading is not reading until exhaustion. It is choosing a book, a light and a last page that let the story loosen its hold, so that sleep can take the reader rather than the reader having to defeat the book.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Reading practices",
+    "Sleep and literature",
+    "Narrative transportation"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the article, selected the sources, wrote the text and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources discussed are published works cited in the reference list. No new dataset was created.",
+    "ethics": "This theoretical article analyses published scholarship and a general reading practice. No human participants, personal data or unpublished private material were involved.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Good night reading = trusted book, low light, bounded time and an easy stopping place.",
+    "A second day in bed = bright screen, open ended plot, social device and no stopping rule."
+  ],
+  "keywords": [
+    "reading in bed",
+    "sleep",
+    "fiction",
+    "narrative transportation",
+    "bedtime routine",
+    "print and screen"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2027-01-02T21:20:00Z",
+  "references": [
+    {
+      "authors": "Finucane, Elaine; O'Brien, Ann; Treweek, Shaun; Newell, John; Das, Kishor; Chapman, Sarah; Wicks, Paul; Galvin, Sandra; Healy, Patricia; Biesty, Linda; Gillies, Katie; Noel-Storr, Anna; Gardner, Heidi; O'Reilly, Mary Frances; Devane, Declan",
+      "database": "bmc",
+      "doi": "10.1186/s13063-021-05831-3",
+      "source": "Trials",
+      "source_site": "https://doi.org/10.1186/s13063-021-05831-3",
+      "title": "Does reading a book in bed make a difference to sleep in comparison to not reading a book in bed? The People's Trial: an online, pragmatic, randomised trial",
+      "year": 2021
+    },
+    {
+      "authors": "Exelmans, Liese; Van den Bulck, Jan",
+      "database": "taylor and francis",
+      "doi": "10.1080/15402002.2014.963582",
+      "source": "Behavioral Sleep Medicine",
+      "source_site": "https://doi.org/10.1080/15402002.2014.963582",
+      "title": "The Use of Media as a Sleep Aid in Adults",
+      "year": 2016
+    },
+    {
+      "authors": "Mindell, Jodi A.; Li, Albert M.; Sadeh, Avi; Kwon, Robert; Goh, Daniel Y. T.",
+      "database": "oxford university press",
+      "doi": "10.5665/sleep.4662",
+      "source": "Sleep",
+      "source_site": "https://doi.org/10.5665/sleep.4662",
+      "title": "Bedtime Routines for Young Children: A Dose-Dependent Association with Sleep Outcomes",
+      "year": 2015
+    },
+    {
+      "authors": "Green, Melanie C.; Brock, Timothy C.",
+      "database": "american psychological association",
+      "doi": "10.1037/0022-3514.79.5.701",
+      "source": "Journal of Personality and Social Psychology",
+      "source_site": "https://doi.org/10.1037/0022-3514.79.5.701",
+      "title": "The Role of Transportation in the Persuasiveness of Public Narratives",
+      "year": 2000
+    },
+    {
+      "authors": "Mar, Raymond A.; Oatley, Keith",
+      "database": "sage",
+      "doi": "10.1111/j.1745-6924.2008.00073.x",
+      "source": "Perspectives on Psychological Science",
+      "source_site": "https://doi.org/10.1111/j.1745-6924.2008.00073.x",
+      "title": "The Function of Fiction Is the Abstraction and Simulation of Social Experience",
+      "year": 2008
+    },
+    {
+      "authors": "Bal, P. Matthijs; Veltkamp, Martijn",
+      "database": "plos",
+      "doi": "10.1371/journal.pone.0055341",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0055341",
+      "title": "How Does Fiction Reading Influence Empathy? An Experimental Investigation on the Role of Emotional Transportation",
+      "year": 2013
+    },
+    {
+      "authors": "Kidd, David Comer; Castano, Emanuele",
+      "database": "aaas",
+      "doi": "10.1126/science.1239918",
+      "source": "Science",
+      "source_site": "https://doi.org/10.1126/science.1239918",
+      "title": "Reading Literary Fiction Improves Theory of Mind",
+      "year": 2013
+    },
+    {
+      "authors": "Chang, Anne-Marie; Aeschbach, Daniel; Duffy, Jeanne F.; Czeisler, Charles A.",
+      "database": "national academy of sciences",
+      "doi": "10.1073/pnas.1418490112",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "https://doi.org/10.1073/pnas.1418490112",
+      "title": "Evening Use of Light-Emitting eReaders Negatively Affects Sleep, Circadian Timing, and Next-Morning Alertness",
+      "year": 2015
+    },
+    {
+      "authors": "Gronli, Janne; Byrkjedal, Ida Kristiansen; Bjorvatn, Bjorn; Nodtvedt, Oystein; Hamre, Borge; Pallesen, Stale",
+      "database": "elsevier",
+      "doi": "10.1016/j.sleep.2016.02.006",
+      "source": "Sleep Medicine",
+      "source_site": "https://doi.org/10.1016/j.sleep.2016.02.006",
+      "title": "Reading from an iPad or from a Book in Bed: The Impact on Human Sleep. A Randomized Controlled Crossover Trial",
+      "year": 2016
+    },
+    {
+      "authors": "Chinoy, Evan D.; Duffy, Jeanne F.; Czeisler, Charles A.",
+      "database": "wiley",
+      "doi": "10.14814/phy2.13692",
+      "source": "Physiological Reports",
+      "source_site": "https://doi.org/10.14814/phy2.13692",
+      "title": "Unrestricted Evening Use of Light-Emitting Tablet Computers Delays Self-Selected Bedtime and Disrupts Circadian Timing and Alertness",
+      "year": 2018
+    },
+    {
+      "authors": "Exelmans, Liese; Van den Bulck, Jan",
+      "database": "elsevier",
+      "doi": "10.1016/j.socscimed.2015.11.037",
+      "source": "Social Science and Medicine",
+      "source_site": "https://doi.org/10.1016/j.socscimed.2015.11.037",
+      "title": "Bedtime Mobile Phone Use and Sleep in Adults",
+      "year": 2016
+    },
+    {
+      "authors": "Kroese, Floor M.; De Ridder, Denise T. D.; Evers, Catharine; Adriaanse, Marieke A.",
+      "database": "frontiers",
+      "doi": "10.3389/fpsyg.2014.00611",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://doi.org/10.3389/fpsyg.2014.00611",
+      "title": "Bedtime Procrastination: Introducing a New Area of Procrastination",
+      "year": 2014
+    },
+    {
+      "authors": "Exelmans, Liese; Van den Bulck, Jan",
+      "database": "american academy of sleep medicine",
+      "doi": "10.5664/jcsm.6704",
+      "source": "Journal of Clinical Sleep Medicine",
+      "source_site": "https://doi.org/10.5664/jcsm.6704",
+      "title": "Binge Viewing, Sleep, and the Role of Pre-Sleep Arousal",
+      "year": 2017
+    },
+    {
+      "authors": "Edinger, Jack D.; Arnedt, J. Todd; Bertisch, Suzanne M.; Carney, Colleen E.; Harrington, John J.; Lichstein, Kenneth L.; Sateia, Michael J.; Troxel, Wendy M.; Zhou, Eric S.; Kazmi, Uzma; Heald, Jonathan L.; Martin, Jennifer L.",
+      "database": "american academy of sleep medicine",
+      "doi": "10.5664/jcsm.8986",
+      "source": "Journal of Clinical Sleep Medicine",
+      "source_site": "https://doi.org/10.5664/jcsm.8986",
+      "title": "Behavioral and Psychological Treatments for Chronic Insomnia Disorder in Adults: An American Academy of Sleep Medicine Clinical Practice Guideline",
+      "year": 2021
+    },
+    {
+      "authors": "Lally, Phillippa; van Jaarsveld, Cornelia H. M.; Potts, Henry W. W.; Wardle, Jane",
+      "database": "wiley",
+      "doi": "10.1002/ejsp.674",
+      "source": "European Journal of Social Psychology",
+      "source_site": "https://doi.org/10.1002/ejsp.674",
+      "title": "How Are Habits Formed: Modelling Habit Formation in the Real World",
+      "year": 2010
+    },
+    {
+      "authors": "Delgado, Pablo; Vargas, Cristina; Ackerman, Rakefet; Salmeron, Ladislao",
+      "database": "elsevier",
+      "doi": "10.1016/j.edurev.2018.09.003",
+      "source": "Educational Research Review",
+      "source_site": "https://doi.org/10.1016/j.edurev.2018.09.003",
+      "title": "Don't Throw Away Your Printed Books: A Meta-Analysis on the Effects of Reading Media on Reading Comprehension",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "There is a particular defeat known to many readers. The lamp is low, the house is quiet, the body is tired, and the intention is modest: ten pages, perhaps twenty, and then sleep. Two hours later the eyes are burning, the neck aches from the pillow, and the reader is still bargaining. One more chapter. One more scene. Just until the letter is opened, the train arrives, the murderer is named. The book has done exactly what a good book is meant to do. It has made another world more present than the room. At midnight, that triumph becomes a problem.\n\nThe opposite experience is just as familiar. A reader opens a familiar novel, a volume of poems, a slow memoir or a story read many times before, and within a few pages the day begins to recede. Sentences become a kind of breathing. The eyes move, but the mind stops rehearsing messages, bills, arguments and unfinished tasks. The book is put down half remembered, the lamp goes out, and sleep arrives without a struggle. In the morning the reader may not recall the last paragraph. That forgetting is not a failure of reading. It is the sign that reading has handed the mind over to something else.\n\nThese two experiences explain why simple advice about books and sleep so often sounds wrong. One person swears that reading in bed is the only reliable way to fall asleep. Another swears that a novel at night is a guarantee of being awake until two in the morning. A clinician may warn that the bed should be kept for sleep, while a parent remembers that a story was the centre of childhood bedtime for years. Each claim can be true, because each describes a different meeting between a text and a tired person. The question is not whether reading belongs in bed in the abstract. The question is which book, in which light, at which hour, for how long, and with what rule for stopping.\n\nThis article treats night reading as a literary practice before it treats it as a health habit. That order matters. A book is not a pill, a warm drink or a relaxation recording, even when it is used in the same half hour. It has plot, voice, rhythm, difficulty, memory and desire. It can console because a known narrator is present again. It can excite because an unknown outcome is pulling the reader forward. It can bore in a useful way, or bore in an irritating way that sends the hand toward a phone. Any account that reduces the last book of the day to screen time or to minutes of exposure misses the reason readers choose it and the reason it sometimes refuses to let them go.\n\nThe evidence, read carefully, supports this more literary view. In a large online randomised trial designed with members of the public, adults asked to read a book in bed for fifteen to thirty minutes before sleep for seven nights reported improved sleep more often than adults asked not to read in bed [1]. The result was modest, self reported and open to expectation effects, and more readers than non readers dropped out. Still, it is important because it tested the ordinary practice rather than a laboratory substitute. It suggests that, for many adults, a book in bed is not an enemy of sleep. It can be part of how sleep is reached.\n\nSurvey evidence adds a necessary complication. In a sample of adults aged eighteen to ninety four, books were the most commonly reported medium used as a sleep aid, ahead of television, music, the internet and videogames [2]. Yet using media as a sleep aid was also associated with poorer reported sleep quality and greater fatigue. That pairing should not be read as a simple contradiction. People who sleep badly are more likely to reach for help at night, so the aid can be a sign of the problem as well as a response to it. A book on the pillow may mean a settled ritual. It may also mean a person lying awake, searching for anything that will quiet the mind. The object is the same. The situation is not.\n\nThe argument developed here is that night reading works when it is a threshold and fails when it becomes a second day. As a threshold, it is bounded, dim, familiar enough to enter without effort, absorbing enough to displace rumination, and easy to leave. As a second day, it is bright, open ended, socially connected, plot driven in a way that punishes stopping, or tied to work and news. The difference is not between literature and distraction in the abstract. A great novel can be the wrong book at midnight. A modest reread can be exactly right. The art of reading in bed is therefore an art of choosing and stopping, and it deserves the same seriousness that readers give to choosing what to read at all."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The first idea needed is that of a routine. Long before adults argue about novels and insomnia, children learn that the day ends through a sequence. Bath, teeth, pyjamas, story, song, light out. The story is rarely only a story. It is a signal repeated until the body recognises it. In a large international survey of mothers of more than ten thousand children aged nought to five, a consistent bedtime routine was associated with earlier bedtimes, shorter time to fall asleep, fewer night wakings and longer sleep, with better outcomes as the routine happened on more nights each week [3]. The study was cross sectional and based on parent report, so it cannot prove that the routine caused the sleep. It does show the pattern that every parent recognises: repetition turns an activity into a cue.\n\nAdult night reading often preserves that childhood structure in a private form. The same side of the bed, the same lamp, the same kind of book, the same approximate number of pages. The content changes, but the frame repeats. This is one reason a familiar genre can be more soporific than a worthy new book. The reader is not only following sentences. The reader is re-entering a known posture toward the world, in which nothing is required except attention that is allowed to fade. The ritual says that the day has been closed by someone else, by the author, for a while.\n\nThe second idea is transportation. Narrative theory in psychology describes transportation as absorption into a story, joining imagery, feeling and attentional focus [4]. A transported reader pictures the scene, cares about the people in it, and loses some awareness of the room. That loss of awareness is precisely what the sleepless reader wants, provided it is gentle. Rumination is also a form of absorption, but it is absorption in the self at its most repetitive: the message that should not have been sent, the meeting tomorrow, the pain that might mean something. A story offers a rival absorption. It gives the mind other people, another place and a sequence that is not the reader's responsibility.\n\nFiction is especially suited to this rivalry because it simulates social life. Mar and Oatley argue that literary narratives abstract and compress the social world and let readers enact it from inside [5]. At night, that simulation has a double edge. A calm social world can settle the reader by company without demand. No one in the book needs an answer. The characters suffer, choose, misunderstand and reconcile while the reader is allowed to witness rather than act. But a tense social world can do the opposite. Betrayal, danger, humiliation and unresolved desire are not neutral contents for a tired nervous system. They invite the reader to keep simulating after the book is closed, in the dark, with no new page to resolve the scene.\n\nResearch on fiction and empathy shows that absorption is not a weak effect. Bal and Veltkamp found that fiction reading changed empathy over a week only when readers were emotionally transported into the story; without transportation, empathy could fall rather than rise [6]. Kidd and Castano reported that reading literary fiction temporarily improved performance on theory of mind tests compared with popular fiction, nonfiction or nothing, although later work has debated the size and reliability of that effect [7]. For night reading, the exact size matters less than the direction of the lesson. A book that truly engages the reader does not switch off when the cover closes. It continues in feeling and inference. That continuation is a gift at seven in the evening. At midnight it may be the reason the reader is still awake, thinking about a fictional person's choice as if it were a family problem.\n\nThis helps explain the special place of rereading, series fiction, detective stories with a known detective, historical novels with a steady pace, essays, poems and memoirs of ordinary life on the nightstand. Such books offer transportation with a ceiling. The world is absorbing, but its surprises are limited. The reader knows the voice, trusts the author, and can predict the emotional weather. By contrast, a new thriller, a harrowing memoir, a novel of ideas that argues with the reader, or a book connected to the reader's own work may be excellent and still be badly placed. Night reading is not a ranking of literary value. It is a matching of arousal to hour.\n\nThe third idea is light. A printed page reflects the light in the room. A tablet, phone or light emitting reader adds light of its own, often rich in short wavelengths to which the circadian system is sensitive. Chang and colleagues compared reading a light emitting electronic book with reading a printed book in dim light for about four hours before bedtime over five evenings [8]. The electronic book condition reduced evening sleepiness, suppressed melatonin, delayed circadian timing, lengthened the time to fall asleep and reduced next morning alertness. Four hours is longer than most bedtime reading, and the participants were young adults in a controlled setting. The study should not be turned into a claim that ten minutes on a dim reader ruins the night. It does establish that the surface matters, not only the story.\n\nA smaller crossover study brought the question closer to the bed itself. Sixteen students read a story for thirty minutes in bed from an iPad or from a book, with sleep recorded at home [9]. Illumination was higher with the iPad, subjective sleepiness fell, and the dynamics of slow wave activity were delayed by about thirty minutes, although sleep timing and time to fall asleep did not differ between conditions. The result is a useful warning against both panic and dismissal. A tablet story is not the same event as a printed story, even when the words are identical. Yet the difference may appear first in sleepiness and brain activity rather than in a dramatic inability to sleep.\n\nWhen bedtime itself is free to move, the effect becomes easier to see. Chinoy, Duffy and Czeisler allowed nine adults to choose their bedtimes while wake time stayed fixed, comparing evenings of unrestricted tablet use with evenings of printed material [10]. On tablet evenings, chosen bedtime and sleep onset were about half an hour later, melatonin was more suppressed and its onset was later, and morning alertness was lower. The sample was very small. The design, however, captures a common domestic truth. A device does not only emit light. It makes staying up feel easier, later and less costly than it will feel at seven in the morning.\n\nThe phone intensifies every part of that problem because it is not only a reading surface. It is a mailbox, a newsroom, a shop, a game, a camera and a room full of other people's urgency. Exelmans and Van den Bulck found that bedtime mobile phone use in adults predicted later rise time, higher insomnia scores and more fatigue, and that messages or calls after lights out were linked with longer time to fall asleep, worse sleep efficiency, more disturbance and more daytime dysfunction [11]. A novel on a phone therefore carries a risk that has little to do with the novel. The chapter ends, and the device offers a brighter, shorter and more social text. The reader who intended to read becomes a reader of notifications.\n\nThe fourth idea is delay. Kroese and colleagues introduced bedtime procrastination as failing to go to bed at the intended time when no external circumstance prevents it [12]. The concept is valuable for readers because it separates tiredness from stopping. A person can be exhausted and still delay, not from ignorance but because the evening feels like the only unowned time in the day. Reading can serve that feeling honourably. It can also disguise it. The reader says that the book is helping sleep while using the book to postpone sleep. The test is not the intention stated at ten o'clock. The test is the pattern over weeks: bedtime drifting later, pages increasing, morning becoming harder, and the last chapter always arriving after the hour that was meant to be final.\n\nArousal is the fifth idea. In research on binge viewing, more frequent viewing of multiple episodes was associated with poorer sleep quality, fatigue and insomnia symptoms, and cognitive pre-sleep arousal explained the relationship [13]. The medium was television, but the mechanism translates directly to serial fiction. A cliffhanger is a machine for producing cognitive arousal. It leaves a question open at the exact moment when the mind needs questions to close. Chapter endings in popular fiction are often designed to prevent the reader from stopping. That design is not a flaw. It is craft. The reader who takes such a book to bed should not be surprised when craft wins against fatigue.\n\nTaken together, these ideas replace a single question with five smaller ones. Is the reading part of a repeated routine or an improvised rescue? Does the story absorb without agitating? How much light reaches the eyes, and from what surface? Does the device bring other demands into the bed? Does the book help the reader stop, or does it reward delay? A night book that passes those tests can be a threshold. A night book that fails several of them becomes a second day, brightly lit and emotionally busy, conducted horizontally."
+    },
+    {
+      "title": "Approach",
+      "text": "This is a theoretical article, and its method is synthesis rather than experiment. It brings together kinds of evidence that are usually kept apart. Sleep research can say whether a practice is associated with latency, melatonin, fatigue or reported quality. Reading research can say why a story holds attention, changes feeling and continues after the page. Literary reflection can name what readers actually do with books at night: choose by mood, reread for company, skip, doze, wake, find the place again, and judge a book partly by whether it can be left.\n\nThe synthesis follows three rules. First, no single study is treated as a verdict on all night reading. The randomised trial of reading in bed [1] tested a bounded practice for seven nights. The survey of media as a sleep aid [2] described people who already had reasons to seek help. The light studies [8][9][10] isolated surfaces and timing under controlled conditions. Each answers a different question. Putting them together requires care about dose, population and outcome. A result about four hours on a bright device does not settle the effect of twenty minutes with a printed poem. A result about reported improvement over one week does not prove that every novel belongs on every pillow.\n\nSecond, the article distinguishes the bed as a place from the hour before sleep as a time. Clinical guidance for chronic insomnia recommends multicomponent cognitive behavioural therapy and includes stimulus control among the supported behavioural treatments [14]. In its strict form, stimulus control teaches the patient to use the bed for sleep and sex, to go to bed when sleepy, and to get up if sleep does not come, so that the bed stops being associated with wakeful frustration. That guidance is aimed at people whose sleep is persistently broken. It should not be quoted as a universal ban on a healthy reader enjoying twenty pages. At the same time, it identifies a real risk. If the bed becomes the place where a person lies awake for hours, reading, scrolling, worrying and watching the clock, the association can turn against sleep.\n\nThird, the article treats habit as a design problem rather than a moral one. Habit research shows that a behaviour repeated in a stable context becomes more automatic over time, with wide variation between people and behaviours [15]. Lally and colleagues found a median of sixty six days to reach most of the way toward a personal plateau of automaticity for chosen daily health behaviours, with a range from eighteen to two hundred and fifty four days. Night reading does not need sixty six days of discipline to be useful. The lesson is simpler. Cues matter. A book placed on the pillow, a lamp with one warm setting, a phone charging outside the room and a fixed number of pages will do more than a nightly act of willpower against a cliffhanger.\n\nThe comparisons used in the discussion are therefore practical rather than purist. Printed book against light emitting device. Familiar book against new and gripping book. Bounded chapter against open ended feed. Reading in bed against reading in a chair and then moving to bed. Reading to become sleepy against reading to avoid the end of the day. In each pair, the article asks what changes for attention, light, arousal and stopping. It also asks what is lost. A rule that protects sleep by removing all pleasure from the last hour may fail because no one keeps it. A rule that protects pleasure by ignoring morning fatigue may fail in the other direction. The aim is a practice a reader can repeat without self deception.\n\nOne limit should be stated plainly. This article does not diagnose insomnia and does not replace clinical care. A person who regularly cannot fall asleep, wakes unrefreshed, snores heavily, stops breathing in sleep, or feels unsafe from daytime sleepiness needs medical assessment rather than a better choice of novel. The literary question begins after that boundary. For readers whose sleep is broadly intact but whose evenings are crowded, wired or lonely, the choice of last book can make a real difference to how the day ends."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The most useful distinction is between a book that lowers the temperature of the mind and a book that raises it. Lowering does not mean dull. A dull book can irritate, and irritation sends the reader to a phone for relief. The right night book has enough movement to hold attention and enough predictability to let attention soften. Its sentences may be beautiful, but they do not demand note taking. Its people may suffer, but not in a way that mirrors the reader's current crisis too closely. Its chapters end at resting places rather than on a knife edge. Above all, it can be left in the middle without a feeling of theft.\n\nReaders already know this taxonomy in practice, even if they do not name it. There is the book for the train, the book for the desk, the book for holiday mornings and the book for bed. The bed book is often older than the reader's current taste. It may be a childhood favourite whose plot is known by heart, a detective series in which order is restored, a historical novel with long descriptive passages, a book of essays that can be entered anywhere, or poetry that asks for slowness rather than progress. Such choices are sometimes treated as a guilty lowering of standards. They are better understood as expertise. The reader has learned which forms of attention are compatible with sleep.\n\nRereading deserves special defence here. In the daytime, rereading can be study, love or return. At night, it has an additional virtue: the unknown has been removed. The reader can enjoy voice and scene without needing to know what happens next, because what happens next is already known and therefore cannot bargain. The same is true of a book read so slowly that only a few pages are taken each night. Progress becomes almost irrelevant. The book becomes a place visited briefly, like a garden before dark, rather than a road that must be finished.\n\nThe printed book has advantages in this setting that are partly physical and partly moral. It has weight, edges and a visible remainder. The reader can see the bookmark move and can decide that the remaining pages belong to tomorrow. It does not light the face, offer messages, or turn a chapter ending into a shop window. Delgado and colleagues, in a meta-analysis of paper and screen reading, found a small comprehension advantage for paper overall, larger under time pressure and for informational texts, and absent for narrative texts alone [16]. Night fiction is usually self paced narrative, so comprehension is not the main issue. The relevant advantage is simpler: paper ends. A printed book contains one text and then stops. A connected device contains every text and therefore never quite stops.\n\nThat does not make every electronic reader a mistake. A dedicated reader with a dim, warm front light, no notifications and a fixed sleep timer is a different object from a phone. For readers with poor eyesight, adjustable type may be the difference between reading and not reading. For travellers, a library in one thin device may preserve the ritual when paper is impossible. The question is whether the device has been domesticated for the night. Brightness low, colour warm where possible, notifications off, no browser within easy reach, and a book chosen for the hour rather than for excitement. Technology is not condemned by being technology. It is judged by whether it knows how to become quiet.\n\nThe phone is harder to domesticate because its social meaning follows it into bed. Even face down, it represents the possibility of being needed, judged, amused or alarmed. The research on bedtime phone use [11] and on unrestricted tablet evenings [10] points in the same direction: later bedtimes, later sleep, more fatigue. A reader who reads novels on a phone is therefore fighting on two fronts, against the plot and against the device. Some readers win that fight with airplane mode and a reading application that hides everything else. Many do not. Honesty about past behaviour is a better guide than optimism about tonight.\n\nPlace matters as much as surface. Reading in bed is intimate and convenient, especially in cold rooms, small homes, shared housing or illness. It also risks turning the bed into a theatre where wakefulness is normal. Reading in a chair, then moving to bed when sleepy, protects the association between bed and sleep and gives the body a small ceremony of transition. The chair solution is closer to stimulus control [14] and may suit readers who lie awake after reading. The bed solution may suit readers who fall asleep reliably within a short, bounded period and who would not read at all if they had to sit up in another room. The evidence from the reading trial [1] shows that reading in bed can help some adults. The clinical literature shows why it can harm others. The difference is the pattern, not the postcode of the pillow.\n\nTiming is the quiet variable in almost every argument about night reading. Twenty minutes that end at the usual bedtime are different from twenty minutes that begin at the usual bedtime. A reader who wants the benefit without the delay should move the start earlier rather than promise to stop sooner. This is the practical answer to bedtime procrastination [12]. If the book is the reward for finishing the day, let it begin before the day is supposed to end. If it begins after the intended hour of sleep, it is already borrowing from the morning, however calm the prose may be.\n\nStopping rules work best when they are external and slightly crude. One chapter. Twenty pages. Until the bookmark reaches the ribbon. Until the eyes close twice. Until the timer dims the lamp. Such rules sound unliterary, but they protect literature from becoming an opponent. A chapter based rule fails with very long chapters or with authors who end every chapter on a revelation. A page rule fails when the reader negotiates. A sleepiness rule fails when the plot overrides the body. Combining two signals is stronger: a page limit and permission to stop earlier when sleepy. The reader is then not required to choose between loyalty to the book and loyalty to sleep. The rule has chosen in advance.\n\nGenre is a stopping technology too. Short stories, essays, poems, letters, nature writing and episodic memoirs offer natural exits. A novel with short chapters offers many doors, some of which will be used to leave and some to continue. A novel with no chapter breaks is a corridor. Thrillers, horror and some romance and fantasy series are built to make the next unit feel necessary. That necessity can be enjoyed earlier in the evening or on a morning with no alarm. At night, the reader should ask not only whether the book is good, but whether its goodness depends on not stopping. If it does, it is asking for a different hour.\n\nThere is also the question of emotional residue. Bal and Veltkamp [6] and the debate around Kidd and Castano [7] remind us that fiction can leave the reader more open to other minds. Openness is not always restful. A novel about grief read after a bereavement may console by recognition or may reopen the exact room the reader needed to leave. A political novel may sharpen anger. A love story may awaken longing. None of these effects is a reason to avoid serious books. They are reasons to place them with care. The nightstand is not a syllabus. It is a small pharmacy of moods, and dosage includes timing.\n\nChildren's bedtime stories clarify the adult case by contrast. For a child, the story is usually chosen by another person, read aloud, bounded by the adult's voice and followed by a clear ending [3]. The child is not expected to resist the plot alone. Adults must perform both roles: the reader who wants more and the parent who closes the book. That inner division explains much of the comedy and guilt of night reading. The adult reader bargains like a child and then judges like a parent in the morning. A good ritual reduces the need for either role. The book, the light and the hour have already agreed on the ending.\n\nShared beds add another negotiation. One reader's lamp is another person's dawn. One reader's gripping novel leads to whispered apologies, page turning, laughter and the light staying on. Couples solve this with book lights, separate blankets, reading in another room, or a shared decision that the last half hour belongs to parallel quiet. The literary point is that night reading is rarely as solitary as it looks. It affects the sleep of the person beside the reader and the mood of the household in the morning. A practice that requires another person to endure brightness and delay is not a private ritual. It is a small domestic policy.\n\nIllness, pain, anxiety and shift work complicate the picture further. For a person awake at three in the morning, a familiar book in dim light may be kinder than lying in the dark rehearsing fear. Stimulus control would often advise getting up to a quiet place until sleepy [14], and that advice should be taken seriously when insomnia is persistent. Yet the existence of a clinical rule does not make every night waking a failure. Sometimes reading is how a person waits for sleep without panic. The distinction is between reading as a bridge back to sleep and reading as a way to fill the whole night with wakefulness. Duration and light decide much of that difference.\n\nThe strongest case for reading in bed is not that it is a treatment. It is that it gives the end of the day a form. Modern evenings often dissolve rather than conclude: work messages, news, video, chores, scrolling, half attention. A book imposes sequence. It has a place where the reader stopped yesterday and a place where the reader will stop tonight. It asks for one kind of attention at a time. In a culture of interruption, that singleness can feel like rest even before sleep begins. The story carries the reader out of the day's fragments into a made world with its own order. If the order is gentle enough, sleep can follow as the next chapter that no one has to read.\n\nThe strongest case against reading in bed is equally literary. A book can be too alive. It can make the reader's own life feel thin, urgent or unresolved by comparison. It can turn rest into appetite. The very transportation that displaces rumination [4] can displace sleep. The simulation that deepens empathy [5] can keep the social mind running. The chapter ending that proves the author's skill can defeat the reader's intention. To admit this is not to betray literature. It is to respect its power enough not to use it carelessly at the hour when power should be laid down.\n\nA practical night reading practice can therefore be stated without puritanism. Choose a book whose emotional weather is known or trusted. Prefer print or a quiet dedicated reader. Keep light low and warm. Begin early enough that stopping does not require heroism. Set a page or time limit before opening the book. Keep the phone outside the bed and preferably outside the room. If sleep does not come after reading, or if wakefulness in bed becomes a pattern, move reading to a chair and seek proper advice if the problem persists. Judge the practice by mornings over two weeks, not by intentions on one night. If the book repeatedly steals sleep, change the book or the hour before blaming the reader.\n\nThis practice also protects reading itself. A book blamed for exhaustion becomes associated with guilt. A reader who repeatedly falls asleep over a demanding novel may conclude that the novel is boring or that concentration has been lost. In fact the match was wrong. The same book at a desk in the morning might be lucid and moving. Night reading should not be the court in which difficult literature is tried. It is a different room in the house of reading, with lower light and a narrower door. Some books belong there. Others should be visited earlier, with both eyes open."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Reading in bed is neither a harmless habit to be praised in general nor a bad habit to be corrected in general. It is a meeting between a made world and a tired mind. When the book is bounded, dimly lit, emotionally trusted and easy to leave, it can close the day better than scrolling, worrying or watching the clock. The trial evidence that reading in bed improved reported sleep for more adults than not reading [1], the childhood evidence for routine [3], and the theory of transportation [4] all point toward that possibility.\n\nWhen the book is gripping beyond the reader's intention, carried on a bright and social device, begun after bedtime or used to delay the end of the day, the same practice turns against sleep. Evening light studies [8][10], phone research [11], bedtime procrastination [12] and pre-sleep arousal [13] describe different parts of that failure. Clinical stimulus control [14] adds the warning that the bed itself can learn wakefulness.\n\nThe mature reader therefore does not ask only what to read next. The mature reader asks what should be read last. That question honours both literature and sleep. It refuses to make the book a sedative and refuses to make sleep an enemy of pleasure. The last page of the night should not have to be won from the book by exhaustion. It should be a page the reader can close with gratitude, leaving the story alive for tomorrow and letting the dark do its own work."
+    }
+  ],
+  "slug": "reading-in-bed-last-book-night-sleep-stopping-well",
+  "tables": [
+    {
+      "caption": "Table 1. Night reading as threshold or as second day, separated by book, light, place and stopping rule.",
+      "rows": [
+        [
+          "Feature",
+          "Threshold reading",
+          "Second day reading"
+        ],
+        [
+          "Book",
+          "Familiar, trusted, moderate arousal",
+          "New, gripping, cliffhanger driven"
+        ],
+        [
+          "Light and surface",
+          "Print or dim warm dedicated reader",
+          "Bright tablet or phone with notifications"
+        ],
+        [
+          "Time",
+          "Begins before bedtime, bounded pages",
+          "Begins at bedtime, open ended chapters"
+        ],
+        [
+          "Place",
+          "Bed for reliable sleepers, chair if wakeful",
+          "Bed used for hours of wakefulness"
+        ],
+        [
+          "Morning test",
+          "Sleep and waking feel steadier",
+          "Bedtime drifts and fatigue grows"
+        ]
+      ],
+      "source": "Author analysis based on the synthesis developed in this article."
+    }
+  ],
+  "title": "Reading in Bed: The Last Book of the Night, Sleep and the Art of Stopping Well"
+}
