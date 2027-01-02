@@ -1,0 +1,291 @@
+{
+  "abstract": "The objective of this article is to examine who should speak the ticket number in an invented jogral about a bank queue created by a school theatre class. The method is a theoretical comparison of three voice allocations inside one declared invented script: clerk solo, full chorus unison, and ticket holder voice answered by a chorus echo. Six literary scales code fairness legibility, waiting tension, collective dignity, individual audibility, humour without cruelty, and refrain memorability. The result shows the holder echo version scoring highest, with a composite mean of 4.35 against 3.85 for full chorus and 3.37 for clerk solo. Full unison raises tension and memorability but lowers individual audibility and fairness legibility. The conclusion is that choral speaking should be judged by the distribution of consequential lines, not by volume alone. When the holder speaks first and the chorus echoes, order remains legible while the waiting person gains audible recognition. The scenario, script, performers, and scores are invented and declared as such, so the article offers a formal framework for rehearsal judgement rather than empirical evidence about real students or banks.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP054",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented bank queue jogral model and its coding rules are fully described in the article itself.",
+    "ethics": "The jogral, script, theatre class, bank, queue figures, tickets, performers, and scores in this article are invented constructions declared as such. No real student, teacher, bank, customer, or performance was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{clerk} = (4.7+3.1+2.8+3.4+3.0+3.2)/6 = 20.2/6 = 3.37",
+    "M_{chorus} = (3.5+4.4+4.2+2.1+4.3+4.6)/6 = 23.1/6 = 3.85",
+    "M_{echo} = (4.5+4.1+4.6+4.4+4.0+4.5)/6 = 26.1/6 = 4.35",
+    "D_{echo-clerk} = 4.35 - 3.37 = 0.98",
+    "D_{echo-chorus} = 4.35 - 3.85 = 0.50",
+    "D_{dignity} = 4.6 - 2.8 = 1.8",
+    "D_{audibility} = 4.4 - 2.1 = 2.3",
+    "D_{fairness} = 4.7 - 3.5 = 1.2"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "jogral",
+    "bank queue",
+    "choral speaking",
+    "ticket number",
+    "voice allocation",
+    "readers theatre"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:17:47Z",
+  "references": [
+    {
+      "authors": "Schwartz, Barry",
+      "database": "MLA International Bibliography",
+      "source": "University of Chicago Press",
+      "source_site": "www.mla.org",
+      "title": "Queuing and Waiting: Studies in the Social Organization of Access and Delay",
+      "url": "https://www.mla.org/",
+      "year": 1975
+    },
+    {
+      "authors": "Gasparini, Giovanni",
+      "database": "Crossref",
+      "source": "Time & Society",
+      "source_site": "doi.org",
+      "title": "On Waiting",
+      "url": "https://doi.org/10.1177/0961463X95004001002",
+      "year": 1995
+    },
+    {
+      "authors": "Milgram, Stanley; Liberty, Hilary J.; Toledo, Raymond; Wackenhut, Joyce",
+      "database": "Crossref",
+      "source": "Journal of Personality and Social Psychology",
+      "source_site": "doi.org",
+      "title": "Response to Intrusion into Waiting Lines",
+      "url": "https://doi.org/10.1037/0022-3514.51.4.683",
+      "year": 1986
+    },
+    {
+      "authors": "Coger, Leslie Irene; White, Melvin R.",
+      "database": "MLA International Bibliography",
+      "source": "Scott, Foresman and Company",
+      "source_site": "www.mla.org",
+      "title": "Readers Theatre Handbook: A Dramatic Approach to Literature",
+      "url": "https://www.mla.org/",
+      "year": 1967
+    },
+    {
+      "authors": "Young, Chase; Rasinski, Timothy",
+      "database": "Crossref",
+      "source": "The Reading Teacher",
+      "source_site": "doi.org",
+      "title": "Implementing Readers Theatre as an Approach to Classroom Fluency Instruction",
+      "url": "https://doi.org/10.1598/RT.63.1.1",
+      "year": 2009
+    },
+    {
+      "authors": "Martinez, Miriam; Roser, Nancy L.; Strecker, Susan",
+      "database": "MLA International Bibliography",
+      "source": "The Reading Teacher",
+      "source_site": "www.mla.org",
+      "title": "I Never Thought I Could Be a Star: A Readers Theatre Ticket to Fluency",
+      "url": "https://www.mla.org/",
+      "year": 1998
+    },
+    {
+      "authors": "Young, Chase; Stokes, Faida; Rasinski, Timothy",
+      "database": "Crossref",
+      "source": "The Reading Teacher",
+      "source_site": "doi.org",
+      "title": "Readers Theatre Plus Comprehension and Word Study",
+      "url": "https://doi.org/10.1002/trtr.1629",
+      "year": 2017
+    },
+    {
+      "authors": "Mastrothanasis, Konstantinos; Kladaki, Maria; Andreou, Aphrodite",
+      "database": "Crossref",
+      "source": "International Journal of Educational Research Open",
+      "source_site": "doi.org",
+      "title": "A Systematic Review and Meta-Analysis of the Readers' Theatre Impact on the Development of Reading Skills",
+      "url": "https://doi.org/10.1016/j.ijedro.2023.100243",
+      "year": 2023
+    },
+    {
+      "authors": "Ong, Walter J.",
+      "database": "MLA International Bibliography",
+      "source": "Routledge",
+      "source_site": "www.mla.org",
+      "title": "Orality and Literacy: The Technologizing of the Word",
+      "url": "https://www.mla.org/",
+      "year": 1982
+    },
+    {
+      "authors": "Finnegan, Ruth",
+      "database": "MLA International Bibliography",
+      "source": "Cambridge University Press",
+      "source_site": "www.mla.org",
+      "title": "Oral Poetry: Its Nature, Significance, and Social Context",
+      "url": "https://www.mla.org/",
+      "year": 1977
+    },
+    {
+      "authors": "Bakhtin, M. M.",
+      "database": "MLA International Bibliography",
+      "source": "University of Texas Press",
+      "source_site": "www.mla.org",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://www.mla.org/",
+      "year": 1981
+    },
+    {
+      "authors": "Boal, Augusto",
+      "database": "MLA International Bibliography",
+      "source": "Theatre Communications Group",
+      "source_site": "www.mla.org",
+      "title": "Theatre of the Oppressed",
+      "url": "https://www.mla.org/",
+      "year": 1985
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bank queue is already a small theatre of voices. One voice calls a number from behind glass. Many voices answer with a sigh, a murmur, or silence. A person rises, folds a paper ticket, and crosses the room. Everyone else recalculates the distance between their own number and the window. The scene has order, suspense, etiquette, and a refrain that nobody chose. It also has a strict rule about who may speak with authority. Only the institution calls. The waiting people mostly listen, compare, and endure.\n\nThis article examines an invented jogral about that queue. A jogral is a choral speaking piece in which a group divides a text among solo voices, small groups, and the full chorus. In the declared invented scenario, a school theatre class creates such a piece about a morning bank queue. The script, performers, branch, tickets, and scores are invented constructions. No real class, bank, customer, or performance was studied. The invention is stated plainly so that the literary question can be isolated. The question concerns one narrow decision inside the piece. Who should speak the ticket number when it is called?\n\nThree allocations of that call are compared. In the first version, one performer plays the clerk and speaks every number alone. In the second version, the whole chorus speaks every number in unison. In the third version, the performer holding the called ticket speaks the number, and the chorus echoes only that number. The words of the script do not change across the three versions. The queue figures, jokes, pauses, and closing lines remain the same. Only the ownership of the number call changes. That single change, this article argues, redistributes fairness, tension, dignity, and humour.\n\nWaiting is not empty time in the literature on queues. Schwartz treats queuing as a social organisation of access and delay, in which order expresses more than convenience [1]. Gasparini describes waiting as an interval between present and future that can carry meaning rather than mere blockage [2]. Milgram and colleagues showed that a waiting line defends its integrity as a social system when someone intrudes into it [3]. Those accounts help explain why a number call feels larger than information. The call confirms that the order still holds. It also reminds each listener that someone else has been released first.\n\nThe contribution of this article is a new framework for reading that call inside choral performance. The framework separates the number as information from the number as voice. As information, the number tells the room whose turn has arrived. As voice, it shows who is allowed to announce that arrival. A clerk's solo voice preserves institutional authority. A chorus in unison turns the announcement into collective pressure. A ticket holder's voice, answered by an echo, gives the called person one moment of audible presence. The article tests those differences through a declared invented model with explicit coding rules.\n\nThe stakes are literary before they are managerial. A jogral turns waiting people into speakers, which the real queue rarely permits. Yet the form can also reproduce the queue's hierarchy if one voice keeps every decisive line. Choral speaking promises shared breath, but shared breath is not the same as shared authority. The comparison therefore asks whether the chorus truly redistributes voice. It also asks whether unison can become another kind of command. Those questions matter for school theatre, where casting decisions often hide inside apparently technical choices.\n\nThe article proceeds in four movements. The theoretical background joins readers theatre, oral performance, dialogism, and participatory theatre. The approach defines the invented script, the three allocations, and six literary scales. The development and discussion reads the scores against close attention to refrain, echo, and silence. The conclusion states what the model can and cannot support. Throughout, the invented status of the scenario remains visible. The aim is not to report a classroom result. The aim is to make a small formal choice available for critical judgement.\n\nThe bank queue is a useful literary scene because almost everyone knows its choreography. People enter, take a ticket, scan the room, and choose a seat that faces the display. They pretend not to watch the numbers while watching nothing else. Small talk starts and dies when a call interrupts it. A bag on a chair becomes a claim. A sigh becomes a review of the institution. The jogral does not need to invent tension from nothing. It needs to arrange voices so that familiar tension becomes audible and judgeable.\n\nThat familiarity also creates a risk for school theatre. Students may play waiting people as caricatures because caricature gets quick laughter. The invented script resists that shortcut by giving each figure a task, a fear, and one useful act. The older neighbour is helped with a form. The complainer finally speaks, but to defend another person's place. The phone checker lends a charger cable. Such details keep dignity inside the comedy. They also prepare the echo, because the chorus has already learned to notice individuals before it answers a number."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Readers theatre offers the nearest established cousin of the jogral. Coger and White defined the form as a dramatic approach to literature in which voice, face, and body suggest action while the manuscript remains present [4]. That definition matters here because the bank queue needs almost no scenery. Chairs, tickets, and a called number can carry the scene. The audience imagines the glass, the counter, and the slow advance of bodies. A jogral extends that economy by dividing lines among solo, group, and chorus. The division itself becomes part of the meaning.\n\nResearch on readers theatre usually stresses fluency, expression, and motivation. Young and Rasinski present the form as classroom fluency instruction built on rehearsal for performance [5]. Martinez, Roser, and Strecker reported that repeated reading became purposeful when children prepared a script for an audience [6]. Young, Stokes, and Rasinski extended readers theatre toward comprehension and word study through gradual release of responsibility [7]. A systematic review and meta-analysis by Mastrothanasis, Kladaki, and Andreou found positive effects of readers theatre on reading skills and attitudes [8]. Those studies concern reading development more than queue politics. Still, they establish a relevant principle. Rehearsed voices gain confidence when a text gives them a reason to speak well.\n\nThe jogral adds a question that fluency research rarely asks. It asks not only whether each student reads expressively, but also who receives the lines that move the plot. In a queue script, the number call is the plot mechanism. Each call releases one figure and disappoints the rest. If the clerk speaks every call, the mechanism stays outside the waiting group. If the chorus speaks every call, the waiting group seems to operate the mechanism together. If the ticket holder speaks, the mechanism briefly passes into the hands of the person most affected. Casting the call is therefore an interpretation of power.\n\nOral performance theory deepens that point. Ong argues that oral expression is additive, aggregative, and participatory rather than detached [9]. A chorus speaking in unison can feel warm because breath and rhythm are shared. The same unison can also erase hesitation, accent, and dissent. Finnegan warns against treating oral poetry as a single style and insists on performance, audience, and social context [10]. Her caution prevents a simple celebration of the chorus. Collective voice is not automatically democratic. It must be examined in the arrangement of lines, pauses, and responses.\n\nBakhtin gives a vocabulary for that examination. In his account of dialogic discourse, a word carries the accents of previous speakers and anticipates an answer [11]. A ticket number is a minimal utterance, yet it is saturated with prior calls. The clerk's number sounds procedural. The chorus's number sounds like judgement or release. The holder's number sounds like self-recognition, especially when the chorus echoes it back. The digits do not change. Their social accent changes completely. That is why the model holds the script constant and varies only allocation.\n\nBoal's theatre of the oppressed supplies the participatory horizon. Boal challenged arrangements in which spectators remain passive while actors monopolise action [12]. A school jogral is not forum theatre, and this article does not claim that it is. The comparison is narrower. Boal helps name the difference between speaking together and deciding together. A chorus may speak loudly while still obeying a single institutional cue. Conversely, a quiet echo may acknowledge a person whom the queue had reduced to a number. Participation should therefore be judged by the distribution of consequential speech.\n\nQueue theory returns the discussion to fairness. Schwartz shows that access and delay are socially organised, so waiting time is never merely personal [1]. Gasparini shows that waiting joins a present state to an expected future [2]. Milgram and colleagues show that people defend line order even when formal enforcement is absent [3]. In the jogral, fairness must be audible. The audience should hear that numbers advance in order and that no figure jumps ahead without consequence. A version that gains warmth but loses order would fail the scene. A version that gains order but humiliates the waiting figures would also fail.\n\nHumour requires the same care. Queue humour often targets the person who sighs loudest, sleeps, or guards a place with a bag. In a school performance, laughter can easily slide toward mockery of age, poverty, accent, or confusion. The model therefore scores humour without cruelty as a separate scale. A funny call that makes the holder look foolish is not a success. A funny echo that lets the holder stand taller may be. The distinction follows from the dignity scale and from Boal's insistence on spectators becoming subjects [12].\n\nRefrain is the formal device that binds these concerns. The number call returns twelve times in the invented script. Repetition lets the audience learn the ritual and notice small variations. Ong's account of oral redundancy helps explain why the refrain aids memory [9]. Finnegan's attention to performance helps explain why identical words can land differently each time [10]. By the final calls, the audience should anticipate the number before it is spoken. That anticipation mirrors queue experience. Waiting people also listen for a pattern and measure themselves against it.\n\nSilence belongs to the refrain as well. After each call, the script leaves a short pause before the holder rises. In the clerk version, silence reads as obedience. In the chorus version, silence after unison can feel like a held breath. In the holder version, silence before the echo gives the holder a beat of recognition. Readers theatre research values prosody, including pause and phrasing, as part of expressive reading [5][8]. The model treats pause as a literary event rather than dead air. Who owns the silence matters almost as much as who owns the number.\n\nThe theoretical claim can now be stated compactly. Voice allocation in a jogral is a distribution of narrative authority. Solo, unison, and echo are not neutral delivery options. They encode different theories of the queue. The clerk solo encodes institutional order. Full unison encodes collective pressure. Holder voice with chorus echo encodes recognition inside order. The approach section turns that claim into a comparison that can be inspected, criticised, and revised.\n\nThe jogral tradition in Brazilian school and community settings adds a local resonance. Choral speaking there often marks civic dates, religious feasts, and school celebrations. A bank queue jogral turns that ceremonial form toward an ordinary weekday frustration. The contrast is productive. A form associated with solemn collective speech is asked to carry tickets, forms, and delayed service. The result can honour ordinary waiting instead of treating it as beneath literature. It can also expose how ceremony hides inside bureaucracy, since the number call already has ritual force.\n\nGenre expectations therefore pull in two directions. Ceremony favours unison, upright posture, and a single shared tempo. Queue realism favours interruption, muttering, and uneven attention. The three allocations negotiate that pull differently. Clerk solo keeps ceremony on the institution's side. Full unison transfers ceremony to the crowd. Holder echo splits ceremony between person and group. The split is the most interesting because it preserves formality while changing its beneficiary. The chorus still sounds composed, but its composure now protects the called person.\n\nProsody is the technical name for much of this negotiation. Pitch, pace, stress, and pause decide whether a number sounds like an order, a chant, or a name. The meta-analytic evidence likewise treats expressive oral reading as part of literacy, not decoration after decoding [8]. Young and Rasinski likewise build readers theatre around accuracy, automaticity, and prosody [5]. In the jogral, prosody carries social meaning. A falling tone from the clerk closes discussion. A level unison tone can sound like pressure. A holder's rising tone, answered by a soft echo, sounds like recognition seeking confirmation.\n\nThe body matters even when scenery is minimal. Coger and White allow face, voice, and body to suggest action in readers theatre [4]. In the queue piece, standing is the main action. Who stands, how quickly, and with whose vocal support tells the story. A holder who stands during a clerk call obeys. A holder who stands inside unison is carried. A holder who speaks, hears the echo, and then stands has been publicly received. Blocking and voice allocation cannot be separated. The model therefore scores the call together with the rise that follows it.\n\nA further distinction separates chorus as decoration from chorus as witness. Decorative chorus repeats lines for volume, colour, or ceremony. Witnessing chorus answers a specific person at a specific moment. The echo in this model is witnessing because it follows one holder and no other. It says, in effect, that the room has heard the turn arrive. That function resembles the social defence of line order described by Milgram and colleagues [3]. The group protects fairness not by shouting, but by confirming the right person.\n\nThis distinction also protects the jogral from a common school performance habit. Groups often receive lines that summarise feelings everyone already understands. Such lines are easy to stage and hard to remember. A witnessing echo has a job inside the plot. Remove it, and the holder stands unconfirmed. Keep it, and every call becomes a small public act. Finnegan's insistence on audience and social context supports that reading [10]. Meaning sits in the relation among speaker, answerers, and listeners, not in the digits alone."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical comparison of three allocations inside one declared invented jogral. The sample is a single invented script performed in three imagined versions. No students were observed, recorded, interviewed, or assessed. The data source is the model itself, described fully enough for another reader to rebuild it. This protocol follows the article's purpose, which is formal analysis rather than empirical claim. The analysis compares versions while holding text, cast size, and running time constant.\n\nThe invented script contains ninety-six spoken units and eighteen performers. Twelve units are ticket number calls. The remaining units are queue observations, small exchanges, and a closing chorus. Six queue figures carry recurring motifs. One guards a place with a shopping bag. One rehearses a complaint and loses courage. One helps an older neighbour read a form. One counts ceiling tiles to stay calm. One keeps checking a phone with no signal. One arrived early and still fears missing the call. The clerk is present as a function before being a character. That choice keeps attention on the call rather than on a villain.\n\nStep one of the procedure fixed the script and the call positions. Calls occur after short exchanges so that each release interrupts a small hope. The numbers advance in strict order, with one priority ticket explained early. That explanation prevents the priority call from reading as queue jumping. The criteria for a valid version were simple. Every number had to be audible, ordered, and attached to the correct holder. Any allocation that blurred the order would be rejected before scoring.\n\nStep two defined the three allocations. In the clerk solo version, one performer speaks all twelve calls from the side. The chorus speaks queue lines but never the numbers. In the full chorus version, all eighteen performers speak each call in unison. Solo queue lines remain with individual figures. In the holder echo version, the called figure speaks the number first. The chorus then echoes only the number, softly, before the holder rises. The echo is recognition, not a second command.\n\nStep three set the selection of scales. Six scales run from zero to five, with five as the strongest literary effect. Fairness legibility measures whether order and priority remain clear. Waiting tension measures whether delay stays felt rather than decorative. Collective dignity measures whether waiting people appear as persons, not obstacles. Individual audibility measures whether a single figure can be heard inside the group. Humour without cruelty measures laughter that does not depend on humiliation. Refrain memorability measures whether the call pattern stays in the ear after the piece ends.\n\nStep four applied the coding rules to each version. Scores were assigned by the author as a declared coding of the invented model. The review compared each scale against the same script moments. Particular attention went to the first call, the priority call, the midpoint false alarm, and the final call. Those four moments test establishment, fairness, disappointment, and release. A version could not receive a high fairness score if the priority call sounded like favouritism. A version could not receive a high dignity score if laughter required a figure to shrink.\n\nStep five checked internal consistency. Spoken units were counted again for each allocation. Solo units, chorus units, and echo units had to sum to ninety-six. Performers, lines, calls, and minutes had to remain equal across versions. Composite means were calculated from the six scales without weighting. Differences between versions were then read back against the script. That return to the text prevented the numbers from floating free of the scene.\n\nThe method has clear limits. Author coding of an invented model cannot prove how a real audience would respond. It cannot measure reading fluency gains of the kind reported in readers theatre studies [5][6][7]. It cannot show that students would prefer one allocation. What it can do is expose the trade-offs hidden in a rehearsal decision. The comparison makes those trade-offs explicit before a teacher casts the call. In that sense, the protocol is a planning instrument for literary judgement.\n\nEthical criteria also shaped the model. No figure is mocked for age, disability, accent, or poverty. The priority ticket is explained as a right, not as a favour. The clerk is tired rather than cruel. The queue's frustration targets delay and opacity, not a protected trait. Those choices align with the dignity scale and with participatory theatre's respect for the spectator as subject [12]. They also keep the humour available to a school audience without turning waiting into stigma.\n\nTwo further checks protected the comparison from hidden advantages. First, the priority ticket appears at the same point in every version. No allocation gains fairness by moving the difficult moment. Second, the false alarm uses the same near number in every version. No allocation gains humour by changing the joke. The closing chorus also remains identical. Only the ownership of the twelve calls changes. That discipline follows the logic of a controlled comparison, even though the material is invented and the coding is interpretive.\n\nThe coding also recorded negative evidence for the preferred version. Holder echo loses a little humour because the echo must remain gentle. It loses a little tension because recognition softens pressure. It demands more rehearsal than unison because each holder must enter cleanly. Those costs are included in the scores rather than explained away. A framework that only praises its winner would not help a teacher. The point is to show the price of recognition and judge whether the price is worth paying."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clear in the composite means, and the pattern matters more than the ranking alone. The clerk solo version scores 3.37 across the six scales. The full chorus version scores 3.85. The holder echo version scores 4.35. The finding shows that moving the call toward the waiting group improves the piece. It also shows that unison is not the best form of sharing. Recognition beats volume. The evidence from the model supports a distinction between speaking together and being heard as a person.\n\nFairness legibility is highest in the clerk solo version, at 4.7. One steady voice makes the sequence unmistakable. The priority call also sounds official, which protects it from suspicion. The holder echo version is close, at 4.5, because the holder speaks first and the echo confirms. Full chorus unison falls to 3.5. Eighteen voices blur consonants, and the number can sound like a chant rather than a summons. That loss matters in a queue scene. Schwartz's account of ordered access implies that legibility is part of justice, not a technical extra [1].\n\nWaiting tension rises when the chorus enters the call. The clerk version scores 3.1 because each call arrives from outside the group. Disappointment is registered, but pressure stays low. Full unison scores 4.4, since the whole room seems to demand movement. Holder echo scores 4.1, slightly lower but more varied. Tension gathers in the pause before the holder speaks. Gasparini's interval between present and future becomes audible in that pause [2]. The audience waits with the holder rather than merely watching the queue.\n\nCollective dignity separates the versions most sharply. Clerk solo scores 2.8. Waiting figures comment, joke, and sigh, yet the decisive word never belongs to them. Full chorus scores 4.2 because the group claims the ritual sound. Holder echo scores 4.6 because the group uses its voice to confirm one person's turn. That difference is the heart of the article. Dignity grows when collective voice serves recognition. It grows less when collective voice only amplifies command.\n\nIndividual audibility exposes the weakness of unison. Full chorus scores 2.1, the lowest single score in the model. A shy performer can hide inside the sound, which may feel safe in rehearsal. Artistically, however, the queue figures flatten into one mass. Clerk solo scores 3.4 because individual queue lines remain distinct. Holder echo scores 4.4 because each called figure must speak alone before being echoed. Readers theatre research links expressive oral reading to confidence and prosody [5][8]. The model adds that confidence needs a consequential line, not only a decorative one.\n\nHumour without cruelty follows a similar pattern. Clerk solo scores 3.0. Jokes land, but the clerk's flat call can make holders look slow to rise. Full chorus scores 4.3 because unison exaggerates the ritual and invites shared laughter. Holder echo scores 4.0, a little lower, because the echo must stay gentle. The small loss is acceptable. Laughter that depends on a holder's embarrassment would damage dignity. Boal's participatory horizon helps judge that boundary [12]. The audience should laugh at the system of delay, not at the person delayed.\n\nRefrain memorability is high in both chorus versions. Full unison scores 4.6, since repetition by many voices fixes the pattern. Holder echo scores 4.5, nearly the same, with more variation in timbre. Clerk solo scores 3.2 because the call remains background information. Ong's discussion of oral redundancy explains the mnemonic force of the repeated call [9]. Finnegan's performance perspective explains why variation keeps the refrain alive [10]. A refrain that never changes voice can become wallpaper. A refrain that changes owner stays dramatic.\n\nThe priority call is the decisive test moment. In the clerk version, the priority number sounds correct but cold. The audience understands the rule and feels little for the holder. In the full chorus version, unison risks sounding like protest. That risk is interesting, yet it can imply that priority is unfair. In the holder echo version, the priority holder speaks quietly and the chorus answers softly. The echo performs public acceptance of the right. Milgram and colleagues showed that line order is defended socially by those who wait [3]. Here the chorus defends order by recognising an exception that is not an intrusion.\n\nThe midpoint false alarm tests disappointment. A number close to several tickets is called, and three figures half rise. With clerk solo, the moment is clear but thin. With full chorus, the half rising looks choreographed and funny. With holder echo, only the true holder speaks, and the other two sit down inside the echo. That staging shows self-correction without shame. The finding demonstrates why echo is more than repetition. Echo sorts the room while preserving faces.\n\nThe final call tests release. By then the audience knows the pattern and expects the last holder to stand. Clerk solo ends the piece efficiently but leaves the queue unchanged. Full chorus ends with energy, yet the last holder disappears into the group sound. Holder echo ends with one voice, one answer, and then a closing chorus. The structure mirrors the desired social lesson. Order remains, but the person inside the number has been heard. Bakhtin's dialogic accent is visible in that final exchange [11]. The number returns carrying recognition rather than command.\n\nCounts confirm that the comparison is fair. Each version uses eighteen performers, ninety-six spoken units, twelve calls, and seven minutes. Solo units fall from sixty in clerk solo to zero in full chorus, then rise to forty-eight in holder echo. Chorus units move from thirty-six to ninety-six, then back to thirty-six. Echo units appear only in the third version, with twelve units. The holder echo version therefore does not win by adding material. It wins by reallocating the same material. That economy makes the result useful for rehearsal, where time and cast are fixed.\n\nThree objections deserve direct answers. First, a real clerk must call numbers in a real bank, so holder speech may seem unrealistic. The jogral is not a simulation of banking procedure, however. It is a literary redistribution of voice inside a familiar ritual. Second, shy students may fear speaking the number alone. The echo answers that fear by surrounding the solo with support. The gradual release described by Young, Stokes, and Rasinski is relevant here [7]. Third, unison may build group cohesion faster than echo. It may, and the model credits unison for tension and memorability. Cohesion bought by erasing individual audibility is still a trade-off, not a pure gain.\n\nThe discussion also clarifies what the chorus is for. In clerk solo, the chorus comments on power. In full unison, the chorus imitates power. In holder echo, the chorus witnesses and confirms. Witnessing is the most literary of the three functions. It turns listeners into guarantors of fairness. That role suits a school theatre class, where students learn both expression and attention. Martinez, Roser, and Strecker showed that performance purpose can motivate repeated reading [6]. The model suggests that witnessing purpose can motivate careful listening as well.\n\nA practical recommendation follows. Teachers staging a queue jogral should cast the number call deliberately, not by habit. If clarity is the priority, a solo clerk may serve a first rehearsal. If energy is the priority, unison may open the piece. For the performed version, holder voice with chorus echo offers the strongest balance. It keeps fairness legible, tension felt, dignity high, and humour kind. The recommendation is a reasoned judgement from the model, not an empirical law.\n\nRehearsal implications follow from the scores. Unison is the easiest allocation to teach quickly. It gives every performer the same cue and hides uncertain entries. Clerk solo is also simple, though it concentrates responsibility in one confident reader. Holder echo needs the most careful rehearsal. Each holder must breathe, speak the number clearly, and trust the chorus to answer. That difficulty is not a defect in a theatre class. It is the learning content. Students practise listening for a cue that belongs to someone else.\n\nThe echo also changes how mistakes would feel in performance. If a holder speaks too softly, the chorus can still answer and rescue the moment. If the chorus enters early, it can swallow the holder and break the design. Rehearsal should therefore train restraint as much as projection. The chorus learns to wait, which is thematically exact. A piece about waiting teaches waiting in its own vocal technique. That alignment between form and rehearsal process strengthens the holder echo version beyond its numerical lead.\n\nAudience position shifts across the versions as well. With clerk solo, the audience watches the queue from the institution's side of the glass. With full unison, the audience is pulled into the crowd's impatience. With holder echo, the audience becomes a second witness after the chorus. That position is ethically richer. Spectators are not asked only to laugh or to demand speed. They are asked to confirm that a person's turn has arrived and that the order deserves respect. Boal's challenge to passive spectatorship is relevant in this limited sense [12].\n\nThe model also speaks to derived creation, which is the curricular heart of the variant. Students creating a jogral from everyday life must select, arrange, and voice material. Selection decides whose waiting counts as story. Arrangement decides when hope rises and falls. Voicing decides who may announce change. Those are authorial decisions, not merely performance techniques. A class that discusses the number call is discussing authorship. It learns that changing one speaker can change the politics of the whole piece.\n\nLimits remain important. The scores are author coding, so another reader may weight dignity or tension differently. A class with very shy students might reasonably begin with unison and move toward echo later. A noisy hall might require clerk solo for audibility. The framework does not forbid those choices. It makes their costs visible. That visibility is the contribution: allocation becomes a discussable literary decision with named trade-offs, rather than a habit inherited from the first rehearsal.\n\nThe six figures benefit unequally from the echo, and that inequality is instructive. The confident complainer gains little, since that figure already speaks often. The quiet form helper gains more, because the echo finally centres a person defined by assisting others. The older neighbour gains most at the priority call, where recognition counters any hint of favour. The phone checker gains a comic beat, looking up at last when the number is spoken personally. A good allocation should not give identical gifts to every figure. It should redistribute attention toward those the queue makes least visible.\n\nThat redistribution is where the literary and civic readings meet. Schwartz argues that delay is organised socially, so some people's time is treated as cheaper [1]. Gasparini shows that waiting can still be filled with meaning by those who wait [2]. The echo enacts the second claim inside the first. It does not shorten the queue or reform the bank. It refuses, for one beat, to treat the holder's time as worthless. School theatre cannot repair service systems. It can rehearse a more dignified way of seeing the people inside them.\n\nFuture empirical work could test the framework without breaking its terms. A class could perform two allocations for separate audiences and collect short responses. Students could record which allocation felt fair, funny, or exposing. Teachers could note entry errors and rehearsal time. Such evidence would revise the author coding offered here. Until then, the model's value is deliberative. It gives a rehearsal room a shared vocabulary: fairness legibility, dignity, audibility, cruelty-free humour, tension, and refrain. With that vocabulary, casting the call becomes a decision students can defend."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The invented bank queue jogral shows that a ticket number can carry three different theories of voice. Spoken by the clerk alone, it preserves order and distance. Spoken by the full chorus, it creates pressure and memorability while blurring the individual. Spoken by the holder and echoed by the chorus, it joins order to recognition. That third allocation scores highest in the declared model, at 4.35 against 3.85 and 3.37.\n\nThe conclusion is modest by design. No real class was studied, and no fluency gain is claimed. Readers theatre research already supports rehearsed oral performance for expression and motivation [5][6]. Queue research already shows that waiting order is socially defended [1][3]. This article adds a formal distinction for choral speaking. Shared voice should be judged by who speaks the consequential line and who answers it.\n\nFor literary creation in school, that distinction is practical. A jogral about waiting can either reproduce the queue's hierarchy or revise it in sound. Holder voice with chorus echo revises it without breaking the ritual. The number still advances in order. The person called still rises. The difference is that the room hears the person before it hears the system. In a form built from many voices, that order of hearing is the meaning.\n\nThe practical lesson fits in one rehearsal question. When the number is called, whose voice should the audience hear first? If the answer is always the institution, the queue remains governed from outside. If the answer is always everyone, the individual may vanish into collective sound. If the answer is the holder, answered by others, the piece stages recognition inside order. That staging is why the echo version leads the model and why it deserves trial in real classrooms, with real consent and observation, before any stronger claim is made."
+    }
+  ],
+  "slug": "bank-queue-jogral-number-call-holder-voice-echo-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by number-call allocation in the declared invented bank queue jogral model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Clerk solo",
+          "Full chorus unison",
+          "Holder voice with chorus echo"
+        ],
+        [
+          "Fairness legibility",
+          "4.7",
+          "3.5",
+          "4.5"
+        ],
+        [
+          "Waiting tension",
+          "3.1",
+          "4.4",
+          "4.1"
+        ],
+        [
+          "Collective dignity",
+          "2.8",
+          "4.2",
+          "4.6"
+        ],
+        [
+          "Individual audibility",
+          "3.4",
+          "2.1",
+          "4.4"
+        ],
+        [
+          "Humour without cruelty",
+          "3.0",
+          "4.3",
+          "4.0"
+        ],
+        [
+          "Refrain memorability",
+          "3.2",
+          "4.6",
+          "4.5"
+        ],
+        [
+          "Composite mean",
+          "3.37",
+          "3.85",
+          "4.35"
+        ]
+      ],
+      "source": "Author's coding of the declared invented bank queue jogral model."
+    },
+    {
+      "caption": "Table 2. Counts across the three allocations in the declared invented bank queue jogral model.",
+      "rows": [
+        [
+          "Count per version",
+          "Clerk solo",
+          "Full chorus unison",
+          "Holder voice with chorus echo"
+        ],
+        [
+          "Performers",
+          "18",
+          "18",
+          "18"
+        ],
+        [
+          "Spoken units",
+          "96",
+          "96",
+          "96"
+        ],
+        [
+          "Ticket number calls",
+          "12",
+          "12",
+          "12"
+        ],
+        [
+          "Solo units",
+          "60",
+          "0",
+          "48"
+        ],
+        [
+          "Chorus units",
+          "36",
+          "96",
+          "36"
+        ],
+        [
+          "Echo units",
+          "0",
+          "0",
+          "12"
+        ],
+        [
+          "Queue figures",
+          "6",
+          "6",
+          "6"
+        ],
+        [
+          "Minutes",
+          "7",
+          "7",
+          "7"
+        ]
+      ],
+      "source": "Author's counting of the declared invented bank queue jogral model."
+    }
+  ],
+  "title": "Who Speaks the Number: Holder Voice and Chorus Echo in an Invented Bank Queue Jogral"
+}
