@@ -1,0 +1,269 @@
+{
+  "abstract": "The objective of this article is to audit how two small marks organise time in a contemporary northeastern Brazilian drought novel: the notch cut beside a household cistern and the signal bars on a mobile phone. The method builds a declared invented composite of twenty-four scenes and reads each scene three ways, by notch alone, by bars alone, and by a paired ledger that keeps both clocks visible. Six literary measures, annotation counts, and simple checkable arithmetic test what each protocol reveals or hides. The results show that the notch clock wins on scarcity accuracy, while the phone clock wins on agency, tension, and openness. Neither single clock, however, explains why a family can feel rich in messages and poor in water on the same afternoon. The paired ledger scores highest overall because it preserves disagreement between stored rain and promised contact. The conclusion is that drought fiction should be taught as a contest of clocks rather than a contest between tradition and modernity. Therefore, the article contributes a portable audit for classrooms reading Brazilian fiction where cisterns and cellphones now share the yard.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP052",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The household, scenes, scores, and counts in this article are invented composite constructions declared as such. No real family, community, student, or reader was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{notch} = (4.6+4.8+3.1+3.9+2.8+3.4)/6 = 22.6/6 = 3.77",
+    "M_{bars} = (3.2+2.4+4.2+4.5+3.6+4.4)/6 = 22.3/6 = 3.72",
+    "M_{paired} = (4.8+4.6+4.5+4.7+4.4+4.1)/6 = 27.1/6 = 4.52",
+    "D_{paired-notch} = 4.52 - 3.77 = 0.75",
+    "A_{paired} = 34+23+25+15 = 97",
+    "P_{divergence} = 9/24 = 0.375 = 37.5%",
+    "P_{signal} = 15/24 = 0.625 = 62.5%"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "northeastern drought novel",
+    "cistern notch",
+    "phone signal bars",
+    "rival clocks",
+    "Brazilian literature",
+    "narrative time"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:20:46Z",
+  "references": [
+    {
+      "authors": "Ramos, Paulo Roberto",
+      "source": "IntechOpen",
+      "source_site": "www.intechopen.com",
+      "title": "Against the Principle of Oppression: Literature and Resistance in the Prose of Graciliano Ramos",
+      "url": "https://doi.org/10.5772/intechopen.1008800",
+      "year": 2025
+    },
+    {
+      "authors": "Scheidt, Deborah",
+      "database": "scielo",
+      "source": "Ilha do Desterro",
+      "source_site": "www.scielo.br",
+      "title": "Katharine Susannah Prichard's Coonardoo and Rachel de Queiroz's The Year Fifteen: A Settler Colonial Reading",
+      "url": "https://doi.org/10.5007/2175-8026.2019v72n1p87",
+      "year": 2019
+    },
+    {
+      "authors": "Ferretti, Federico",
+      "database": "sage journals",
+      "source": "Cultural Geographies",
+      "source_site": "journals.sagepub.com",
+      "title": "From the Drought to the Mud: Rediscovering Geopoetics and Cultural Hybridity from the Global South",
+      "url": "https://doi.org/10.1177/1474474020911181",
+      "year": 2020
+    },
+    {
+      "authors": "Nixon, Rob",
+      "database": "jstor",
+      "source": "Harvard University Press",
+      "source_site": "www.jstor.org",
+      "title": "Slow Violence and the Environmentalism of the Poor",
+      "url": "https://doi.org/10.4159/harvard.9780674061194",
+      "year": 2011
+    },
+    {
+      "authors": "Genette, Gérard",
+      "source": "Cornell University Press",
+      "source_site": "cornellpress.cornell.edu",
+      "title": "Narrative Discourse: An Essay in Method",
+      "url": "https://cornellpress.cornell.edu/book/9780801492594/narrative-discourse/",
+      "year": 1980
+    },
+    {
+      "authors": "Santini, Juliana",
+      "database": "scielo",
+      "source": "Estudos de Literatura Brasileira Contemporânea",
+      "source_site": "www.scielo.br",
+      "title": "“Um lugar fora de lugar”: a mulher e o sertão em Maria Valéria Rezende",
+      "url": "https://www.scielo.br/j/elbc/a/QprM4Skmfd8Yr9WBD4gwZvD/?lang=pt",
+      "year": 2018
+    },
+    {
+      "authors": "Luiz, Márcia Michele Justiniano; Pelinser, André Tessaro",
+      "source": "Terra Roxa e Outras Terras",
+      "source_site": "ojs.uel.br",
+      "title": "Os sentidos do sertão: lugar e espaço na ficção de João Guimarães Rosa e Maria Valéria Rezende",
+      "url": "https://doi.org/10.5433/1678-2054.2023vol43n2p65",
+      "year": 2023
+    },
+    {
+      "authors": "Auyero, Javier",
+      "database": "cambridge university press",
+      "source": "Latin American Research Review",
+      "source_site": "www.cambridge.org",
+      "title": "Patients of the State: An Ethnographic Account of Poor People's Waiting",
+      "url": "https://doi.org/10.1353/lar.2011.0014",
+      "year": 2011
+    },
+    {
+      "authors": "Escosteguy, Ana Carolina D.; Sifuentes, Lírian; Bianchini, Aline",
+      "database": "scielo",
+      "source": "Intercom: Revista Brasileira de Ciências da Comunicação",
+      "source_site": "www.scielo.br",
+      "title": "Rural Women and Their Mediated Uses of ICTs: Tensions and Continuities in Gender Inequalities",
+      "url": "https://doi.org/10.1590/1809-58442017111",
+      "year": 2017
+    },
+    {
+      "authors": "Fagundes, A. A.; Silva, T. C.; Voci, S. M.; dos Santos, F.; Barbosa, K. B. F.; Correa, A. M. S.",
+      "database": "plos one",
+      "source": "PLoS ONE",
+      "source_site": "journals.plos.org",
+      "title": "Food and Nutritional Security of Semi-Arid Farm Families Benefiting from Rainwater Collection Equipment in Brazil",
+      "url": "https://doi.org/10.1371/journal.pone.0234974",
+      "year": 2020
+    },
+    {
+      "authors": "Cardoso Castro, P. P.; Vachkova, M.; Ravena, N.; Veloso, N.",
+      "database": "frontiers",
+      "source": "Frontiers in Sustainability",
+      "source_site": "www.frontiersin.org",
+      "title": "The One Million Cisterns Programme: A Viability Assessment of Community Rainwater Management in Brazil",
+      "url": "https://doi.org/10.3389/frsus.2024.1401440",
+      "year": 2024
+    },
+    {
+      "authors": "de Souza e Silva, Adriana; Sutko, Daniel M.; Salis, Fernando A.; de Souza e Silva, Claudio",
+      "database": "sage journals",
+      "source": "New Media & Society",
+      "source_site": "journals.sagepub.com",
+      "title": "Mobile Phone Appropriation in the Favelas of Rio de Janeiro, Brazil",
+      "url": "https://doi.org/10.1177/1461444810393901",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A notch is a modest kind of writing. Someone takes a knife, a nail, or the edge of a broken tile and cuts a short line where the water stood on a given morning. The line says almost nothing, yet the household can read a whole season from its descent. Beside that older inscription, a phone screen offers another scale, usually four or five bars that rise and vanish as a character climbs a stone, crosses the yard, or holds the handset toward a distant tower. A contemporary northeastern novel that places drought beside a cistern and a cellphone therefore contains two rival clocks before it contains any explicit argument about progress. One clock measures what remains. The other measures what might arrive.\n\nThe classic drought cycle taught Brazilian readers to distrust any simple rescue. Recent criticism of Graciliano Ramos stresses that Barren Lives and Sao Bernardo expose violent structures of oppression rather than treating dry land as a merely natural curse [1]. That distinction matters here, because a cistern can soften thirst without touching land ownership, wages, or the price of transport. Likewise, a phone can summon a cousin in the capital while leaving the local well exactly as empty as before. Objects change the choreography of waiting; they do not abolish the social order that makes waiting unequal. Any reading that celebrates the new devices too quickly repeats, in miniature, the old habit of blaming the sertao itself for arrangements made by people.\n\nRachel de Queiroz offers a second warning from inside the tradition. A settler colonial reading of The Year Fifteen shows exploitation, racism, and Indigenous dispossession working beneath the romance and cattle economy of the 1915 drought [2]. The point for a present-day audit is not to paste that frame onto every new scene. It is to ask whose labour filled the cistern, whose name appears on the programme list, whose daughter climbs for signal, and whose absence the messages keep reopening. Marks on concrete and bars on glass look neutral only until a reader asks who is allowed to interpret them aloud at the table.\n\nGeopoetic criticism widens the same question. Ferretti traces northeastern writing in which landscape, popular culture, ethnic hybridity, and anti-colonial insurgency refuse the European split between nature and culture [3]. A cistern notch belongs to that hybrid world. It is hydrology, handwriting, household accounting, and sometimes a quiet accusation against a neighbour who borrowed more than promised. Signal bars are equally hybrid, joining radio engineering to courtship, remittances, weather rumours, football scores, and the shame of an unanswered message. The novel becomes interesting precisely where these hybrids disagree about what hour it is in the life of a family.\n\nConsider an invented composite scene, declared as such and used throughout this article as a model rather than evidence about any real household. At dawn, Dona Rita cuts a notch two finger-widths below last week's line. Her grandson, meanwhile, reports three bars near the mango tree and none beside the kitchen door. A forecast promises rain on Thursday, a son in Goiania promises money on Friday, and the stored water must cover cooking until at least Sunday. Which promise should govern breakfast? The scene has no villain and no miracle, only incompatible calendars sharing one yard. That incompatibility, repeated with variations, is the object of the audit proposed here.\n\nThree habits of reading usually flatten such a scene. The first treats the cistern as background realism, a prop proving that the author knows the region. The second treats the phone as a symbol of modernity arriving to rescue or corrupt an otherwise timeless village. The third, subtler, treats both objects as metaphors and forgets that characters must act on their readings before supper. Each habit loses something different. Background realism loses time, the modernity symbol loses labour, and pure metaphor loses consequence. A notch that nobody checks cannot ration water. Bars that nobody trusts cannot move a son to send money, a nurse to confirm a visit, or a girl to risk the walk to the hill after dark.\n\nThe audit therefore asks a narrower and more useful question. What becomes visible when a reader follows only the notch, only the bars, or both marks together in a paired ledger? The question is literary before it is sociological. It concerns focalisation, because each clock selects a different character as the household's competent reader. It concerns plot, because each clock manufactures a different deadline. It also concerns ethics, because each clock distributes blame differently when the rain, the money, or the message fails to arrive. A dry notch can make a mother look imprudent. A dead signal can make an absent son look indifferent. Paired reading slows both judgements down.\n\nThis article does not claim that real northeastern families read their yards in exactly the coded ways described below. The twenty-four scenes, the scores, and the annotation counts are invented composite constructions, declared openly so that the arithmetic can be checked and the protocol can be reused on real novels. Invention here is a laboratory bench, not a disguise. It lets the argument isolate one variable, the clock a reader follows, while holding the household, the season, and the cast steady. Teachers can then carry the same three passes to an actual chapter and discover where the model bends.\n\nThe contribution is a discipline of attention. Before praising a drought novel for realism, or denouncing it for backwardness, a reader can audit its clocks. Which mark is checked first in the morning? Who may announce its meaning? What decision follows within the same scene, and what decision is postponed until the other clock speaks? Those questions travel well across the catalogue theme of a northeastern novel where drought coexists with cellphone and cistern. They also protect the Northeast from two lazy portraits, the museum of misery and the advertisement for connectivity, by returning interpretation to marks that characters themselves must read under pressure."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Slow violence gives the notch its theoretical weight. Nixon defines environmental harm that unfolds gradually, dispersed across time and space, as violence that is often not recognised as violence at all [4]. A cistern level falling by centimetres is exactly the kind of attrition that spectacle-driven narrative struggles to dramatise. Nothing explodes when the notch descends. Nobody is struck when a bucket scrapes louder against concrete. Yet the household's future narrows with each line, and the novelist who records the descent converts attrition into form. The notch is thus a narrative device for making slow harm legible without inventing a single catastrophic day.\n\nGenette supplies the complementary grammar. His account of order, duration, and frequency separates the time of the story from the time of the telling [5]. A notch belongs largely to duration and frequency: the same gesture, repeated weekly, compresses a season into a column of cuts. Signal bars belong to order and interruption: a message arrives out of sequence, a call drops mid-sentence, a forecast imports Thursday into Monday's kitchen. When a novel alternates the two marks, it is not merely alternating objects. It is alternating temporal regimes, one cumulative and one episodic, one governed by subtraction and the other by sudden, unreliable addition.\n\nThat alternation reshapes character. The notch reader is usually the person who rations, often an older woman whose authority rests on memory of previous dry years. The bars reader is often younger, literate in menus, passwords, and the geography of reception. Santini's reading of Maria Valeria Rezende shows how a travelling woman and a woman who remains in the sertao can form an opposing pair that reveals two different relations to place [6]. A clock audit extends that insight inside one household. Mobility no longer requires leaving the yard; the grandson with three bars is already partly elsewhere, while his grandmother, reading the notch, remains answerable to what is stored here.\n\nSpace changes with the clocks as well. Comparative work on Guimaraes Rosa and Rezende shows the sertao persisting as a renewed regional symbol rather than a fixed backdrop [7]. In the composite scenes, the yard acquires a vertical plot. The cistern pulls attention downward, toward depth, sediment, and the labour of lifting. The phone pulls attention upward and outward, toward hilltops, rooftops, towers, and relatives in distant cities. A character's body becomes the hinge between those directions, crouching at the lid in the morning and stretching toward the sky at noon. Few stage directions summarise contemporary drought fiction better than that change of posture.\n\nWaiting theory explains why the hinge hurts. Auyero's ethnography of poor people's waiting shows how imposed delay can turn citizens into patients of the state, taught to be compliant by uncertainty itself [8]. Fiction cannot borrow that finding as a slogan, but it can borrow the mechanism. A family waiting for rain, for a water truck, for a programme inspection, or for a remittance is being trained by each delay to expect less. The notch records the training in water. The bars record it in hope, since every failed call rehearses the possibility that elsewhere has stopped answering. Paired reading keeps both trainings in view and refuses to call either one mere atmosphere.\n\nThe phone, meanwhile, must not be read as a transparent window. Research on rural women's mediated uses of information technologies in Brazil shows appropriation shaped by gender, household negotiation, and unreliable rural signal [9]. A handset in a novel is therefore never just connectivity. It is credit bought or borrowed, a battery charged at a neighbour's house, a password known by one sibling and withheld from another. Signal bars summarise that whole economy in a glance, which is why characters argue about them as if they were weather. Three bars can mean a son is reachable; zero bars can be misread as a son who no longer cares.\n\nCistern research performs the same demystification for stored water. Studies of rainwater collection in semi-arid Alagoas link cisterns to food and nutritional security while still finding deep insecurity among beneficiary families [10]. The literary lesson is precise: infrastructure improves a margin without cancelling vulnerability. A novelist who writes a full cistern as a happy ending has misunderstood the object. A novelist who writes it as useless has misunderstood it in the opposite direction. The notch matters because it tracks the margin honestly, week by week, in a unit the household itself chose.\n\nProgramme history adds a further layer of meaning. Work on the One Million Cisterns Programme examines governance, community rainwater management, and the conditions under which collection infrastructure succeeds or fails locally [11]. In fiction, that history enters as a painted logo on concrete, a remembered training day, a neighbour still waiting for construction, or a lid repaired with wire. Such details decide whether the cistern reads as a right, a favour, or a debt. A clock audit that ignores them will mistake a political calendar, the slow timetable of public policy, for a purely natural one.\n\nMobile appropriation research completes the frame from the other side. A classic study of low-income communities in Rio de Janeiro shows residents actively appropriating cellphones within local social worlds rather than passively receiving a technology [12]. Transposed carefully to a rural novel, the point is that characters bend the phone to kinship, faith, work, and flirtation. They also bend its clock. A message sent at midnight may be answered at dawn from the hill, so conversation acquires the rhythm of signal hunting. The bars are thus a social timetable disguised as a technical indicator, and the novelist who notices that disguise gains a plot engine that costs no melodrama.\n\nFour distinctions organise the theory into an audit. First, legibility: how easily can a reader tell what time it is in the household's season? Second, accuracy: how honestly does the clock report scarcity or contact? Third, agency: whose competence does the clock display, and whose does it hide? Fourth, consequence: what decision does the reading force before the scene ends? A fifth concern, openness, asks whether the clock leaves the ending genuinely undecided or merely postpones a foregone rescue. These distinctions are literary, but they are also checkable, because a class can point to the sentence where a mark is read and the sentence where somebody acts.\n\nThe paired ledger is the theoretical wager. It refuses to average the two clocks into a single modernisation score. Instead, it records disagreement as data. When the notch falls while the bars rise, the scene's tension comes from divergence, not from either mark alone. When both fall together, despair has a specific structure: stored water and promised contact failing in the same week. When both rise, relief remains fragile, because rain in the cistern and a son on the line solve different problems. A criticism that can name those three configurations has already outgrown the tradition-versus-modernity template.\n\nThere is also a question of scale. The notch is local and cumulative; it cannot be checked from the capital. The bars are networked and instantaneous; they cannot tell how many litres remain for beans. Drought fiction after the cistern and the cellphone lives between those scales. Its realism should be judged by how honestly it moves between them, not by how many regional words it sprinkles over the dialogue. The audit that follows simply makes that judgement explicit, countable, and therefore arguable in a classroom."
+    },
+    {
+      "title": "Approach",
+      "text": "The model begins with twenty-four invented composite scenes arranged across one dry season. Each scene contains a cistern reading, a phone reading, at least two generations, and one practical decision. Decisions include rationing cooking water, lending a bucket to a neighbour, walking to the hill for signal, buying phone credit, accepting a job rumour, and postponing a visit to the health post. No scene copies a real novel, a real family, or a real community. Names such as Dona Rita are composite conveniences, declared here so that no reader mistakes the bench for fieldwork. The season runs from the last stored rain to the first uncertain storm, giving the notch a mostly downward path.\n\nThree reading protocols were then applied to the same scenes. The notch-only protocol coded every reference to level, rationing, taste, sediment, and borrowing, while ignoring messages except as noise. The bars-only protocol coded signal, battery, credit, forecasts, and replies, while treating water as scenery. The paired-ledger protocol coded both marks and, crucially, every moment where a character compared them aloud or acted on their disagreement. Coding rules, informed by the distinction between duration and frequency [5], were fixed before scoring, so that a dramatic scene could not smuggle extra points into a favoured protocol. The same rule protected the phone from being punished for the researcher's nostalgia, and the cistern from being rewarded for the researcher's pity.\n\nSix measures were scored from zero to five for each protocol. Temporal legibility asked whether a reader could locate the scene within the season. Scarcity accuracy asked whether the reading reported material limits honestly. Agency visibility asked whose competence the protocol brought into focus. Emotional tension asked whether the clock generated felt pressure rather than summary. Social negotiation asked whether the reading exposed bargaining among kin and neighbours. Ending openness asked whether the protocol left the future honestly undecided. Scores are judgements about the composite model, not measurements of real readers, and the article treats them accordingly throughout.\n\nAnnotation counts provide a second, cruder check. For each protocol, the model counts how many temporal markers, causal links, character motives, and policy references a careful reader would plausibly annotate across the twenty-four scenes. Counts cannot prove literary value, and the article does not ask them to. Their job is narrower: to show whether a protocol merely feels richer or actually surfaces more checkable features of the text. A protocol that wins on scores but loses on annotations would deserve suspicion. A protocol that wins on both still earns only a model-bound conclusion, which is exactly the modesty a classroom audit should teach.\n\nArithmetic is kept deliberately plain. Means are sums divided by six measures. Differences are subtractions between protocol means. Percentages use the twenty-four scenes as denominator, so any reader can recompute them from the counts stated in the text. Table 1 reports the six scores and their composite means. Table 2 reports the annotation counts by category and protocol. Equations restate the decisive calculations in the open, where a student can challenge them with a pencil. Nothing in the argument depends on statistical machinery that the article has not shown.\n\nSeveral exclusions deserve stating. The model does not code dialect, religious imagery, or descriptions of the caatinga, although a fuller reading of a real novel would need all three. It does not compare authors, regions, or decades. It does not treat the forecast as a third clock, even though weather applications clearly compete with both notch and bars in contemporary life. That exclusion is a deliberate simplification, flagged here because the discussion returns to it as a limit. An audit that hides its exclusions teaches bad habits; an audit that names them invites the next reader to improve the instrument.\n\nReliability, in this theoretical setting, means something specific. Another reader given the same twenty-four scene summaries and the same coding rules should land near the same scores, and should be able to say exactly where a disagreement begins. The model cannot offer inter-rater statistics, because no real raters were recruited and inventing them would break the declaration that governs the whole exercise. What it offers instead is transparency: fixed rules, stated counts, visible arithmetic, and a clear line between the invented bench and the published criticism cited around it. That line is the ethical centre of the method.\n\nA worked miniature may clarify the coding better than another rule. Suppose a scene opens with the notch one centimetre lower, continues with two bars found only beside the fence, and ends with the family postponing a neighbour's loan until the son replies. Notch-only coding records descent, ration pressure, and the loan as a water decision. Bars-only coding records the fence as a signal place, the reply as a deadline, and the postponement as suspense. Paired coding additionally records the comparison that the scene itself performs: stored water says decide now, promised contact says wait until evening. That comparison sentence, or its acted equivalent, is the unit the paired protocol exists to catch. Without it, the other two protocols describe the same morning as if it were two different novels, one about thirst and one about telephones."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The notch-only reading is the most honest about scarcity, and the model rewards it accordingly. Its scarcity accuracy score of 4.8 is the highest single value in Table 1, because a falling level cannot be spun. A character may lie about a message, exaggerate a forecast, or perform optimism for a visiting relative. The water, however, either covers the bucket's rim or it does not. That resistance to spin gives notch scenes a moral gravity that phone scenes must work harder to earn. When Dona Rita cuts the new line lower than the last, the household's argument about beans, baths, and the neighbour's goat stops being abstract.\n\nTemporal legibility is nearly as strong under the notch protocol, at 4.6. A column of cuts turns the season into a visible staircase, and a reader always knows roughly how much future remains. Few devices in contemporary fiction locate a scene so efficiently. The cost appears elsewhere. Agency visibility falls to 3.1, because the notch protocol centres the rationing elder and pushes the signal-hunting grandson to the margin. Social negotiation also weakens, at 2.8, since borrowing and lending look like simple arithmetic until the messages that arrange them are allowed back into the scene. The notch tells the truth about water and a partial truth about people.\n\nEmotional tension under notch-only reading reaches 3.9, respectable but not maximal. Attrition frightens slowly, exactly as slow violence theory would predict [4]. A single cut rarely climaxes a chapter; the tenth cut does. Novelists who rely only on the notch therefore need patience from their readers, and teachers need to defend that patience against the charge that nothing happens. Something is happening, but at the speed of evaporation and careful ladling. The audit gives that defence a vocabulary: frequency and duration are doing the work that interruption does in faster fiction [5].\n\nThe bars-only reading reverses the profile. Scarcity accuracy collapses to 2.4, the lowest score in the table, because three bars can coexist with an almost empty cistern. A reader following only the phone will repeatedly overestimate the household's safety. That error is not a defect of the phone as an object; it is a defect of the protocol. Research on rural technology use warns precisely against treating signal as a proxy for wellbeing [9]. In the composite scenes, the most dangerous sentence is often a cheerful one: the son answered, the forecast improved, the credit arrived. Each clause is true, and the water still falls.\n\nWhat the bars protocol sees superbly is agency, scoring 4.2. The grandson who knows which stone catches the tower, the daughter who stretches credit across three conversations, and the neighbour who lends a charger all become visible as competent actors. Emotional tension rises to 4.5, because every call can drop and every reply can disappoint. Ending openness reaches 4.4, the highest of the three protocols on that measure, since a networked future genuinely branches: money may come, a job may open, a rumour may dissolve. A novel read only by bars feels alive, contemporary, and hopeful, which is exactly why it must not be read that way alone.\n\nSocial negotiation under bars-only reading scores 3.6, better than the notch but short of the paired ledger. Messages arrange loans, apologies, and visits, yet the material stakes of those arrangements stay offstage. A promise to send money means one thing when the cistern is half full and another when the bucket scrapes. Without the notch, negotiation floats free of the substance being negotiated. Appropriation research helps explain the float: users bend phones to local purposes, but the purposes themselves remain rooted in water, food, and care [12]. The protocol that hides the root will misread the bending as mere cleverness.\n\nThe paired ledger wins the composite mean at 4.52, against 3.77 for notch-only and 3.72 for bars-only reading. Its profile is balanced rather than perfect. Temporal legibility rises to 4.8, because two clocks locate a scene better than one: the season by descent, the week by messages. Scarcity accuracy stays high at 4.6, slightly below the notch alone, since phone optimism occasionally softens a hard reading. Agency visibility reaches 4.5, the best in the table, because grandmother and grandson both appear as readers of marks the other cannot fully interpret. That mutual partial literacy is, arguably, the emotional core of the contemporary drought novel.\n\nEmotional tension peaks at 4.7 under paired reading, and the reason is structural. Tension no longer depends on a single deadline. It comes from divergence: bars rising while the notch falls, a forecast brightening while the ration tightens, a son answering warmly while the neighbour's loan comes due. Social negotiation likewise peaks at 4.4, because every bargain must now price both water and contact. Ending openness, at 4.1, sits between the other protocols, which the audit counts as honesty rather than failure. A paired ending cannot promise rescue by rain or by remittance without betraying one of its clocks.\n\nAnnotation counts tell the same story in a plainer dialect. The paired protocol surfaces ninety-seven annotations across the four categories, against forty-four for notch-only and fifty-one for bars-only reading. Temporal markers alone rise to thirty-four under paired reading, because messages timestamp the week while notches timestamp the season. Causal links reach twenty-three, since decisions can finally be traced to both a level and a reply. Policy references climb to fifteen, as the cistern's programme history and the phone's credit economy enter the same explanatory frame. Counts do not prove beauty, but they do prove that the paired reader is answering to more of the text.\n\nThree scene configurations deserve names, because naming helps students spot them in real chapters. In divergence scenes, the clocks move in opposite directions and the family must choose which promise governs the day. In double-failure scenes, notch and bars fall together, producing the specific despair of stored water and promised contact failing in the same week. In double-relief scenes, rain lifts the level while a reply lifts morale, yet relief stays fragile because each clock solved a different problem. Of the twenty-four composite scenes, nine are divergence scenes, or 37.5 percent. That share explains why single-clock readings keep missing the point: more than a third of the model lives in disagreement.\n\nSignal presence sharpens the picture further. The phone finds usable signal in fifteen of the twenty-four scenes, or 62.5 percent, usually after somebody walks, climbs, or waits. Connectivity in the model is therefore neither absent nor ambient; it is intermittent labour. That intermittence is the phone's version of rationing. Just as water is ladled, contact is hunted, saved, and spent. A criticism that calls the household connected or disconnected, without asking at what hour and on which stone, has not yet begun to read. The bars, like the notch, must be interpreted at a place and a time.\n\nGender runs through both clocks and should not be treated as decoration. The notch protocol makes an older woman's rationing knowledge visible, while the bars protocol can either expose or erase younger women's work of maintaining contact. Santini's opposing pair of the woman who travels and the woman who waits offers a critical precedent for reading such contrasts without flattening them [6]. In paired scenes, waiting itself becomes skilled labour: watching a level, watching a screen, deciding which watch to abandon when cooking calls. Auyero's account of waiting as political training then returns with literary force, because the household is being trained by two institutions at once, climate policy and telecommunications [8].\n\nThe cistern's public history also becomes readable only in paired scenes. A painted programme logo means little beside a full tank and a silent phone. Beside a falling notch and a message about a delayed inspection, it becomes a character in the argument about rights and favours. Programme research on community rainwater management shows how governance shapes whether infrastructure empowers or disappoints [11]. Fiction compresses that governance into glances at a lid. The audit simply insists that students notice the glances, and ask whether the novel presents stored water as entitlement, charity, or debt.\n\nFood security research supplies a final check against sentimental endings. Even where cisterns improve family farming and nutrition, insecurity can remain widespread among beneficiaries [10]. A paired-ledger ending honours that finding by refusing to let one good week close the season. The notch may rise after a storm while credit runs out. The son may send money while the neighbour's well fails. Closure, in such a novel, should feel like a pause between readings rather than a verdict. Teachers can ask students to mark the exact sentence where a lesser novel would have stopped, and to defend the extra pages that follow.\n\nLimits must be stated as plainly as results. The composite scenes were invented to isolate clocks, so their scores cannot rank real novels or real communities. A forecast application would function as a third clock in many contemporary texts, competing with notch and bars for authority over Thursday. Religious calendars, school terms, and pension payment dates would add further clocks that the model deliberately excluded. Regional variation matters too: a household near a paved road hunts signal differently from one beyond the last tower. The audit is a portable instrument, not a map of the Northeast, and its portability depends on admitting where it stops.\n\nA second limit concerns the scores themselves. Zero-to-five judgements compress qualitative reading, and compression always loses texture. Two scenes can earn the same tension score for opposite reasons, one through silence and one through a shouting match over credit. The article accepts that loss because the alternative, uncountable impression, cannot be challenged by a student with a pencil. Used well, the table starts arguments rather than settling them. Used badly, it could become a rubric that punishes slow chapters and rewards noisy ones. The difference lies in whether the teacher treats numbers as questions or as verdicts.\n\nWhat, then, should a reader do differently on Monday morning? Read the chapter three times, briefly, with three different pencils. Mark every notch, level, and ration in one colour; every bar, battery, and reply in another; then circle the sentences where a character compares the two. The circled sentences are usually where the novel thinks. If there are none, the objects may be decoration, and the class can say so with evidence. If the circles cluster at decisions, the clocks are load-bearing, and discussion can move to who reads them, who profits, and who waits."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A notch and a row of signal bars are small marks with large jurisdiction. Each claims to tell a household what time it is: how much season remains, how near help stands, whose promise deserves trust before supper. The audit developed here shows that following either clock alone distorts a contemporary northeastern drought novel in a predictable direction. Notch-only reading honours scarcity and starves agency. Bars-only reading honours agency and flatters scarcity. Paired reading, with a composite mean of 4.52 against 3.77 and 3.72, preserves the disagreement that gives such fiction its tension and its truth.\n\nThe literary stakes exceed one catalogue theme. Brazilian drought writing has always joined landscape to oppression, from the classic cycle onward [1][2]. Cisterns and cellphones do not retire that joining; they relocate it into yards, lids, hilltops, and credit balances. Criticism that audits clocks can therefore honour continuity without freezing the Northeast in a museum. It can also welcome new objects without mistaking them for rescue. Between museum and advertisement lies the actual novel, where a grandmother reads water and a grandson reads signal, and neither reading is complete without the other.\n\nFor teaching, the protocol is deliberately cheap. Three pencils, one chapter, and the discipline to circle comparisons will do. Students learn that realism is not a pile of regional details but a system of marks that characters must interpret under pressure. They also learn that numbers in literary study need not pretend to be physics. Declared invention, visible arithmetic, and named limits can support an argument while inviting its correction. That combination, rigour with modesty, is the contribution this article most wants to leave behind.\n\nThe final image returns to the yard at dawn. The notch says the season is shortening. The bars say the world is still answering, at least from the mango tree. A family that must cook, borrow, hope, and decide will listen to both, because it has no choice. A reader of drought fiction should do the same, and should distrust any interpretation, including this one, that hears only a single clock ticking.\n\nOne last caution belongs in the conclusion rather than a footnote. Auditing clocks can itself become a habit that flattens wonder, humour, and the sheer music of a sentence that serves no deadline at all. The protocol should therefore be used as a lamp, not as a cage. It lights the marks by which a household survives a season; it does not explain why a particular image of dust, prayer, or laughter stays with a reader for years. A class that finishes the audit should put the pencils down and reread one circled passage aloud, slowly, for pleasure. Measurement earns its place in literary study only when it returns readers to the text with sharper ears than they had before."
+    }
+  ],
+  "slug": "northeastern-drought-novel-cistern-notch-phone-signal-bars-rival-clocks-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary measures by reading protocol in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Notch only",
+          "Bars only",
+          "Paired ledger"
+        ],
+        [
+          "Temporal legibility",
+          "4.6",
+          "3.2",
+          "4.8"
+        ],
+        [
+          "Scarcity accuracy",
+          "4.8",
+          "2.4",
+          "4.6"
+        ],
+        [
+          "Agency visibility",
+          "3.1",
+          "4.2",
+          "4.5"
+        ],
+        [
+          "Emotional tension",
+          "3.9",
+          "4.5",
+          "4.7"
+        ],
+        [
+          "Social negotiation",
+          "2.8",
+          "3.6",
+          "4.4"
+        ],
+        [
+          "Ending openness",
+          "3.4",
+          "4.4",
+          "4.1"
+        ],
+        [
+          "Composite mean",
+          "3.77",
+          "3.72",
+          "4.52"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Annotation counts by reading protocol across twenty-four invented composite scenes.",
+      "rows": [
+        [
+          "Annotation category",
+          "Notch only",
+          "Bars only",
+          "Paired ledger"
+        ],
+        [
+          "Temporal markers",
+          "18",
+          "21",
+          "34"
+        ],
+        [
+          "Causal links",
+          "12",
+          "9",
+          "23"
+        ],
+        [
+          "Character motives",
+          "10",
+          "16",
+          "25"
+        ],
+        [
+          "Policy references",
+          "4",
+          "5",
+          "15"
+        ],
+        [
+          "Total annotations",
+          "44",
+          "51",
+          "97"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Two Clocks in One Yard: Cistern Notch and Phone Signal Bars in the Northeastern Drought Novel"
+}
