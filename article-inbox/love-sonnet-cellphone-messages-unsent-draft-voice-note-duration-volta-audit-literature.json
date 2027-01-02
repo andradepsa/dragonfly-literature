@@ -1,0 +1,271 @@
+{
+  "abstract": "The objective of this article is to audit how delivery changes a love sonnet about cellphone messages written in classical form. One invented sonnet appears in three arrangements. Fourteen separate messages carry its lines to the beloved in the first arrangement. An unsent draft keeps every line on the sender's phone in the second arrangement. A seventy-four-second voice note reads the poem aloud in the third. The method is a declared invented composite model with transparent coding. It scores form visibility, volta clarity, intimacy, reply invitation, rereading ease, and risk control from zero to five. The results show that no arrangement wins every literary good. Sent messages invite reply most strongly, at 4.8, while the unsent draft protects dignity best, also at 4.8. The voice note creates the greatest intimacy, at 4.9, but hides rhyme and line breaks. Composite means are 3.97, 3.78, and 3.58 respectively. The conclusion is therefore that sending, withholding, and voicing are rival readings of the same fourteen lines. This novel contribution extends sonnet criticism by treating the unsent draft and voice-note duration as formal evidence, not as accidents outside the poem.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP048",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The sonnet, lovers, messages, draft, recording, counts, and scores in this article are invented composite constructions declared as such. No real person, phone, correspondence, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{sent} = (4.6+3.4+4.2+4.8+3.1+2.7)/6 = 23.8/6 = 3.97",
+    "M_{unsent} = (4.9+4.5+3.0+0.8+4.7+4.8)/6 = 22.7/6 = 3.78",
+    "M_{voice} = (2.8+4.1+4.9+4.0+2.4+3.3)/6 = 21.5/6 = 3.58",
+    "D_{reply} = 4.8 - 0.8 = 4.0",
+    "D_{intimacy} = 4.9 - 3.0 = 1.9",
+    "D_{form} = 4.9 - 2.8 = 2.1"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "love sonnet",
+    "cellphone messages",
+    "unsent draft",
+    "voice note",
+    "volta",
+    "Petrarchism"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:28:37Z",
+  "references": [
+    {
+      "authors": "Cousins, A. D.; Howarth, Peter",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "assets.cambridge.org",
+      "title": "The Cambridge Companion to the Sonnet",
+      "url": "https://assets.cambridge.org/97805217/35537/frontmatter/9780521735537_frontmatter.pdf",
+      "year": 2011
+    },
+    {
+      "authors": "Manghani, Sunil",
+      "database": "sage journals",
+      "source": "Theory, Culture & Society",
+      "source_site": "journals.sagepub.com",
+      "title": "Love Messaging: Mobile Phone Txting Seen Through the Lens of Tanka Poetry",
+      "url": "https://www.theoryculturesociety.org/blog/sunil-manghani-on-transmediale-2014",
+      "year": 2009
+    },
+    {
+      "authors": "Spiller, Michael R. G.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.tandfonline.com",
+      "title": "The Development of the Sonnet: An Introduction",
+      "url": "https://books.google.de/books?id=F8iIAgAAQBAJ",
+      "year": 1992
+    },
+    {
+      "authors": "Dubrow, Heather",
+      "database": "Cornell University Press",
+      "source": "Cornell University Press",
+      "source_site": "ecommons.cornell.edu",
+      "title": "Echoes of Desire: English Petrarchism and Its Counterdiscourses",
+      "url": "https://ecommons.cornell.edu/entities/publication/369f8fdf-47f7-48b1-9459-8e78ae8e2ed4",
+      "year": 1995
+    },
+    {
+      "authors": "Refsum, Christian",
+      "database": "springer",
+      "source": "Contemporary Nordic Literature and Spatiality",
+      "source_site": "link.springer.com",
+      "title": "Love, Longing, and the Smartphone: Lena Andersson, Vigdis Hjorth, and Hanne Orstavik",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-23353-2_5",
+      "year": 2020
+    },
+    {
+      "authors": "Solis, Randy Jay C.",
+      "database": "M/C Journal",
+      "source": "M/C Journal",
+      "source_site": "journal.media-culture.org.au",
+      "title": "Texting Love: An Exploration of Text Messaging as a Medium for Romance in the Philippines",
+      "url": "https://journal.media-culture.org.au/mcjournal/article/view/2600",
+      "year": 2007
+    },
+    {
+      "authors": "Thurlow, Crispin; Brown, Alex",
+      "database": "Discourse Analysis Online",
+      "source": "Discourse Analysis Online",
+      "source_site": "extra.shu.ac.uk",
+      "title": "Generation Txt? The Sociolinguistics of Young People's Text-Messaging",
+      "url": "https://extra.shu.ac.uk/daol/articles/v1/n1/a3/thurlow2002003-paper.html",
+      "year": 2003
+    },
+    {
+      "authors": "Tagg, Caroline; Lyons, Agnieszka",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.tandfonline.com",
+      "title": "Mobile Messaging and Resourcefulness: A Post-Digital Ethnography",
+      "url": "https://www.routledge.com/Mobile-Messaging-and-Resourcefulness-A-Post-digital-Ethnography/Tagg-Lyons/p/book/9780367143541",
+      "year": 2022
+    },
+    {
+      "authors": "Sampietro, Agnese; Konig, Katharina",
+      "database": "sage journals",
+      "source": "Discourse & Communication",
+      "source_site": "journals.sagepub.com",
+      "title": "The Medium Is Accountable: Metacommunication and Media Ideologies about Voice Messages in WhatsApp Chats",
+      "url": "https://doi.org/10.1177/17504813231187109",
+      "year": 2024
+    },
+    {
+      "authors": "Janning, Michelle",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "www.tandfonline.com",
+      "title": "Love Letters: Saving Romance in the Digital Age",
+      "url": "https://www.routledge.com/Love-Letters-Saving-Romance-in-the-Digital-Age/Janning/p/book/9781138055261",
+      "year": 2018
+    },
+    {
+      "authors": "Vendler, Helen",
+      "database": "Harvard University Press",
+      "source": "Harvard University Press",
+      "source_site": "www.hup.harvard.edu",
+      "title": "The Art of Shakespeare's Sonnets",
+      "url": "https://www.hup.harvard.edu/books/9780674637122",
+      "year": 1997
+    },
+    {
+      "authors": "Kennedy, William J.",
+      "database": "project muse",
+      "source": "Johns Hopkins University Press",
+      "source_site": "muse.jhu.edu",
+      "title": "The Site of Petrarchism: Early Modern National Sentiment in Italy, France, and England",
+      "url": "https://www.press.jhu.edu/books/title/2852/site-petrarchism",
+      "year": 2003
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A love sonnet written today about cellphone messages begins with an old promise. Fourteen lines will contain desire, delay, and a turn toward judgement [1]. The phone, however, refuses to behave like a quiet page. It timestamps longing, displays silence, and offers deletion before courage arrives. A message can be drafted at midnight and erased before breakfast. A voice note can tremble in ways that typed lines conceal. The classical form therefore meets a device built for revision, interruption, and instant reply. This meeting is the subject of the present audit.\n\nThe catalogue theme is precise: a love sonnet written today about cellphone messages in classical form. Earlier readings usually ask whether digital images renew or trivialise the sonnet. That question matters, but it leaves a practical problem untouched. The same fourteen lines change when they are sent one by one, withheld as an unsent draft, or spoken into a voice note. Delivery is not packaging added after composition. Delivery decides who may answer, who may reread, and who bears the risk of exposure. The gap addressed here is that delivery gap in sonnet criticism.\n\nMobile love messaging has long been read beside older brief forms of desire [2]. A short message, like a lyric stanza, compresses address into a small space. Compression creates intensity because every word must carry more than information. Yet the phone adds evidence that paper lyric rarely supplied. Read receipts, typing signs, draft folders, and audio duration all become part of interpretation. The beloved is absent, but the interface keeps reporting on that absence. Waiting acquires a clock, a colour, and sometimes a waveform.\n\nThree arrangements of one invented sonnet structure the comparison. In the sent arrangement, each line travels as a separate cellphone message. Fourteen bubbles descend the screen, and the volta arrives as the ninth notification. In the unsent arrangement, the complete poem remains in a draft that nobody receives. Its octave accuses silence, while its sestet rehearses dignity without an audience. In the voice arrangement, the sender records one note lasting seventy-four seconds. Breath, hesitation, and emphasis replace visible rhyme as the main formal signals.\n\nEach arrangement flatters a different literary value. Separate messages make the sonnet countable, because fourteen arrivals enact fourteen lines. The unsent draft makes revision visible to the writer alone. The voice note makes the body audible, including the pause before the beloved's name. None of these effects is neutral. A form built for proportion now passes through interfaces built for speed. The audit asks which goods survive each passage and which goods are traded away.\n\nThe research question can be stated plainly. How do sending, withholding, and voicing redistribute form visibility, volta clarity, intimacy, reply invitation, rereading ease, and risk control in a contemporary love sonnet? A second question follows from the first. Should criticism treat an unsent draft as a failed message or as a complete lyric act? A third question concerns duration. Does a seventy-four-second voice note honour fourteen lines, or does it dissolve their architecture into confession?\n\nThis article makes an original contribution by joining sonnet form to message delivery. Its new model treats the draft folder and the audio timer as places where form becomes visible. The contribution is not a claim that phones improve poetry. Phones can flatten metre, reward haste, and turn longing into surveillance. The advance offered here is a vocabulary for comparing those losses with real gains. Sent lines gain answerability. Withheld lines gain protection. Spoken lines gain presence. Criticism needs all three terms before it praises or condemns the phone sonnet.\n\nThe argument proceeds through theory, method, and close comparison. Theoretical Background places the sonnet beside Petrarchism, smartphone longing, romantic texting, and voice-message research. Approach declares the invented composite model, its coding criteria, and its limits. Development and Discussion reads the three arrangements line by line and score by score. Conclusion returns to the objective and states what teachers, poets, and readers can carry away. Throughout, the sonnet remains a love poem before it becomes a case. Its speaker wants an answer, fears an answer, and edits both wishes into fourteen lines.\n\nA further distinction separates message content from message conduct. Content says that the speaker waited beside a dark screen. Conduct shows whether that waiting was imposed, rehearsed, or voiced. Two sonnets with identical words can therefore perform different ethics. One sender demands witness to every line. Another protects the beloved from a midnight storm. A third asks the ear to carry what the eye might refuse. The audit keeps conduct visible because love is judged by conduct as well as confession.\n\nOne caution belongs at the threshold. The poem, lovers, messages, draft, and recording in this article are invented composites. No private phone was opened and no real beloved was studied. Invention is declared so that the comparison can be exact. The same words appear in each arrangement, which real correspondence almost never permits. That control lets delivery, rather than wording, explain the differences. The price is empirical modesty. Scores describe a transparent model, not a population of lovers.\n\nEven with that modesty, the case touches common experience. Many readers know the draft that said too much. Many know the voice note deleted because the first sentence sounded needy. Many also know fourteen small messages arriving like a staircase. The sonnet gives those moments an old architecture. Octave and sestet divide hope from judgement. Rhyme binds message to absence. The volta asks whether silence will be interpreted as rejection, mercy, or self-command. Delivery decides where that question lands."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The sonnet survives because its small room forces large feelings to arrange themselves [1]. Fourteen lines are enough for address, complication, and turn, but rarely enough for evasion. An octave can build a situation through repeated rhyme. A sestet can answer, qualify, or refuse that situation. In a Petrarchan pattern, enclosed rhymes tighten the first eight lines. The final six lines loosen or redirect the pressure. A Shakespearean pattern instead moves through three quatrains toward a couplet. Either architecture makes proportion audible before argument becomes explicit.\n\nSpiller's history shows the sonnet expressing the desiring self through a bounded space [3]. Boundaries matter because desire usually wants more room than form allows. The lover repeats praise, complaint, and plea inside a strict count. Repetition becomes evidence of obsession rather than mere decoration. A cellphone sonnet inherits that tension in a new medium. The speaker can send endless messages, yet chooses fourteen lines. Restraint itself becomes a declaration. I could flood your screen, the form says, but I have counted my longing.\n\nDubrow warns that Petrarchism always contained counterdiscourses against its idealising lover [4]. The beloved was never only silent stone, and the speaker was never only noble sufferer. Parody, anger, bargaining, and self-mockery lived inside the tradition. That warning protects the phone sonnet from sentimentality. A draft folder can expose the speaker's vanity as clearly as devotion. Deleting a brave line may reveal fear, but it may also reveal tact. The countervoice inside the poem asks who benefits from sending. Sometimes silence is not defeat. Sometimes silence is the first honest revision.\n\nRefsum's account of love, longing, and the smartphone stresses distance negotiated through devices [5]. The phone brings the absent person near while proving that nearness is mediated. A name lights the screen, yet no hand follows. A voice arrives, yet the room stays empty. This paradox suits the sonnet, which has always addressed someone who may not answer. Apostrophe turns absence into a grammatical presence. The interface literalises that old device. The beloved is present as contact, avatar, timestamp, and silence at once.\n\nManghani reads mobile love messaging beside tanka, another brief form of amorous exchange [2]. Brevity there is not emptiness. A short message can affirm private feeling while managing exposure. The sonnet is longer than a text, but still brief beside a novel or letter. Its fourteen lines create a middle scale between whisper and manifesto. Sent separately, however, those lines borrow the rhythm of texting. Each bubble asks to be read before the next arrives. Suspense moves from rhyme alone into notification timing.\n\nSolis found texting in the Philippines creating private space for romance and commitment [6]. Privacy, immediacy, and regular contact helped partners disclose personal feeling. That finding complicates any simple lament about digital shallowness. A message can be casual in spelling and serious in function. Frequency itself may signal devotion when presence is impossible. In the sent sonnet, fourteen arrivals perform commitment through count and persistence. Yet persistence can also become pressure. The beloved may experience devotion as a staircase with no landing.\n\nThurlow's sociolinguistics of text-messaging treats brevity, speed, and paralinguistic repair as skilled practices [7]. Writers compensate for missing tone through spelling, punctuation, timing, and symbols. A sonnet sent by phone faces the same problem at higher stakes. Irony can look like cruelty without a voice. Tenderness can look like neediness without a pause. Line breaks help, but bubbles also fragment syntax. The reader must rebuild sentences across notifications. Formal clarity therefore depends on interface habits as much as metre.\n\nTagg and Lyons describe mobile messaging as resourceful practice shaped by people, places, and technologies [8]. Resourcefulness matters for the unsent draft. A writer who withholds a poem is still doing something with language. Drafting can test courage, rehearse apology, or preserve a feeling without imposing it. The draft is not outside communication simply because it lacks a recipient. It communicates with a future self who will reread and decide. That future self becomes the sonnet's first critic.\n\nVoice messages carry their own social rules and apologies [9]. Sampietro and König show users framing voice notes as outstanding, intimate, or burdensome. Duration is part of that framing. A short note promises lightness, while a long note requests sustained attention. Seventy-four seconds sits between greeting and confession. It is long enough for fourteen lines, pauses, and one audible swallow. It is short enough to claim spontaneity, even after three deleted takes. The timer thus becomes a social fact before listening begins.\n\nGenre memory also shapes expectation before the first line ends. Readers who recognise a sonnet expect a turn and listen for it. Readers who see only messages may expect casual fragments instead. That mismatch can create productive surprise. A bubble that completes a rhyme suddenly reveals design. A voice note that pauses before line nine reveals architecture through breath. Recognition therefore depends on cues that delivery either supplies or withholds. Form visibility is partly a matter of trained attention.\n\nThese sources converge on one theoretical point. Form is never only metre and rhyme. Form includes the channel that carries address and the delay that separates speaker from beloved. Petrarchan proportion, smartphone distance, romantic texting, and voice-note accountability all describe mediated desire. The phone sonnet joins them in a single object. Its octave may describe a dark screen. Its sestet may judge the hand that keeps checking. Its volta may occur when sending stops and listening to oneself begins.\n\nA second convergence concerns revision. Sonnet tradition values the finished fourteen lines, yet drafts reveal choices that finish conceals. Message culture makes revision ordinary through editing, deleting, and re-recording. The unsent draft therefore exposes labour that print often hides. A crossed-out adjective can show the exact border between honesty and accusation. A deleted voice take can show where dignity failed. Criticism that ignores those borders misses part of the poem's meaning. The border is where love negotiates with pride.\n\nA third convergence concerns reply. Lyric address traditionally imagines response without guaranteeing it. Messaging interfaces make response technically easy and emotionally legible. A quick answer, a delayed answer, and no answer all signify. The sent sonnet invites reply fourteen times, once per bubble. The unsent draft invites no reply and therefore protects its speaker. The voice note invites reply in kind, perhaps another voice rather than typed words. Each invitation changes the ethics of the poem. Asking beautifully is still asking."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model, not fieldwork with real lovers. One love sonnet about cellphone messages was composed for this audit in classical Petrarchan shape. Its octave uses enclosed rhyme and describes evening, screen light, and unanswered hope. Its sestet turns at line nine toward self-command and a final image of the phone face down. The same wording then appears in three delivery arrangements. Holding wording constant is the central control in the design.\n\nStep one of the protocol fixed the poem before any scoring began. Fourteen lines were counted, rhyme positions were marked, and the volta was placed at line nine. Step two created the sent arrangement as fourteen separate messages over eleven minutes. Step three created the unsent arrangement as one complete draft saved for three nights. Step four created the voice arrangement as a seventy-four-second recording after two deleted takes. Step five coded each arrangement against the same six criteria.\n\nSelection criteria favoured contrast rather than novelty for its own sake. Sent messages represent maximum answerability. The unsent draft represents maximum protection. The voice note represents maximum bodily presence. Together they span the main choices a phone offers a lover-poet. A printed page was excluded because the catalogue theme concerns cellphone messages. A public social post was excluded because audience size would overwhelm address to one beloved. Inclusion therefore required one sender, one beloved, and one unchanged sonnet.\n\nThe sample is deliberately singular and composite. It combines familiar gestures without copying any real correspondence. A typing indicator appears and vanishes in the octave. A draft adjective changes from cruel to distant before deletion. The voice note pauses for three seconds before the beloved's name. Such details are invented, but each detail tests a defined criterion. Invention permits exact comparison while protecting privacy. No claim is made about how often lovers behave in these ways.\n\nData in the model consist of lines, timings, revisions, and coded scores. Sent messages arrive at intervals between twenty and ninety seconds. The draft receives seventeen edits across three nights. The voice note contains nine audible pauses and two false starts removed before the kept take. These counts are part of the declared construction. They give discussion concrete anchors instead of impression alone. A reader can dispute a score while still seeing how it was produced.\n\nSix criteria define the coding scale from zero to five. Form visibility asks whether fourteen lines, rhyme, and stanza division can be perceived. Volta clarity asks whether the turn at line nine registers as a turn. Intimacy asks how strongly presence, vulnerability, and address are felt. Reply invitation asks how clearly and safely an answer is solicited. Rereading ease asks how readily the beloved or writer can revisit exact wording. Risk control asks how well the arrangement limits humiliation, pressure, and unwanted permanence.\n\nScores use half-point steps and require a stated reason. A score near five means the arrangement strongly serves that good. A score near zero means the good is almost absent. Composite means average the six criteria without weighting. Equal weighting is a transparent choice, not a law of literature. A poet who values intimacy above rereading would rank the voice note higher. A teacher who values form visibility would favour the draft or sent bubbles. The audit therefore reports profiles before it reports means.\n\nAnalysis compares profiles, counts, and line-level effects together. Numbers prevent vague praise, while close reading prevents numbers from becoming false precision. The source base guides interpretation at each step. Sonnet scholarship explains proportion and counterdiscourse [1][4]. Messaging research explains privacy, brevity, resourcefulness, and voice-note accountability [2][6][8][9]. Review of those sources keeps the invented case answerable to real scholarship. The model is fictional, but its categories are not arbitrary.\n\nExclusion rules also protect the comparison. No emoji were added, because symbols would introduce a separate visual rhetoric. No read receipt was shown in the sent arrangement, because receipt knowledge would dominate every other effect. No background music accompanied the voice note. No beloved replied inside the model, because a reply would create a second poem. These exclusions narrow the question to delivery of the sonnet itself. Later studies could relax each rule and measure the change.\n\nA sensitivity check accompanies the equal-weight means. Removing reply invitation would make the unsent draft rank first. Doubling intimacy would lift the voice note above the draft. Doubling form visibility would widen the draft advantage over voice. These shifts are reported to prevent false certainty. The model does not discover one eternal ranking. It shows which values must be prized for each ranking to appear. That transparency is the method in miniature.\n\nLimitations must be stated without apology. Invented scores cannot prove how real readers respond. One Petrarchan sonnet cannot represent every classical pattern. Seventy-four seconds may feel brief in one culture and excessive in another. Draft privacy depends on device security and shared accounts. Voice intimacy depends on accent, hearing, and prior trust. The procedure is replicable as a coding exercise, not as a census of love. Its value lies in making trade-offs explicit enough to argue with."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The sent arrangement turns fourteen lines into fourteen arrivals. That simple fact gives form visibility a score of 4.6. A reader can count bubbles and feel the octave accumulate. Rhyme, however, becomes harder to hear across separate notifications. Line two may be read while line three is still arriving. The screen rewards sequence more than pattern. Enclosed rhyme survives visually, but its embrace is stretched by time. The sonnet looks like a staircase rather than a room.\n\nVolta clarity in the sent arrangement reaches only 3.4. Line nine should turn from pleading toward judgement. As a ninth bubble, it may instead look like more pleading. Nothing on the interface marks a stanza break unless the sender adds a blank message. A pause before line nine could help, and the model allows ninety seconds there. Even so, notification sound flattens hierarchy. Every line arrives with the same small insistence. The turn must fight the medium's equalising buzz.\n\nIntimacy in the sent arrangement scores 4.2. Fourteen messages say that the sender stayed with one feeling. Persistence can feel like devotion when trust already exists. The beloved watches thought become line after line. Yet the same persistence can feel like occupation of the screen. Intimacy depends on welcome, and welcome cannot be coded from count alone. The model assumes a prior affectionate bond. Without that bond, fourteen bubbles could read as alarm rather than love.\n\nReply invitation is where sending triumphs, at 4.8. Each message opens a small door for response. The beloved could answer after the octave and interrupt the sestet. That possibility makes the poem dialogic in a way print rarely allows. It also creates danger for the sender. A reply at line six could make lines seven to fourteen obsolete. The sonnet's architecture assumes completion, while messaging invites interruption. Sending therefore trades formal control for living answerability.\n\nRereading ease in the sent arrangement scores 3.1. Bubbles can be scrolled, searched, and screenshot, so the words persist. Exact rereading, however, requires reconstructing stanza shape from fragments. Other messages may later bury the poem. A screenshot preserves lines but removes timing. The beloved can revisit wording more easily than proportion. That distinction matters for sonnet reading. Remembering phrases is not the same as perceiving the turn that organises them.\n\nRisk control is weakest when the sonnet is sent, at 2.7. Once delivered, lines can be forwarded, mocked, or read aloud to strangers. The sender cannot revise line four after line five has landed. Dignity depends on the beloved's mercy. This exposure is also the arrangement's honesty. Love that risks nothing may protect pride while starving address. The audit does not call low risk control a simple failure. It records the price of asking in public within a private thread.\n\nThe unsent draft reverses several of those values. Form visibility rises to 4.9 because all fourteen lines sit together. Octave, sestet, rhyme, and volta can be inspected at once. The writer sees whether line nine truly turns or merely continues complaining. Seventeen edits across three nights improve that architecture. Drafting becomes a private workshop where desire learns proportion. The poem is most sonnet-like when nobody receives it. That paradox deserves emphasis.\n\nVolta clarity in the draft scores 4.5. A blank line before the sestet marks the turn clearly. Revision can sharpen the first word of line nine until judgement begins. In the model, that word changes from still to enough. One adverb carries the whole ethical movement. Still would prolong waiting. Enough begins self-command. The draft lets the writer discover that difference before imposing it on anyone. Form and character change together in revision.\n\nIntimacy in the unsent arrangement falls to 3.0. The beloved feels nothing because nothing arrives. Yet intimacy with one's own feeling deepens. The writer meets the exact shape of longing without performing it. That self-encounter has literary value, though it lacks address. A sonnet traditionally speaks toward another person. Withholding turns apostrophe into rehearsal. The beloved becomes imagined judge rather than recipient. Protection and loneliness share the same draft folder.\n\nReply invitation in the draft scores only 0.8. No answer can come to an unsent poem. The small nonzero score recognises a future possibility. A draft may be sent later, quoted later, or transformed into a calmer message. Until then, invitation remains potential rather than act. This is the draft's central cost. It perfects the question while preventing any answer. Criticism should neither romanticise that silence nor dismiss it. Sometimes not asking is care. Sometimes it is fear wearing care's clothing.\n\nRereading ease in the draft reaches 4.7. The writer can return at dawn and test midnight's exaggerations. Exact wording stays stable unless edited. Dates and revision history show feeling changing over three nights. That archive can teach the writer what the beloved never learns. Rereading also carries risk of rumination. A draft revisited too often becomes a room with no door. Ease of access is not always mercy.\n\nRisk control in the unsent arrangement scores 4.8. The sender can delete, soften, or abandon the poem without social cost. No screenshot can betray a message never sent, assuming device privacy holds. Dignity is protected because exposure remains chosen. Janning's work on love letters shows format shaping what romance preserves [10]. Here preservation without delivery creates a private relic. The draft proves feeling existed, even if the beloved never knows. Proof for oneself may be enough, or may become another ache.\n\nThe voice note changes the poem from visible architecture to audible duration. Form visibility drops to 2.8. Listeners hear lines, but rhyme endings pass quickly. Stanza division depends on pause rather than blank space. Fourteen lines can be counted only with effort. The timer shows seventy-four seconds, not fourteen units. Duration replaces number as the visible measure. That replacement is the audit's most concrete finding about voice delivery.\n\nVolta clarity in the voice arrangement scores 4.1. Breath can mark the turn better than a bubble can. The speaker pauses three seconds before line nine. Pitch drops, speed slows, and enough lands with quiet force. Listeners feel judgement arrive in the body. Vendler's attention to sonnet voicing reminds readers that turns are performed, not only printed [11]. A good pause can rescue architecture that rhyme no longer shows. A rushed pause, by contrast, would bury the sestet inside confession.\n\nIntimacy reaches 4.9 in the voice note, the highest single score. Breath, hesitation, and emphasis expose what typed lines can hide. The beloved hears courage being assembled in real time. Two deleted takes matter because the kept take still sounds unpolished. Vulnerability becomes evidence of sincerity. Yet intimacy can overwhelm consent if listening is demanded. A voice enters the ear more bodily than text enters the eye. Presence is a gift only when welcome.\n\nReply invitation in the voice arrangement scores 4.0. The note clearly asks for response, especially through its final falling tone. Replying by text may feel inadequate after hearing a voice. Replying by voice requires equal exposure. That symmetry can deepen exchange or delay it. The beloved may need privacy, quiet, and courage before answering. Invitation is strong but not frictionless. Duration creates a debt of attention that both parties recognise.\n\nRereading ease falls to 2.4 for the voice note. A listener can replay, pause, and scrub, but exact wording is harder to scan. Searching for one phrase inside audio remains clumsy. Transcription could help, yet transcription would return the poem to text. The voice note resists the scholar's favourite gesture, the quick backward glance. It asks to be experienced in time. That resistance protects performance while weakening analysis. Love may prefer performance. Criticism needs the glance.\n\nRisk control in the voice arrangement scores 3.3. The sender can delete takes before sending, which restores some control. After sending, voice is highly identifiable and forwardable. A tremor cannot be unsent. Accent, background noise, and emotion travel with the lines. Kennedy's account of Petrarchism as a site of national and personal positioning helps frame that exposure [12]. The speaker is located by voice in ways typed lines soften. To sound like oneself is both credential and vulnerability.\n\nComposite means summarise without settling the argument. Sent messages average 3.97, the unsent draft 3.78, and the voice note 3.58. Sending wins narrowly because answerability and intimacy offset weak risk control. The draft follows because form, rereading, and protection offset absent reply. Voice trails because hidden form and hard rereading offset supreme intimacy. Change the weights and the ranking changes. A lover may choose voice. A teacher may choose draft. A brave sender may choose fourteen bubbles.\n\nCounts sharpen the same trade-offs. Fourteen arrivals make persistence visible. Seventeen draft edits make revision countable. Nine pauses make hesitation audible. Eleven minutes of sending stretch the octave across ordinary life. Three nights of drafting slow desire into judgement. Seventy-four seconds of voice compress that judgement into breath. Time is therefore not background. Time is a formal material beside rhyme, line, and stanza.\n\nFor teaching, the three arrangements offer a practical exercise. Students can mark the volta in the draft, count bubbles in the sent version, and time pauses in the voice version. Each task reveals a different definition of form. Discussion can then ask which loss matters most and why. That question prevents technology from being treated as mere illustration. The phone becomes a laboratory for old poetic problems. Address, delay, revision, and reply were always there. Interfaces simply make them measurable.\n\nThe beloved perspective deserves separate attention in each arrangement. Fourteen bubbles may arrive during work, travel, or family dinner. Context can turn devotion into interruption without changing a word. A draft imposes no such timing on its imagined reader. A voice note requests a private moment and suitable volume. Ethical reading therefore asks when a poem lands, not only how it reads. Timing is part of address, and address is part of form.\n\nAn apparent objection says the draft is not yet a poem for anyone else. The objection is half right and therefore useful. A withheld sonnet lacks reception, reply, and social consequence. Yet it possesses composition, revision, proportion, and self-address. Literary history preserves many works first written without immediate audience. The draft should not claim the same status as a received poem. It should claim a different status, neither failure nor publication. Naming that status precisely is one gain of the audit.\n\nFor poets, the audit suggests deliberate delivery choices. Send lines separately when interruption and answer are part of the poem. Keep the draft when revision or protection is the ethical centre. Record voice when breath must carry the turn. Add a stanza pause, a blank message, or a transcript when form needs help. None of these choices is automatically modern or cowardly. Craft includes choosing the channel that the feeling can survive."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit delivery in a love sonnet about cellphone messages in classical form. The method compared sent messages, an unsent draft, and a seventy-four-second voice note under one coding model. The results show a division of literary goods rather than a single winner. Sending invites reply, withholding protects dignity and form, and voicing creates intimacy. Composite means of 3.97, 3.78, and 3.58 summarise that division without erasing it.\n\nThe conclusion is therefore that delivery belongs inside sonnet criticism. Fourteen lines do not mean the same thing in bubbles, draft, and breath. The volta can buzz, wait, or pause. Rhyme can be seen, revised, or heard passing. The beloved can be addressed, imagined, or entered through the ear. Classical form survives these changes by exposing them. Proportion gives each channel something definite to preserve or betray [1][2].\n\nThis novel contribution extends earlier accounts of smartphone longing and romantic messaging [2][5]. It adds the unsent draft and voice-note duration as formal evidence. That advance matters because much digital love is deleted, withheld, or re-recorded. Criticism that studies only sent texts misses the workshop of feeling. The draft folder is an archive of almost-address. The deleted take is a rehearsal of dignity. Both deserve reading, with privacy protected.\n\nLimits remain clear. The model is invented, singular, and equally weighted. Real lovers, cultures, and interfaces will redistribute the scores. Future work could compare Shakespearean couplets, public posts, or replies that interrupt the sestet. Such extensions should keep the same discipline. Declare invention, state criteria, separate profiles from means, and respect private correspondence. Then the phone sonnet can be studied without turning longing into data theft.\n\nReaders can apply the same questions to their own message habits without exposing private threads. Count the lines before sending. Notice the draft that keeps improving after midnight. Time the voice note and hear where the pause falls. Such attention turns embarrassment into craft knowledge. The phone then stops being only a source of anxiety. It becomes an instrument for studying how desire edits itself.\n\nA final image returns to the poem itself. The phone lies face down after line fourteen. Whether those lines were sent, withheld, or spoken, silence follows. The sonnet has taught silence a shape. Octave hopes, sestet judges, and the hand decides what love may risk. That decision is now part of the form. To read a contemporary love sonnet well, ask not only what it says. Ask where it waited, how long it sounded, and why it finally travelled or stayed."
+    }
+  ],
+  "slug": "love-sonnet-cellphone-messages-unsent-draft-voice-note-duration-volta-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by delivery arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Fourteen sent messages",
+          "Unsent draft",
+          "Voice note 74 seconds"
+        ],
+        [
+          "Form visibility",
+          "4.6",
+          "4.9",
+          "2.8"
+        ],
+        [
+          "Volta clarity",
+          "3.4",
+          "4.5",
+          "4.1"
+        ],
+        [
+          "Intimacy",
+          "4.2",
+          "3.0",
+          "4.9"
+        ],
+        [
+          "Reply invitation",
+          "4.8",
+          "0.8",
+          "4.0"
+        ],
+        [
+          "Rereading ease",
+          "3.1",
+          "4.7",
+          "2.4"
+        ],
+        [
+          "Risk control",
+          "2.7",
+          "4.8",
+          "3.3"
+        ],
+        [
+          "Composite mean",
+          "3.97",
+          "3.78",
+          "3.58"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Delivery counts in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Fourteen sent messages",
+          "Unsent draft",
+          "Voice note 74 seconds"
+        ],
+        [
+          "Lines delivered",
+          "14",
+          "0",
+          "14"
+        ],
+        [
+          "Revisions or deleted takes",
+          "0",
+          "17 edits",
+          "2 deleted takes"
+        ],
+        [
+          "Audible pauses",
+          "0",
+          "0",
+          "9"
+        ],
+        [
+          "Time span",
+          "11 minutes",
+          "3 nights",
+          "74 seconds"
+        ],
+        [
+          "Stanza break visible",
+          "No",
+          "Yes",
+          "No"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Sent, Withheld, or Voiced: Unsent Draft and Voice-Note Duration in a Love Sonnet of Cellphone Messages"
+}
