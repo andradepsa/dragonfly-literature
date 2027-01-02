@@ -1,27 +1,115 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "canon-and-adaptation-in-the-namesake-by-jhumpa-lahiri-family-inheritance-and-secret-69000424.json",
-      "reasons": [
-        "repeated series theme: title starts with 'canon and' like 2 already published in this discipline ['canon-and-translation-in-the-golden-notebook-by-doris-lessing-place-exile-and-belonging-69800076', 'canon-and-novel-in-poemas-negros-by-jorge-de-lima-voice-silence-and-interior-life-69700648']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      "slug": "folded-time-magical-realism-latin-american-historiography-memory",
+      "title": "Folded time: magical realism as historiography in Latin American fiction",
+      "discipline": "Literature",
+      "bncc": "EM13LP047",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2027-01-02T17:45:00Z",
+      "published_long": "2 January 2027, 17:45 UTC (GMT)",
+      "abstract": "Objective: This study asks how Latin American magical realism writes history when official archives were built by conquerors, dictatorships and export economies. Method: The analysis compares three canonical novels, The Kingdom of This World, One Hundred Years of Solitude and The House of the Spirits, coding how each treats chronology, documents, ghosts and collective memory against a linear national timeline. Results: The novels do not decorate history with marvels; they fold time so that colonial violence, civil war and dictatorship appear as repetitions rather than closed chapters, and they relocate historical authority from state paper to oral, domestic and bodily memory. Evidence from recent criticism on folded time and resistance confirms the pattern while also warning against treating the mode as a regional essence. Conclusion: Magical realism is therefore a historiography in narrative form, and this contribution specifies the mechanisms by which marvels do archival work. The three novels represent Caribbean, Colombian and Chilean variants across 1949 to 1982, and the coding table lets readers compare mechanisms without flattening national differences into a single regional formula.",
+      "keywords": [
+        "magical realism",
+        "Latin America",
+        "historiography",
+        "collective memory",
+        "Garcia Marquez",
+        "Carpentier"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: canon-and-adaptation-in-the-namesake-by-jhumpa-lahiri-family-inheritance-and-secret-69000424 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'canon and' like 2 already published in this discipline ['canon-and-translation-in-the-golden-notebook-by-doris-lessing-place-exile-and-belonging-69800076', 'canon-and-novel-in-poemas-negros-by-jorge-de-lima-voice-silence-and-interior-life-69700648']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+      "code": "qlbqHo4clQ1C"
     },
     {
-      "file": "intertextuality-and-adaptation-in-the-namesake-by-jhumpa-lahiri-family-inheritance-and-s-69000423.json",
-      "reasons": [
-        "repeated series theme: title starts with 'intertextuality and' like 2 already published in this discipline ['intertextuality-and-translation-in-a-bagaceira-by-jose-americo-de-almeida-comedy-satire-69700507', 'intertextuality-and-character-in-mensagem-by-fernando-pessoa-violence-guilt-and-redempti-69700283']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      "slug": "letters-that-lie-unreliable-narrators-epistolary-novels-pamela-clarissa",
+      "title": "Letters that lie: unreliable narrators and the evidence of epistolary novels",
+      "discipline": "Literature",
+      "bncc": "EM13LP047",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2027-01-02T17:45:00Z",
+      "published_long": "2 January 2027, 17:45 UTC (GMT)",
+      "abstract": "Objective: This study asks how epistolary novels make a narrator unreliable when every word arrives as a letter written to somebody inside the fiction. Method: The analysis codes six canonical letter novels by voice count, addressee, delay between event and writing, and the presence of a rival document that can contradict the writer. Results: Single-voice sequences concentrate doubt on motive and self-presentation, whereas multi-voice sequences distribute doubt across competing archives, so the reader becomes an editor who collates testimony rather than a confidant who merely receives it. Evidence from Pamela, Clarissa, Les Liaisons dangereuses and later letter fiction shows that dates, enclosures and intercepted mail do evidentiary work that ordinary narration hides. Conclusion: Unreliability in epistolary form is therefore not only a property of a teller but of a postal system, and this contribution gives critics a replicable vocabulary for separating lying, self-deception and documentary accident in letters. The cases span 1740 to the twentieth century, and the coding is reported in a table so that other readers can contest every classification and apply the same variables to new letter fiction.",
+      "keywords": [
+        "epistolary novel",
+        "unreliable narrator",
+        "Pamela",
+        "Clarissa",
+        "letters",
+        "narrative evidence"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: intertextuality-and-adaptation-in-the-namesake-by-jhumpa-lahiri-family-inheritance-and-s-69000423 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'intertextuality and' like 2 already published in this discipline ['intertextuality-and-translation-in-a-bagaceira-by-jose-americo-de-almeida-comedy-satire-69700507', 'intertextuality-and-character-in-mensagem-by-fernando-pessoa-violence-guilt-and-redempti-69700283']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+      "code": "kFJVqNhMcoHW"
+    },
+    {
+      "slug": "rami-dance-polygamy-voice-nation-niketche-chiziane",
+      "title": "Rami learns the dance: polygamy, voice and nation in Niketche by Paulina Chiziane",
+      "discipline": "Literature",
+      "bncc": "EM13LP052",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2027-01-02T17:02:00Z",
+      "published_long": "2 January 2027, 17:02 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how polygamy, voice and nation organise Niketche by Paulina Chiziane through Rami, the first wife who learns the dance. The method is close reading of Rami's discovery of Tony's other wives, her journeys across Mozambique, initiation counsel, proverbs, the niketche dance and the final rearrangement of the household. Published criticism on awakening voices, female condition, performance, silence and ritual scenarios is used as a control. The main finding is that Rami does not simply escape polygamy or accept it; she reorganises its terms by forcing wives, husband, elders and nation to hear one another. Evidence from the five wives, from north and south customs and from Tony's dependence shows patriarchy surviving by dividing women. The conclusion is that Niketche should be read conditionally, as a formation novel in which voice becomes collective without becoming innocent. This contribution offers a novel framework and an original advance for linking dance, household and nation in Mozambican fiction.",
+      "keywords": [
+        "Niketche",
+        "Paulina Chiziane",
+        "Rami narrator",
+        "polygamy Mozambique",
+        "women voice"
+      ],
+      "code": "9Q6n3MkPZk5y"
+    },
+    {
+      "slug": "torto-arado-wounded-tongue-land-voice-ancestry-vieira-junior",
+      "title": "The wounded tongue and the crooked plow: land, voice and ancestry in Torto Arado",
+      "discipline": "Literature",
+      "bncc": "EM13LP052",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2027-01-02T16:47:00Z",
+      "published_long": "2 January 2027, 16:47 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how land, voice and ancestry organise Torto Arado by Itamar Vieira Junior. The method is close reading of the novel's three narrative parts, Bibiana, Belonísia and Santa Rita Pescadeira, checked against published criticism on quilombola representation, resistance, collective narration and the Jarê religion. The analysis follows the wounded tongue, the knife, the river, the farm of Água Negra, drought, work without title and the final claim to territory. The main finding is that the crooked plow names a history that cannot be straightened by progress alone, because every gain in voice remains tied to soil, hunger and ancestral obligation. Evidence from the three voices shows a movement from intimate injury to shared judgement, while the encantada narrator prevents that movement from becoming a simple political slogan. The conclusion is that Torto Arado should be read as a novel of conditional belonging, in which speaking, inheriting and resisting depend on one another. This contribution offers a novel framework and an original advance for linking tongue, plow and territory in contemporary Brazilian fiction.",
+      "keywords": [
+        "Torto Arado",
+        "Itamar Vieira Junior",
+        "quilombo",
+        "land and ancestry",
+        "collective voice"
+      ],
+      "code": "PwuROrwRyHz9"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "one-hundred-fifty-four-rooms-shakespeare-sonnet-sequence-structure.json",
+      "reasons": [
+        "PDF missing title: expected text \"One hundred and fifty-four rooms: the structure of Shakespeare's sonnet sequence\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: one-hundred-fifty-four-rooms-shakespeare-sonnet-sequence-structure | discipline: Literature | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"One hundred and fifty-four rooms: the structure of Shakespeare's sonnet sequence\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "space-and-adaptation-in-the-namesake-by-jhumpa-lahiri-family-inheritance-and-secret-69000422.json",
+      "reasons": [
+        "repeated series theme: title starts with 'space and' like 2 already published in this discipline ['space-and-modernism-in-grande-sertao-veredas-by-joao-guimaraes-rosa-empire-race-and-resi-69700114', 'space-and-romance-in-death-of-a-salesman-by-arthur-miller-place-exile-and-belonging-69500138']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: space-and-adaptation-in-the-namesake-by-jhumpa-lahiri-family-inheritance-and-secret-69000422 | discipline: Literature | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'space and' like 2 already published in this discipline ['space-and-modernism-in-grande-sertao-veredas-by-joao-guimaraes-rosa-empire-race-and-resi-69700114', 'space-and-romance-in-death-of-a-salesman-by-arthur-miller-place-exile-and-belonging-69500138']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 97220,
+  "batch_inbox_bytes": 261666,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-qlbqHo4clQ1C",
+    "Dragonfly-kFJVqNhMcoHW",
+    "Dragonfly-9Q6n3MkPZk5y",
+    "Dragonfly-PwuROrwRyHz9"
+  ]
 }
