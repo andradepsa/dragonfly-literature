@@ -1,0 +1,297 @@
+{
+  "abstract": "The objective of this article is to examine how the placement and custody of a final football score change a collective reading of an invented várzea chronicle. The method is a theoretical comparison of three declared invented versions, score first, chronological score, and score withheld until the last reader opens it after discussion, holding scenes, dialogue, players, and readers constant. The result shows that withholding raises suspense, belonging, interpretive plurality, and memory, while score-first reading better protects fairness to the losing side and attention to minor players. The conclusion is that a result is a social object whose timing and custody must be chosen deliberately in reading groups. The contribution is a new score-timing audit framework that separates information, sequence, and custody. It helps facilitators choose disclosure rules according to the good they seek and the exposure they risk, without treating the invented circle as evidence about any real neighbourhood team or reader.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP046",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented várzea chronicle collective-reading model and its coding rules are fully described in the article itself.",
+    "ethics": "The chronicle, teams, players, readers, score, discussion, scores, and counts in this article are invented constructions declared as such. No real person, team, neighbourhood, school, library, or reader was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{first} = (2.1+4.4+3.6+3.1+4.0+4.2)/6 = 21.4/6 = 3.57",
+    "M_{chronological} = (4.3+3.5+4.1+3.8+3.7+3.9)/6 = 23.3/6 = 3.88",
+    "M_{withheld} = (4.8+4.1+4.7+4.6+4.3+3.4)/6 = 25.9/6 = 4.32",
+    "D_{withheld-chronological} = 4.32 - 3.88 = 0.44",
+    "D_{withheld-first} = 4.32 - 3.57 = 0.75",
+    "D_{chronological-first} = 3.88 - 3.57 = 0.31",
+    "D_{suspense} = 4.8 - 2.1 = 2.7",
+    "D_{fairness} = 4.2 - 3.4 = 0.8"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "collective reading",
+    "várzea football",
+    "Brazilian chronicle",
+    "final score",
+    "spoilers",
+    "reading groups"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:04:51Z",
+  "references": [
+    {
+      "authors": "Candido, Antonio",
+      "database": "MLA International Bibliography",
+      "source": "A crônica: o gênero, sua fixação e suas transformações no Brasil",
+      "source_site": "www.mla.org",
+      "title": "A vida ao rés-do-chão",
+      "url": "https://www.mla.org/",
+      "year": 1992
+    },
+    {
+      "authors": "Sá, Jorge de",
+      "database": "MLA International Bibliography",
+      "source": "Ática",
+      "source_site": "www.mla.org",
+      "title": "A crônica",
+      "url": "https://www.mla.org/",
+      "year": 1985
+    },
+    {
+      "authors": "Wisnik, José Miguel",
+      "database": "MLA International Bibliography",
+      "source": "Companhia das Letras",
+      "source_site": "www.mla.org",
+      "title": "Veneno remédio: o futebol e o Brasil",
+      "url": "https://www.mla.org/",
+      "year": 2008
+    },
+    {
+      "authors": "Damo, Arlei Sander",
+      "database": "Crossref",
+      "source": "Football and Social Sciences in Brazil",
+      "source_site": "doi.org",
+      "title": "Football and Anthropology in Brazil",
+      "url": "https://doi.org/10.1007/978-3-030-84686-2_13",
+      "year": 2021
+    },
+    {
+      "authors": "Bettine, Marco",
+      "database": "SciELO",
+      "source": "Movimento",
+      "source_site": "www.scielo.br",
+      "title": "Football and Sociability: The Habermasian and Dionysian Swing",
+      "url": "https://doi.org/10.22456/1982-8918.121508",
+      "year": 2023
+    },
+    {
+      "authors": "Taboada, Javier",
+      "database": "Crossref",
+      "source": "Anuario de la Escuela de Historia Virtual",
+      "source_site": "doi.org",
+      "title": "Botines decodificados: fútbol, raza y nación en las crónicas de Nelson Rodrigues",
+      "url": "https://doi.org/10.31049/1853.7049.v16.n28.51241",
+      "year": 2025
+    },
+    {
+      "authors": "Long, Elizabeth",
+      "database": "MLA International Bibliography",
+      "source": "University of Chicago Press",
+      "source_site": "www.mla.org",
+      "title": "Book Clubs: Women and the Uses of Reading in Everyday Life",
+      "url": "https://www.mla.org/",
+      "year": 2003
+    },
+    {
+      "authors": "Hartley, Jenny",
+      "database": "MLA International Bibliography",
+      "source": "Oxford University Press",
+      "source_site": "www.mla.org",
+      "title": "Reading Groups",
+      "url": "https://www.mla.org/",
+      "year": 2001
+    },
+    {
+      "authors": "Iser, Wolfgang",
+      "database": "MLA International Bibliography",
+      "source": "Johns Hopkins University Press",
+      "source_site": "www.mla.org",
+      "title": "The Act of Reading: A Theory of Aesthetic Response",
+      "url": "https://www.mla.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Rosenblatt, Louise M.",
+      "database": "MLA International Bibliography",
+      "source": "Southern Illinois University Press",
+      "source_site": "www.mla.org",
+      "title": "The Reader, the Text, the Poem: The Transactional Theory of the Literary Work",
+      "url": "https://www.mla.org/",
+      "year": 1978
+    },
+    {
+      "authors": "Leavitt, Jonathan D.; Christenfeld, Nicholas J. S.",
+      "database": "Crossref",
+      "source": "Psychological Science",
+      "source_site": "doi.org",
+      "title": "Story Spoilers Don't Spoil Stories",
+      "url": "https://doi.org/10.1177/0956797611417007",
+      "year": 2011
+    },
+    {
+      "authors": "Johnson, Benjamin K.; Rosenbaum, Judith E.",
+      "database": "Crossref",
+      "source": "Communication Research",
+      "source_site": "doi.org",
+      "title": "Spoiler Alert: Consequences of Narrative Spoilers for Dimensions of Enjoyment, Appreciation, and Transportation",
+      "url": "https://doi.org/10.1177/0093650214564051",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A neighbourhood football chronicle usually knows its ending before its first sentence. The match has already been played, the score has already travelled by word of mouth, and the chronicler writes for readers who may know who won. Yet a collective reading can suspend that knowledge for an evening. Twelve invented readers sit in a circle with the same printed chronicle about an invented várzea team, and the final score is placed in different positions. In one version it appears in the first line. In another it appears where chronology puts it, in the last paragraph. In a third it is withheld until discussion ends, when the last reader opens a sealed final line. The words of the match do not change. What changes is the social timing of knowing.\n\nThis small displacement matters because the Brazilian chronicle has long lived between newspaper fact and literary scene. Antonio Candido described the chronicle as a composition close to everyday sensitivity, apparently loose and yet able to restore the scale of common life [1]. Jorge de Sá likewise treated the chronicle as a circumstantial record made by a narrator who reports an event while recreating it in language [2]. A várzea match is exactly the kind of modest event such writing can enlarge without falsifying. A muddy pitch, a borrowed ball, a goalkeeper with taped boots, and a disputed offside can carry the dignity of a final. The question is whether the score should govern that dignity from the start or arrive after the group has inhabited the scene.\n\nFootball writing in Brazil has never been only a record of results. José Miguel Wisnik reads Brazilian football as an ambivalent cultural form, at once poison and remedy, in which a society argues with itself through play [3]. If that is true even for an invented neighbourhood team, then the score is not neutral information. It can crown one side, shame another, and reorganise every earlier gesture into evidence for victory or defeat. Announcing it first turns the chronicle into an explanation of a known outcome. Withholding it turns the same chronicle into a shared uncertainty. Reading it in chronological place preserves the ordinary contract of sports reporting. Each position creates a different distribution of attention, sympathy, and authority inside the circle.\n\nThe problem addressed here is therefore precise. Collective reading is often praised as dialogue, but dialogue depends on who knows what, and when they are allowed to know it. A reader who already knows the score can correct, tease, or console before others have finished imagining the match. A reader who does not know must listen differently. The last reader, holding the sealed line, temporarily holds more than a page. That reader holds the group's postponed judgement. This article asks how score placement changes suspense, attention to minor players, belonging, interpretive plurality, memory of details, and fairness to the losing side.\n\nThe contribution is a new framework called score-timing audit. It separates three things that discussions of spoilers often merge: information, sequence, and custody. Information is the score itself. Sequence is where the score enters the chronicle. Custody is who is authorised to reveal it, and before whom. The framework is novel for the study of collective reading because it treats the final result as a social object passed around a circle, not only as a plot fact inside a text. It also refuses to equate the most exciting version with the fairest one. A withheld score may raise suspense and belonging while reducing fairness, because the losing side waits longest for its public naming.\n\nAll names, readers, teams, scores, and scores on the coding scales in this article are invented and declared as such. The invented chronicle describes a Sunday match between two neighbourhood sides, here called the Blue Shirts and the Market Boys. The final score, two goals to one, is invented. The twelve readers are invented. No real team, reader, school, library, or neighbourhood was studied. The value of the model is analytical. By holding the chronicle constant and moving only the score, the article makes visible a mechanism that real reading groups could later examine with real texts and consenting participants.\n\nThe invented chronicle also contains a small ethics of neighbourhood memory. Players will be met again after Sunday, and readers may include their relatives. A score revealed too theatrically can follow a young goalkeeper into the week. A score revealed too early can make his best save sound like a footnote to defeat. Collective reading therefore sits between literature and neighbourliness. It must decide not only how a story ends, but how people leave the room after the ending has been pronounced. That leaving is part of the reading event, even though it happens after the last sentence."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The chronicle is a useful genre for this experiment because it begins near the ground. Candido's account stresses that the chronicle does not look at life from a mountain top [1]. It stays at street level, where a queue, a neighbour, or a football pitch can become literature without ceasing to be ordinary. That low angle matters for várzea football. The players are not stars, the pitch may be uneven, and the crowd may consist of relatives, vendors, and children on a wall. A chronicle that respects that scale cannot treat the score as the only event. The score matters, but so do the borrowed shirts, the referee who arrives by bicycle, and the aunt who sells cake behind the goal. Score placement decides whether those details are read as decoration around a result or as the substance of a shared afternoon.\n\nSá adds a second pressure: the chronicler is a narrator-reporter, bound to a circumstance yet free to recreate it [2]. That double bond explains why moving the score is not a trick external to genre. A newspaper report normally puts the result early because readers want the fact. A literary chronicle may delay the fact because readers want the scene. Collective reading intensifies the choice. When one person reads aloud, delay becomes audible. Pauses, laughter, and interruptions gather around what has not yet been said. The group does not merely receive a delayed ending. It performs the delay together, and that performance can become part of the meaning.\n\nWisnik's reading of Brazilian football warns against reducing play to a scoreboard [3]. In his account, football condenses invention, inequality, racial history, improvisation, and national self-image. An invented várzea chronicle cannot carry all that history by itself, and this article makes no claim about a real community. Still, the warning is methodologically useful. If football is a language in which a society speaks about itself, then a neighbourhood chronicle is a small sentence in that language. The score is its final punctuation. Placing punctuation at the beginning changes the grammar of everything that follows. A missed chance becomes fate. A brave tackle becomes consolation. A joke by the losing goalkeeper becomes either dignity or denial, depending on when listeners learn that his side lost.\n\nAnthropological work on Brazilian football supports the same caution. Arlei Sander Damo presents football anthropology in Brazil as a field attentive to formation, circulation, and the social meanings attached to players [4]. Even where no professional future is at stake, amateur players are judged by neighbours who will meet them again at the bakery, the bus stop, and the next Sunday match. That repeated encounter changes the ethics of revelation. In a stadium report, the losing side can disappear into a table. In a neighbourhood circle, the losing side may be represented by a cousin, a former player, or a reader who supports them. Fairness is therefore not an abstract scale. It measures whether the reading gives the defeated enough narrative room before the result fixes their identity.\n\nFootball also produces sociability, not only rivalry. Marco Bettine describes Brazilian football through a swing between ordered sociability and Dionysian release [5]. A collective reading has a similar swing. The circle is ordered: one voice reads, others listen, turns are respected. Yet the withheld score invites disorderly pleasures: guessing, teasing, chanting, and remembering other matches. The score-first version keeps order closer to journalism. The chronological version keeps order closer to narrative. The withheld version lets sociability run ahead of the text, because discussion begins before the result is known. That is why belonging rises in the model. The group is not only interpreting a match. It is temporarily refusing to let the match end.\n\nThe chronicle tradition in football writing makes the tension sharper. Recent work on Nelson Rodrigues examines how football chronicles encode race, nation, and drama beyond the ninety minutes [6]. Rodrigues is not imitated here, and the invented chronicle has no claim to his style. The reference matters because it shows that Brazilian football prose has long treated a match as a theatre of social meanings. In such prose, the last line can reverse the moral lighting of the whole scene. If the score is known first, the theatre is read backwards from judgement. If it is withheld, judgement waits outside the door while characters still act as if the future were open. That waiting is the literary effect under audit.\n\nReading-group research explains why custody of the ending can matter as much as the ending itself. Elizabeth Long shows that book clubs use reading to negotiate identity, difference, and the meaning of everyday life [7]. A group does not simply extract a message from a text. It tests who may speak, whose memory counts, and which interpretation can survive friendly disagreement. In the invented circle, the sealed score gives the last reader a ceremonial role. That role can democratise attention if it rotates and if discussion precedes revelation. It can also concentrate power if the same confident reader always holds the envelope. The audit therefore treats custody as a variable to be named, not as a harmless detail of presentation.\n\nJenny Hartley's survey of reading groups similarly presents group reading as active, interactive, and embedded in community rather than in the academy [8]. Empathy is a central value in that account: empathy between reader and character, and among readers in the room. A várzea chronicle read aloud creates several empathies at once. Readers may side with the young substitute, the tired referee, the mother who washed the shirts, or the goalkeeper who dropped the ball. Score timing can protect those empathies or cut them short. When the result is announced first, empathy tends to flow toward the winners and toward losers who are already forgiven. When it is withheld, empathy must be distributed before anyone knows who will need consolation.\n\nReader-response theory gives a language for that distribution. Wolfgang Iser argues that literary communication arises in the interaction between text and reader, with blanks and indeterminacies inviting the reader to complete the work [9]. A withheld score is a manufactured blank, but it is not arbitrary. It corresponds to a real blank in lived sport: during the match, nobody knows the final score. The chronicle usually closes that blank retrospectively. Collective reading can reopen it. Each listener fills the blank with a hoped-for result, a feared result, or a memory of a similar Sunday. Those fillings differ, and discussion makes the differences visible before the text settles them.\n\nLouise Rosenblatt's transactional theory adds that the literary work happens as an event between reader and text at a particular time [10]. In a circle, there are twelve transactions and one shared clock. The same sentence lands differently depending on whether the score is already known. A description of the Market Boys celebrating a disallowed goal can sound comic, cruel, or prophetic. The words do not change, but the event of reading changes. This is why the audit codes memory and plurality separately. A version may be memorable because it was tense, yet narrow because everyone remembers only the reveal. Another may be less tense and more plural, because readers keep several possible endings alive while they talk.\n\nSpoiler research complicates any simple defence of withholding. Jonathan Leavitt and Nicholas Christenfeld found that spoilers could increase enjoyment of short stories, perhaps by making processing more fluent [11]. That finding warns against assuming that knowing the score ruins the chronicle. Score-first readers may relax, notice style, and attend to minor players precisely because anxiety is gone. In the present model, that is exactly what happens to attention to minor players, which is highest when the score comes first. Foreknowledge can be a form of hospitality. It tells listeners that the ending is safe enough to look around.\n\nLater spoiler research points the other way. Benjamin Johnson and Judith Rosenbaum found that unspoiled stories could be more fun, suspenseful, moving, and enjoyable overall [12]. The contradiction is productive. It suggests that spoilers do not have one effect; they redistribute pleasures. Fluency may rise while suspense falls. Appreciation may rise while transportation falls. In a collective reading, redistribution also has a social axis. One reader's fluency may be another reader's exclusion if the score is used to tease. The audit therefore avoids a single enjoyment score. It keeps six scales apart so that gains in belonging are not allowed to hide losses in fairness.\n\nTogether, these references define the theoretical claim. The chronicle supplies a low, circumstantial scene [1][2]. Football supplies a socially charged result [3][4][5][6]. Reading groups supply custody, empathy, and negotiation [7][8]. Reader-response theory supplies blanks and transactions [9][10]. Spoiler studies supply a warning that foreknowledge can help or harm depending on the dimension measured [11][12]. The new framework joins those lines at the point where a sealed final line passes into the hands of the last reader. Its question is not whether spoilers are good or bad. Its question is which goods a group buys, and which goods it spends, when it decides when the score may be known."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical comparison of three declared invented versions of one invented chronicle. The chronicle has sixteen scenes, from the arrival of the borrowed shirts to the walk home after the match. It contains forty-one dialogue turns, nine named players, two goals for the Blue Shirts, one goal for the Market Boys, one disallowed goal, and one late penalty appeal that the referee refuses. Those counts are fixed across versions. The twelve invented readers are also fixed: four former players, three relatives of players, two teenagers, two older neighbours, and one teacher who facilitates. Only the placement and custody of the final score change. This protocol isolates timing from plot.\n\nThe first step was to define the three versions with selection criteria strict enough to compare. In the score-first version, the opening line states the result before any scene begins. In the chronological version, the result appears in the final paragraph, after the last attack and the referee's whistle. In the withheld version, the printed chronicle ends before the score, discussion lasts twenty invented minutes, and the last reader opens a sealed line containing the result. The sample is not a sample of real readers. It is a model sample, built so that every difference in coding can be traced to sequence and custody rather than to new characters or new events.\n\nThe second step was to build six coding scales, each from zero to five. Suspense measures how strongly the reading keeps the outcome open. Attention to minor players measures whether substitutes, the referee, and relatives remain visible. Belonging measures whether the circle feels like a shared neighbourhood occasion. Interpretive plurality measures how many defensible readings survive discussion. Memory of details measures how much of the chronicle remains recallable after the reveal. Fairness to the losing side measures whether the defeated receive narrative room before judgement. The criteria were written before coding, and each scale required a textual or procedural source in the model: a scene, a turn of talk, or a rule of revelation.\n\nThe third step was analysis by contrast. Each version was read against the same scene list, and scores were assigned only where the version changed the function of a scene. For example, the disallowed goal receives different coding in each version. Score-first, it becomes an irony inside a known defeat. Chronological, it becomes a turning point whose meaning waits for the whistle. Withheld, it becomes evidence in a discussion where readers argue about justice before knowing whether justice affected the result. The compare procedure therefore does not ask which version is best in general. It asks what each version does to the same narrative material.\n\nData in this article are counts and codes inside the declared model, not observations of real people. Table 2 records the fixed counts so that readers can check the control conditions. Scenes, dialogue turns, named players, goals, and readers remain constant. Words before the score change by design: twelve in the score-first version, six hundred and twelve in the chronological version, and six hundred and twelve printed words plus discussion before revelation in the withheld version. That contrast is the treatment. If the counts of scenes or players changed, the audit would confuse a richer chronicle with a better-timed score.\n\nThe review of references followed the same discipline. Sources were selected because they speak to chronicle form, Brazilian football, reading groups, reader response, or spoilers. No source is used as evidence that the invented readers behaved in a particular way. Candido and Sá ground the genre [1][2]. Wisnik, Damo, Bettine, and Taboada ground the social charge of football and its chronicles [3][4][5][6]. Long and Hartley ground the group setting [7][8]. Iser and Rosenblatt ground the reader's completion of blanks [9][10]. Leavitt and Christenfeld, and Johnson and Rosenbaum, ground the rival spoiler effects [11][12].\n\nThree safeguards limit overclaiming. First, the invented scenario is declared in the abstract, introduction, tables, and declarations. Second, composite means are reported beside the six separate scales, never instead of them. A mean can hide a fairness loss behind a belonging gain, so the discussion returns to the separate scales whenever a recommendation is made. Third, the article distinguishes literary effect from ethical recommendation. The withheld version may produce the strongest reading event and still require safeguards: rotate the last reader, forbid teasing before revelation, and give a supporter of the losing side the first response after the score is read.\n\nThe protocol can be replicated with real groups, but replication would require consent, a real chronicle, and care with local rivalries. A facilitator would need to ask whether any reader already knows the result, because prior knowledge breaks the withheld condition. The facilitator would also need a rule for phones, since one searched score can collapse the circle into score-first knowledge. Those practical risks are part of the method, not footnotes to it. Custody of information is fragile in a connected neighbourhood. The model assumes the seal holds so that the effect of holding can be seen clearly.\n\nA fourth step checked the internal arithmetic and the order of first citations. Composite means were recomputed from the six scale values, and every reference was required to appear first in the order in which it is listed. This check matters because a theoretical model can still mislead through small formal errors. A wrong mean would exaggerate the withheld version. A citation out of order would confuse the relation between genre, football, group reading, and spoiler evidence. The audit therefore treats arithmetic and citation order as part of method, not as clerical decoration added after interpretation.\n\nThe coding also distinguished observation inside the model from recommendation outside it. A high belonging score describes the invented circle under stated rules. It does not prove that a real circle should withhold a score. Recommendation requires the fairness scale, the margin of victory, the presence of exposed supporters, and the custody rule. This distinction keeps the article honest about its invented status while still allowing practical use. Facilitators can borrow the questions and scales without borrowing false certainty. The model is a rehearsal space in which a risky reveal can be examined before anyone real is embarrassed."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clear at the level of the composite mean and more interesting at the level of the separate scales. The score-first version has a composite mean of 3.57. The chronological version rises to 3.88. The withheld version rises again to 4.32. The evidence shows that delaying the score strengthens the collective reading event in this model. It does not show that delay is harmless. Fairness to the losing side falls from 4.2 in the score-first version to 3.4 in the withheld version. The finding is therefore double: the circle gains suspense, belonging, plurality, and memory, while the defeated side pays part of the price. A responsible reading of Table 1 must keep both halves together.\n\nSuspense behaves as expected, but its size matters. It moves from 2.1 when the score is announced first to 4.3 in chronological order and 4.8 when the score is withheld through discussion. The chronological version already restores most of the match's uncertainty, because listeners travel through the scenes without knowing the end. The withheld version adds a second uncertainty after the text stops. Discussion itself becomes a late stage of the match. Readers defend predictions, revise them, and expose loyalties they might have hidden if the result were known. That extra half point of suspense is social rather than narrative. It comes from not knowing in public.\n\nAttention to minor players moves in the opposite direction at first. It is highest, 4.4, in the score-first version. This finding supports the fluency warning from spoiler research [11]. When listeners know that the Blue Shirts win by two goals to one, they can notice the substitute who ties a boot, the referee who protects a young player, and the cake seller who comments on every attack. Anxiety no longer taxes attention. In the chronological version, attention to minor players falls to 3.5, because the approaching result pulls listeners toward the main line of attack. In the withheld version it recovers to 4.1, because discussion gives readers time to name minor figures before the reveal. Delay after the text can restore what suspense during the text had narrowed.\n\nBelonging rises steadily: 3.6, 4.1, and 4.7. The score-first circle resembles an audience receiving a report. People may enjoy it, but the result has already sorted them into those who can celebrate and those who must absorb the news. The chronological circle resembles companions following a match together. The withheld circle goes further. For twenty invented minutes, nobody is yet only a winner or only a loser. Former players can praise an opponent without betraying their side. Relatives can laugh at a mistake without knowing whether it decided the match. Belonging here is not agreement. It is a temporary suspension of the identity that the score will impose.\n\nInterpretive plurality shows the same pattern, from 3.1 to 3.8 to 4.6. When the score comes first, interpretations tend to explain the result. The disallowed goal becomes the reason the Market Boys lost, or proof that they were lucky to lose narrowly. When the score is withheld, the disallowed goal can be read as comedy, injustice, refereeing prudence, or a test of the young linesman's courage. Several readings remain alive because the final fact has not yet demoted them. This is Iser's blank made audible [9]. The group hears its own completions before the text closes the gap. Plurality is therefore not a vague tolerance. It is a timed condition created by postponing settlement.\n\nMemory of details is more balanced: 4.0, 3.7, and 4.3. Score-first readers remember details because they can organise them under a known result. Chronological readers remember the climax and lose some early texture. Withheld readers remember both texture and climax, because discussion rehearses details before revelation. A reader who argued that the cake seller understood the match better than the coach will remember her lines. A reader who defended the referee will remember the penalty appeal. Memory follows advocacy. The model thus demonstrates a mechanism that a simple spoiler debate misses: discussion before revelation turns details into positions, and positions are easier to recall than decorations.\n\nFairness to the losing side is the scale that prevents celebration of the withheld version. It falls from 4.2 to 3.9 to 3.4. The reason is not that withheld readers are crueller. The reason is structural. The longer the group enjoys uncertainty, the more the eventual defeat arrives as a public reversal. A supporter of the Market Boys may have praised their courage, predicted a draw, and laughed with neighbours, only to learn that the loss was already fixed. The reveal can feel like a trap if teasing follows. Score-first reading, for all its flatness, lets the losing side enter the room already named. Nobody is ambushed by a fact that others were waiting to release.\n\nThis fairness result refines the spoiler literature for collective settings. Johnson and Rosenbaum show that unspoiled stories can be more moving and enjoyable [12]. The present model agrees for suspense, belonging, plurality, and memory. It adds that enjoyment in a group is not distributed evenly. The same delay that moves the majority may expose a minority. Long's account of reading groups as negotiations of identity helps explain why [7]. A score is an identity fact for supporters. Withholding it does not suspend identity for everyone equally. Winners-in-waiting risk embarrassment; losers-in-waiting risk humiliation. The audit makes that asymmetry visible by refusing to merge fairness into a general pleasure score.\n\nThe last reader is the hinge of the mechanism. In the withheld version, that reader does not merely finish the chronicle. The reader ends the group's protected interval. If the last reader is a former Blue Shirts player, revelation may sound like triumph. If the last reader supports the Market Boys, the same line may sound like dignified acceptance. If the teacher always reads the seal, authority returns to the facilitator and belonging may fall. Hartley's emphasis on empathy among readers suggests a practical rule [8]: rotate custody, and let the reader most exposed to the result speak first after revelation. Custody should circulate like the ball, not settle like a trophy.\n\nA counterfactual clarifies the claim. Suppose the invented score were a draw, one goal each. Fairness would probably rise in the withheld version, because nobody would be publicly defeated after discussion. Suspense might remain high, but the reveal would distribute relief rather than shame. Suppose instead the score were five goals to none. Withholding would become ethically risky, because discussion would invite hope that the text already knows to be false. The framework therefore predicts that score timing interacts with margin. Narrow results tolerate delay. Humiliating results require earlier disclosure or stronger protection for the losing side. That prediction is testable in real reading groups and is a contribution beyond the invented case.\n\nGenre also limits the recommendation. A chronicle can bear delay because its pleasures are scenic and circumstantial [1][2]. A match report written for supporters who need the table cannot. A school reading may value plurality and memory more than immediate fact. A family circle with a young player present may value fairness above suspense. The audit does not crown one version for all settings. It gives facilitators a way to state the trade-off before choosing. If the aim is attention to minor players, score-first may serve. If the aim is shared uncertainty, withheld may serve. If the aim is ordinary narrative companionship, chronological order remains honourable.\n\nThe evidence also shows why chronological order should not be treated as a dull middle. Its composite mean, 3.88, is well above score-first, and its fairness score remains close to the safest version. For many groups, chronological reading may be the best ethical compromise. It restores the match's lived uncertainty without turning discussion into a trap. The withheld version is stronger as an event and weaker as a protection. That distinction matters for teachers and librarians. A memorable session is not automatically a kind session. The framework separates memorability from kindness so that both can be planned.\n\nSeveral limitations must be stated plainly. The readers are invented, the codes are authorial, and no statistical inference is possible. The scales are ordinal judgements inside a model, not measurements of real affect. The chronicle is summarised rather than reproduced, so readers cannot independently recode every scene. Prior knowledge, phone searching, and local rivalry are controlled by assumption, not by observation. These limits do not empty the model. They define its status. It is a theoretical instrument for asking better questions before a real group is exposed to a real reveal. Used that way, invention is a safeguard rather than a disguise.\n\nThe discussion therefore returns to custody. Information can be accurate, sequence can be artful, and still the reading can fail if custody is careless. A sealed score held by the wrong person, opened with a grin, or followed by chanting can convert plurality into exposure. The same seal held in rotation, opened plainly, and followed by a first response from the losing side can convert suspense into belonging. Literature in a circle is not only text plus interpretation. It is text plus timing plus hands. The last reader's hands are part of the form.\n\nThe margin prediction deserves fuller statement because it converts the model into a researchable claim. With a one-goal margin, withheld readers can plausibly imagine a draw, a late equaliser, or a narrow win for either side. Their discussion remains answerable to the scenes. With a five-goal margin, many scenes would already signal collapse, and withholding the score would mainly postpone humiliation. The same procedure would then change moral character. Delay would no longer protect plurality. It would manufacture false hope. A facilitator using the audit should therefore ask about margin before choosing delay, just as a teacher asks about difficulty before choosing a text.\n\nAge changes the calculation as well. Teenage readers may enjoy guessing and teasing, yet they may also be the players most exposed to Monday-morning mockery. Older neighbours may value memory and companionship more than suspense. Former players may read tactics where relatives read character. The invented circle mixes those positions so that no single response defines the group. In a real circle, composition would need to be described before timing was chosen. A room of neutral readers can bear a withheld score more easily than a room containing the losing goalkeeper's sister. Belonging is not evenly distributed merely because chairs form a circle.\n\nThe chronicle's minor figures carry a further lesson. The cake seller, the linesman, and the substitute are not local colour added to sweeten a result. They are the people through whom a neighbourhood recognises itself. Score-first reading notices them because anxiety is low. Withheld reading notices them because discussion gives them advocates. Chronological reading notices them least, because the approaching whistle narrows attention. This pattern suggests a practical hybrid for some groups: read chronologically, pause before the final paragraph, invite each reader to name a minor figure worth remembering, and only then reveal the score. The hybrid protects memory without extending uncertainty through a long discussion."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that score timing changes what a collective reading of a várzea chronicle can do. Announcing the final score first protects fairness and frees attention for minor players, but it lowers suspense and plurality. Reading in chronological order restores shared uncertainty with moderate ethical risk. Withholding the score until the last reader opens it after discussion produces the strongest belonging, plurality, memory, and suspense in the model, while reducing fairness to the losing side. The result does not abolish spoilers or sanctify delay. It shows that a result is a social object whose placement and custody must be chosen, not merely inherited from sports reporting.\n\nFor practice, the framework recommends three questions before any collective reading with a known ending. What good is the group seeking: fluency, companionship, or shared uncertainty? Who will be exposed when the ending is revealed? Who holds custody of the reveal, and who speaks first afterwards? Those questions follow from chronicle form [1][2], from the social charge of Brazilian football [3][6], from reading-group negotiation [7][8], and from the rival evidence on spoilers [11][12]. They also honour Rosenblatt's insight that reading is an event in time [10]. A facilitator who answers them can choose score-first without shame, chronological order without apology, or withholding without cruelty.\n\nThe contribution of the score-timing audit is to make that choice visible and revisable. Future work with real readers could test whether narrow margins tolerate delay better than humiliating margins, whether rotating the last reader raises fairness, and whether discussion before revelation improves recall of minor players. Until such work is done, the invented circle stands as a declared model, not as evidence about any real neighbourhood. Its final lesson is modest and usable. Do not ask only whether the group knows the score. Ask when they may know it, from whose hands, and at whose expense.\n\nA final caution concerns phones and prior knowledge. The model assumes that the seal holds and that nobody searches for the result. Real neighbourhoods rarely grant that purity. If one reader already knows, honesty requires declaring it before the reading begins. Otherwise the circle performs uncertainty for some and superiority for others. Declared knowledge can be managed by giving that reader a silent role or by choosing chronological order. Undeclared knowledge corrupts custody. The audit's last rule is therefore simple: the group should know who knows, even when it does not yet know the score."
+    }
+  ],
+  "slug": "varzea-chronicle-collective-reading-final-score-withheld-last-reader-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by final-score timing in the declared invented várzea chronicle collective-reading model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Score first",
+          "Chronological score",
+          "Score withheld"
+        ],
+        [
+          "Suspense",
+          "2.1",
+          "4.3",
+          "4.8"
+        ],
+        [
+          "Attention to minor players",
+          "4.4",
+          "3.5",
+          "4.1"
+        ],
+        [
+          "Belonging",
+          "3.6",
+          "4.1",
+          "4.7"
+        ],
+        [
+          "Interpretive plurality",
+          "3.1",
+          "3.8",
+          "4.6"
+        ],
+        [
+          "Memory of details",
+          "4.0",
+          "3.7",
+          "4.3"
+        ],
+        [
+          "Fairness to the losing side",
+          "4.2",
+          "3.9",
+          "3.4"
+        ],
+        [
+          "Composite mean",
+          "3.57",
+          "3.88",
+          "4.32"
+        ]
+      ],
+      "source": "Author's coding of the declared invented várzea chronicle collective-reading model."
+    },
+    {
+      "caption": "Table 2. Counts across the three versions in the declared invented várzea chronicle collective-reading model.",
+      "rows": [
+        [
+          "Count per version",
+          "Score first",
+          "Chronological score",
+          "Score withheld"
+        ],
+        [
+          "Scenes",
+          "16",
+          "16",
+          "16"
+        ],
+        [
+          "Dialogue turns",
+          "41",
+          "41",
+          "41"
+        ],
+        [
+          "Named players",
+          "9",
+          "9",
+          "9"
+        ],
+        [
+          "Invented readers",
+          "12",
+          "12",
+          "12"
+        ],
+        [
+          "Goals by Blue Shirts",
+          "2",
+          "2",
+          "2"
+        ],
+        [
+          "Goals by Market Boys",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "Disallowed goals",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "Printed words before score",
+          "12",
+          "612",
+          "612"
+        ],
+        [
+          "Discussion minutes before score",
+          "0",
+          "0",
+          "20"
+        ]
+      ],
+      "source": "Author's counting of the declared invented várzea chronicle collective-reading model."
+    }
+  ],
+  "title": "The Last Reader Holds the Score: Withholding the Final Result in a Collective Reading of an Invented Várzea Football Chronicle"
+}
