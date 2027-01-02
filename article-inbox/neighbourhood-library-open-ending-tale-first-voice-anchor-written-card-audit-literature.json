@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to audit who speaks first in a neighbourhood library reading circle discussing a short tale with an open ending. Three openings of one declared invented composite evening are compared, each with twelve readers and the same unfinished final scene. In the first arrangement, the facilitator states her own interpretation of the ending before anyone else speaks. In the second, the floor opens at once and the first volunteer sets the terms of debate. In the third, every reader writes an ending on an unsigned card for three silent minutes, the cards are shuffled and read aloud, and only then does open discussion begin. The method codes the three arrangements on six transparent zero-to-five scales covering interpretive diversity, textual evidence, minority reading survival, participation equity, facilitator neutrality, and closure satisfaction. The results show a strong first-voice anchor. Facilitator-first opening reaches the highest closure satisfaction, at 4.4, but the lowest diversity, at 2.4, and the weakest neutrality, at 1.8. Open floor improves diversity to 3.4 yet keeps participation equity low, at 2.6. Written cards first reach the highest composite mean, 4.40, against 3.25 for open floor and 2.90 for facilitator-first. The conclusion is that an open ending stays genuinely open only when first interpretations are recorded before any single voice can anchor the room. A three-minute card routine protects minority readings without removing the facilitator, the pleasure of argument, or the return to the exact words on the page.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP046",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The library, reading circle, facilitator, readers, tale, counts, and scores in this article are invented composite constructions declared as such. No real library, circle, facilitator, reader, or evening was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{facilitator} = (2.4+3.8+2.1+2.9+1.8+4.4)/6 = 17.4/6 = 2.90",
+    "M_{floor} = (3.4+3.1+3.0+2.6+3.9+3.5)/6 = 19.5/6 = 3.25",
+    "M_{cards} = (4.6+4.3+4.5+4.4+4.7+3.9)/6 = 26.4/6 = 4.40",
+    "D_{diversity} = 4.6 - 2.4 = 2.2",
+    "D_{equity} = 4.4 - 2.6 = 1.8",
+    "D_{mean} = 4.40 - 2.90 = 1.50",
+    "D_{echo} = 9 - 2 = 7"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "neighbourhood library",
+    "reading circle",
+    "open ending",
+    "first-voice anchoring",
+    "written cards",
+    "literary interpretation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:04:27Z",
+  "references": [
+    {
+      "authors": "Todd, Z.",
+      "database": "crossref",
+      "source": "Psychology of Aesthetics, Creativity, and the Arts",
+      "source_site": "doi.org",
+      "title": "Talking about books: A reading group study",
+      "url": "https://doi.org/10.1037/a0012701",
+      "year": 2008
+    },
+    {
+      "authors": "Swann, Joan; Allington, Daniel",
+      "database": "sage",
+      "source": "Language and Literature",
+      "source_site": "journals.sagepub.com",
+      "title": "Reading groups and the language of literary texts: a case study in social reading",
+      "url": "https://doi.org/10.1177/0963947009105852",
+      "year": 2009
+    },
+    {
+      "authors": "Hartmann, Stephan; Rafiee Rad, Soroush",
+      "database": "springer",
+      "source": "Erkenntnis",
+      "source_site": "link.springer.com",
+      "title": "Anchoring in deliberations",
+      "url": "https://doi.org/10.1007/s10670-018-0064-y",
+      "year": 2020
+    },
+    {
+      "authors": "Braun, Sebastian Till; Rafiee Rad, Soroush; Roy, Olivier",
+      "database": "springer",
+      "source": "Erkenntnis",
+      "source_site": "link.springer.com",
+      "title": "Anchoring as a structural bias of deliberation",
+      "url": "https://doi.org/10.1007/s10670-024-00814-7",
+      "year": 2025
+    },
+    {
+      "authors": "Troscianko, Emily T.; Holman, Emily; Carney, James",
+      "database": "pubmed central",
+      "source": "Wellcome Open Research",
+      "source_site": "pmc.ncbi.nlm.nih.gov",
+      "title": "Quantitative methods for group bibliotherapy research: a pilot study",
+      "url": "https://doi.org/10.12688/wellcomeopenres.17469.1",
+      "year": 2022
+    },
+    {
+      "authors": "Boechat, Fernanda Boarin",
+      "database": "scielo",
+      "source": "Trabalhos em Linguística Aplicada",
+      "source_site": "www.scielo.br",
+      "title": "Mobilidades literárias: o ensino de literatura e o letramento literário a partir do contexto de Alemão como Língua Estrangeira (ALE/DAF)",
+      "url": "https://doi.org/10.1590/01031813v63120248674046",
+      "year": 2024
+    },
+    {
+      "authors": "Malgarezi, Vitor Apolinário; Maheirie, K.",
+      "database": "scielo",
+      "source": "Estudos de Psicologia (Campinas)",
+      "source_site": "www.scielo.br",
+      "title": "Meanings attributed to literature and a book club: a Vygotskian approach",
+      "url": "https://doi.org/10.1590/1982-0275202643e12494",
+      "year": 2026
+    },
+    {
+      "authors": "Allington, Daniel",
+      "database": "sage",
+      "source": "Language and Literature",
+      "source_site": "journals.sagepub.com",
+      "title": "'It actually painted a picture of the village and the sea and the bottom of the sea': Reading groups, cultural legitimacy, and description in narrative (with particular reference to John Steinbeck's The Pearl)",
+      "url": "https://doi.org/10.1177/0963947011398558",
+      "year": 2011
+    },
+    {
+      "authors": "Abritta, Alejandro",
+      "database": "crossref",
+      "source": "Classica",
+      "source_site": "doi.org",
+      "title": "The concept of productive ambiguity with some examples from Iliad 2",
+      "url": "https://doi.org/10.24277/classica.v35i2.996",
+      "year": 2022
+    },
+    {
+      "authors": "Andrade, Carlos Augusto Baptista de",
+      "database": "scielo",
+      "source": "Bakhtiniana",
+      "source_site": "www.scielo.br",
+      "title": "A Discursive Dive into The Third Bank of the River by Guimarães Rosa",
+      "url": "https://doi.org/10.1590/2176-457319786",
+      "year": 2015
+    },
+    {
+      "authors": "Oliveira, Keilla Rebeka Simões de; Ferreira, Sandra Patrícia Ataíde",
+      "database": "scielo",
+      "source": "Psicologia Escolar e Educacional",
+      "source_site": "www.scielo.br",
+      "title": "Compreensão de textos literários por alunos da educação infantil",
+      "url": "https://doi.org/10.1590/2175-35392019010675",
+      "year": 2019
+    },
+    {
+      "authors": "den Toonder, J.; van Voorst, S.; Visser, S.",
+      "database": "crossref",
+      "source": "Research for All",
+      "source_site": "doi.org",
+      "title": "Cultural transfer in reading groups: from theory to practice and back",
+      "url": "https://doi.org/10.18546/RFA.01.1.05",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A neighbourhood library reading circle meets in the hour when the building changes character. Children leave with picture books under their arms, the returns trolley slows down, and twelve adults pull plastic chairs into a ring between the biography shelf and a window that looks onto the bus stop. The catalogue theme behind this article is a reading circle in a neighbourhood library discussing a tale with an open ending. That theme sounds gentle, almost administrative, until the last page arrives and refuses to say whether the woman at the gate boards the bus, turns back toward the house, or waits for someone whose name the tale has withheld. At that moment the circle faces a literary problem and a social problem at the same time. The text has left a door ajar, and somebody in the room will be the first to say what lies beyond it.\n\nResearch on reading groups shows that talk about books is never only talk about plot. Participants anchor discussion in story events, express sympathy or irritation toward characters, and search for a meaning they can carry home [1]. The language of the literary text itself becomes a topic only through interaction, and face, politeness, and sequence shape what can be said [2]. A neighbourhood circle therefore does not simply collect twelve private interpretations and add them together. It produces interpretation in public, turn by turn, under the eyes of neighbours who will meet again at the bakery, the school gate, and the next session. Who speaks first is thus a structural decision, not a courtesy detail.\n\nThe problem this article addresses is precise. When a tale ends openly, the first interpretation spoken aloud can quietly become the ending itself. Later speakers then agree, qualify, or politely disagree with a version that already sounds settled, even when their first silent reading had travelled somewhere else. Studies of deliberation call this pattern anchoring, because early opinions exert stronger influence on the outcome than later ones [3][4]. In a library circle the anchor wears friendly clothes. It may be the facilitator offering a helpful summary, or the confident reader who always begins. The contribution of this article is to audit that friendly anchor as a literary event, with numbers that a facilitator can inspect, dispute, and adapt.\n\nThree openings are compared. In the facilitator-first arrangement, the librarian who leads the circle states her own reading of the ending before inviting responses. She is warm, prepared, and careful to say that other readings are welcome. In the open-floor arrangement, she asks one neutral question and the first volunteer speaks, which rewards speed, confidence, and a voice accustomed to being heard. In the written-card arrangement, nobody interprets aloud at first. Each reader writes a possible ending and one supporting detail on an unsigned card during three silent minutes. The cards are shuffled, read aloud by the facilitator without names, and only then does the circle argue openly. The tale, the room, the twelve chairs, and the closing time remain identical across the three arrangements.\n\nThe setting, the tale, the readers, and every score in this article are invented composite constructions, declared as such from the start. No real library, circle, facilitator, or reader was observed, recorded, or interviewed. The model is theoretical and practical at once. It borrows the discipline of an audit, with explicit scales and checkable arithmetic, while refusing to disguise invention as fieldwork. That honesty matters because reading-group research itself warns against easy generalisation from small, situated groups [5]. A declared model can still be useful. It lets a facilitator rehearse consequences before a real evening, in the same way a chess player studies a position that no opponent has yet produced.\n\nThe stakes are larger than one unfinished bus journey. Brazilian work on reading circles and literary literacy treats such gatherings as places where readers are formed, not merely entertained [6]. A book club can consolidate readers and create bonds through shared interpretation, and discussion can evoke readings that a participant had not reached alone [7]. If the first voice closes the ending too quickly, however, the circle teaches a hidden lesson. It teaches that interpretation belongs to the quickest or most authorised person in the ring. If the opening protects several endings long enough for evidence to be compared, the circle teaches the opposite lesson. It teaches that a text can sustain disagreement without dissolving into mere opinion.\n\nThis article proceeds in four movements. The theoretical background connects reading-group studies, productive ambiguity, and anchoring in deliberation. The approach defines the invented composite model, the six scales, and the counting rules in enough detail for replication. The development and discussion section reports the scores, examines each arrangement in turn, and tests the card routine against obvious objections such as anonymity, literacy differences, and time pressure. The conclusion returns to the opening question and states a protocol that a neighbourhood library could adopt in one session. Throughout, the standard is double. An arrangement must keep the ending literarily open, and it must keep the room socially open, because a circle that achieves only one of those goods has solved half the problem.\n\nA concrete image fixes the original contribution of this new model. Imagine the same sentence spoken in two different rooms. In the first room, a reader says that the sister never comes, and the circle laughs with recognition before testing the claim against the repeated name. In the second room, the same reader says it after the facilitator has praised rooted care, and the sentence sounds like an interruption of the authorised mood. The words have not changed. Their literary fate has changed completely. Reading groups live inside that difference, because plot talk, sympathy, and memory are braided together from the first turn [1]. An audit that ignores sequence therefore misses the mechanism by which a neighbourhood decides, often kindly and often invisibly, which endings are allowed to sound intelligent."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Reader-response thinking begins from a simple observation with large consequences. A literary text does not deliver a finished meaning into an empty reader. Meaning happens in transaction, as the reader brings memory, expectation, and social position to marks on a page. Reading-group research gives that transaction a public address. Todd found that participants used plot to anchor discussion and often linked the book to emotional and autobiographical responses [1]. That finding matters for an open ending, because the missing final event invites autobiography to rush in. A reader who once waited at a gate, missed a bus, or chose not to leave will feel the gap personally before analysing it formally.\n\nSocial reading adds a second layer. Swann and Allington showed that references to subjective response can present evaluations in mitigated form, and that talk about literary language emerges sequentially rather than appearing fully formed [2]. Sequence is the key word. The second speaker does not enter a neutral room. She enters a room where the first speaker has already chosen a vocabulary, a tone, and often a verdict. If the first voice says that the woman obviously stays, the next reader who imagined departure must now spend social energy on contradiction before spending literary energy on evidence. Face is at stake, and neighbours protect face with particular care because the relationship continues after the chairs are stacked.\n\nAllington linked reading-group discussion to cultural legitimacy, showing how descriptive writing and attention to form can carry social value in the group [8]. In a neighbourhood library, legitimacy is unevenly distributed before the tale is opened. One reader teaches Portuguese at the local school. Another left school early and reads slowly, although she notices every repeated object in a story. A third speaks beautifully and has attended for six years. If the facilitator or the veteran reader interprets first, their reading arrives wrapped in accumulated authority. The circle may call the result consensus, but the mechanism is closer to deference. An audit of first voices is therefore also an audit of whose literary capital gets to sound like the text itself.\n\nAmbiguity is the literary resource that the opening must protect. Abritta defines productive ambiguity through irresolvability, persistence, and contribution to interpretation, where rival meanings cannot be ruled out and their coexistence does interpretive work [9]. An open ending is a concentrated case. The tale withholds the decisive action, yet it plants details that support more than one completion. The woman holds a ticket bought weeks earlier, which supports departure. She has watered a neighbour's plants that morning, which supports return. She repeats her sister's name twice, which supports waiting. None of these details is decorative. Each is a hinge. A good circle keeps all three hinges moving long enough to feel how the tale was built. Dialogic readings of Brazilian tales likewise show how a withheld destination can capture the reader between two banks of meaning [10].\n\nBrazilian scholarship on shared reading reinforces the social side of the same point. Work with young children in reading circles treats comprehension as something built in discursive interaction, not extracted silently from a page [11]. Boechat reports reading circles and related activities that place the literary text at the centre of reader formation [6]. Malgarezi and Maheirie found that an online book club could form and consolidate readers while strengthening social interaction and emotional bonding [7]. These studies differ in age, setting, and medium, yet they converge on one claim. Interpretation grows between people. The practical question is whether the between is arranged so that growth is shared or captured by the first confident voice.\n\nAnchoring research supplies the mechanism that reading studies often describe without naming. Hartmann and Rafiee Rad showed that, in a model of deliberation, the member who speaks first has a disproportionately high impact on the final decision [3]. Braun, Rafiee Rad, and Roy later found anchoring to be a strong structural bias, with early opinions influencing outcomes more than later ones [4]. Their agents are not neighbours discussing a tale, and this article does not pretend otherwise. The transfer is analogical and declared. If speaking order can bend even boundedly rational deliberation, a facilitator should not assume that goodwill alone cancels order effects in a room full of friendship, hierarchy, and fatigue after work.\n\nCultural transfer in reading groups adds a final consideration. Den Toonder, van Voorst, and Visser argue that readers who focus on reflection and interpretation play an important role in transferring cultural values, and that reading guides can assist the process [12]. A guide, however, can assist in two opposite directions. It can distribute reflection, or it can pre-digest the ending so efficiently that reflection becomes applause. Quantitative bibliotherapy research likewise shows that discussion can be coded and compared with the text being discussed, rather than treated as unmeasurable atmosphere [5]. The present audit follows that spirit at a modest theoretical scale. It asks whether a tiny procedural change, three silent minutes and a shuffled card, can defend ambiguity against the anchor."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model, built for theoretical audit rather than empirical claim. One neighbourhood library, one twelve-reader circle, one facilitator, and one open-ending tale are held constant. The tale is invented for this article and can be summarised in one sentence. A woman stands at a gate with a bus ticket, a watering can, and her sister's name repeated twice, and the final line stops before she moves. Three counterfactual openings of the same evening are then coded. Because the scenario is invented, the numbers must be read as a transparent rehearsal of mechanisms, not as measurements of real readers. The declarations at the end of the article repeat this limit in formal terms.\n\nArrangement A is facilitator-first. The facilitator welcomes the circle, rereads the final paragraph aloud, and offers her interpretation in about ninety seconds. She concludes that the woman stays, because the watering can signals rooted care. She then invites disagreement warmly and manages turns for forty minutes. Arrangement B is open floor. The facilitator rereads the same paragraph, asks what happens next, and waits. The first volunteer, a long-standing member, argues that the woman boards the bus. Discussion proceeds without further structure. Arrangement C is written cards first. After the rereading, each of the twelve readers writes a possible ending and one textual detail on an unsigned card. Three silent minutes pass. The facilitator shuffles the twelve cards, reads them aloud without attribution, and opens discussion only after the last card.\n\nSix scales, each from zero to five, code the literary and social quality of each arrangement. Interpretive diversity counts how many genuinely different endings remain speakable. Textual evidence use rewards returns to exact details such as the ticket, the can, and the repeated name. Minority reading survival asks whether an ending held by one or two readers is still alive near the close. Participation equity considers how many readers speak and whether turns concentrate. Facilitator neutrality scores the absence of an authorised verdict, so a higher number means less anchoring by office. Closure satisfaction records how settled and pleasurable the ending of the session feels, even when the tale itself remains unsettled. The scales deliberately include one measure, closure satisfaction, that can favour the very arrangement the audit criticises.\n\nCounting rules accompany the scales so that the model can be checked rather than merely admired. Distinct endings are counted during the first fifteen minutes of discussion. A reader counts as speaking after one substantive turn, not after laughter or agreement alone. Interruptions exclude brief overlaps of encouragement. A return to the page means naming a specific detail or asking for a line to be reread. An echo event occurs when a later speaker repeats the first interpretation in nearly the same words. Minority survival counts endings still defended or respectfully summarised in the final five minutes. These rules echo the coding impulse in reading-group and bibliotherapy research, where transcripts and texts can be compared systematically [1][5].\n\nArithmetic is kept elementary and visible. Each composite mean divides the sum of six scale scores by six. Differences between arrangements are simple subtractions, reported to one or two decimal places as the inputs allow. No statistical significance is claimed, because invented composite scores have no sampling distribution. This restraint follows the honesty required when small reading groups are studied in reality, where authors caution against generalising from idiosyncratic setups [5]. The audit instead claims internal coherence. If a reader accepts the scenario and the coding, the ranking follows. If a reader disputes a score, the table shows exactly where the dispute must enter and how much it would need to move to change the conclusion.\n\nThree safeguards protect the model from becoming a disguised sermon for cards. First, closure satisfaction is scored generously for facilitator-first, because a clear verdict genuinely pleases many readers. Second, open floor receives credit for spontaneity and facilitator neutrality, because a volunteer anchor is weaker than an official one. Third, the card arrangement is charged with its real costs in discussion, including handwriting anxiety, slower opening, and the risk that anonymity weakens ownership. Brazilian reading-circle work reminds us that mediation can either centre the text or replace it [11][6]. The model therefore treats every opening as mediation. The question is never whether the facilitator shapes interpretation. The question is whether that shaping is visible, delayed, and answerable to rival readings.\n\nThe procedure can be replicated as a sequence of explicit steps, which is the practical heart of the method. Step one selects the tale by three criteria: a final scene that stops before action, at least three planted details supporting rival completions, and a length short enough for rereading the last paragraph aloud. Step two fixes the sample at twelve readers, large enough for minority positions and small enough for every voice to matter. Step three holds source material constant, using identical printed copies so that page returns are comparable. Step four applies the protocol for each arrangement without changing time, room, or facilitator. Step five records counts under the inclusion and exclusion rules already stated. This procedural clarity matters because mediation research shows that small design choices decide whether the text or the mediator occupies the centre [11][6].\n\nData handling in the model is deliberately modest. No transcript exists, no recording was made, and no reader was asked to consent to anything, because no reader exists outside the declared invention. The analysis therefore compares coded arrangements rather than people. Each score is a judgement with a visible address in Table 1, and each count has a visible address in Table 2. A critic who believes facilitator neutrality should be 2.8 rather than 1.8 can substitute that value and recompute the mean in seconds. The ranking survives any single one-point correction, which is a useful robustness check for a theoretical model. Two simultaneous corrections in the same direction would narrow the gap without reversing it. That arithmetic openness is the difference between an audit and an opinion dressed in numbers."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is a ranking with a clear gap. Written cards first reach a composite mean of 4.40 across the six scales. Open floor reaches 3.25, and facilitator-first reaches 2.90. The difference between cards and facilitator-first is 1.50 points on a zero-to-five scale, which is large within the model. The difference between cards and open floor is 1.15 points. These gaps do not arise because cards win every scale. They arise because cards avoid the deep troughs that damage the other arrangements. Facilitator-first collapses on neutrality and diversity. Open floor sags on equity and evidence. Cards score lowest only on closure satisfaction, and even there the score of 3.9 remains respectable. The audit therefore favours balance over brilliance in a single dimension.\n\nInterpretive diversity shows the anchor most plainly. Facilitator-first scores 2.4, open floor scores 3.4, and written cards score 4.6. The count behind the scores is equally stark. Three distinct endings are named in the first fifteen minutes after the facilitator speaks, five after the first volunteer, and eight after the cards are read. The tale itself supports at least three strong completions, departure, return, and waiting, plus darker variants in which the sister never comes or the ticket has expired. Cards surface those variants before politeness can prune them. This result fits productive ambiguity, where rival meanings persist because none can be ruled out on textual grounds [9]. The opening either preserves that persistence socially or edits it away within minutes.\n\nTextual evidence use separates open floor from the other two arrangements. Facilitator-first scores 3.8, because a prepared leader naturally cites details. Open floor scores 3.1, because the first volunteer argues from feeling and later speakers follow the emotional track. Written cards score 4.3, because the card itself demands one supporting detail beside the proposed ending. The counts confirm the pattern. Returns to the exact page number six under facilitator-first, four under open floor, and ten under cards. A card that says she waits because the name is repeated twice gives the circle a handle. Discussion can test the handle instead of merely applauding or resisting a personality. Evidence becomes portable, and portable evidence travels across differences in confidence.\n\nMinority reading survival is where the social cost of anchoring becomes visible. The scores are 2.1 for facilitator-first, 3.0 for open floor, and 4.5 for written cards. At the close, one minority ending remains alive after the facilitator's verdict, two after the volunteer's opening, and five after the cards. A minority reading in a neighbourhood circle is rarely held by a stranger. It is held by the quiet reader who noticed the expired date on the ticket, or the new member who thinks the sister is dead. If that reading dies early, the circle loses more than an interpretation. It loses information about who its members are. Book-club research shows that discussion can evoke new interpretations and strengthen bonds [7]. Survival of the odd reading is one mechanism by which bonding becomes intellectual rather than merely cosy.\n\nParticipation equity tells a related story about turns. Facilitator-first scores 2.9, open floor scores 2.6, and cards score 4.4. Seven of twelve readers speak substantively after the facilitator opens, eight after the volunteer, and eleven after the cards. Interruptions number four, nine, and three respectively. Open floor feels democratic because nobody is appointed to begin, yet it rewards the fastest mouth. The first volunteer also becomes a temporary facilitator without the responsibilities of the office. Cards change the meaning of a first turn. Every reader has already contributed once, in writing, before anyone competes for air. Speaking later is then an elaboration of a contribution that exists, not a leap from silence into public risk. For slow readers and new members, that difference is decisive.\n\nFacilitator neutrality produces the widest single gap. Facilitator-first scores 1.8, open floor scores 3.9, and cards score 4.7. The low score for arrangement A is not an accusation of bad faith. The facilitator in the model is kind, prepared, and explicit that disagreement is welcome. Neutrality fails structurally, because the same person who controls turns, time, and next month's book has already announced the ending. Anchoring research predicts exactly this kind of path dependence, where early speech weighs more than later speech [3][4]. Cards do not abolish facilitator power. She still shuffles, reads, and paces the evening. They delay her verdict until twelve verdicts have entered the room, and delay is enough to change the physics of deference.\n\nClosure satisfaction is the honest counterweight. Facilitator-first scores 4.4, cards score 3.9, and open floor scores 3.5. Many readers come to a circle after work wanting the pleasure of a settled story, and a confident interpretation delivers that pleasure efficiently. The audit does not mock this desire. A tale that withholds its ending can feel like a trick, especially to readers who gave the library their only free evening. The card arrangement answers the desire differently. It offers closure about the discussion rather than closure about the plot. Readers leave knowing the map of possible endings and the evidence for each. That is a cooler satisfaction, but it is not an empty one, and it respects the tale's refusal to decide.\n\nEcho events measure how completely the first interpretation colonises later speech. The first reading is echoed in nearly the same words nine times under facilitator-first, six times under open floor, and twice under cards. Echo is not agreement. Agreement can be thoughtful, and a circle should not manufacture dissent for sport. Echo is agreement without new evidence, the verbal equivalent of nodding toward the chair where authority sits. Reading-group analysis shows how evaluation can hide inside subjective response and mitigation [2]. Echo events make that hiding countable. When the facilitator's phrase about rooted care returns from five mouths, the circle sounds harmonious. The audit asks whether harmony was discovered in the tale or installed by sequence.\n\nObjections to cards deserve direct answers. Handwriting can embarrass readers with limited schooling, and a neighbourhood library must never turn interpretation into a spelling test. The protocol therefore accepts drawings, single words, dictation to a trusted neighbour, or a card that names only a detail and a question mark. Anonymity can also weaken ownership, because nobody must defend the strangest ending. In the model, anonymity is temporary rather than absolute. After the shuffled reading, any reader may claim a card, and several do. The point is to separate first exposure from first attribution. Cultural transfer research suggests that guides can assist reflection [12]. A card is a guide that fits in a pocket and asks for evidence before eloquence.\n\nTime pressure is the second objection. Three silent minutes plus twelve cards read aloud consume roughly eight minutes of a sixty-minute session. Facilitator-first appears faster, yet the model counts a hidden cost. When the ending settles early, discussion often circles back through anecdote because the literary problem has been solved too soon. Todd observed plot anchoring and autobiographical linkage in reading groups [1]. Anecdote is welcome in a neighbourhood circle, but it should follow interpretation rather than replace it. Cards spend minutes at the start to save drift later. They also give the facilitator a visible map for inviting quieter readers by theme rather than by name, which protects face while widening the floor.\n\nThe model has limits that must stay attached to its conclusion. Scores are invented, however transparently, and a real circle with a beloved facilitator might resist anchoring better than arrangement A suggests. A tale with a weaker open ending might not sustain eight completions. A group that has met for years may need cards only when a new member joins or a text divides the room. These limits do not empty the audit. They define its proper use as rehearsal and protocol design. Brazilian experiences with reading circles show mediation adapting to context, age, and institution [11][6]. The transferable claim is narrow and strong. Record first interpretations before broadcasting one, and the open ending has a fairer chance to remain open in public.\n\nA sensitivity check strengthens confidence in the ranking without pretending to statistical proof. Suppose a sceptical facilitator raises arrangement A by one full point on neutrality, from 1.8 to 2.8, arguing that her explicit welcome to disagreement deserves more credit. The facilitator-first mean rises from 2.90 to about 3.07, still below open floor at 3.25 and far below cards at 4.40. Suppose the same sceptic lowers cards on closure satisfaction from 3.9 to 2.9, arguing that unsigned endings frustrate readers who want a verdict. The card mean falls only to about 4.23. Both corrections together still leave a gap above one point. The conclusion does not depend on a single generous or harsh judgement. It depends on the pattern across diversity, equity, neutrality, and survival, where anchoring predicts damage in the same direction [3][4].\n\nThe neighbourhood setting intensifies every mechanism in the model. In a university seminar, a student can disagree with the first speaker and never meet that person again. In a neighbourhood library, disagreement is remembered at the market, the clinic queue, and the school gate. That continuity is a treasure, because it turns reading into civic friendship. It is also a risk, because face protection can quietly tax minority interpretation. Social reading research shows evaluation hiding inside mitigation and subjective response [2]. Cards lower the tax by letting the strange ending enter the room before its owner is known. Once eight endings are on the table, defending one of them is participation. Before the cards, proposing the eighth ending alone can feel like exposure.\n\nThere is also a lesson here about what facilitators should do with their own expertise. The audit does not ask the librarian to pretend she has no reading of the tale. Her preparation, her knowledge of the author, and her ear for repeated details are reasons the circle trusts her. The request is about timing. Expertise offered after twelve first readings becomes a resource for comparison. Expertise offered before them becomes a frame that comparison must escape. Cultural transfer in reading groups depends on reflective readers and on guides that assist rather than replace reflection [12]. A facilitator who speaks last on interpretation, while speaking first on welcome, time, and evidence, has not surrendered authority. She has converted authority from verdict into choreography, which is the form of authority an open ending actually needs."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the chair where the evening began. In a neighbourhood library reading circle, the open ending of a tale is not protected by the text alone. It is protected or closed by the order in which interpretations become public. The objective of this article was to audit that order, and the model gives a clear answer. Facilitator-first opening delivers closure satisfaction at 4.4 but depresses diversity to 2.4 and neutrality to 1.8. Open floor improves diversity to 3.4 while leaving equity at 2.6. The card routine reaches a composite mean of 4.40, with diversity at 4.6, minority survival at 4.5, and eleven of twelve readers speaking. Who speaks first matters because, under the card routine, everybody has already spoken on paper.\n\nThe practical protocol is small enough for a real library to adopt without budget or permission. Reread the final paragraph. Give each reader a card and three silent minutes. Ask for a possible ending and one detail from the page, accepting a drawing, a phrase, or a question mark. Shuffle and read the cards without names. Invite claims, counter-evidence, and returns to exact lines. Close by naming the endings still alive rather than voting for a winner. This sequence respects productive ambiguity [9], uses the social energy that reading groups generate [1][7], and blunts the anchoring that deliberation research predicts [3][4]. It also honours the facilitator by relieving her of the impossible task of sounding neutral after delivering a verdict.\n\nA final caution keeps the protocol literary rather than bureaucratic. Cards are not a ritual to impose on every tale, every poem, or every evening when neighbours simply want to talk. They are a tool for the specific moment when a text withholds its ending and the room is unequal in confidence, schooling, or seniority. Used there, they teach the deepest lesson a reading circle can teach. Interpretation is not the property of the first voice, the loudest voice, or the authorised voice. It is a shared discipline of returning to words that support more than one future. The woman at the gate may board, return, or wait. The circle succeeds when all three journeys remain visible long enough for readers to explain, with evidence, why the tale refuses to choose.\n\nThe numbers can be carried into the next session on a single index card. Diversity rises from 2.4 under facilitator-first to 4.6 under written cards. Equity rises from 2.6 under open floor to 4.4. Echo events fall from nine to two, and minority endings alive at the close rise from one to five. Closure satisfaction, the one scale that favours the authorised verdict, remains the honest price of the routine. A circle that adopts cards should therefore name that price aloud and compensate for it with a closing map of surviving endings. Readers who wanted one answer receive something arguably better. They receive the shape of the tale's refusal, drawn by twelve hands, with the ticket, the watering can, and the repeated name still visible as hinges.\n\nFuture work, in a real library and with real consent, could test whether the model's ranking survives contact with actual neighbours. Such a study would need recordings, careful coding, and humility about generalisation, following the caution of reading-group researchers who know how situated their groups are [5]. Until then, the theoretical claim stands on its declared ground. An open ending is a literary structure, but its openness in public is a social achievement. Protect the first three minutes, and the tale can remain unfinished without the conversation becoming arbitrary. Let one voice go first, however warmly, and the circle may finish a story the author deliberately left open."
+    }
+  ],
+  "slug": "neighbourhood-library-open-ending-tale-first-voice-anchor-written-card-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary and social scales by opening arrangement in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Facilitator-first",
+          "Open floor",
+          "Written cards first"
+        ],
+        [
+          "Interpretive diversity",
+          "2.4",
+          "3.4",
+          "4.6"
+        ],
+        [
+          "Textual evidence use",
+          "3.8",
+          "3.1",
+          "4.3"
+        ],
+        [
+          "Minority reading survival",
+          "2.1",
+          "3.0",
+          "4.5"
+        ],
+        [
+          "Participation equity",
+          "2.9",
+          "2.6",
+          "4.4"
+        ],
+        [
+          "Facilitator neutrality",
+          "1.8",
+          "3.9",
+          "4.7"
+        ],
+        [
+          "Closure satisfaction",
+          "4.4",
+          "3.5",
+          "3.9"
+        ],
+        [
+          "Composite mean",
+          "2.90",
+          "3.25",
+          "4.40"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Event counts per twelve readers by opening arrangement in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Facilitator-first",
+          "Open floor",
+          "Written cards first"
+        ],
+        [
+          "Distinct endings in first 15 minutes",
+          "3",
+          "5",
+          "8"
+        ],
+        [
+          "Readers speaking at least once",
+          "7",
+          "8",
+          "11"
+        ],
+        [
+          "Interruptions",
+          "4",
+          "9",
+          "3"
+        ],
+        [
+          "Returns to exact page or line",
+          "6",
+          "4",
+          "10"
+        ],
+        [
+          "Echo events of first interpretation",
+          "9",
+          "6",
+          "2"
+        ],
+        [
+          "Minority endings alive at close",
+          "1",
+          "2",
+          "5"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Who Speaks First? First-Voice Anchoring, Written Cards and the Open Ending in a Neighbourhood Library Reading Circle"
+}
