@@ -1,0 +1,278 @@
+{
+  "abstract": "The objective of this article is to examine how a parcel signature redistributes moral attribution in a contemporary ant-courier fable. The method is a theoretical audit of one declared invented fable held constant across three endings. In each ending the same ant carries the same packet of seeds through the same rain to the same grasshopper. Only the closing signature changes: the courier signs for the delivery, the grasshopper signs and notes the parcel condition, or a depot stamp closes the record. Six scales from 0 to 5 code moral clarity, labour visibility, recipient agency, responsibility traceability, narrative surprise, and blame fairness. The result shows a sharp contrast between administrative closure and literary justice. The recipient-signature ending reaches a composite mean of 4.37, against 2.87 when the courier signs and 2.95 when the depot stamp signs. It also raises labour visibility to 4.4 and recipient agency to 4.7, although its moral clarity, at 4.2, stays below the courier version. The conclusion is that who signs for the seeds decides whose effort, need, and fault the fable can remember. A signature is therefore not decoration after the moral. It is a small narrative act that assigns credit, custody, and blame before the final sentence speaks.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP049",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented fable model and its coding rules are fully described in the article itself.",
+    "ethics": "The ant, grasshopper, depot, parcel, route, signature endings, counts, and scores in this article are invented constructions declared as such. No real animal, courier, platform, recipient, or delivery was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{courier} = (4.5+3.2+1.8+2.4+2.6+2.7)/6 = 17.2/6 = 2.87",
+    "M_{recipient} = (4.2+4.4+4.7+4.6+3.8+4.5)/6 = 26.2/6 = 4.37",
+    "M_{stamp} = (3.6+2.1+2.0+3.9+3.1+3.0)/6 = 17.7/6 = 2.95",
+    "D_{mean} = 4.37 - 2.87 = 1.50",
+    "D_{agency} = 4.7 - 1.8 = 2.9",
+    "D_{labour} = 4.4 - 2.1 = 2.3",
+    "D_{blame} = 5 - 1 = 4"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "ant courier fable",
+    "parcel signature",
+    "moral attribution",
+    "recipient agency",
+    "delivery labour",
+    "contemporary fable"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:11:45Z",
+  "references": [
+    {
+      "authors": "Harrison, A.",
+      "database": "cambridge university press",
+      "source": "Cambridge History of the English Short Story",
+      "source_site": "cambridge.org",
+      "title": "Fable, myth and folk tale: The writing of oral and traditional story forms",
+      "url": "https://doi.org/10.1017/9781316711712.006",
+      "year": 2016
+    },
+    {
+      "authors": "Korhonen, Tua",
+      "database": "crossref",
+      "source": "Humanities",
+      "source_site": "doi.org",
+      "title": "A Question of Life and Death: The Aesopic Animal Fables on Why Not to Kill",
+      "url": "https://doi.org/10.3390/h6020029",
+      "year": 2017
+    },
+    {
+      "authors": "Hanauer, David I.; Waksman, S.",
+      "database": "taylor francis",
+      "source": "Discourse Processes",
+      "source_site": "tandfonline.com",
+      "title": "The role of explicit moral points in fable reading",
+      "url": "https://doi.org/10.1207/S15326950DP3002_02",
+      "year": 2000
+    },
+    {
+      "authors": "van Dijk, Gert-Jan",
+      "database": "crossref",
+      "source": "Reinardus",
+      "source_site": "doi.org",
+      "title": "The rhetorical fable collection of Aphthonius and the relation between theory and practice",
+      "url": "https://doi.org/10.1075/rein.23.09van",
+      "year": 2011
+    },
+    {
+      "authors": "Lipshitz, Nethanel; Harel Ben Shahar, Tammy",
+      "database": "springer",
+      "source": "Synthese",
+      "source_site": "link.springer.com",
+      "title": "Justice for grasshoppers: reassessing the effort principle in distributive justice",
+      "url": "https://doi.org/10.1007/s11229-025-05108-1",
+      "year": 2025
+    },
+    {
+      "authors": "Russell, Wendy K.",
+      "database": "taylor francis",
+      "source": "International Journal of Play",
+      "source_site": "tandfonline.com",
+      "title": "What is the state of play? The Grasshopper's game replayed",
+      "url": "https://doi.org/10.1080/21594937.2014.931688",
+      "year": 2014
+    },
+    {
+      "authors": "Cullen, Lauren Ianthe",
+      "database": "cambridge university press",
+      "source": "Victorian Literature and Culture",
+      "source_site": "cambridge.org",
+      "title": "Almost as a Person Would: The Thinking Animal in Margaret Marshall Saunders's Beautiful Joe (1893)",
+      "url": "https://doi.org/10.1017/S1060150324000044",
+      "year": 2025
+    },
+    {
+      "authors": "Tamborini, Ron; Grall, Clare; Prabhu, Sujay; Hofer, Matthias; Novotny, Eric; Hahn, Lindsay; Klebig, Brian; Kryston, Kevin; Baldwin, Jason; Aley, M.; Sethi, Neha",
+      "database": "oxford academic",
+      "source": "Journal of Communication",
+      "source_site": "academic.oup.com",
+      "title": "Using attribution theory to explain the affective dispositions of tireless moral monitors toward narrative characters",
+      "url": "https://doi.org/10.1093/joc/jqy049",
+      "year": 2018
+    },
+    {
+      "authors": "Souza, Lucas Santos",
+      "database": "doaj",
+      "source": "Journal of Extreme Anthropology",
+      "source_site": "doaj.org",
+      "title": "Algorithmic Management and App-based Delivery Workers in Rio de Janeiro: Race, Gender, and Artificial Intelligence",
+      "url": "https://doi.org/10.5617/jea.11926",
+      "year": 2024
+    },
+    {
+      "authors": "Abílio, Ludmila Costhek",
+      "database": "crossref",
+      "source": "Contracampo",
+      "source_site": "doi.org",
+      "title": "Digital platforms and uberization: Towards the globalization of an administrated South?",
+      "url": "https://doi.org/10.22409/contracampo.v39i2.38579",
+      "year": 2020
+    },
+    {
+      "authors": "Shaikh, Riyaj; Singh, Anubha; Brown, Barry; Lampinen, Airi",
+      "database": "acm",
+      "source": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+      "source_site": "dl.acm.org",
+      "title": "Not Just A Dot on The Map: Food Delivery Workers as Infrastructure",
+      "url": "https://doi.org/10.1145/3613904.3641918",
+      "year": 2024
+    },
+    {
+      "authors": "Thompson, Jacqueline; Teasdale, Ben; van Emde Boas, Evert; Budelmann, Felix; Duncan, Sophie; Maguire, Laurie; Dunbar, Robin",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "frontiersin.org",
+      "title": "Does believing something to be fiction allow a form of moral licencing or a fictive pass in understanding others' actions?",
+      "url": "https://doi.org/10.3389/fpsyg.2023.1159866",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A contemporary fable about an ant courier begins with an old contrast and a new piece of paper. The ant still works while another creature sings, waits, or asks for help. Yet the ant no longer gathers only for a storehouse under her own control. She carries a sealed packet of seeds addressed to a grasshopper who ordered food for the first cold week. Rain darkens the path, a puddle blocks the low gate, and the parcel grows heavy on her back. At the burrow door she must complete the delivery record before she can leave. The catalogue theme is a contemporary fable of an ant who delivers parcels. This article gives that theme a narrower and more testable angle. It asks who signs for the seeds, and what that signature does to the moral.\n\nThe problem is easy to miss because a signature looks like paperwork after the story has ended. In a fable, however, the ending is where judgement gathers. Oral and traditional forms have long carried didactic force through compact episodes and memorable reversals [1]. A closing mark can therefore act like a second moral, even when no sentence announces a lesson. If the ant signs her own delivery record, effort certifies itself. If the grasshopper signs and writes that the wrapping is damp but the seeds are intact, need becomes a speaking witness. If a depot stamp closes the record, an institution speaks for both animals. These are not three decorations on one ending. They are three different distributions of voice, custody, and fault.\n\nAnimal fables invite this kind of pressure because their creatures are never only animals. Greek animal fables can guide readers toward human conduct while also raising questions about cruelty, power, and killing [2]. The ant and the grasshopper carry an especially heavy inheritance. Readers may arrive already knowing who is diligent and who is improvident. A parcel changes that inheritance without removing it. The grasshopper is no longer simply begging at a storehouse door in winter. He is a recipient who expected a delivery, perhaps paid for it, and can inspect what arrived. The ant is no longer simply prudent. She is a worker whose route, load, and proof of completion can be recorded or erased.\n\nExplicit moral points matter in fable reading because they integrate the tale and refocus attention on an authorised position [3]. A signature can perform similar work with far fewer words. It tells the reader whose account closes the episode. It also decides which facts remain available when the moral is drawn. A damp corner, a late arrival, a torn label, or an intact seal may enter the record or vanish from it. The signature line is thus a threshold between event and interpretation. Before it, several accounts of the journey remain possible. After it, one account has the force of completion. The fable reader feels that force even when the text never explains the delivery system.\n\nThis article makes an original contribution by treating the signature as a narrative operator rather than a realistic detail. The contribution is a small audit framework for contemporary fables that borrow objects from delivery work. It separates moral clarity from blame fairness, because a clear lesson can still assign fault badly. It separates labour visibility from responsibility traceability, because naming a worker is not the same as proving custody. It also separates recipient agency from narrative surprise, because a recipient who speaks may complicate the ending without making it arbitrary. These distinctions help readers judge rewritings of the ant fable without reducing them to praise for work or pity for need.\n\nThe central question is therefore precise: when the route, parcel, weather, and animals stay constant, how does the identity of the signer change moral attribution? A second question follows from the first. Which ending best preserves the fable form while refusing its easiest judgement? The invented model below answers through comparison, not through claims about real readers. Its scores are coding judgements declared as such. They make an interpretation inspectable, repeatable, and open to dispute. A reader who prefers another ending can change a score and see which conclusion moves. That transparency is the point of the audit.\n\nThe seeds matter because they are both food and future. A packet of seeds can be eaten in hunger or planted when the season turns. That double use sharpens the question of custody. If the parcel is lost, the grasshopper loses a meal and a possible crop. If the wrapping is damp, the risk continues after the door closes. The signature therefore records more than arrival at an address. It records the state in which a future was handed over. Fable objects often carry such double time. Grain stored in summer judges conduct in winter. Seeds signed for at a burrow door judge whether present need and future planting were both respected.\n\nThe ant's backpack, route, and record also prevent a simple return to the old storehouse scene. In the inherited tale, the ant controls the food and decides whether to share it. In the delivery tale, she controls the journey but not the ownership of the parcel. The grasshopper has a claim before she arrives. That prior claim changes the ethics of refusal, delay, and proof. She cannot treat the seeds as a reward for her virtue. He cannot treat her labour as a natural service owed by her species. The signature scene is where those two limits meet. It asks whether a claim and a labour can recognise each other without either becoming absolute."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Fable theory begins with compression. A short episode, a small cast, and a turn near the end allow a general claim to travel. Harrison shows how fable, myth, folk tale, and parable supplied durable narrative models for later short fiction [1]. Their didactic inheritance does not make every retelling simple. It makes each alteration visible against a remembered pattern. When an ant carries a parcel instead of storing grain, the reader notices the shift in ownership. When a grasshopper signs a receipt instead of begging, the reader notices the shift in status. Contemporary rewriting works through such measured departures. The old pattern remains present enough to judge the new object.\n\nThe moral frame can stand before or after the tale. In rhetorical fable collections, promythiums and epimythiums were ubiquitous because the texts served school practice [4]. A promythium tells the reader how to take the episode before it unfolds. An epimythium closes the episode by naming its lesson. The delivery signature sits between those devices and inside the story world. It is written by a character, yet it also frames the tale for whoever reads the record later. This double position gives it unusual power. The signer acts in the plot and edits the plot at the same time. Few fable objects can do both jobs so quietly.\n\nKorhonen warns that an attached moral can steer animal fables toward anthropocentric reading [2]. That warning matters when the animal worker resembles a human courier. The ant may become a tiny employee in costume, and the grasshopper a customer with wings. If the resemblance is complete, the fable loses its animal distance. If the resemblance is refused, the parcel becomes a mere prop. A strong contemporary fable keeps both pressures alive. The ant's body, colony, and season still matter. The delivery record still imports human ideas of proof, delay, and custody. Moral attribution grows in the friction between those orders.\n\nThe effort principle gives the old ant story much of its force. Lipshitz and Harel Ben Shahar reassess the claim that people deserve income in proportion to effort [5]. Their discussion shows why the grasshopper can appear to deserve nothing after singing through summer. Yet effort is not the only basis for judgement. Need, contribution, compensation, and responsibility can point in different directions. A parcel signature brings those bases into one small scene. The ant expended effort, the grasshopper has a need, and the depot may owe compensation for a hard route. Who signs decides which basis becomes visible at the close.\n\nPlay complicates the opposition between the singing grasshopper and the working ant. Russell revisits the grasshopper through Bernard Suits and asks what play means when work is no longer necessary [6]. The delivery fable does not need to settle that philosophical question. It only needs to stop treating song as proof of emptiness. A recipient can be improvident and still entitled to an intact parcel. A singer can lack stored food and still describe damage accurately. A worker can be diligent and still be late because the route was unsafe. The signature scene allows these truths to coexist. It replaces a single character verdict with a record of a transaction.\n\nAnimal narration also raises the question of who may think and speak in the text. Cullen examines a thinking animal whose first-person narration challenges the assumption that speaker and thinker must be human [7]. The ant fable need not give the ant an autobiography to raise a related issue. A signature is a minimal form of authorship. It says that a named creature was present, accepted a state of affairs, or closed a task. When only the depot stamp appears, both animals lose that minimal authorship. When the grasshopper writes a condition note, the recipient gains a sentence inside the official ending. Authorship, not just sympathy, is being redistributed.\n\nAttribution research helps explain why small cues can redirect judgement. Tamborini and colleagues show that narrative cues prompt internal or external attributions for a character's harmful behaviour [8]. A late parcel can be blamed on the ant's character, the rain, the route design, or the grasshopper's address. The signature scene selects among those causes. A courier self-signature invites the reader to trust effort and overlook conditions. A recipient note can name damp wrapping without accusing the ant of theft or laziness. A depot stamp shifts attention toward procedure. The moral follows the attribution that the closing record makes easiest.\n\nGenre peculiarity is therefore relational rather than decorative. A fable is recognised by the pressure among brevity, animal character, reversal, and moral frame. Changing one relation can alter all the others. The parcel lengthens the implied world beyond the two animals. A depot, a sender, a promised hour, and a record now stand behind the door scene. Yet the tale remains short because those institutions appear through one object and one line. This economy is the contemporary fable's opportunity. It can admit a complex labour system without becoming a realist story about that system. The signature is the narrow gate through which the larger world enters."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a controlled theoretical comparison of three endings for one invented fable. The fable, animals, parcel, route, and scores are declared invented constructions. No real courier, platform, reader, or delivery was studied. The shared plot is fixed in advance. An ant courier collects a packet of forty seeds from a depot under a hawthorn root. She crosses a wet leaf bridge, waits while a beetle clears a fallen twig, and reaches the grasshopper's burrow after the promised hour. The outer wrapping is damp at one corner. The inner seal remains intact. The grasshopper is hungry, embarrassed, and able to inspect the parcel.\n\nOnly the closing signature changes across the three versions. In the courier-signature ending, the ant signs the delivery record herself and leaves before the grasshopper speaks. In the recipient-signature ending, the grasshopper signs, writes that the corner is damp and the seal is intact, and thanks the ant by name. In the depot-stamp ending, a stamped mark from the depot closes the record while neither animal writes anything. The final moral sentence is withheld in all three versions. This exclusion is deliberate. It prevents an explicit epimythium from hiding the work performed by the signature itself. Readers must infer the lesson from custody, speech, and record.\n\nSix criteria structure the analysis. Moral clarity asks how readily a reader can state the lesson. Labour visibility asks whether the ant's route, load, waiting, and risk remain present at the close. Recipient agency asks whether the grasshopper can inspect, describe, accept, or contest the delivery. Responsibility traceability asks whether custody can be followed from depot to door. Narrative surprise asks whether the ending revises the inherited ant and grasshopper pattern. Blame fairness asks whether fault is assigned in proportion to control over the outcome. Each criterion receives a score from 0 to 5 in each ending.\n\nThe coding rules are stated before the results so that another reader can challenge them. A score of 5 requires direct textual evidence in the final scene. A score of 4 requires strong implication through speech, naming, or a written note. A score of 3 marks a mixed signal. A score of 2 marks weak implication. A score of 1 marks near absence, and 0 marks explicit denial. The same rule applies to every ending. Composite means are simple averages of the six scores. They do not prove literary value by arithmetic. They expose where an interpretation depends on one prized criterion and where it survives across several criteria.\n\nDelivery-work research supplies context for the invented record, not evidence about the fable. Souza examines algorithmic management and app-based delivery workers in Rio de Janeiro through race, gender, and artificial intelligence [9]. That context warns against treating proof of delivery as a neutral technical act. Records can protect a worker from a false claim. They can also intensify monitoring and shift risk onto the person at the door. The fable audit therefore asks who benefits from closure. A signature that ends the ant's task may still leave her route unpaid, unnamed, or blamed for weather she did not control.\n\nAbílio describes uberization as a new organisation of labour in which algorithmic management maps the work process [10]. The depot stamp in the fable is a paper analogue of that mapping. It proves completion while saying nothing about the leaf bridge or the fallen twig. Shaikh and colleagues argue that food delivery workers are more than dots on a map [11]. Their point supports a literary distinction used here. Traceability can locate a parcel without recognising a person. A record may be complete as data and poor as narrative. The audit keeps those judgements separate so that administrative success does not masquerade as moral resolution.\n\nThree safeguards limit the model. First, the scores are interpretive coding, not measurements from readers. Second, the fable is invented, so its details cannot support claims about actual platforms or animals. Third, the comparison changes only the signer, which isolates one device but excludes other rewritings. A version with a shared meal, a refused parcel, or a colony strike would raise different questions. Those limits are acceptable because the objective is narrow. The article tests how a closing signature redistributes attribution when everything else is held still. It does not rank all contemporary fables or prescribe one moral for delivery work.\n\nThe final scene is defined as the last one hundred and twenty words of each invented ending. That boundary keeps the counts in Table 2 comparable. Names, speech turns, recalled obstacles, responsibility verbs, blame words, and open questions are counted only inside that window. The route itself is identical, so differences in recall cannot be blamed on different journeys. If an obstacle disappears at the door, the ending has chosen to forget it. If a blame word appears, the ending has chosen a vocabulary of fault. Counting such choices does not replace close reading. It gives close reading a memory that can be checked.\n\nA sensitivity check is built into the interpretation. If moral clarity were weighted twice as heavily as every other criterion, the courier ending would gain ground but would not overtake recipient signing. Its advantage on that single scale is only 0.3 points. If traceability alone governed the judgement, the depot stamp would look respectable while still hiding both animals. If agency alone governed, recipient signing would win by an even larger margin. The conclusion is therefore not an artefact of equal weights alone. It survives the most plausible alternative weighting that favours the old moral. Only a reader who values closure above witness can reverse it."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is clearest when the three endings are placed side by side. Recipient signing attains 4.37 as its composite mean. Courier signing attains 2.87, while the depot stamp attains 2.95. The gap is not produced by one generous score. Recipient signing leads in labour visibility, recipient agency, responsibility traceability, narrative surprise, and blame fairness. It trails only in moral clarity, where the courier ending scores 4.5 against 4.2. That single reversal is instructive. The easiest lesson is not the fairest record. A fable can become clearer by silencing the person who received the goods.\n\nTable 1 reports the six scales and their composite means. The numbers are coding judgements on the declared invented model. They should be read as an argument made visible, not as survey evidence. Their value lies in forcing each claim to name its criterion. A defender of the courier ending must explain why moral clarity should outweigh agency and fairness. A defender of the depot stamp must explain why traceability without animal authorship is enough. A defender of recipient signing must accept a slightly less tidy moral. The table therefore turns taste into a set of trade-offs that can be debated line by line.\n\nThe courier-signature ending preserves the inherited moral with the least friction. The ant has worked, arrived, and signed, so diligence appears to complete itself. Her name is present, yet her labour is only partly visible. The record says that delivery happened, not that the bridge was wet or the twig blocked the path. Labour visibility therefore scores 3.2 rather than 5. The grasshopper remains the silent reason for the journey. He neither confirms the intact seal nor describes the damp corner. Recipient agency falls to 1.8, and blame fairness to 2.7, because any later complaint would meet a record he never helped to make.\n\nSelf-certification also weakens responsibility traceability, even though the ant is honest in the invented plot. A signature by the person who carried the parcel proves presence, but it does not independently confirm receipt. The score of 2.4 reflects that structural weakness, not a suspicion about this ant. Fable readers often treat character as proof. The diligent ant is trusted because diligence is her inherited trait. That trust is exactly what a contemporary rewriting should examine. When virtue replaces verification, the moral protects the already approved character. The grasshopper, already suspected of idleness, receives no comparable benefit of the doubt.\n\nThe recipient-signature ending changes the moral centre without denying the ant's effort. The grasshopper signs and writes that the corner is damp and the seal is intact. That short note performs three acts at once. It confirms custody, limits the damage claim, and separates weather from misconduct. Labour visibility rises to 4.4 because the note implies a journey through rain. Recipient agency rises to 4.7 because the grasshopper inspects and describes rather than merely receives. Responsibility traceability reaches 4.6 because carrier and recipient both appear in the closing record. The ending is more just because it is more jointly authored.\n\nThis ending also revises the grasshopper without sentimental rescue. He does not suddenly become industrious, nor does the ant forgive a summer of song. He performs a small competent act at the door. That act matters because fable character is often treated as fixed essence. The singer can still be a careful witness. The worker can still be thanked without becoming a saint. Narrative surprise scores 3.8, high enough to disturb the inherited pattern but not so high that the tale becomes a trick. The surprise is ethical rather than mechanical. A creature expected to beg instead helps to write the record.\n\nThe depot-stamp ending looks orderly and feels empty. Its responsibility traceability score is 3.9 because the stamp links parcel, depot, and completion in one mark. Yet labour visibility falls to 2.1 and recipient agency to 2.0. Neither animal writes, speaks, or is thanked. The stamp can prove that a task closed while hiding who carried the load and who accepted the seeds. This is the fable version of a familiar delivery problem. A system may know that an order arrived and still know nothing about the encounter at the door. Administrative closure replaces moral attention.\n\nBlame fairness exposes the deepest difference among the endings. The courier version scores 2.7 because the ant controls the record and the grasshopper bears the old suspicion. The depot version scores 3.0 because procedure absorbs some blame but also removes both voices. The recipient version scores 4.5 because the condition note assigns the damp corner to the journey without turning it into a character verdict. Thompson and colleagues show that fiction can grant a form of moral licensing while causal attribution remains active [12]. Here the fable frame does not excuse anyone. It makes the reader watch how a tiny record directs causal judgement.\n\nTable 2 counts textual events in the final scene of each invented ending. The counts support the scale scores with observable features. In the recipient version, the grasshopper has three speech turns and four route obstacles are recalled at the door. In the courier version, he has no speech turn and only one obstacle returns. In the depot version, no obstacle is recalled at all. Blame words fall from five in the courier ending to one in the recipient ending. Open questions rise from one to four. The fable becomes less closed, but its remaining questions are better ones. They concern payment, route safety, and future need rather than simple idleness.\n\nA possible objection is that recipient signing imports a customer-service ritual into a form that should stay spare. The objection has force if the signature becomes a celebration of consumption. The grasshopper might appear as a satisfied client, and the ant as a brand ambassador with six legs. That reading would flatten both animals. The invented note avoids it by staying factual and brief. It does not rate the ant, praise the depot, or promise another order. It records condition and thanks a named worker. The distinction is crucial for contemporary fable writing. A receipt can recognise labour, or it can convert recognition into a score. Only the first belongs in the moral.\n\nAnother objection concerns power at the door. A recipient signature can be extracted under pressure, especially when the courier waits in rain and the recipient feels watched. In real delivery systems, proof can protect the worker while burdening the person who signs. The fable model does not deny that risk. It scores the invented scene as written, where the grasshopper has time, light, and a dry stone for the record. A darker rewriting could make him sign without inspecting the parcel. Agency would then fall, and the composite advantage would narrow. The framework is useful precisely because it can register that change instead of blessing every signature.\n\nThe ant's name also matters. In the recipient ending, thanks are addressed to a named courier rather than to the colony, depot, or species. Naming resists the idea that ants are interchangeable units of diligence. It also resists the opposite idea that one heroic ant should absorb every systemic fault. The name appears beside a condition note, not beside a medal. Credit and limitation share the same small space. That balance is difficult for the inherited moral to achieve. Praise for work often becomes blame for anyone who needs help. The joint record interrupts that slide by showing work and need in one frame.\n\nFor classroom reading, the three endings offer a disciplined exercise in genre awareness. Students can first state the moral they expect from an ant and a grasshopper. They can then compare the signature scenes and identify which facts each record preserves. The exercise fits the study of structural and stylistic peculiarities of literary genres. It also prevents a lazy opposition between old fable and new technology. The parcel is not modern decoration. It changes ownership, expectation, proof, and speech. Students learn that genre survives through relations among parts, not through animal costumes alone. A small closing object can reorganise the whole tale.\n\nThe evidence therefore supports a qualified claim. Recipient signing produces the strongest moral attribution in this invented model because it joins custody, witness, and thanks. It does not produce the clearest single-sentence lesson. That loss of clarity is a gain in fairness. The fable still teaches, but it teaches readers to inspect the record before judging the creatures. Diligence remains admirable, need remains real, and weather remains nobody's vice. The signature line becomes the place where those truths meet. Who signs for the seeds decides whether the ending remembers a worker, a recipient, a system, or only a moral.\n\nThe effort principle returns here with a sharper edge. Lipshitz and Harel Ben Shahar show that effort alone cannot easily carry the whole theory of desert [5]. The signature audit gives that philosophical point a narrative form. The ant's effort is real, but it does not entitle her to write the whole ending. The grasshopper's lesser effort is also real, but it does not cancel his standing as recipient and witness. Desert, need, and custody occupy different lines of the same record. A fable that collapses them into one verdict may sound wise. It achieves that wisdom by deleting the distinctions that make the scene fair.\n\nAttribution cues explain why the condition note changes sympathy without begging for it. Tamborini and colleagues link narrative cues to internal and external attributions for harmful behaviour [8]. The damp corner could have been read as the ant's carelessness. Written beside the intact seal, it reads as weather survived rather than duty neglected. The grasshopper's hunger could have been read as the wages of song. Written beside his careful inspection, it reads as need joined to competence. No character is excused from history. Each is released from a single-cause explanation. That release is the literary form of blame fairness in this model.\n\nThe depot stamp deserves a fairer hearing before it is set aside. A stamp can protect a courier from a recipient who denies arrival. It can protect a recipient from a depot that denies dispatch. In a colony where individual ants are routinely blamed, an institutional mark might carry authority that a small signature cannot. The invented ending scores it low on agency and visibility, not on usefulness. Its traceability score of 3.9 already grants that strength. The problem begins when protection becomes substitution. A stamp that shields both animals should accompany their names, not replace them. Procedure is a floor for justice, not its ceiling.\n\nConsider a fourth ending that the audit deliberately excludes. The ant and grasshopper both sign, and the depot stamp is added beneath their names. That version might score even higher on traceability while keeping agency and visibility. It might also become cluttered, turning a fable ending into a form with three approvals. The exclusion keeps the comparison clean, but it suggests a design principle for writers. Layered proof is strongest when each layer answers a different question. The recipient confirms condition, the courier confirms route, and the depot confirms dispatch. No single mark should be asked to prove effort, need, ownership, and innocence at once."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to examine how a parcel signature redistributes moral attribution in a contemporary ant-courier fable. The method held the animals, route, rain, and packet of seeds constant while changing only the signer. That narrow design made a small closing act available for close literary judgement. The result favours recipient signing at 4.37, ahead of courier signing at 2.87 and the depot stamp at 2.95. Labour visibility, recipient agency, responsibility traceability, narrative surprise, and blame fairness all rise when the grasshopper signs and notes the parcel condition.\n\nThe conclusion is not that every fable should end with a receipt. It is that a signature, when present, must be read as part of the moral machinery. Explicit moral points can refocus a fable toward an authorised position [3]. A signature can do similar work while pretending to be mere procedure. Writers and readers should therefore ask who writes the last record, who is named, who can contest it, and which facts survive. Those questions extend fable analysis beyond the familiar contrast between work and song. They also give contemporary rewritings a way to honour effort without turning need into disgrace.\n\nThe invented model has clear limits. Its scores are interpretive coding, not reader measurements. Its depot, parcel, and animals are declared constructions, not evidence about real delivery platforms. A different fable could make recipient signing coercive, courier signing protective, or a depot stamp merciful. The framework would then produce different scores, and that sensitivity is a strength. It prevents a device from being praised in the abstract. Each ending must show how credit, custody, and blame are assigned in its own final scene.\n\nA contemporary ant fable succeeds when the parcel changes the moral relation, not only the scenery. The ant still works, and the grasshopper still needs food. Between those facts stands a signature line. If the courier signs alone, diligence certifies itself. If the depot stamp signs, procedure speaks for everyone. If the recipient signs with a truthful note, work and need witness each other. That joint witness is the strongest ending in this audit. It leaves the fable recognisable, but it refuses to let an inherited verdict sign for both animals.\n\nFor writers of contemporary fables, the practical lesson is to draft the record before drafting the moral. Decide who can write, who must wait, who is named, and who can dispute the closing account. Then let the moral sentence, if one remains, answer to that scene. A lesson that contradicts its own signature line will feel imposed. A lesson that grows from joint witness can stay brief without becoming cruel. The ant need not surrender her diligence. The grasshopper need not surrender his dignity. The depot need not surrender its proof. Each claim becomes stronger when it is limited to what its signer can truly attest.\n\nFor readers, the habit is equally portable. When a story ends with a receipt, a stamp, a rating, or a signed confession, ask whose hand made the final mark. Ask what the mark proves and what it merely closes. Ask which journey, hunger, or risk disappeared so that the ending could look complete. Those questions do not spoil the fable. They restore the tension that makes a fable worth retelling. In the ant-courier tale, they turn a packet of seeds into a test of recognition. The strongest moral is the one that both animals could sign without lying. It would name the rain without worshipping endurance, name the hunger without mocking song, and name the intact seal without pretending that arrival alone repairs every earlier delay or every future risk that still waits beyond the burrow door in the cold season ahead for both of them together."
+    }
+  ],
+  "slug": "ant-courier-fable-parcel-signature-moral-attribution-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary and moral scales by signature ending in the declared invented fable model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Courier signs",
+          "Recipient signs",
+          "Depot stamp"
+        ],
+        [
+          "Moral clarity",
+          "4.5",
+          "4.2",
+          "3.6"
+        ],
+        [
+          "Labour visibility",
+          "3.2",
+          "4.4",
+          "2.1"
+        ],
+        [
+          "Recipient agency",
+          "1.8",
+          "4.7",
+          "2.0"
+        ],
+        [
+          "Responsibility traceability",
+          "2.4",
+          "4.6",
+          "3.9"
+        ],
+        [
+          "Narrative surprise",
+          "2.6",
+          "3.8",
+          "3.1"
+        ],
+        [
+          "Blame fairness",
+          "2.7",
+          "4.5",
+          "3.0"
+        ],
+        [
+          "Composite mean",
+          "2.87",
+          "4.37",
+          "2.95"
+        ]
+      ],
+      "source": "Author's coding of the declared invented fable model."
+    },
+    {
+      "caption": "Table 2. Textual event counts in the final scene by signature ending in the declared invented fable model.",
+      "rows": [
+        [
+          "Count",
+          "Courier signs",
+          "Recipient signs",
+          "Depot stamp"
+        ],
+        [
+          "Ant named in final scene",
+          "6",
+          "4",
+          "2"
+        ],
+        [
+          "Grasshopper speech turns",
+          "0",
+          "3",
+          "0"
+        ],
+        [
+          "Route obstacles recalled at door",
+          "1",
+          "4",
+          "0"
+        ],
+        [
+          "Responsibility verbs",
+          "3",
+          "7",
+          "4"
+        ],
+        [
+          "Blame words",
+          "5",
+          "1",
+          "3"
+        ],
+        [
+          "Open questions left",
+          "1",
+          "4",
+          "2"
+        ]
+      ],
+      "source": "Author's coding of the declared invented fable model."
+    }
+  ],
+  "title": "Who Signs for the Seeds? Parcel Signature and Moral Attribution in a Contemporary Ant-Courier Fable"
+}
