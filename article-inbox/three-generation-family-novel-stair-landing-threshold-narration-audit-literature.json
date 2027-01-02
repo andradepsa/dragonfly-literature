@@ -1,0 +1,284 @@
+{
+  "abstract": "The objective of this article is to examine how focalization on a stair landing distributes narrative rights in a family novel following three generations in the same house. The method is a theoretical comparison of three declared invented designs for eighteen landing scenes: elder-gated focalization through the grandmother, rotating focalization among grandmother, daughter, and grandson, and a silent landing with interiority withheld. Six scales code generational equity, house continuity, threshold tension, memory layering, character interiority, and plot clarity, supported by counts of focalized scenes, repeated objects, secrets, interrupted crossings, and dialogue lines. The result shows rotation leading with a composite mean of 4.47, ahead of elder-gating at 3.90 and silence at 3.65, while elder-gating keeps continuity and clarity and silence produces the strongest tension. The conclusion is that threshold perception should be allocated deliberately, because the landing decides whose version of home the reader enters first. The framework also gives critics a repeatable audit point for houses, hallways, doorways, and other crossings where generational authority is quietly allocated scene by scene.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP049",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented three-generation family novel model and its coding rules are fully described in the article itself.",
+    "ethics": "The grandmother, daughter, grandson, house, landing, scenes, scores, and counts in this article are invented constructions declared as such. No real person, family, house, or manuscript was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{elder} = (2.4+4.8+3.9+4.6+3.2+4.5)/6 = 23.4/6 = 3.90",
+    "M_{rotating} = (4.7+4.4+4.6+4.8+4.5+3.8)/6 = 26.8/6 = 4.47",
+    "M_{silent} = (3.6+4.1+4.9+3.4+2.6+3.3)/6 = 21.9/6 = 3.65",
+    "D_{rotating-elder} = 4.47 - 3.90 = 0.57",
+    "D_{rotating-silent} = 4.47 - 3.65 = 0.82",
+    "D_{equity} = 4.7 - 2.4 = 2.3",
+    "D_{tension} = 4.9 - 4.6 = 0.3"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "family novel",
+    "three generations",
+    "stair landing",
+    "threshold narration",
+    "domestic space",
+    "narrative focalization"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:06:52Z",
+  "references": [
+    {
+      "authors": "Ru, Yi-Ling",
+      "database": "MLA International Bibliography",
+      "source": "Peter Lang",
+      "source_site": "www.mla.org",
+      "title": "The Family Novel: Toward a Generic Definition",
+      "url": "https://www.mla.org/",
+      "year": 1992
+    },
+    {
+      "authors": "Bachelard, Gaston",
+      "database": "MLA International Bibliography",
+      "source": "Beacon Press",
+      "source_site": "www.mla.org",
+      "title": "The Poetics of Space",
+      "url": "https://www.mla.org/",
+      "year": 1994
+    },
+    {
+      "authors": "Bakhtin, M. M.",
+      "database": "MLA International Bibliography",
+      "source": "University of Texas Press",
+      "source_site": "www.mla.org",
+      "title": "The Dialogic Imagination: Four Essays",
+      "url": "https://www.mla.org/",
+      "year": 1981
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "MLA International Bibliography",
+      "source": "Cornell University Press",
+      "source_site": "www.mla.org",
+      "title": "Narrative Discourse: An Essay in Method",
+      "url": "https://www.mla.org/",
+      "year": 1980
+    },
+    {
+      "authors": "Bal, Mieke",
+      "database": "MLA International Bibliography",
+      "source": "University of Toronto Press",
+      "source_site": "www.mla.org",
+      "title": "Narratology: Introduction to the Theory of Narrative",
+      "url": "https://www.mla.org/",
+      "year": 2017
+    },
+    {
+      "authors": "van Gennep, Arnold",
+      "database": "MLA International Bibliography",
+      "source": "University of Chicago Press",
+      "source_site": "www.mla.org",
+      "title": "The Rites of Passage",
+      "url": "https://www.mla.org/",
+      "year": 1960
+    },
+    {
+      "authors": "Turner, Victor",
+      "database": "MLA International Bibliography",
+      "source": "Aldine Publishing",
+      "source_site": "www.mla.org",
+      "title": "The Ritual Process: Structure and Anti-Structure",
+      "url": "https://www.mla.org/",
+      "year": 1969
+    },
+    {
+      "authors": "Hirsch, Marianne",
+      "database": "JSTOR",
+      "source": "Poetics Today",
+      "source_site": "www.jstor.org",
+      "title": "The Generation of Postmemory",
+      "url": "https://doi.org/10.1215/03335372-2007-019",
+      "year": 2008
+    },
+    {
+      "authors": "Erll, Astrid",
+      "database": "Springer Nature",
+      "source": "Palgrave Macmillan",
+      "source_site": "link.springer.com",
+      "title": "Memory in Culture",
+      "url": "https://link.springer.com/book/10.1057/9780230321670",
+      "year": 2011
+    },
+    {
+      "authors": "Armstrong, Nancy",
+      "database": "MLA International Bibliography",
+      "source": "Oxford University Press",
+      "source_site": "www.mla.org",
+      "title": "Desire and Domestic Fiction: A Political History of the Novel",
+      "url": "https://www.mla.org/",
+      "year": 1987
+    },
+    {
+      "authors": "de Certeau, Michel",
+      "database": "MLA International Bibliography",
+      "source": "University of California Press",
+      "source_site": "www.mla.org",
+      "title": "The Practice of Everyday Life",
+      "url": "https://www.mla.org/",
+      "year": 1984
+    },
+    {
+      "authors": "Manshel, Alexander",
+      "database": "MLA International Bibliography",
+      "source": "Columbia University Press",
+      "source_site": "www.mla.org",
+      "title": "Writing Backwards: Historical Fiction and the Reshaping of the American Canon",
+      "url": "https://www.mla.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A family novel set in one house makes a quiet promise to its reader. The address stays still while the people change. Births, departures, illnesses, reconciliations, and deaths can all pass through the same rooms. That stillness is never neutral, because each generation learns the house in a different order. One person remembers who painted the kitchen. Another remembers only where the spare key was hidden. A third knows the house mainly through stories told at the table [1].\n\nThe stair landing is a small place with an outsized narrative burden. It belongs fully to neither floor. A character there has left one room without yet entering another. Voices from below arrive before faces do. A hand on the banister can delay a decision for exactly one breath. In a three-generation novel, that pause is where seniority, secrecy, and succession often meet. The landing therefore tests who may know, who may speak, and who must wait.\n\nThis article examines that test through a declared invented model. The model is a thirty-six-chapter family novel following three generations in the same two-storey house. Eighteen of its scenes take place on the stair landing. The plot beats, dialogue topics, and room scenes remain constant across three designs. Only the allocation of focalization on the landing changes. That single change lets the comparison isolate threshold narration from the wider machinery of the family saga [1].\n\nIn the first design, the elder-gated landing, every landing scene is focalized through the grandmother. Younger characters cross, speak, and are observed there. They do not, however, supply the perceptions through which the landing itself is known. In the second design, the rotating landing, focalization passes in turn among grandmother, daughter, and grandson. Each generation receives six of the eighteen landing scenes. In the third design, the silent landing, no character focalizes the threshold at all. Dialogue and gesture are reported, but interiority is withheld until a room is reached.\n\nThe house in the model is deliberately ordinary. A kitchen and sitting room occupy the ground floor. Bedrooms and a small study occupy the upper floor. The landing holds a framed photograph, a narrow window, and a worn third step below it. The banister is polished where hands have turned for decades. These details matter because repetition gives each generation something stable to misread. The same photograph can signify pride, warning, or furniture, depending on who is allowed to notice it [2].\n\nA landing scene is also a scene of overhearing. Someone halfway up the stairs is neither addressed nor safely absent. Family novels thrive on such partial knowledge. A sentence heard through a door can govern ten chapters of conduct. Yet the ethical weight of that sentence changes with the listener. The grandmother hears a threat to continuity. The daughter hears a problem to manage. The grandson hears material for a future he has not yet been promised. Threshold narration decides which hearing becomes the reader's first truth.\n\nThe contribution of this article is a new framework for judging that decision. Rather than asking whether a house is described often, it asks who focalizes its crossings. Rather than treating generations as themes, it counts their access to the threshold. The framework is novel in its narrowness, and that narrowness is the point. A single repeated place exposes a distribution of narrative rights that broader summaries of setting tend to hide. The landing becomes an audit point for generational equity inside the fiction.\n\nThree expectations guided the comparison before any scores were assigned. Elder-gated narration should maximise continuity and clarity, because one memory organises every crossing. Rotating narration should maximise equity and layered memory, because the same objects return through different needs. Silent narration should maximise tension, because withheld interiority leaves motives suspended between floors. The model was built so that each expectation could fail in an instructive way. A design can win its chosen virtue and still lose the novel.\n\nThe article proceeds from genre and space to focalization and liminality. It then sets out the coding protocol in full. Results are reported as six literary scales and as counts across the eighteen landing scenes. All characters, scenes, scores, and counts are invented constructions declared as such. No real family, house, manuscript, or reader was studied. The claim is theoretical and comparative, not empirical, and its limits are stated where they bite.\n\nThe landing also disciplines the body in ways a room does not. People lower their voices there without being asked. They make room for someone carrying laundry, medicine, or a tray. They decide whether to announce themselves before turning the corner. Those small courtesies reveal rank more honestly than speeches at the table. A novelist who focalizes the landing through one generation teaches the reader whose courtesy is normal. A novelist who rotates it shows courtesy being renegotiated by age, need, and resentment.\n\nThere is a further reason to isolate the threshold. Family novels are often praised for warmth, density, or historical sweep, qualities that resist precise comparison. The landing offers a repeatable unit inside that sweep. It recurs without needing a festival, a funeral, or a revelation to justify it. Ordinary crossings accumulate until they become the book's hidden constitution. Counting them does not reduce the novel to arithmetic. It shows where the arithmetic of attention has been operating all along, unnoticed.\n\nReaders may object that real houses differ too much for one model to matter. That objection is partly right and therefore useful. A landing with a sofa, a shrine, a sewing machine, or a locked cupboard would change the coding anchors. The framework expects such adaptation. What transfers is not the score but the question. Who perceives the crossing first, who is merely seen crossing, and who is absent from perception altogether? Those three positions recur wherever generations share an address."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The family novel is a genre organised by duration rather than by a single quest. Ru treats it as a distinctive form marked by chronology, ritual, community, and the centrality of family conflict [1]. Those features explain why a house can carry so much narrative weight. Chronology needs a surface on which to register. Ritual needs a place where it can repeat with variation. Conflict needs thresholds where private feeling becomes audible to others. The landing serves all three needs at once.\n\nBachelard's poetics of intimate space gives that surface a phenomenology. For Bachelard, the house is not a container behind the action but a structure of memory, reverie, and orientation [2]. Corners, stairs, and doors gather different kinds of inwardness. A landing is especially charged because it is passed through more often than it is inhabited. Its meaning comes from approach and delay. In the present model, the worn step and polished banister are therefore not decoration. They are the house remembering its inhabitants back.\n\nBakhtin's chronotope joins time and space into the organising forms of narrative [3]. A threshold chronotope concentrates crisis, decision, and irreversible turning in a narrow place. The landing in a family novel is a domestic version of that concentration. Nothing large can happen there for long, yet everything important can be decided there briefly. A character who turns back on the stairs has not merely changed direction. That character has refused, postponed, or accepted a new place in the family order.\n\nFocalization names the restriction of narrative information to a perceiving position. Genette separates who speaks from who sees, and that separation is decisive here [4]. A grandmother may dominate dialogue while a grandson quietly supplies the perception of a scene. Conversely, a young character may speak boldly inside a perception still governed by an elder. Counting lines of dialogue would miss that difference. The model therefore codes the focalizer of each landing scene, not merely its loudest speaker.\n\nBal's account of the focalizer sharpens the same point for analysis. The focalizer is the agent whose perception orients the presentation of the fabula [5]. That orientation selects which objects become salient and which motives seem plausible. On a landing, selection is power. To notice the photograph is to invoke ancestry. To notice the window is to invoke escape. To notice the worn step is to invoke labour, age, and the body. Rotating the focalizer rotates the moral lighting of identical boards.\n\nThreshold rites supply an older vocabulary for such crossings. Van Gennep describes separation, transition, and incorporation as phases in rites of passage [6]. The landing literalises the middle phase inside everyday architecture. A daughter carrying news upstairs is separated from the kitchen's version of events. She is not yet incorporated into the bedroom's version. The pause between floors lets the novel stage status before it hardens. What is said there can still be unsaid, which is why families say it there.\n\nTurner develops that middle phase as liminality, a condition of ambiguity between recognised statuses [7]. Liminal moments can suspend hierarchy, but they can also expose it. On the landing, the grandmother's authority may weaken because she is literally between her rooms. Or it may strengthen because everyone must pass her seated figure. The three designs test those possibilities. Elder-gating preserves hierarchy at the threshold. Rotation loosens it in turn. Silence removes the inner witness who might explain the hierarchy away.\n\nGenerational memory complicates who owns a crossing. Hirsch's concept of postmemory describes how later generations receive earlier experience through stories, images, and behaviours [8]. The grandson on the landing does not simply see a photograph. He sees it through captions supplied before he could read. If he never focalizes the landing, that inheritance remains reported rather than inhabited. If he focalizes it in rotation, inheritance becomes interpretation. The difference is small in plot terms and large in generational standing.\n\nErll places such transmission inside wider cultures of memory, where media and narrative forms shape what can be recalled together [9]. A house is one such medium, although it is rarely catalogued as one. Its stairs store sequence in the body. Its landing stores the pause before a door opens. Family memory is often described as content, such as names and dates. The model treats it also as choreography. Who stops, who passes, and who is made to wait are mnemonic facts in their own right.\n\nDomestic fiction has long converted household arrangement into political meaning. Armstrong shows how the domestic novel helped produce modern forms of subjectivity and authority [10]. That argument warns against treating the landing as a merely private nook. Authority inside a house is still authority. It decides whose fatigue counts, whose privacy is respected, and whose future is discussed in the third person. Focalization at the threshold either naturalises that authority or makes it available for inspection.\n\nEveryday spatial practice adds a further caution. De Certeau distinguishes planned places from the tactics by which people actually move through them [11]. A landing may be designed for passage and used for eavesdropping, hiding, rehearsing speeches, or avoiding a room. Characters exploit the pause that architecture accidentally provides. The silent design honours that tactical quality by refusing explanation. The rotating design honours it differently, by showing how each generation invents a use for the same pause.\n\nContemporary criticism confirms the centrality of the multigenerational family saga. Manshel treats that saga as a privileged form through which recent fiction reads the present through the past [12]. In a three-generation house, no self tells the whole story alone. The landing is where partial stories brush against one another without merging. A scene focalized by the grandmother bends the present toward origin. A scene focalized by the grandson bends it toward departure. Rotation keeps both bends visible inside one repeated place.\n\nThese sources converge on a single analytical need. Genre theory explains duration, spatial theory explains charge, and narratology explains access. Liminality explains suspension, memory studies explain inheritance, and domestic criticism explains authority. None of them alone decides how a novelist should distribute threshold perception. The present framework joins them at the point of decision. It asks, for each crossing, whose perception the reader is asked to trust first. That question is small enough to code and large enough to matter.\n\nThe staircase has a long literary association with ascent, descent, and moral testing. In the family novel, that symbolism is domesticated into routine. Characters climb to bed, to illness, to privacy, or to a door they dread opening. They descend to meals, visitors, bills, and news. The landing interrupts both directions with a level place. Levelness matters because hierarchy is briefly horizontal there. Grandmother, daughter, and grandson can stand on the same boards while occupying different decades of the same story.\n\nObjects on a landing acquire a special narrative status. They are seen in passing, often at the edge of attention, and therefore can change meaning without announcement. A photograph straightened by one generation and ignored by another records a shift in allegiance. A window cleaned before a visit and left dusty after a quarrel records hope and its withdrawal. Because the focalizer selects the object, object description becomes a quiet ballot. Each generation votes for the past it can bear to carry upstairs.\n\nSilence at a threshold should not be confused with emptiness. Families often reserve their most consequential sentences for places where no one can sit down. A remark made while passing cannot easily become a formal discussion. That is precisely its power. It enters the house without taking a chair. Focalization determines whether the reader receives that remark as cruelty, warning, confession, or joke. The words may stay identical while their moral temperature changes with the perceiving generation.\n\nSuccession in such a novel is rarely a single legal moment. It is rehearsed in miniature whenever a younger person takes the heavier bag, answers the door, or decides which repair can wait. The landing is where those rehearsals become visible to the person being succeeded. If the elder always focalizes them, succession appears as something witnessed and judged from above. If the heir focalizes some of them, succession appears as something practised from within. The difference shapes whether the ending feels like transfer or usurpation."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical comparison of three declared invented designs. Each design contains the same thirty-six chapters and the same eighteen landing scenes. Each design keeps the same house, photograph, window, banister, and worn step. Each design also keeps the same sequence of family events. The only planned difference is the focalizer assigned to the landing scenes. This restriction follows the distinction between speaking and seeing established in the background [4].\n\nThe first step was to fix the sample of scenes. Eighteen landing scenes were specified, six in each third of the novel. Early scenes concern arrival, debt, and a disputed repair. Middle scenes concern illness, a hidden letter, and a proposed sale. Late scenes concern inheritance, departure, and the decision to keep or divide the house. The sample is balanced so that no design benefits from a single dramatic climax. Every design must survive ordinary crossings as well as crisis crossings.\n\nThe second step was to define the three selection rules. In the elder-gated design, the grandmother focalizes all eighteen landing scenes. In the rotating design, grandmother, daughter, and grandson each focalize six scenes in strict turn. In the silent design, no character focalizes any landing scene. Dialogue, posture, and movement are reported from outside. Interiority resumes only inside rooms, where the unchanged room focalization takes over again [5].\n\nThe third step was to set criteria before scoring. Six scales were coded from zero to five. Generational equity measures whether each generation can perceive the threshold in its own terms. House continuity measures whether the place remains recognisably one house across time. Threshold tension measures suspension, risk, and unresolved approach. Memory layering measures how earlier crossings enrich later ones. Character interiority measures access to motive at the moment of decision. Plot clarity measures how securely a reader can track who knows what.\n\nThe coding protocol used anchored judgements rather than free impression. A score near five required the quality to be sustained across early, middle, and late scenes. A score near three meant the quality appeared strongly in one third and weakly elsewhere. A score near one meant the design actively obstructed the quality. Half points were allowed only where two adjacent anchors both applied. The same anchors governed all three designs, so generosity to one design had to be justified against the others.\n\nCounts supplied a second data source beside the scales. For each design, the model records landing scenes focalized by each generation. It also counts repeated object descriptions, secrets revealed on the landing, and interrupted crossings. Dialogue lines on the landing were counted as a check against confusing speech with perception. These counts are invented with the model and are declared as such. Their function is internal consistency, not evidence about real novels or real readers.\n\nThe analysis compares composite means first and individual scales second. That order prevents a single attractive virtue from deciding the result unnoticed. Differences between designs are then read back against the counts. If a design scores highly on equity, its focalization counts should show why. If it scores highly on tension, its interrupted crossings should be visible. Where scale and count disagree, the disagreement is reported rather than smoothed away. Such friction often marks the most useful theoretical finding.\n\nA review step checked the model for hidden advantages. The rotating design might win simply because variety is pleasant. The elder-gated design might win simply because unity is easier to praise. The silent design might win simply because withholding looks sophisticated. To limit those biases, each scale includes a cost that the favoured design must pay. Rotation must pay in clarity, elder-gating in equity, and silence in interiority. No design was allowed to be virtuous in every direction at once.\n\nSource discipline governed the theoretical claims. Genre, space, focalization, liminality, memory, domestic authority, spatial practice, and the contemporary family saga each had a named source. The invented model was not allowed to borrow authority from those sources for its scores. Sources justify the categories, not the numbers. That separation matters because a theoretical article can easily disguise invention as inheritance. Here the inheritance is conceptual, while the house, family, and counts remain openly constructed [1].\n\nThe procedure has clear limits. One house, three generations, and eighteen scenes cannot represent the family novel as a whole. A novel with servants, tenants, or a divided staircase would distribute threshold rights differently. A first-person retrospective narrator would complicate every allocation. The comparison also assumes that room scenes stay constant, which real drafting rarely permits. Those limits narrow the claim rather than cancel it. Within the stated model, the effect of threshold focalization can be seen cleanly.\n\nA further coding rule concerned mixed scenes. Some landing scenes contain a brief shift of perception near the final sentence. Those scenes were assigned to the focalizer who governs the opening approach and the closing decision. Brief glimpses by another character were recorded in the dialogue and gesture counts instead. This rule prevents a single sympathetic sentence from disguising the dominant allocation. It also mirrors reading experience, where the framing perception usually outweighs a momentary glance. Dominance, not exclusivity, is what the design names describe.\n\nThe scales were also checked for redundancy. Equity and interiority move together under rotation, but they are not the same quality. Equity concerns distribution among generations, while interiority concerns depth at the moment of crossing. A design could distribute shallow perceptions evenly or concentrate one deep perception unfairly. Continuity and clarity likewise differ. A house can feel continuous while the reader loses track of secrets, or feel fragmented while every secret is clearly owned. Keeping the scales separate lets those tensions appear in the results.\n\nNumerical reporting was kept deliberately plain. Composite means are given to two decimal places because the scale inputs justify that precision and no more. Counts are reported as whole scenes, objects, secrets, crossings, and lines. No statistical significance is claimed, because there is no sampled population behind the model. The numbers organise comparison inside the invented case. They should be read as a transparent ledger of judgements, open to dispute, rather than as measurements pretending to have escaped judgement."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result shows the rotating landing leading the comparison. Its composite mean is 4.47 across the six scales. The elder-gated landing follows at 3.90, and the silent landing at 3.65. The gap between rotation and elder-gating is 0.57 points. The gap between rotation and silence is 0.82 points. This finding does not mean that rotation is best for every family novel. It shows that, in this model, distributing threshold perception buys more than it costs.\n\nGenerational equity explains much of that lead. Rotation scores 4.7 on equity, against 2.4 for elder-gating and 3.6 for silence. The counts make the mechanism plain. Rotation gives six landing scenes to each generation. Elder-gating gives eighteen to the grandmother and none to the others. Silence gives none to anyone, which is equal only in a formal sense. Evidence from the counts therefore separates shared access from shared absence. Only rotation lets each generation be wrong about the house in its own voice.\n\nHouse continuity tells a more conservative story. Elder-gating scores 4.8, rotation 4.4, and silence 4.1. A single remembering perception does make the house feel continuous. The grandmother knows which board complained before the repair and which photograph replaced an earlier one. Rotation loses a little of that seamlessness. Each focalizer notices a different house inside the same walls. The loss is real, and the framework should not pretend otherwise. Continuity is the price rotation pays for equity.\n\nThreshold tension reverses the order again. Silence scores 4.9, rotation 4.6, and elder-gating 3.9. Withheld interiority makes every pause on the stairs feel loaded. The reader watches a hand stop on the banister without being told why. Interrupted crossings support the same reading, rising from three under elder-gating to eight under silence. This demonstrates that tension can be produced by refusal as well as by revelation. A landing that explains nothing can hold a reader between floors.\n\nMemory layering belongs to rotation, at 4.8 against 4.6 for elder-gating and 3.4 for silence. The margin over elder-gating is narrow, and that narrowness is instructive. The grandmother layers memory deeply, but along one line of descent. Rotation layers memory across lines that correct one another. Repeated object descriptions rise to fifteen under rotation, against nine and seven in the other designs. The photograph, window, and worn step return more often because each generation needs them differently [8].\n\nCharacter interiority also favours rotation, at 4.5 against 3.2 and 2.6. That result may seem obvious, since silence withholds interiority by rule. The less obvious comparison is with elder-gating. There, interiority is plentiful but monopolised at the threshold. Younger characters think richly in rooms and become surfaces on the stairs. The novel thus teaches the reader whose hesitation counts as an inner event. Rotation distributes that dignity, and the distribution changes sympathy before any argument is made.\n\nPlot clarity is where rotation pays most visibly. Elder-gating scores 4.5, rotation 3.8, and silence 3.3. One focalizer keeps the ledger of knowledge tidy. The reader always knows how the grandmother has filed a secret. Rotation requires the reader to track three filings of the same event. Secrets revealed on the landing rise to seven under rotation, against four under elder-gating and two under silence. More revelation, paradoxically, can mean less immediate clarity. Each secret arrives with a different owner.\n\nDialogue counts guard against a tempting misreading. Rotation contains 148 dialogue lines on the landing, elder-gating 112, and silence 96. Speech increases when perception rotates, but speech is not the cause of the lead. Elder-gating still allows younger characters to speak at length. What it denies them is the framing perception around their speech. That distinction, central to focalization theory, is exactly what the counts expose [4]. A character can be audible and still be narratively housed inside someone else's seeing.\n\nThe elder-gated design deserves a defence before it is set aside. For a novel about custodianship, decline, or a house about to be lost, its continuity may be the governing value. The grandmother's threshold perception can become the novel's moral architecture. Younger generations then appear as weather passing through a climate she maintains. That is a legitimate artistic choice, not a failure of fairness. The framework judges designs against stated scales, not against a universal duty to rotate. A novelist may knowingly buy continuity with equity.\n\nThe silent design also has a serious claim. Its tension score is the highest single scale in the comparison. For a novel of estrangement, where the family can no longer interpret itself, silence at the threshold may be truthful. Characters meet between floors and exchange only practical sentences. The reader feels the missing interiority as a family condition. The cost appears in memory layering and interiority, where silence falls to 3.4 and 2.6. Refusal is expressive, but it cannot accumulate the past in the same way.\n\nA closer look at the middle third of the model clarifies the mechanism. The hidden letter is discovered below stairs and carried upward in all three designs. Under elder-gating, the grandmother reads the carrier's face before the letter is mentioned. Under rotation, the daughter focalizes the ascent and misreads the photograph as approval. Under silence, only the pause and the unopened envelope are shown. The same beat becomes judgement, self-deception, or suspension. Threshold narration is therefore not a frame around the event. It is part of the event.\n\nThe late scenes test succession rather than secrecy. A decision about keeping the house must cross the landing in every design. Elder-gating makes the decision feel inherited, because the grandmother's perception blesses or resists it first. Rotation makes it feel negotiated, because each generation has already owned the threshold in turn. Silence makes it feel procedural, as if the house were being divided by people who cannot say why. These are different novels wearing the same plot. The framework shows where that difference is manufactured.\n\nOne finding cuts against the initial expectations. Elder-gating was expected to maximise memory layering, yet rotation edges it by 0.2 points. The reason is correction. A memory repeated by its owner deepens, but a memory repeated by an heir can change meaning. Postmemory becomes visible when the grandson notices the window instead of the photograph [8]. The house then remembers forward as well as backward. That forward pressure is what a three-generation structure uniquely offers, and rotation releases it.\n\nAnother finding concerns the silent design's equity score of 3.6. Formal equality of absence is not worthless. No generation is privileged at the threshold, so no generation can confiscate the crossing. Yet the reader still receives the landing through an external arrangement of gestures. Someone has chosen which hand, pause, and sentence to report. Silence therefore hides focalization rather than abolishing it. Bal's distinction helps name that residue [5]. The framework should treat silent thresholds as externally focalized, not as perception-free.\n\nThe practical implication for writers and critics is a diagnostic question. When a family novel feels dominated by one generation, inspect the crossings before revising the dialogue. When it feels fragmented, inspect whether threshold perception rotates without repeated objects to anchor it. When it feels airless, inspect whether every pause is explained by the same inner voice. Small reallocations on a landing can rebalance a whole house. That is the usable evidence this invented comparison offers to craft and to criticism.\n\nLimitations remain substantial and should travel with the result. Scores are coded judgements inside a declared model, not measurements of reader response. A different coder might move several scales by half a point. The ranking of rotation first is robust to small changes, but the exact gaps are not sacred. Houses with landings used as bedrooms, workplaces, or shrines would need new anchors. The framework invites that adaptation rather than claiming to have completed it.\n\nThe early third of the model shows why ordinary scenes matter. Arrival and debt are not climaxes, yet they establish who may interpret the house. Under elder-gating, the grandmother's perception turns a disputed repair into a lesson about endurance. Under rotation, the daughter sees the same repair as a budget problem and the grandson as an embarrassment before friends. Under silence, the repair is only a ladder, a bucket, and a sentence left unfinished. By the middle third, those early framings have become expectations the reader brings to every stair.\n\nGender and care work run through the results without being separate scales. The daughter carries much of the house's practical knowledge, yet elder-gating still denies her threshold perception. That denial is analytically revealing. A character can be indispensable to the household and marginal to its narration at the same time. Rotation corrects that mismatch in the model, which is one reason its equity score rises so sharply. Critics of domestic fiction have long warned that household labour and narrative authority need not coincide [10].\n\nAgeing also changes meaning across the designs. In elder-gating, the grandmother's slower crossing becomes the house's clock. Others wait, and waiting confirms her centrality. In rotation, her crossing is sometimes perceived by the grandson, who notices effort where she would notice dignity. That shift can feel tender or intrusive depending on the scene. In silence, only the hand, the pause, and the resumed step are shown. The body speaks, but the novel refuses to translate it. Each choice carries an ethics of looking at old age.\n\nThe proposed sale in the middle third exposes the political edge of threshold narration. A house that might be sold is no longer only a home. It becomes an asset discussed by people with unequal rights to decide. Who focalizes the landing during those discussions determines whether the reader feels price, memory, or shame first. Rotation keeps all three currencies in circulation. Elder-gating privileges memory, silence privileges embarrassment, and neither is neutral. Domestic authority, as the background argued, is still authority when it wears an apron or holds a key [10].\n\nA final check concerns rereading. Rotation rewards a second reading because repeated objects gain new owners in retrospect. The photograph noticed by the grandson late in the novel reframes the grandmother's early certainty. Elder-gating rewards rereading differently, through the slow revelation of what one perception could not admit. Silence rewards attention to gesture, because the withheld interiority must be inferred from accumulated pauses. The framework therefore predicts different rereading pleasures, not merely different first-reading scores. That prediction could be tested against real texts in future work."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The landing decides who may speak by deciding who may perceive first. In the declared invented model, rotating that perception among three generations produced the strongest overall design. Its composite mean of 4.47 led elder-gating at 3.90 and silence at 3.65. Rotation won equity, memory layering, and interiority. Elder-gating kept the clearest continuity and plot ledger. Silence produced the purest threshold tension. No design won everything, which is why the comparison is useful.\n\nThe wider claim concerns where generational power hides in fiction. It hides in repeated places that readers are trained to pass through quickly. A stair landing, a doorway, or a hallway can allocate narrative rights scene by scene. Genre theory shows why families need duration, and spatial theory shows why houses remember [1][2]. Focalization theory shows who is allowed to turn that memory into perception [4]. Joining those insights makes an ordinary crossing available for judgement.\n\nFor the family novel in one house, the recommendation is conditional rather than absolute. Rotate threshold focalization when the novel's subject is succession among living generations. Gate it through an elder when custodianship and loss govern the book. Silence it when estrangement must be felt as a failure of interpretation. The error is not choosing one of these designs. The error is choosing without noticing that a choice has been made at every crossing.\n\nFuture work could test the framework against published family novels with coded landing, doorway, and hallway scenes. It could also compare houses divided by class, tenancy, or migration, where threshold rights are less evenly imaginable. Reader-response study would be a separate empirical step and should not be confused with this theoretical model. The present article offers categories, counts, and a worked comparison. Those tools are ready to be challenged by real texts.\n\nA house in fiction is never only where a family lives. It is how the family is permitted to know itself. The worn step, the photograph, and the pause between floors record that permission in miniature. To ask who focalizes the landing is to ask whose version of home the reader enters first. In a three-generation novel, that first entry echoes through every room that follows.\n\nThe model also offers a modest discipline for revision. A writer who senses that one generation has swallowed the house can audit the crossings before cutting chapters. Moving two landing scenes to a younger focalizer may change the balance more than adding a speech about fairness. A writer who senses drift can repeat one object across rotations until the house steadies. Craft decisions at threshold scale are small enough to make and large enough to feel. That combination is rare, and it is why the landing deserves its audit.\n\nThe audit can begin with a single page of notes. List each crossing, name its focalizer, and mark the object that perception selects. Patterns that felt like atmosphere will become visible as allocation. A grandmother who owns every threshold, a daughter who is heard but never sees, and a grandson who only passes through will stand out at once. That visibility is the first step toward either defending the design or changing it with intent [12].\n\nNothing in the comparison requires every family novel to become a rotation exercise. It requires only that allocation be recognised as meaning. The grandmother's gate, the rotating turn, and the silent pause each tell the reader how a family knows itself. Once that is seen, the landing can no longer be treated as the blank space between important rooms. It is one of the important rooms, precisely because nobody is supposed to stay there. The novel's generations meet there, and the meeting has a narrator."
+    }
+  ],
+  "slug": "three-generation-family-novel-stair-landing-threshold-narration-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by landing focalization design in the declared invented three-generation family novel model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Elder-gated landing",
+          "Rotating landing",
+          "Silent landing"
+        ],
+        [
+          "Generational equity",
+          "2.4",
+          "4.7",
+          "3.6"
+        ],
+        [
+          "House continuity",
+          "4.8",
+          "4.4",
+          "4.1"
+        ],
+        [
+          "Threshold tension",
+          "3.9",
+          "4.6",
+          "4.9"
+        ],
+        [
+          "Memory layering",
+          "4.6",
+          "4.8",
+          "3.4"
+        ],
+        [
+          "Character interiority",
+          "3.2",
+          "4.5",
+          "2.6"
+        ],
+        [
+          "Plot clarity",
+          "4.5",
+          "3.8",
+          "3.3"
+        ],
+        [
+          "Composite mean",
+          "3.90",
+          "4.47",
+          "3.65"
+        ]
+      ],
+      "source": "Author's coding of the declared invented three-generation family novel model."
+    },
+    {
+      "caption": "Table 2. Counts per eighteen landing scenes in the declared invented three-generation family novel model.",
+      "rows": [
+        [
+          "Count in eighteen landing scenes",
+          "Elder-gated landing",
+          "Rotating landing",
+          "Silent landing"
+        ],
+        [
+          "Scenes focalized by oldest generation",
+          "18",
+          "6",
+          "0"
+        ],
+        [
+          "Scenes focalized by middle generation",
+          "0",
+          "6",
+          "0"
+        ],
+        [
+          "Scenes focalized by youngest generation",
+          "0",
+          "6",
+          "0"
+        ],
+        [
+          "Repeated object descriptions",
+          "9",
+          "15",
+          "7"
+        ],
+        [
+          "Secrets revealed on the landing",
+          "4",
+          "7",
+          "2"
+        ],
+        [
+          "Interrupted crossings",
+          "3",
+          "6",
+          "8"
+        ],
+        [
+          "Dialogue lines on the landing",
+          "112",
+          "148",
+          "96"
+        ]
+      ],
+      "source": "Author's counting of the declared invented three-generation family novel model."
+    }
+  ],
+  "title": "The Landing Decides Who May Speak: Threshold Narration in an Invented Three-Generation Family Novel Set in One House"
+}
