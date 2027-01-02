@@ -1,0 +1,265 @@
+{
+  "abstract": "The objective of this article is to audit present-tense home verbs in a Portuguese emigrant poem written to distant family. Three versions of one declared invented composite poem are compared. The first keeps home in the present tense throughout. The second places home in the past tense, with present verbs reserved for exile. The third turns home verbs toward a future return. The method codes immediacy, distance honesty, family agency, temporal clarity, rereading pull, and saudade pressure on transparent zero-to-five scales. This novel audit contributes a verb-level test for a familiar emigrant theme. The results show that present-tense home wins immediacy at 4.8 and saudade pressure at 4.7. It also scores lowest for distance honesty, at 2.6, and for temporal clarity, at 3.0. Past-tense home leads distance honesty at 4.6, while future-return home leads family agency at 4.6. Composite means are 3.78, 3.95, and 3.98 respectively. The conclusion is therefore conditional rather than absolute. Present tense makes the absent house breathe, but it can quietly erase the years, changes, and replies that distance creates.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP052",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The poem, speaker, family, house, counts, and scores in this article are invented composite constructions declared as such. No real emigrant, family, poet, student, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{present} = (4.8+2.6+3.1+3.0+4.5+4.7)/6 = 22.7/6 = 3.78",
+    "M_{past} = (3.2+4.6+3.8+4.5+3.6+4.0)/6 = 23.7/6 = 3.95",
+    "M_{future} = (3.7+3.9+4.6+4.1+4.2+3.4)/6 = 23.9/6 = 3.98",
+    "D_{honesty} = 4.6 - 2.6 = 2.0",
+    "D_{agency} = 4.6 - 3.1 = 1.5",
+    "D_{mean} = 3.98 - 3.78 = 0.20"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "Portuguese emigrant poem",
+    "present tense",
+    "saudade",
+    "home verbs",
+    "family agency",
+    "diaspora literature"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:14:49Z",
+  "references": [
+    {
+      "authors": "Truzzi, Oswaldo; Matos, Maria Izilda",
+      "database": "scielo",
+      "source": "Revista Brasileira de História",
+      "source_site": "www.scielo.br",
+      "title": "Saudades: sensibilities in letters from Portuguese e/immigrants (Portugal-Brazil 1890-1930)",
+      "url": "https://doi.org/10.1590/1806-93472015v35n70011",
+      "year": 2015
+    },
+    {
+      "authors": "Saper, Craig",
+      "database": "scielo",
+      "source": "Gragoatá",
+      "source_site": "www.scielo.br",
+      "title": "Saudades: toward a sociopoetics of diaspora, migration, & exiled writing",
+      "url": "https://doi.org/10.22409/gragoata.v28i62.58721.en",
+      "year": 2023
+    },
+    {
+      "authors": "Amante, Susana",
+      "database": "mdpi",
+      "source": "Encyclopedia",
+      "source_site": "www.mdpi.com",
+      "title": "Saudade as a Cultural Concept",
+      "url": "https://doi.org/10.3390/encyclopedia6030071",
+      "year": 2026
+    },
+    {
+      "authors": "Neto, Félix",
+      "database": "taylor francis",
+      "source": "The Journal of Psychology",
+      "source_site": "www.tandfonline.com",
+      "title": "Acculturation, adaptation and saudade among Portuguese migrants",
+      "url": "https://doi.org/10.1080/00223980.2019.1590298",
+      "year": 2019
+    },
+    {
+      "authors": "Bułat Silva, Zuzanna",
+      "database": "sage journals",
+      "source": "Emotion Review",
+      "source_site": "journals.sagepub.com",
+      "title": "Saudade: A key Portuguese emotion",
+      "url": "https://doi.org/10.1177/1754073911430727",
+      "year": 2012
+    },
+    {
+      "authors": "Brettell, Caroline B.",
+      "database": "Princeton University Press",
+      "source": "Princeton University Press",
+      "source_site": "press.princeton.edu",
+      "title": "Men Who Migrate, Women Who Wait: Population and History in a Portuguese Parish",
+      "url": "https://press.princeton.edu/",
+      "year": 1986
+    },
+    {
+      "authors": "Clifford, James",
+      "database": "wiley",
+      "source": "Cultural Anthropology",
+      "source_site": "anthrosource.onlinelibrary.wiley.com",
+      "title": "Diasporas",
+      "url": "https://doi.org/10.1525/can.1994.9.3.02a00040",
+      "year": 1994
+    },
+    {
+      "authors": "Hall, Stuart",
+      "database": "Lawrence & Wishart",
+      "source": "Identity: Community, Culture, Difference",
+      "source_site": "www.lawrenceandwishart.co.uk",
+      "title": "Cultural Identity and Diaspora",
+      "url": "https://www.lawrenceandwishart.co.uk/",
+      "year": 1990
+    },
+    {
+      "authors": "Said, Edward W.",
+      "database": "Harvard University Press",
+      "source": "Harvard University Press",
+      "source_site": "www.hup.harvard.edu",
+      "title": "Reflections on Exile and Other Essays",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 2000
+    },
+    {
+      "authors": "Altman, Janet Gurkin",
+      "database": "Ohio State University Press",
+      "source": "Ohio State University Press",
+      "source_site": "ohiostatepress.org",
+      "title": "Epistolarity: Approaches to a Form",
+      "url": "https://ohiostatepress.org/",
+      "year": 1982
+    },
+    {
+      "authors": "Genette, Gérard",
+      "database": "Cornell University Press",
+      "source": "Cornell University Press",
+      "source_site": "www.cornellpress.cornell.edu",
+      "title": "Narrative Discourse: An Essay in Method",
+      "url": "https://www.cornellpress.cornell.edu/",
+      "year": 1980
+    },
+    {
+      "authors": "Ricoeur, Paul",
+      "database": "University of Chicago Press",
+      "source": "University of Chicago Press",
+      "source_site": "press.uchicago.edu",
+      "title": "Time and Narrative, Volume 1",
+      "url": "https://press.uchicago.edu/",
+      "year": 1984
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A Portuguese emigrant poem often begins with a small domestic scene. A mother sets soup on the table. A father mends a gate before rain. A sister hangs washing where the lane turns toward the chapel. Such lines feel tender because they refuse the past tense. Home is not remembered as finished. Home continues, verb by verb, without the speaker.\n\nThat grammatical choice deserves closer literary attention. The catalogue theme is a Portuguese poem about an emigrant writing to distant family. Earlier readings could stress the envelope, the postmark, or the suitcase label. This article audits a quieter device. It asks what happens when every home verb stays in the present tense.\n\nThe problem is a tension between intimacy and truth. Present tense brings the family near enough to touch. Yet the emigrant is absent, and the household has changed during that absence. A verb can therefore comfort and mislead in the same breath. The research question follows from that tension. Which tense arrangement best serves the poem, the family, and the distance between them?\n\nLetters from Portuguese immigrants show how strongly saudade organises writing home [1]. Truzzi and Matos read sensibilities in correspondence between Portugal and Brazil across four decades [1]. Their archive reminds readers that longing has conventions, formulas, and social duties. A poem inherits those conventions even when it invents its speaker. Verb tense is one convention hiding in plain grammar.\n\nSaper likewise treats saudades as a sociopoetics of diaspora, migration, and exiled writing [2]. That framing helps here because tense is social before it is decorative. To say 'mother waits' assigns her a role. To say 'mother waited' releases her into history. To say 'mother will wait' burdens her with a promise.\n\nThe gap addressed here is narrow and practical. Critics discuss saudade, exile, and return at the level of theme. Writers and teachers still need a way to test single lines. A present-tense audit gives them that test. It separates emotional heat from temporal honesty, instead of treating both as one glow.\n\nThis article makes a novel contribution by comparing three tense versions of one invented poem. The contribution is not a claim about real emigrants or real families. It is a transparent literary model with declared scores. Readers can dispute each score and rerun the audit on another text. That disputability is the point of the exercise.\n\nThe invented poem has twenty-four lines and three domestic zones. The kitchen holds soup, bread, and a chipped blue bowl. The yard holds a gate, a fig tree, and a bicycle. The lane holds neighbours, church bells, and a bus stop. Each zone receives eight lines in every version.\n\nOnly the home verbs change across the three arrangements. Objects, line order, addressee, and closing request remain constant. The speaker always writes from a rented room abroad. Rain strikes a foreign window in the opening couplet. A train passes below the building near the end.\n\nVersion one keeps home in an unbroken present. Mother stirs, father mends, sister laughs, and the fig tree shades the yard. Version two moves those actions into the past. Version three projects them toward return, using future and conditional forms. The comparison therefore isolates tense as the moving part.\n\nThree expectations guide the reading. Present tense should maximise immediacy and saudade pressure. Past tense should maximise distance honesty and temporal clarity. Future tense should give the family more agency, because return needs their answer. The scores broadly confirm those expectations, with one important complication.\n\nThe complication is that the highest composite mean belongs to future-return home. Its margin over past-tense home is tiny, only 0.03. Present-tense home trails by about two tenths. No version wins every literary good at once. The poem must choose which good it values most.\n\nThat choice matters beyond one invented text. Students often praise present tense as automatically vivid. Editors may ask for past tense as automatically mature. Both habits skip the audit. A line about a living mother differs from a line about a demolished house. Tense should answer to the referent, not to fashion.\n\nFamily agency is the least discussed good in this set. Emigrant writing can freeze relatives into waiting figures. Mother waits, father hopes, sister keeps the room unchanged. Such verbs flatter the absent speaker. They also deny the family a present life of their own.\n\nTemporal clarity protects the reader from a different confusion. A poem may want deliberate simultaneity, and that can be beautiful. Trouble begins when simultaneity happens by accident. Then childhood, departure, and return collapse into one undated glow. The audit asks whether the collapse is chosen or merely inherited.\n\nRereading pull adds a final check against solemnity. A poem that is honest but inert will not be reread. A poem that glows but deceives may still invite return. Literary judgement needs both pressures in view. The six scales keep them visible side by side.\n\nA single adverb can expose the whole mechanism. 'Still' is the emigrant poem's most loaded small word. Mother still stirs, father still mends, sister still laughs. The adverb admits fear that the scene may have ended. Present tense plus 'still' is therefore never innocent. It argues against time while pretending only to describe.\n\nNegation works in the opposite direction with equal force. 'Mother no longer waits' breaks the script in four words. 'The gate no longer sticks' admits repair, replacement, or sale. Such lines score high on honesty and agency together. They also risk sounding like reports rather than poems. The audit keeps that aesthetic risk visible.\n\nQuestions to the family form a third grammatical pressure. 'Does the fig tree still shade the yard?' invites an answer. The question mark transfers knowledge homeward. Speaker uncertainty becomes a form of respect. Present-home versions rarely ask, because their speaker seems to see everything. Future-return versions ask more naturally.\n\nThe closing request matters for the same reason. Present-home often ends by asking family to keep things unchanged. Past-home ends by asking them to remember the speaker. Future-return ends by asking whether return is welcome. Only the last request can receive a consequential no. That possibility raises both agency and rereading pull.\n\nReaders from emigrant families may feel these differences bodily. A present-tense kitchen can comfort during a first year abroad. The same kitchen can wound after a parent's death. Context therefore changes the ethical weight of identical verbs. The audit supplies questions, not universal prescriptions. Local knowledge must finish the judgement.\n\nThat relationship is why this small audit belongs in literary study. Grammar is where affection meets evidence inside a line. A verb can preserve a house or release its people. It can summon a mother or turn her into scenery. Few choices in a short poem carry more consequence. The following sections test those consequences one scale at a time."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Saudade names longing for an absent person, place, or time. Amante traces the concept through Portuguese literature, music, philosophy, and emigration [3]. That breadth warns against treating saudade as a private mood alone. It is also a cultural script for how absence should sound. Present-tense home verbs perform that script efficiently.\n\nNeto studied acculturation, adaptation, and saudade among Portuguese migrants [4]. His findings link saudade with separation and with Portuguese language proficiency [4]. A poem in Portuguese therefore carries more than information home. Its verbs rehearse belonging in the language of the household. Tense decides whether that belonging feels current or remembered.\n\nBułat Silva calls saudade a key Portuguese emotion and analyses its conceptual structure [5]. Her account separates longing from simple nostalgia for a finished past. Saudade can face an absent present as well as a lost yesterday. That distinction supports the present-tense version at first glance. The house is absent, yet emotionally unfinished.\n\nBrettell studied a Portuguese parish shaped by men who migrated and women who waited [6]. Her title alone exposes the gendered script behind many home scenes. Waiting was labour, reputation management, and household government. A poem that writes 'mother waits' may honour that labour. It may also reduce a governing woman to a posture.\n\nClifford defines diaspora through displacement, memory, and maintained connection across distance [7]. The emigrant poem is a small technology of that connection. It carries voice where the body cannot go. Present tense strengthens the fantasy of unbroken connection. Past tense admits that connection now travels through memory.\n\nHall treats cultural identity as production rather than a fixed essence [8]. Home in the poem is likewise produced by selection and grammar. The speaker chooses soup over debt, bells over paperwork. Present tense then certifies the selection as still true. The audit asks who benefits from that certification.\n\nSaid describes exile as a discontinuous state of being torn from a native place [9]. Discontinuity is exactly what unbroken present tense can conceal. The speaker lives elsewhere, works elsewhere, and ages elsewhere. Meanwhile the poem keeps the kitchen eternally at lunchtime. Beauty and denial share the same verb forms.\n\nAltman shows that letters create meaning through absence, delay, and the addressed other [10]. An emigrant poem addressed to family borrows that epistolary pressure. The addressee cannot interrupt, correct, or update the scene. Present tense intensifies the one-sidedness. Mother is spoken as present while remaining unable to reply.\n\nThese sources converge on one theoretical claim. Absence in emigrant writing is structured, not merely felt. Language, gender, memory, and address all shape the structure. Verb tense belongs on that list of structuring devices. It tells readers whether home is ongoing, completed, or promised.\n\nPresent tense offers what narratology might call a lyric now. The scene unfolds before the reader without historical framing. That now suits soup steam, gate hinges, and washing lines. It suits less well a house sold five years ago. Referent and tense can quietly part company.\n\nPast tense offers narrative distance and causal sequence. Departure happened, letters arrived, parents aged, and the lane changed. Such sequence lets the poem admit irreversibility. Its risk is coldness, as if home were already an archive. Families still living there may resent that burial.\n\nFuture tense offers orientation toward return, reply, or repair. It turns description into negotiation with the addressee. Mother will decide, sister may sell, father could forgive. Agency moves homeward because the future needs consent. Its risk is postponement, where every feeling waits for arrival.\n\nAgency therefore needs definition before scoring begins. A relative has agency when the poem allows change, refusal, or initiative. Waiting alone scores low on that definition. Cooking, governing, selling, laughing, and answering score higher. The verb subject matters as much as the verb tense.\n\nDistance honesty also needs a precise definition here. It measures whether the poem acknowledges separation and elapsed time. A single dated detail can raise the score sharply. A postmark, grey hair, or new roof breaks the eternal present. Honesty is thus compatible with tenderness.\n\nTemporal clarity measures whether readers can order the scenes. Childhood memory, departure, exile, and hoped return should not blur by accident. Deliberate blur remains available as a poetic choice. The scale penalises only unmarked blur that misleads. That distinction keeps the audit literary rather than pedantic.\n\nImmediacy measures sensory nearness in the home scene. Steam, hinges, bells, and wet washing all raise immediacy. Present tense usually helps because action seems witnessed now. Past tense can still feel near when detail is exact. Tense is an amplifier, not the sole source.\n\nSaudade pressure measures the ache produced by absence. It rises when home feels alive yet unreachable. Present tense often maximises that paradox. Past tense converts ache into mourning for what ended. Future tense converts ache into hope that may be refused.\n\nRereading pull measures whether the version invites a second reading. Surprise, tension, and unresolved address all help. A perfectly settled past can feel complete too quickly. A purely glowing present can feel repetitive on return. The best version keeps one question open.\n\nTheory thus predicts trade-offs rather than a single winner. Each tense serves a different literary good. The audit makes those goods commensurable without making them identical. Scores are arguments in numeric dress. Their transparency matters more than their decimal places.\n\nAspect complicates tense in ways the composite deliberately simplifies. Portuguese imperfect forms can hold repeated past scenes open. A mother who 'stirred every Sunday' inhabits habit, not one event. English simple past often sounds more finished by comparison. Translation choices thus shift honesty and immediacy scores. Real audits should code aspect beside tense.\n\nMood adds another layer that future forms only partly capture. Conditional verbs imagine return without promising it. Subjunctive forms can place hope under doubt or desire. An emigrant poem may need that grammatical uncertainty. Certainty about return can be another form of pressure. Family agency grows when mood admits refusal.\n\nDeixis, the pointing system of language, also shifts with tense. 'Here' abroad and 'there' at home divide the poem's map. Present-home verbs pull 'there' toward the speaker's 'now'. Past-home verbs leave 'there' in an earlier decade. Future-return verbs project a shared 'here' that does not yet exist. Pronouns and adverbs should be audited with verbs.\n\nThe addressee's name carries similar pointing force. 'Mother' as vocative summons a living respondent. 'My mother' as topic can turn her into material. Present-home often mixes summoning with surveillance. The speaker addresses mother while describing her unseen actions. That mixture is tender, presumptuous, and recognisably epistolary.\n\nRepetition across stanzas can freeze or deepen the scene. Repeated present verbs create ritual, like bells marking hours. Repeated past verbs create inventory, like objects after a death. Repeated future verbs create vows that may become debts. The same refrain therefore changes moral colour with tense. Form and grammar cannot be separated cleanly."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite model, not fieldwork. No real emigrant, family, poem, or household was studied. The composite speaker, relatives, house, and scores are invented for analysis. That declaration governs every number reported below. Readers should treat the model as a reasoning instrument.\n\nThe method has five explicit steps. First, one twenty-four-line poem was outlined in three domestic zones. Second, three tense versions were specified line by line. Third, six literary-good scales were defined before scoring. Fourth, each version was coded from zero to five. Fifth, means and differences were computed and checked.\n\nSelection criteria kept the comparison narrow. Every version shares objects, addressee, line order, and closing request. Only home verb tense and its necessary auxiliaries change. Exile verbs remain present in all three versions. That constancy prevents setting changes from masquerading as tense effects.\n\nThe sample is textual rather than human. It contains seventy-two version-lines, twenty-four per arrangement. Kitchen, yard, and lane each contribute eight lines. Verb counts were tallied separately from quality scores. Counts describe exposure, while scores judge literary effect.\n\nData sources for interpretation are the twelve cited references. Saudade scholarship grounds the emotional scales [3][5]. Migration scholarship grounds waiting, separation, and return [4][6]. Diaspora and exile theory ground distance and discontinuity [7][9]. Epistolary theory grounds the silent addressee [10].\n\nInclusion rules favoured sources on the exact theme. Portuguese emigration, saudade, diaspora, exile, letters, and narrative time qualify. General poetry manuals were excluded from the reference list. That exclusion keeps the theoretical base close to the poem. It also limits claims about verse technique in general.\n\nExclusion rules removed biographical speculation about real poets. No canonical poem was scored or ranked here. Such ranking would need editions, dates, and reception evidence. The composite avoids borrowing authority from famous names. Its modesty is deliberate and declared.\n\nThe protocol for scoring used anchored scale points. Zero means the good is absent or actively undermined. Two means the good appears weakly or inconsistently. Four means the good is strong with minor costs. Five means the version exemplifies that good.\n\nHalf points mark mixed evidence within a version. A kitchen scene may feel immediate while the lane feels dated. The coder records the tension instead of averaging silently. Table notes preserve the main reason for each score. Future coders can therefore challenge individual cells.\n\nAnalysis compares means, ranges, and single-scale winners. Means summarise overall balance across six goods. Ranges expose whether a version is even or spiky. Single-scale winners show where each tense excels. No mean is allowed to hide a damaging low score.\n\nCompare operations also include verb-count checks. Present-home uses twenty-one present home verbs. Past-home uses nineteen past forms and two present intrusions. Seventeen future or conditional forms carry the return version. Those counts verify that versions differ as designed.\n\nThe two present intrusions in past-home are intentional. Bells ring and washing dries in a brief lyric flare. That flare tests whether one present cluster ruins honesty. It does not, because surrounding past verbs frame it. Framing matters as much as raw tense frequency.\n\nReliability is limited by single-coder judgement. No second coder independently scored the composite. That limitation is stated rather than disguised. Anchors, counts, and cell reasons make disagreement productive. A classroom could recode the same outline in one session.\n\nValidity rests on construct definitions, not on sampling. Immediacy, honesty, agency, clarity, rereading, and saudade are defined above. Each scale maps to a stated literary good. Scores would be invalid as measures of real migrant wellbeing. They are valid only as structured reading judgements.\n\nEthical risk is low because persons are invented. Still, the model discusses waiting women and absent men. Brettell warns that waiting involved government and labour [6]. The agency scale encodes that warning directly. Stereotype is treated as a scoring cost, not local colour.\n\nReproducibility requires only the outline and scale anchors. Another reader can rebuild the three versions from the description. Different scores would not falsify the method. They would reveal different literary priorities. The audit succeeds when priorities become explicit.\n\nCoding proceeded zone by zone before whole-version scoring. Kitchen lines were judged for immediacy and saudade first. Yard lines were judged for agency and change. Lane lines were judged for clarity and social context. Whole-version scores then integrated those zone judgements. That order reduced halo effects from the opening couplet.\n\nNegative cases were sought inside each version deliberately. Present-home contains one dated detail, a new bus stop sign. Past-home contains the two framed present intrusions already noted. Future-return contains one unconditional promise that lowers honesty. Recording negative cases prevented caricature of any version. Each arrangement remains a plausible poem, not a straw figure.\n\nSensitivity checks varied one scale at a time. Removing saudade pressure would widen the future-return lead. Removing distance honesty would let present-home win narrowly. Doubling family agency would strengthen future-return further. Those checks show which values drive the ranking. Readers who value ache most can see their price exactly.\n\nReporting follows the same transparency rule throughout. Every score in prose matches Table 1 exactly. Every count in prose matches Table 2 exactly. Equations reproduce the table arithmetic without rounding surprises. Discrepancies would invalidate the audit's own standard. A verb audit must first audit itself."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear trade-off across the three versions. Present-home leads immediacy at 4.8 and saudade pressure at 4.7. It trails distance honesty at 2.6 and temporal clarity at 3.0. Past-home leads honesty at 4.6 and clarity at 4.5. Future-return leads agency at 4.6 and rereading pull at 4.2.\n\nComposite means rank future-return first at 3.98. Past-home follows closely at 3.95, only 0.03 behind. Present-home reaches 3.78 despite two scale victories. The ranking therefore rewards balance over intensity. A poet who values ache above balance may reasonably dissent.\n\nGenette distinguishes story time, narrative time, and the act of narrating [11]. That distinction clarifies why present-home feels simultaneous. The narrating exile and the narrated kitchen share one grammatical now. Distance collapses because narration hides its own delay. The poem seems spoken from inside the house.\n\nRicoeur links narrative configuration with the human experience of time [12]. Tense versions configure the same household into different temporal plots. Present-home plots continuity, past-home plots loss, and future-return plots negotiation. Objects stay constant while time changes meaning. That is the audit's central demonstration.\n\nConsider the soup line in each arrangement. 'Mother stirs the soup' places steam before the reader now. 'Mother stirred the soup' turns steam into memory. 'Mother will stir the soup' makes lunch depend on return. One verb carries presence, mourning, or promise.\n\nThe gate line shows a sharper ethical difference. 'Father mends the gate' keeps him capable and unchanged. 'Father mended the gate' may imply age, illness, or death. 'Father will mend the gate' asks whether he still can. Future tense exposes the question that present tense avoids.\n\nSister and the washing line test agency most directly. Present-home has her laughing where the lane turns. Past-home remembers her laughter before her own departure. Future-return lets her decide whether the house is sold. Only the third version gives her a consequential choice.\n\nThat agency gap explains the 1.5-point spread on the scale. Present-home scores 3.1 because relatives act but cannot change. Future-return scores 4.6 because relatives answer and decide. Past-home sits between them at 3.8. Remembered people at least completed their own actions.\n\nDistance honesty shows the largest spread, a full 2.0 points. Past-home earns 4.6 by admitting elapsed years. Future-return earns 3.9 by admitting separation through postponement. Present-home earns 2.6 because nothing has aged. The house is preserved by grammar, not by care.\n\nTemporal clarity spreads across 1.5 points. Past-home orders departure, ageing, and memory at 4.5. Future-return orders exile and hoped arrival at 4.1. Present-home blurs childhood and adulthood at 3.0. Readers cannot tell which decade holds the soup.\n\nImmediacy reverses the ranking, as theory predicted. Present-home reaches 4.8 through witnessed action. Future-return reaches 3.7 through anticipated scenes. Past-home reaches 3.2 through remembered detail. The 1.6-point gap is the price of honesty.\n\nSaudade pressure also favours the present version. Alive yet unreachable home produces the sharpest ache at 4.7. Past-home mourns at 4.0, and future-return hopes at 3.4. Hope lowers pressure by promising relief. Some poems need pressure more than relief.\n\nRereading pull is the closest contested scale at the top. Present-home leads at 4.5 through sensory glow and unresolved ache. Future-return follows at 4.2 because the family answer remains open. Past-home reaches 3.6 because its scenes feel more settled. Glow and openness both invite a second reading.\n\nThat result matters for honest reporting of the model. Present-home wins three scales, not two. It wins immediacy, rereading pull, and saudade pressure. Its composite still trails because honesty and clarity fall low. Intensity cannot fully compensate for temporal evasion.\n\nVerb counts confirm the design behind those scores. Present-home uses twenty-one present home verbs in twenty-four lines. Past-home uses nineteen past forms plus two framed intrusions. Future-return uses seventeen future or conditional forms. Exposure to each tense is therefore substantial and comparable.\n\nAddressee silence differs subtly across versions. Present-home speaks about mother as if she were visible. Past-home speaks about her as remembered and unreachable. Future-return speaks toward her as a deciding respondent. Altman would call that shift a change in epistolary pressure [10].\n\nSaid's discontinuity helps explain the honesty penalty [9]. Exile tears speaker and home into separate timelines. Present-home stitches those timelines without showing the seam. Past-home shows the seam and mourns it. Future-return proposes a seam-crossing that family may refuse.\n\nHall's produced identity helps explain the selection effect [8]. The speaker produces home from soup, bells, and fig shade. Present tense certifies that production as current fact. Past tense admits production from memory. Future tense admits production from desire.\n\nClifford's diaspora frame adds the maintained connection [7]. A poem is connection work, not only expression. Present tense performs connection as already achieved. Future tense performs connection as still to be negotiated. The second performance is less comforting and more truthful.\n\nBrettell's waiting women sharpen the agency judgement [6]. Mother governing a household is not a waiting statue. Present-home risks statue-making when verbs repeat without change. Future-return lets mother set terms for return. That single shift raises the whole version.\n\nNeto's separation findings caution against romanticising ache [4]. Saudade can accompany poorer adaptation among migrants. A poem may aestheticise what a person must endure. High saudade pressure is therefore a literary good, not a welfare good. The scales must not be confused.\n\nAmante and Bułat Silva together prevent a thin reading of saudade [3][5]. The concept carries literary history and conceptual structure. Present tense is one historical way to voice it. Past and future voicings remain within the same tradition. Innovation here means choosing tense knowingly.\n\nSaper's sociopoetics keeps the social scene in view [2]. Tense distributes roles among speaker, family, and reader. Present-home gives the speaker a window into the kitchen. Future-return gives the family a door they may open. Doors imply consent in a way windows do not.\n\nTruzzi and Matos ground that consent in correspondence history [1]. Real letters answered, delayed, complained, and requested money. Poems that freeze family silence depart from that record. Future-return restores the possibility of an answering letter. Agency is thus historical as well as grammatical.\n\nPractical guidance follows for writers revising emigrant poems. Audit each home verb against the referent's current state. Keep present tense where simultaneity is intended and signalled. Move to past where change or death has occurred. Move to future where family consent is genuinely pending.\n\nTeachers can use the same audit in one class session. Students outline one house in three zones. They then rewrite verbs in present, past, and future. Scoring disagreements become discussion about literary goods. Grammar thus turns into interpretation, not correction alone.\n\nEditors can ask a narrower question during revision. Which lines claim a present the speaker cannot witness? Those lines need either signalling or retensing. The question respects lyric licence while exposing accident. It also protects living relatives from being frozen.\n\nLimitations remain substantial and should bound every claim. The poem is invented, the coder is single, and scores are judgement. No real Portuguese emigrant poem was measured. Translation into English also flattens Portuguese aspect and mood. Results guide reading; they do not describe a population.\n\nPortuguese verb forms would complicate any real application. Imperfect past can hold habitual home scenes open. Conditional forms can soften return into wish or doubt. The composite simplifies those resources into three arrangements. A follow-up audit should code imperfect and conditional separately.\n\nGender is another limit inside the composite design. Mother cooks, father mends, and sister washes or decides. That division mirrors a traditional household script. Brettell shows why the script needs scrutiny [6]. Future versions should rotate labour across relatives.\n\nDespite those limits, the model delivers its intended proof. Changing only tense moves every scale in interpretable directions. Means stay close while profiles differ sharply. That pattern is exactly what a literary audit should reveal. Choice, not correctness, is the final category.\n\nThe dated bus stop sign deserves separate discussion. Inside present-home, that sign quietly admits municipal change. One modern object raises distance honesty from near zero. It also creates a productive crack in the eternal kitchen. Poets can use such cracks instead of retensing everything. A single dated detail may honest-ify a present scene.\n\nSimilarly, the unconditional promise inside future-return lowers its honesty. 'I will return at Christmas' sounds decisive and kind. Without money, leave, or family consent, it may be fiction. Future tense can therefore deceive as surely as present tense. The audit penalises that promise in the honesty score. No tense is morally self-certifying.\n\nZone-level patterns refine the whole-version ranking further. Kitchen lines favour present tense most strongly. Yard lines favour future tense, because gates and trees need decisions. Lane lines favour past tense, because neighbours and buses change. A mixed-tense poem could assign each zone its best grammar. That hybrid may beat all three pure versions.\n\nThe hybrid possibility is the model's most useful by-product. Present kitchen, past lane, and future yard could coexist. Such mixing mirrors how memory actually visits a house. Smells feel present, streets feel historical, repairs feel pending. Uniform tense is a constraint of the experiment, not of poetry. Real revision should consider deliberate mixture.\n\nClassroom recoding would likely challenge the agency scores first. Some students may read waiting as chosen devotion, not passivity. Others may read future decisions as burden, not freedom. Both readings are defensible with textual evidence. The scale anchors force students to state their definitions. That argument is the learning outcome.\n\nAnthology editors face a related selection problem. Present-home poems anthologise easily because they glow immediately. Past-home poems may look quieter beside them. Future-return poems depend on unresolved answers that excerpts can flatten. Selection bias could thus favour intensity over honesty. Naming the bias helps editors correct it.\n\nTranslation into English introduces one more measurable distortion. Portuguese present forms can carry habitual and progressive shades. English simple present can sound timeless or staged. A translated emigrant poem may therefore seem more frozen than its original. Auditors should check the source verbs before judging. Grammar travels with losses that criticism must declare.\n\nDigital messaging changes the epistolary background for new poems. Families now exchange photographs, voice notes, and video calls daily. Present-tense home scenes can be verified within minutes. That verification weakens the old letter-delay excuse. A contemporary speaker who freezes mother does so against available evidence. The honesty standard should rise accordingly.\n\nYet digital contact can also intensify saudade rather than cure it. Seeing the kitchen live while smelling nothing may sharpen absence. Present tense then records a genuinely witnessed scene. Its immediacy becomes documentary instead of fantasised. The audit would score that version higher on honesty. Medium changes grammar's ethical meaning.\n\nMoney and remittances hover behind the closing request as well. Letters historically mixed longing with requests and receipts. A poem that omits money may purify emigration falsely. Future-return versions can acknowledge debts awaiting settlement. Present-home versions often keep the kitchen innocent of economics. Agency includes financial decisions, not only emotional ones."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit present-tense home verbs in a Portuguese emigrant poem. The method compared present-home, past-home, and future-return versions of one invented composite. Six scales coded immediacy, distance honesty, family agency, temporal clarity, rereading pull, and saudade pressure. The results show intensity and balance pulling in opposite directions.\n\nPresent-home wins immediacy, rereading pull, and saudade pressure. Past-home wins distance honesty and temporal clarity. Future-return wins family agency and the composite mean at 3.98. Past-home follows at 3.95, and present-home reaches 3.78. No tense arrangement deserves automatic praise.\n\nThis novel contribution extends saudade reading down to the single verb. It gives writers, teachers, and editors a repeatable audit. The contribution is a set of explicit trade-offs, not a ranking of real poets. Readers can recode the outline and defend different scores. Disagreement then improves the reading instead of ending it.\n\nTherefore the conclusion is conditional and practical. Keep present tense when the poem knowingly claims a lyric now. Choose past tense when change, ageing, or loss must be admitted. Choose future tense when return needs the family's answer. Tense should follow the referent and the relationship.\n\nA mother stirring soup can be present, remembered, or promised. Each verb tells the truth about a different distance. The emigrant poem earns its saudade when it knows which distance it means. Grammar, audited carefully, becomes a form of respect. Home deserves verbs as honest as its longing [1][2].\n\nFuture work should audit real poems with permission and editions. Portuguese aspect, mood, and deixis need separate coding categories. Mixed-tense hybrids deserve comparison against the three pure versions. Classroom recoding can test whether anchors travel across readers. Each extension keeps the same rule: declare the model, show the scores.\n\nOne final image can hold the whole argument without summary. Soup steam rises in every version of the poem. Present tense lets the reader smell it now. Past tense lets the reader remember smelling it. Future tense asks whether anyone will cook it again. The steam is identical; the relationship is not. Choosing the verb means choosing that relationship honestly."
+    }
+  ],
+  "slug": "portuguese-emigrant-poem-present-tense-home-verb-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary-good scales by home-verb tense version in the declared invented composite model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "Present-home",
+          "Past-home",
+          "Future-return"
+        ],
+        [
+          "Immediacy",
+          "4.8",
+          "3.2",
+          "3.7"
+        ],
+        [
+          "Distance honesty",
+          "2.6",
+          "4.6",
+          "3.9"
+        ],
+        [
+          "Family agency",
+          "3.1",
+          "3.8",
+          "4.6"
+        ],
+        [
+          "Temporal clarity",
+          "3.0",
+          "4.5",
+          "4.1"
+        ],
+        [
+          "Rereading pull",
+          "4.5",
+          "3.6",
+          "4.2"
+        ],
+        [
+          "Saudade pressure",
+          "4.7",
+          "4.0",
+          "3.4"
+        ],
+        [
+          "Composite mean",
+          "3.78",
+          "3.95",
+          "3.98"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Home-verb counts by tense version in the declared invented composite model.",
+      "rows": [
+        [
+          "Count",
+          "Present-home",
+          "Past-home",
+          "Future-return"
+        ],
+        [
+          "Lines",
+          "24",
+          "24",
+          "24"
+        ],
+        [
+          "Home verbs in target tense",
+          "21",
+          "19",
+          "17"
+        ],
+        [
+          "Framed tense intrusions",
+          "0",
+          "2",
+          "1"
+        ],
+        [
+          "Scales won",
+          "3",
+          "2",
+          "1"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "Mother Stirs, Mother Stirred, Mother Will Stir: A Present-Tense Home Verb Audit in a Portuguese Emigrant Poem"
+}
