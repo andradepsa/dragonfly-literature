@@ -1,0 +1,284 @@
+{
+  "abstract": "The objective of this article is to examine how the placement of an any-other-business slot redistributes power and plot in a short play about a condominium meeting. The method is a theoretical comparison of three declared invented versions of one thirty-five-minute play with nine residents: the miscellaneous slot last, the miscellaneous slot first, and no miscellaneous slot at all. Six scales code topic legibility, grievance surfacing, participation equity, dramatic escalation, closure quality, and neighbour recognition. The result is that placing any other business first gives the highest composite mean, 4.20, against 4.00 for the conventional last position and 3.35 for the closed agenda. The first position also leaves only one grievance unresolved at the curtain, against three in the last position and all six in the closed agenda, while interruptions and chair interventions fall rather than rise. The conclusion is that the miscellaneous slot is not leftover time. It is a dramaturgical valve whose position decides whose grievance becomes action, whose speech counts as order, and how the final curtain can close.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP049",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented condominium-meeting play model and its coding rules are fully described in the article itself.",
+    "ethics": "The nine residents, building, chair, secretary, play versions, scores, and counts in this article are invented constructions declared as such. No real person, condominium, meeting, or play was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "M_{last} = (4.6+3.8+3.7+4.8+3.1+4.0)/6 = 24.0/6 = 4.00",
+    "M_{first} = (3.4+4.7+4.5+3.6+4.4+4.6)/6 = 25.2/6 = 4.20",
+    "M_{closed} = (4.9+2.2+2.8+2.9+4.7+2.6)/6 = 20.1/6 = 3.35",
+    "D_{first-last} = 4.20 - 4.00 = 0.20",
+    "D_{first-closed} = 4.20 - 3.35 = 0.85",
+    "D_{recognition} = 4.6 - 2.6 = 2.0",
+    "D_{escalation} = 4.8 - 3.6 = 1.2"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "short play",
+    "condominium meeting",
+    "any other business",
+    "agenda",
+    "dramaturgy",
+    "power"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:17:42Z",
+  "references": [
+    {
+      "authors": "Schwartzman, Helen B.",
+      "database": "MLA International Bibliography",
+      "source": "Plenum Press",
+      "source_site": "www.mla.org",
+      "title": "The Meeting: Gatherings in Organizations and Communities",
+      "url": "https://www.mla.org/",
+      "year": 1989
+    },
+    {
+      "authors": "Svennevig, Jan",
+      "database": "Crossref",
+      "source": "Discourse Studies",
+      "source_site": "doi.org",
+      "title": "The agenda as resource for topic introduction in workplace meetings",
+      "url": "https://doi.org/10.1177/1461445611427204",
+      "year": 2012
+    },
+    {
+      "authors": "Pfister, Manfred",
+      "database": "MLA International Bibliography",
+      "source": "Cambridge University Press",
+      "source_site": "www.mla.org",
+      "title": "The Theory and Analysis of Drama",
+      "url": "https://www.mla.org/",
+      "year": 1988
+    },
+    {
+      "authors": "Elam, Keir",
+      "database": "MLA International Bibliography",
+      "source": "Methuen",
+      "source_site": "www.mla.org",
+      "title": "The Semiotics of Theatre and Drama",
+      "url": "https://www.mla.org/",
+      "year": 1980
+    },
+    {
+      "authors": "Aston, Elaine; Savona, George",
+      "database": "MLA International Bibliography",
+      "source": "Routledge",
+      "source_site": "www.mla.org",
+      "title": "Theatre as Sign-System: A Semiotics of Text and Performance",
+      "url": "https://www.mla.org/",
+      "year": 1991
+    },
+    {
+      "authors": "Turner, Victor",
+      "database": "MLA International Bibliography",
+      "source": "Performing Arts Journal Publications",
+      "source_site": "www.mla.org",
+      "title": "From Ritual to Theatre: The Human Seriousness of Play",
+      "url": "https://www.mla.org/",
+      "year": 1982
+    },
+    {
+      "authors": "Boal, Augusto",
+      "database": "MLA International Bibliography",
+      "source": "Pluto Press",
+      "source_site": "www.mla.org",
+      "title": "Theatre of the Oppressed",
+      "url": "https://www.mla.org/",
+      "year": 1979
+    },
+    {
+      "authors": "Carlson, Marvin",
+      "database": "MLA International Bibliography",
+      "source": "Routledge",
+      "source_site": "www.mla.org",
+      "title": "Performance: A Critical Introduction",
+      "url": "https://www.mla.org/",
+      "year": 1996
+    },
+    {
+      "authors": "Asmuß, Birte; Svennevig, Jan",
+      "database": "Crossref",
+      "source": "Journal of Business Communication",
+      "source_site": "doi.org",
+      "title": "Meeting Talk: An Introduction",
+      "url": "https://doi.org/10.1177/0021943608326761",
+      "year": 2009
+    },
+    {
+      "authors": "Sacks, Harvey; Schegloff, Emanuel A.; Jefferson, Gail",
+      "database": "Crossref",
+      "source": "Language",
+      "source_site": "doi.org",
+      "title": "A Simplest Systematics for the Organization of Turn-Taking for Conversation",
+      "url": "https://doi.org/10.1353/lan.1974.0010",
+      "year": 1974
+    },
+    {
+      "authors": "Boden, Deirdre",
+      "database": "MLA International Bibliography",
+      "source": "Polity Press",
+      "source_site": "www.mla.org",
+      "title": "The Business of Talk: Organizations in Action",
+      "url": "https://www.mla.org/",
+      "year": 1994
+    },
+    {
+      "authors": "Goffman, Erving",
+      "database": "MLA International Bibliography",
+      "source": "Harper & Row",
+      "source_site": "www.mla.org",
+      "title": "Frame Analysis: An Essay on the Organization of Experience",
+      "url": "https://www.mla.org/",
+      "year": 1974
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A condominium meeting is already a small play before anyone writes it down. Nine neighbours enter a party room carrying folders, grudges, and folding chairs. One of them sits at the head table and becomes the chair. Another opens a notebook and becomes the secretary, keeper of the official memory. The rest arrange themselves as a chorus that may speak, murmur, interrupt, or withhold consent. Nothing in the room is neutral, because every seat announces a relation to the agenda.\n\nThe agenda looks like the least literary object in the building. It lists a roof leak, a bicycle rack, noise in the party room, and a broken gate intercom. Yet an agenda is also a plot outline in disguise. It decides which conflicts may appear, in what order, and under whose permission. Schwartzman treats the meeting itself as a social form that produces sense and validation, not as an empty container for decisions [1]. In a short play, that form becomes visible as structure.\n\nAt the end of many agendas sits a modest phrase: any other business. The phrase promises a door left ajar for whatever the printed items failed to foresee. It can rescue a dripping laundry tap, a missing parcel, or a corridor light from silence. It can also become the moment when the meeting loses its shape. Everything postponed, resented, or half remembered may rush through that small opening at once.\n\nThis article asks what happens when that opening moves. The invented play examined here exists in three declared versions. In the first, any other business comes last, as convention usually dictates. In the second, it comes first, before the roof, the bicycles, the noise, and the intercom. In the third, it does not exist, and every unlisted topic is ruled out of order. The residents, grievances, and fixed items stay the same, so only the slot changes position.\n\nThat single change turns out to reorganise the whole evening. Svennevig shows that agenda items are not simply announced; they must be introduced and recognised as legitimate topics by the participants [2]. A miscellaneous slot is therefore more than spare minutes. It is a licence to introduce a topic without prior written authority. Whoever controls that licence controls a border between speech and noise, between a neighbour with a claim and a neighbour who is merely complaining.\n\nThe literary interest of the slot lies in that border. A short play has no time for subplots that wander away and return chapters later. Its thirty-five minutes must compress exposition, conflict, reversal, and closure into a single room. Where the miscellaneous business falls determines when the audience learns what the building really fears. It also determines whether the ending feels like a decision, an exhaustion, or an expulsion.\n\nConsider the six grievances waiting outside the printed agenda. A laundry tap drips through the night wall. Parcels vanish from the lobby shelf. A corridor light has failed for three weeks. A dog rides the lift unleashed at dawn. Cooking smells enter a flat through a broken vent. Someone practises drums above a sleeping baby. None of these items is grand, and that is precisely their force. Together they describe how neighbours actually experience one another.\n\nThe four printed items, by contrast, speak the language of property and repair. A roof levy can be priced, a bicycle rack measured, a noise rule drafted, an intercom replaced. Such items invite estimates, motions, and votes. The miscellaneous grievances invite stories. A story about a vanished parcel quickly becomes a story about trust. A story about drums becomes a story about whose rest matters. The play therefore contains two kinds of speech competing for the same minutes.\n\nThis competition is the contribution of the present analysis. Rather than treating any other business as a comic tailpiece, the article reads it as a new framework for seeing power in miniature drama. The slot is a valve, a threshold, and a test of recognition. Open it late and pressure escapes as explosion. Open it early and pressure becomes information. Weld it shut and pressure leaves the room without disappearing from the building.\n\nThe argument proceeds through a declared invented model, not through observation of a real meeting. No resident, building, chair, or secretary in these pages exists outside the construction. That invention is a strength for the question being asked. Because the cast and grievances are held constant, differences among the three versions can be traced to placement alone. The model is a controlled fiction, built so that a small formal choice can be watched as it bends character, tempo, and ending.\n\nTwo cautions belong at the threshold. First, a higher score in the model does not prove that real meetings should open with miscellaneous business. Real buildings have law, money, fatigue, and histories that no invented room can carry. Second, dramatic quality and democratic quality are not the same thing. A version can be theatrically thrilling because it is unfair. The scales used here keep those judgements separate, so that escalation never silently counts as justice.\n\nWhat follows first sets the slot inside drama theory and meeting research. It then describes the coding procedure in full. The development compares the three versions scene by scene and scale by scale. The conclusion returns to the modest phrase on the agenda. By then, any other business should look less like a footnote and more like the hinge on which a small community, and a short play, turns.\n\nThe building in the play is deliberately ordinary. It has no villain in a penthouse and no hero with a master key. Its conflicts are the kind that accumulate in lifts and corridors, half spoken and wholly remembered. That ordinariness is a literary choice. When stakes are small, form becomes visible. A resident cannot win by grandeur, so timing, wording, and permission decide who prevails.\n\nIt also matters that the meeting is a play and not only a procedure. An audience watches residents watch one another. Every ruling teaches the room what may be said next. Every laugh at a grievance teaches the next resident to stay seated. The miscellaneous slot therefore works twice: once inside the fiction, where it allocates speech, and once in the theatre, where it allocates sympathy."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Drama theory begins, for this question, with the organisation of speech. Pfister treats the dramatic text as a system of verbal and nonverbal communication among figures, and between stage and audience [3]. In the meeting play, that system has an extra layer. Characters do not only address one another; they address an agenda that predates them. Every speech is therefore double. It answers a neighbour, and it petitions a document for the right to exist.\n\nElam's semiotics of theatre and drama helps name that doubleness [4]. The printed agenda is a sign carried into the room, read aloud, pointed at, and waved during disputes. Its authority depends on shared codes. A resident who says that an item is not on the agenda is not describing paper. That resident is invoking a code in which prior inscription equals legitimacy. The miscellaneous slot is the one place where the code admits its own incompleteness.\n\nAston and Savona likewise insist that dramatic meaning arises between text and performance, not from dialogue alone [5]. The chair's gavel, the secretary's pen, the semicircle of chairs, and the clock above the door all speak. When any other business is called, bodies change before arguments do. Shoulders drop or stiffen. Notebooks open to a fresh page. The resident who has waited all evening finally stands. Placement of the slot is thus a staging decision as much as a procedural one.\n\nTurner's account of social drama adds a temporal shape to these signs [6]. A breach opens a crisis, redressive action follows, and the group moves toward reintegration or recognised schism. A condominium meeting miniaturises that sequence. The roof leak is a breach in the building's skin. The levy debate is redressive action. The vote promises reintegration, although the losing minority may leave as a quiet schism. Miscellaneous grievances threaten the sequence because each one proposes a new breach.\n\nThat threat explains the chair's ambivalence toward the slot. Opened at the end, it arrives after redress has supposedly succeeded. New breaches then feel like sabotage of a completed ritual. Opened at the beginning, the same grievances precede redress and can be absorbed into it. The words of complaint barely change. Their ritual position changes everything. Turner therefore lets us see timing as meaning, not as mere scheduling [6].\n\nBoal's theatre of the oppressed pushes the question further, toward who may act [7]. In forum theatre, the spectator is invited to stop being only a spectator. The meeting play contains a domestic version of that invitation. Any other business is the moment when a resident may step out of the chorus and propose a scene the agenda did not script. Whether that step is welcomed, mocked, or ruled away reveals the building's distribution of authorship.\n\nThis is why the slot cannot be judged by efficiency alone. A meeting that finishes early may simply have exported its conflicts to the stairwell. A meeting that runs long may have allowed a grievance to become a shared problem. Boal's framework warns against confusing silence with harmony [7]. In the closed-agenda version, the room is orderly and the building remains angry. The play must decide which of those facts the curtain should honour.\n\nCarlson describes performance as behaviour that is marked, framed, and offered to be watched [8]. The meeting is performance in exactly that double sense. Residents perform reasonableness for one another while also performing it for the minutes. The secretary's record will later certify who was calm and who was difficult. Any other business tests that performance, because unscripted topics make composure harder to sustain. A resident may begin with a tap and end by accusing the whole floor.\n\nSchwartzman's meeting research returns here with a useful correction [1]. Meetings do not only decide; they also validate identities and relationships. A neighbour whose parcel vanished wants a shelf rule, but also wants the room to agree that the loss matters. Recognition is therefore a real outcome, even when no money moves. The scales in this article include neighbour recognition for that reason. A version that solves the roof while humiliating three residents has not fully succeeded.\n\nSvennevig's analysis of agenda introduction sharpens the mechanism [2]. Listed items can be introduced by citing their written title, almost without argument. Unlisted topics must be offered more tentatively, as suggestions or questions seeking acceptance. The miscellaneous slot temporarily upgrades unlisted speech. Inside the slot, a grievance no longer needs to apologise for existing. Outside it, the same grievance must beg, interrupt, or disguise itself as a comment on the roof.\n\nPower in the play consequently has three faces. The first is inscription power: the ability to get a topic printed before the meeting. The second is recognition power: the ability to have an unprinted topic accepted in the room. The third is closure power: the ability to declare that discussion has ended. The chair holds the third face openly. The first face belongs to whoever drafted the agenda. The miscellaneous slot redistributes the second face, and that redistribution is the drama.\n\nGenre matters as well. A short play about a meeting could easily become a sketch of types: the pedant, the tyrant chair, the sleepy caretaker. The slot resists that flattening when it is placed early. Grievances heard first give each resident a concrete wound before the budget debate assigns them positions. The drummer's neighbour is no longer merely against the levy. She is the woman who has not slept. Character deepens because motive precedes manoeuvre.\n\nPlaced last, the same grievances produce a different genre pressure. They become revelations after the apparent climax, like a second ending that refuses to end. That can be theatrically magnificent. The audience discovers that the roof was never the real subject. Yet the discovery arrives when residents are tired and the secretary's page is full. Revelation without time to act becomes frustration, and frustration can curdle into farce.\n\nThe closed agenda produces a third genre: the well-made machine. Every speech belongs to an item, every item ends in a vote, and the curtain falls on time. Its very neatness becomes the critique. The audience watches six grievances being turned away at the door of relevance. What the characters call order, the audience may experience as a slow, polite violence. Absence, staged carefully, can be the loudest event in the room.\n\nThese theoretical lines converge on a single claim. The miscellaneous slot is a formal device that allocates authorship, recognition, and closure. Its position is therefore a literary choice with ethical consequences inside the fiction. The approach that follows turns that claim into comparable versions, explicit criteria, and countable traces, so that the claim can be tested against the invented evidence rather than merely asserted.\n\nA further distinction separates topic from theme. A topic is what the agenda names: roof, bicycles, noise, intercom. A theme is what the evening keeps returning to: water, rest, safety, trust. Printed items supply topics efficiently. Miscellaneous grievances often supply themes, because they arrive carrying the building's repeated injuries. Placement decides whether themes frame topics from the start or ambush them at the end.\n\nSilence belongs in this theory as well. A resident who does not raise a grievance may be content, tired, afraid, or saving the complaint for the corridor. The closed agenda treats all four silences as consent. The early slot distinguishes them by giving speech a legitimate hour. What remains unsaid after a fair opening carries different meaning from what was never allowed to be said.\n\nComedy is the final theoretical pressure. Meetings invite comedy because procedure and passion keep interrupting each other. A gavel falls, and someone mentions a dog. A budget is read, and someone remembers a smell. The slot concentrates that incongruity. Placed early, it lets comedy soften recognition. Placed late, it lets comedy detonate closure. Refused, it lets comedy curdle into the audience's uneasy laughter at order itself."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical comparison of three invented versions of one short play. Each version lasts thirty-five minutes in the fiction and uses the same nine residents. The chair, the secretary, and the caretaker keep their roles across versions. Four printed items appear in the same wording: roof levy, bicycle rack, party-room noise, and gate intercom. Six miscellaneous grievances also remain constant, from the dripping laundry tap to the drums above the baby.\n\nOnly the position of the any-other-business slot changes. In the last version, the slot opens after the four printed items, at minute twenty-eight. In the first version, it opens at minute three, immediately after the chair welcomes the room. In the closed version, the chair announces that unlisted topics will be received in writing after the meeting. That announcement is polite, lawful in tone, and dramatically decisive. Every later interruption is measured against it.\n\nThe first step of the protocol was to fix the sample of scenes. Each version contains an opening, four item scenes, one miscellaneous sequence or its refusal, and a closing vote or adjournment. Scene order changes only where the slot moves. Dialogue for the printed items was kept as stable as the fiction allowed. Where early grievances altered later speeches, the alteration was coded rather than hidden. Those alterations are part of the phenomenon under study.\n\nThe second step defined selection criteria for what counts as a miscellaneous topic. A topic qualifies when it is absent from the printed agenda, raised by a resident in the room, and directed at shared life in the building. Private insults do not qualify. Questions of clarification about a printed item do not qualify. This selection rule keeps the category clean. It also mirrors the chair's own problem, which is deciding what kind of speech has just been offered.\n\nThe third step set the coding scales before any version was scored. Six scales run from zero to five, with five as the strongest presence of the named quality. Topic legibility asks whether the audience can follow what is being decided. Grievance surfacing asks whether the six unlisted problems enter shared speech. Participation equity asks whether speaking turns spread beyond the chair and two confident residents. Dramatic escalation asks whether tension rises through reversals rather than mere volume.\n\nClosure quality and neighbour recognition complete the set. Closure quality asks whether the ending settles, postpones with a date, or merely stops. Neighbour recognition asks whether residents are heard as persons with names, histories, and limits. These criteria deliberately mix literary and civic values. A play can escalate beautifully while recognising nobody. A meeting can recognise everybody while boring the audience into mercy. The composite mean is reported, but the profile matters more than the average.\n\nAsmuß and Svennevig describe meetings as interaction organised by chairing, agenda, and topic progression [9]. Their review supports treating those features as data rather than background. In this invented corpus, the data are turns, rulings, interruptions, admissions, and decisions. A turn is one resident's continuous speech before another resident takes the floor. An interruption is a turn seized before the previous speaker yields. A chair intervention is any ruling, summary, warning, or invitation issued from the head table.\n\nSacks, Schegloff, and Jefferson provide the turn-taking lens for that counting [10]. Ordinary conversation allocates turns locally, through selection and self-selection. A chaired meeting restricts that allocation, because the chair may grant or refuse the floor. Any other business loosens the restriction without abolishing it. Residents may self-select a topic, yet the chair still decides when the topic has had enough. Counting interruptions therefore measures pressure against the allocation system.\n\nThe fourth step applied the same counting rules to each version. Miscellaneous topics admitted, topics ruled out of order, chair interventions, interruptions, decisions closed, and unresolved grievances at the curtain were tallied. Decisions closed can reach four, one for each printed item. Unresolved grievances can reach six, one for each miscellaneous problem left without a remedy, a date, or an owner. These counts keep the scales honest. A warm feeling of recognition cannot survive six grievances abandoned on the floor.\n\nThe fifth step compared profiles rather than crowning a winner by average alone. Composite means were calculated from the six scales for each version. Differences between versions were then read against the counts. If a version scored high on surfacing but admitted few topics, the coding would be inconsistent. If closure scored high while decisions remained open, the same check would apply. This cross-checking is the analysis at the heart of the procedure.\n\nSeveral limits must be declared. The corpus is invented, so no count estimates real condominium behaviour. The coding is the author's, and another reader might weight farce or fatigue differently. The play is short, so the slot competes with a hard curtain rather than an open evening. Legal rules for real assemblies are not modelled. These limits do not invalidate the comparison, because the claim concerns formal placement inside a controlled fiction.\n\nThe source material is therefore the three script versions as described in this article. No interviews, recordings, minutes, or observations were used. That declaration matters for honesty and for method. A reader who wishes to contest the result can rebuild the room from the stated cast, items, grievances, and rules. The procedure is reproducible as fiction, even though it is not evidence about any actual building. Review of the coding against the counts is built into the discussion that follows.\n\nTwo consistency checks guarded the coding. First, every scale score had to point to a countable trace in the same version. Recognition could not rise while admissions fell. Escalation could not rise without interruptions, rulings, or a threatened decision. Second, the three versions were compared pairwise, not only against the average. That compare step prevented the composite mean from hiding the trade between legibility and recognition.\n\nThe coding also recorded who introduced each miscellaneous topic. In the first version, five different residents introduce the six grievances. In the last version, three residents introduce them, because fatigue and alliance narrow the floor. In the closed version, six residents attempt introduction and all six are refused. This small count matters. It shows that placement changes not only what is said, but how many authors the evening can bear."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result that organises all others is simple to state. Placing any other business first produces the highest composite mean, 4.20. The conventional last position follows at 4.00, and the closed agenda falls to 3.35. That ranking, however, hides the real finding. Each version wins a different virtue. The first position wins surfacing, equity, and recognition. The last position wins escalation. The closed agenda wins legibility and a narrow kind of closure.\n\nEvidence for the surfacing effect is immediate in the opening minutes. When the slot comes first, all six grievances enter the room before any vote hardens identities. The dripping tap, the parcels, the corridor light, the dog, the vent, and the drums become a map of the building. Later, when the roof levy is debated, residents already know who sleeps badly and who feels unsafe. Money is discussed by neighbours, not by abstract units with voting rights.\n\nThe same six grievances behave differently when they wait until minute twenty-eight. By then, the roof levy has created winners and losers. The bicycle rack has divided cyclists from drivers. Party-room noise has made the young family defensive. Each miscellaneous topic now lands on a bruise. The parcel complaint sounds like an accusation against the chair's allies. The drums complaint reopens the noise item that the meeting had just closed. Escalation rises because every grievance arrives as a sequel.\n\nIn the closed version, the grievances never become topics at all. They appear as interruptions, asides, and one memorable attempt to discuss the corridor light under the intercom item. The chair rules each attempt out of order, six times in all. The audience hears every grievance, because theatre lets us hear what the meeting refuses. That split between audience knowledge and room knowledge is the version's central device. We know the building; the building will not know itself.\n\nBoden's account of talk as the medium through which organisations act clarifies the stakes [11]. The condominium exists, for practical purposes, in what its meeting can say. A grievance ruled out of order has not been refuted. It has been denied organisational existence. The closed agenda therefore does not remove conflict from the building. It removes conflict from the only room authorised to convert conflict into a repair, a rule, or a date.\n\nParticipation equity shows the same pattern in numbers. Interruptions fall to fifteen when the slot comes first, against twenty-three when it comes last and twenty-seven when it is absent. Chair interventions follow the same curve: nine, fourteen, and eighteen. The finding is counterintuitive only at first glance. Giving unlisted speech an early, legitimate home reduces the need to steal the floor later. Permission, offered soon, produces less disorder than permission postponed.\n\nTopic legibility moves in the opposite direction, and the model does not hide that cost. The closed agenda scores 4.9, the last position 4.6, and the first position only 3.4. An audience entering through six grievances must hold more threads before the roof levy gives the evening a spine. Some spectators will feel that the play has begun in the middle of six other plays. That confusion is real, and a director would need staging, naming, and rhythm to keep the map readable.\n\nDramatic escalation also favours delay. The last position scores 4.8, against 3.6 for the first position and 2.9 for the closed agenda. A late miscellaneous sequence works like a trapdoor under a nearly finished structure. Just as the secretary prepares the final page, the building's real life climbs through. The effect is thrilling because closure has been promised and then withdrawn. Playwrights who want a second climax will recognise the device immediately.\n\nClosure quality, by contrast, rewards the versions that finish their business. The closed agenda scores 4.7 and the first position 4.4, while the last position drops to 3.1. Decisions closed tell the same story in counts. Both the first and closed versions close all four printed items. The last version closes only three, because the miscellaneous storm consumes the intercom vote. A curtain that falls on exhaustion may be honest, but it is not the same as an ending that assigns the next step.\n\nNeighbour recognition is where the first position separates itself most clearly. It scores 4.6, against 4.0 for the last position and 2.6 for the closed agenda. Early grievances attach names and circumstances to faces before positions harden. The drummer becomes a night-shift nurse practising before work. The dog's owner becomes the widower who cannot manage the stairs. Recognition does not dissolve disagreement. It changes the moral temperature at which disagreement is conducted.\n\nGoffman's frame analysis explains why that temperature matters [12]. Participants constantly ask, in effect, what kind of encounter this is. Is the meeting a tribunal, a market, a family quarrel, or a repair crew? The slot's position helps answer that question. First, it frames the evening as mutual recognition before allocation. Last, it frames recognition as an afterthought that threatens allocation. Absent, it frames allocation as the only legitimate reality.\n\nThe counts of unresolved grievances complete the picture. At the curtain, the first version leaves one grievance unresolved, the last leaves three, and the closed version leaves all six. This evidence demonstrates that surfacing early is not merely expressive. Early topics can be assigned owners, dates, and small budgets while time remains. The corridor light gets a caretaker visit. The parcel shelf gets a trial rule. The vent joins the roof inspection, because both concern the building's skin.\n\nThat last connection reveals a deeper dramaturgical gain. Miscellaneous grievances, heard early, stop being miscellaneous. They reveal patterns that the printed agenda had fragmented. Water appears in the roof, the laundry tap, and the vent. Safety appears in the corridor light, the intercom, and the parcel shelf. Rest appears in the drums, the dog at dawn, and party-room noise. The building acquires themes, and themes are what turn a meeting sketch into a short play.\n\nHeard late, the same patterns appear as accusations rather than themes. A resident asks why the roof deserves money while her ceiling drips from a tap nobody fixed. The question is just, but it arrives as a veto. Heard never, the patterns remain visible only to the audience. The closed version thus produces dramatic irony at the cost of civic repair. Its residents leave with four decisions and six reasons to distrust them.\n\nPower, finally, is redistributed in ways the composite mean only summarises. In the first version, inscription power weakens because unprinted topics gain early standing. Recognition power spreads because residents introduce one another's problems. Closure power remains with the chair, but it is exercised after the room has been mapped. In the last version, the chair's closure power is challenged at the moment of its triumph. In the closed version, all three faces of power gather at the head table.\n\nNone of this makes the first position universally correct. A building facing a dangerous roof may need the levy before the laundry tap. A chair who opens miscellaneous business without time discipline may lose the evening entirely. The model shows a trade, not a commandment. Early openness buys recognition and repair at the price of legibility and climax. Late openness buys climax at the price of closure. Refusal buys order at the price of the building's unspoken life.\n\nFor the playwright, that trade is the useful result. The slot is a compositional lever with measurable effects inside the fiction. Move it and the genre moves: recognition drama, trapdoor farce, or polite machine. Move it and the ethics move with the genre. The audience is never only watching a meeting. It is watching a community decide whose speech will count as business, and whose will count as noise.\n\nThe secretary's notebook quietly registers these differences. In the first version, the miscellaneous page fills early and later items borrow its names. In the last version, the notebook is nearly complete when the storm begins, so grievances are squeezed into margins. In the closed version, the notebook is immaculate. Its clean pages are the most damning prop in the play, because they prove that the official memory was protected from the building it claims to record.\n\nThe caretaker, who speaks least, becomes a measure of recognition. Heard early, the corridor light and the laundry tap give him tasks he can actually perform. Heard late, the same items sound like accusations that he has failed for weeks. Refused, they leave him standing by the door with a toolbox nobody opens. A minor character thus reveals the major argument. Timing decides whether labour is honoured as knowledge or blamed as neglect.\n\nAudience sympathy follows a related curve. Early grievances distribute sympathy before the levy asks for judgement. Late grievances concentrate sympathy on whoever speaks last and loudest. Refused grievances transfer sympathy from the room to the audience, which alone holds the whole picture. That transfer can be powerful theatre. It is also an admission that the community on stage cannot yet hear itself.\n\nThe vote scenes change accordingly. In the first version, voting feels like ratification of a map already drawn together. In the last version, voting feels like a race against the coming storm. In the closed version, voting feels immaculate and faintly unreal. The same raised hands mean consent, haste, or obedience depending on what speech was permitted before them. Procedure, the play insists, is a kind of acting.\n\nA director could test these claims in rehearsal without changing a line. Move the miscellaneous sequence, keep the cast, and watch where laughter and discomfort gather. That practical test is beyond the present model, but the model predicts its outline. Early placement should spread attention across the ensemble. Late placement should crown a final speaker. Refusal should make the chair, however polite, the evening's true antagonist.\n\nOne further result deserves emphasis because it resists a simple moral. The early slot does not make the residents agree. The levy still divides the room, and the bicycle rack still has enemies. What changes is the quality of the disagreement. Opponents have heard one another's nights, stairs, parcels, and fears before they count one another's votes. Conflict remains, but it is conflict among recognised neighbours rather than among positions. That distinction, small as it sounds, is the difference between a meeting that merely ends and a community that can meet again."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Any other business is a small phrase with structural consequences. In the invented condominium play, its position decides when grievances become topics, when neighbours become persons, and when an ending becomes possible. First, it turns miscellaneous complaints into the map by which printed items are judged. Last, it turns them into a second climax that endangers closure. Absent, it turns order into a performance that the audience is invited to distrust.\n\nThe composite result favours the first position, 4.20 against 4.00 and 3.35. Yet the profile matters more than the ranking. Schwartzman's meeting as a form of validation [1], Svennevig's agenda as a licence for topics [2], and Pfister's drama as organised communication [3] all point the same way. Form is never only form. The order in which speech is permitted is already a distribution of power.\n\nBoal's question also remains standing at the curtain [7]. Who was allowed to author the evening? In the strongest version, authorship is shared early enough to matter. Residents do not merely react to a printed plot. They amend it while amendment can still change the ending. That is the democratic promise hidden inside a procedural phrase.\n\nFor writers of short plays, the lesson is practical. Do not place the miscellaneous slot by habit. Place it where the desired genre needs it. Early for recognition, late for detonation, never for the chill of a perfect agenda. For real meetings, the lesson is humbler. A community that hears its small grievances early may spend its authority more wisely later.\n\nThe chair will still call the room to order. The secretary will still open the notebook. The roof will still leak. What changes is whether the building's unlisted life enters as business or returns as noise. Any other business, read closely, is where a meeting confesses what it is for.\n\nThere is also a warning here for anyone who writes communities. A group is not characterised only by what it decides. It is characterised by what it allows to become decidable. The miscellaneous slot is the narrow gate through which private irritation becomes public business. Guard the gate too tightly and the group looks calm while it rots. Open it too late and the group meets its real agenda only when it is too tired to act.\n\nThe invented building therefore leaves a portable image. Nine chairs, one notebook, four printed items, and six unlisted grievances. Everything depends on when the chair says the small permissive phrase. Any other business can be an afterthought, an overture, or a locked door. In that choice, a short play finds its plot, and a community finds out whose life counts as its business."
+    }
+  ],
+  "slug": "condominium-meeting-short-play-any-other-business-slot-power-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Six literary scales by any-other-business placement in the declared invented condominium-meeting short-play model (0-5).",
+      "rows": [
+        [
+          "Measure",
+          "AOB last",
+          "AOB first",
+          "No AOB"
+        ],
+        [
+          "Topic legibility",
+          "4.6",
+          "3.4",
+          "4.9"
+        ],
+        [
+          "Grievance surfacing",
+          "3.8",
+          "4.7",
+          "2.2"
+        ],
+        [
+          "Participation equity",
+          "3.7",
+          "4.5",
+          "2.8"
+        ],
+        [
+          "Dramatic escalation",
+          "4.8",
+          "3.6",
+          "2.9"
+        ],
+        [
+          "Closure quality",
+          "3.1",
+          "4.4",
+          "4.7"
+        ],
+        [
+          "Neighbour recognition",
+          "4.0",
+          "4.6",
+          "2.6"
+        ],
+        [
+          "Composite mean",
+          "4.00",
+          "4.20",
+          "3.35"
+        ]
+      ],
+      "source": "Author's coding of the declared invented condominium-meeting short-play model."
+    },
+    {
+      "caption": "Table 2. Counts across the three versions in the declared invented condominium-meeting short-play model.",
+      "rows": [
+        [
+          "Count per version",
+          "AOB last",
+          "AOB first",
+          "No AOB"
+        ],
+        [
+          "Speaking turns",
+          "186",
+          "178",
+          "164"
+        ],
+        [
+          "Miscellaneous topics admitted",
+          "6",
+          "6",
+          "0"
+        ],
+        [
+          "Topics ruled out of order",
+          "1",
+          "0",
+          "6"
+        ],
+        [
+          "Chair interventions",
+          "14",
+          "9",
+          "18"
+        ],
+        [
+          "Interruptions",
+          "23",
+          "15",
+          "27"
+        ],
+        [
+          "Decisions closed",
+          "3",
+          "4",
+          "4"
+        ],
+        [
+          "Unresolved grievances at curtain",
+          "3",
+          "1",
+          "6"
+        ]
+      ],
+      "source": "Author's counting of the declared invented condominium-meeting short-play model."
+    }
+  ],
+  "title": "Any Other Business First: The Miscellaneous Slot as Power and Plot in an Invented Condominium-Meeting Short Play"
+}
