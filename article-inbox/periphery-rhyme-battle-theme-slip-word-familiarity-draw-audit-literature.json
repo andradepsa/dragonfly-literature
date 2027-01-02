@@ -1,0 +1,280 @@
+{
+  "abstract": "The objective of this article is to audit the theme slip in a periphery rhyme battle of marginal literature. An MC draws a folded word from a hat and must rhyme on it at once. The audit asks whether a random draw is also a fair draw. The method is a declared invented composite model with twenty-four theme slips. Slips fall into familiar local, familiar abstract, unfamiliar concrete, and bureaucratic technical categories. Three regimes are compared: pure random draw, balanced familiarity strata, and draw-two-choose-one. Results show unequal difficulty hiding inside equal chance. Familiar local words complete ninety-two percent of invented verses. Bureaucratic technical words complete only forty-two percent. Balanced strata lead the composite mean, at 4.26 of five. Draw-two-choose-one maximises fluency and completion but minimises novelty. Pure draw feels fairest, at 4.6, yet scores lowest on equity. The conclusion is that the slip is a literary device, not a neutral lottery. Organisers should publish categories, pair MCs within difficulty bands, and label luck as luck.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP049",
+  "classification": [
+    "Literature"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting and revising this article under the author's direction and responsibility.",
+    "author_contributions": "The author conceived, wrote, coded, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No empirical dataset was produced. The invented composite model and its coding rules are fully described in the article itself.",
+    "ethics": "The battle, MCs, slips, crowd, latencies, counts, and scores in this article are invented composite constructions declared as such. No real square, performer, organiser, or community was studied.",
+    "funding": "No funding was received for this article.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Literature",
+  "equations": [
+    "Completion gap = 92 - 42 = 50 percentage points",
+    "Mean completion across categories = (92 + 83 + 67 + 42) / 4 = 71.0 percent",
+    "M_{pure} = (4.6 + 3.9 + 3.8 + 3.2 + 2.9) / 5 = 18.4 / 5 = 3.68",
+    "M_{balanced} = (4.3 + 4.2 + 4.4 + 4.1 + 4.3) / 5 = 21.3 / 5 = 4.26",
+    "M_{choice} = (4.1 + 3.4 + 4.0 + 4.5 + 3.7) / 5 = 19.7 / 5 = 3.94",
+    "Latency ratio = 14 / 3, about 4.7 times slower for bureaucratic slips"
+  ],
+  "journal": "Dragonfly Journal of Literature",
+  "keywords": [
+    "rhyme battle",
+    "marginal literature",
+    "theme slip",
+    "word familiarity",
+    "freestyle improvisation",
+    "periphery square"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:24:00Z",
+  "references": [
+    {
+      "authors": "Paula, Leonora Souza",
+      "database": "Rice University repository",
+      "source": "The International Journal of the Constructed Environment",
+      "source_site": "repository.rice.edu",
+      "title": "Literatura Periférica: Challenging São Paulo's Cultural Segregation",
+      "url": "https://repository.rice.edu/server/api/core/bitstreams/51660d86-c067-446a-91cb-052cfb916711/content",
+      "year": 2015
+    },
+    {
+      "authors": "Pardue, Derek",
+      "database": "crossref",
+      "source": "Palgrave Macmillan",
+      "source_site": "link.springer.com",
+      "title": "Ideologies of Marginality in Brazilian Hip Hop",
+      "url": "https://doi.org/10.1057/9780230613409",
+      "year": 2008
+    },
+    {
+      "authors": "Liu, Siyuan; Chow, Ho Ming; Xu, Yisheng; Erkkinen, Michael G.; Swett, Katherine E.; Eagle, Michael W.; Braun, Allen R.",
+      "database": "crossref",
+      "source": "Scientific Reports",
+      "source_site": "www.nature.com",
+      "title": "Neural Correlates of Lyrical Improvisation: An fMRI Study of Freestyle Rap",
+      "url": "https://doi.org/10.1038/srep00834",
+      "year": 2012
+    },
+    {
+      "authors": "Haught-Tromp, Catrinel",
+      "database": "crossref",
+      "source": "Psychology of Aesthetics, Creativity, and the Arts",
+      "source_site": "psycnet.apa.org",
+      "title": "The Green Eggs and Ham Hypothesis: How Constraints Facilitate Creativity",
+      "url": "https://doi.org/10.1037/aca0000061",
+      "year": 2017
+    },
+    {
+      "authors": "Ong, Walter J.",
+      "database": "Routledge",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "Orality and Literacy: The Technologizing of the Word",
+      "url": "https://www.routledge.com/",
+      "year": 1982
+    },
+    {
+      "authors": "Lord, Albert B.",
+      "database": "Harvard University Press",
+      "source": "Harvard University Press",
+      "source_site": "www.hup.harvard.edu",
+      "title": "The Singer of Tales",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 1960
+    },
+    {
+      "authors": "Finnegan, Ruth",
+      "database": "Cambridge University Press",
+      "source": "Cambridge University Press",
+      "source_site": "www.cambridge.org",
+      "title": "Oral Poetry: Its Nature, Significance and Social Context",
+      "url": "https://www.cambridge.org/",
+      "year": 1977
+    },
+    {
+      "authors": "Rose, Tricia",
+      "database": "Wesleyan University Press",
+      "source": "Wesleyan University Press",
+      "source_site": "www.wesleyan.edu",
+      "title": "Black Noise: Rap Music and Black Culture in Contemporary America",
+      "url": "https://www.wesleyan.edu/",
+      "year": 1994
+    },
+    {
+      "authors": "Alim, H. Samy",
+      "database": "Routledge",
+      "source": "Routledge",
+      "source_site": "www.routledge.com",
+      "title": "Roc the Mic Right: The Language of Hip Hop Culture",
+      "url": "https://www.routledge.com/",
+      "year": 2006
+    },
+    {
+      "authors": "Brysbaert, Marc; New, Boris",
+      "database": "crossref",
+      "source": "Behavior Research Methods",
+      "source_site": "link.springer.com",
+      "title": "Moving beyond Kucera and Francis: A Critical Evaluation of Current Word Frequency Norms and the Introduction of a New and Improved Word Frequency Measure for American English",
+      "url": "https://doi.org/10.3758/BRM.41.4.977",
+      "year": 2009
+    },
+    {
+      "authors": "Cross, Keith; Fujioka, Takako",
+      "database": "crossref",
+      "source": "Neuropsychologia",
+      "source_site": "www.sciencedirect.com",
+      "title": "Auditory Rhyme Processing in Expert Freestyle Rap Lyricists and Novices: An ERP Study",
+      "url": "https://doi.org/10.1016/j.neuropsychologia.2019.03.022",
+      "year": 2019
+    },
+    {
+      "authors": "Acar, Oguz A.; Tarakci, Murat; van Knippenberg, Daan",
+      "database": "crossref",
+      "source": "Journal of Management",
+      "source_site": "journals.sagepub.com",
+      "title": "Creativity and Innovation under Constraints: A Cross-Disciplinary Integrative Review",
+      "url": "https://doi.org/10.1177/0149206318805832",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A rhyme battle in a periphery square can look like pure spontaneity. Two MCs face each other inside a circle of neighbours. A beat loops from a portable speaker. Someone shakes a cap, a box, or a folded hat. Inside it sit small paper slips, each carrying one theme word. An MC draws a slip, reads the word aloud, and must rhyme on it at once. The crowd hears the word at the same moment as the performer. That shared surprise is part of the theatre of the battle. It also hides a quiet editorial decision made before anyone rhymed. Somebody chose which words entered the hat, and which words stayed out. This article audits that hidden choice. It asks whether a random draw is really a fair draw. It also asks what a theme word does to the poem that follows.\n\nThe catalogue variant behind this article is a rhyme battle of marginal literature in a periphery square. Marginal literature in Brazil names writing produced from the periphery itself. It claims the favela and the urban margin as places of enunciation. Such writing refuses to treat peripheral life as raw material for outside authors [1]. The square matters because it is public, open, and weakly policed by institutions. A battle there needs no stage, no ticket, and no printed programme. It needs voices, a beat, a circle, and an audience willing to judge. Brazilian hip hop has long used such spaces to mediate marginality through performance [2]. The theme slip belongs to that mediation, although it rarely receives attention. Judges, microphones, and tiebreaks are visible parts of the format. The slip is small, folded, and easy to overlook. Yet it decides the semantic ground on which both MCs must stand.\n\nFreestyle improvisation is cognitively demanding even without a theme word. The performer must keep rhythm, invent lines, and land rhymes in real time. Research on freestyle rap describes this as spontaneous lyrical improvisation under musical constraint [3]. A drawn word adds a second constraint on top of the beat. The MC must incorporate an unchosen topic while the bar is already moving. That extra load can produce brilliance, because constraint can focus invention. Experiments on required words in short rhymes found more creative outputs under constraint [4]. But the same load can also produce silence, filler, or a forced rhyme. The difference often lies in the word itself, not only in the MC. A familiar local word opens many doors at once. A bureaucratic technical word may open almost none. Treating both slips as equal chances is therefore a literary fiction. The draw is random, but the difficulty is not evenly distributed.\n\nThis audit separates three things that battle talk often mixes together. The first is chance, meaning who draws which slip. The second is familiarity, meaning how available the word is in everyday speech. The third is rhyme neighbourhood, meaning how many usable rhymes the word affords. A word can be familiar but rhyme-poor in Portuguese. A word can be unfamiliar but rich in associations once explained. A word can be local and beloved, yet so expected that it produces cliches. Fairness in the hat must consider all three dimensions together. Otherwise the battle rewards the luck of the draw while calling it skill. That misnaming matters in a literary culture built on recognition. Peripheral artists already fight to have their craft recognised as craft. A format that disguises luck as merit works against that recognition. A format that names its constraints honestly can do the opposite.\n\nThe objective is to audit theme-slip draws in an invented composite battle model. The model compares three draw regimes across twenty-four theme words. The first regime is a pure random draw from one mixed hat. The second regime balances the hat by familiarity strata. The third regime lets each MC draw two slips and choose one. The audit codes familiarity, rhyme options, semantic openness, and local resonance. It also codes start latency, completion, novelty, fluency, and equity across performers. All counts and scores are invented composite values, declared as such. No real square, MC, crowd, or battle was observed for this article. The point is not to report a scene, but to test a format. A transparent model lets readers dispute the weights rather than the anecdotes. It also gives organisers a tool they can adapt to their own squares.\n\nThe argument developed below is deliberately moderate. Pure randomness feels fair, and that feeling has real social value. Nobody can accuse the organiser of favouring a friend. But pure randomness also imports unequal word difficulty into the result. Balanced strata keep most of the surprise while narrowing the difficulty gap. Draw-two-choose-one improves fluency, yet it quietly taxes novelty. MCs tend to choose the safer word when a prize or reputation is at stake. The best regime therefore depends on what the battle is for. A neighbourhood celebration may prize resonance and completion. A qualifying round may prize equity and comparable difficulty. A showcase for veterans may prize novelty and risk. The slip is never neutral, so the choice of regime should never be accidental. Naming that choice is the first act of literary fairness in the square.\n\nConsider two verses heard on the same evening in the model. The first MC draws the word for the morning bus. Within seconds, the verse names the queue, the driver, and the fare. Neighbours laugh because they stood in that queue at dawn. The rhyme endings arrive easily, since daily speech rehearses them. The second MC draws a word from an official registry form. The verse hesitates, repeats the word, and searches for an ending. Neighbours grow restless, although the MC is equally skilled. A visitor might record that the first MC simply has more talent. The audit records something more precise and more useful. One slip supplied memory, images, and rhyme partners in advance. The other slip supplied mainly an obstacle and a spelling. Battle formats that ignore that difference misdescribe their own results. They also teach beginners the wrong lesson about failure. A beginner who stalls on a bureaucratic word may quit the circle. A beginner who understands slip difficulty can practise the right thing. Practice can target rhyme families, openings, and recovery moves. It cannot repeal the arithmetic of an almost empty rhyme neighbourhood. Honest formats therefore protect both fairness and learning. They let defeat instruct instead of merely humiliating. That pedagogical value matters in squares where elders teach younger MCs. The hat can be a teacher, if its lessons are legible."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Marginal literature and peripheral writing supply the social frame for this audit. Paula argues that peripheral literature renders the periphery a legitimate site of enunciation [1]. That claim changes how a rhyme battle should be read. The MC is not decorating a theme supplied by somebody else. The MC is speaking from a territory, to neighbours who know its references. A theme word such as rent, bus fare, or water tank carries shared memory. A theme word imported from an office form carries a different social weight. Both words can be rhymed, but they do not summon the same world. Pardue shows Brazilian hip hoppers mediating marginality through discourse and performance [2]. The slip either supports that mediation or interrupts it. An audit of slips is thus also an audit of whose vocabulary counts. It asks whether the hat speaks the language of the square. It also asks whether surprise must always come from outside that language.\n\nOral performance theory explains why a single word can steer a whole verse. Ong describes oral cultures as organising knowledge through memorable, situational expression [5]. A theme word in a battle works like a situational anchor. It tells performer and crowd which situation the next bars must inhabit. Lord showed that oral singers compose through formulas and themes, not memorised texts [6]. The MC likewise draws on stored rhyme families, openings, and punchline frames. A familiar word activates many stored formulas at once. An unfamiliar word activates few, so composition slows or stalls. Finnegan stresses that oral poetry is performed, variable, and audience-shaped [7]. The crowd reaction to the drawn word is therefore part of the composition. A gasp, a laugh, or a groan already edits the coming verse. The slip is a small script handed to performer and audience together. Its familiarity decides how much of that script both sides can read.\n\nHip hop studies add the politics of voice, style, and recognition. Rose reads rap as a form that negotiates identity under conditions of marginality [8]. In a battle, style is judged under pressure and in public. Alim treats hip hop language as a site of linguistic creativity and community norms [9]. Those norms include which references land as clever and which land as foreign. A word from local slang can display insider knowledge instantly. A word from technical bureaucracy can display schooling instead. Neither display is worthless, but they are not the same literary good. If the hat mixes them without balance, the battle compares unlike goods. One MC is tested on belonging, the other on formal vocabulary. The crowd may still crown a winner, but the comparison is muddy. Muddy comparisons are especially costly for artists seeking recognition. They let outsiders dismiss the result as noise rather than craft.\n\nPsycholinguistics explains why familiarity is not a soft, subjective extra. Word frequency strongly predicts how quickly words are processed and retrieved [10]. Frequent words are recognised faster and produced with less effort. In a timed improvisation, retrieval speed is a competitive resource. A few seconds of searching can cost a whole bar. Cross and Fujioka found expert lyricists process rhyme differently from novices [11]. Expertise narrows, but does not erase, the cost of an awkward prompt. Even experts must search a rhyme neighbourhood under time pressure. If that neighbourhood is small, search returns filler or repetition. The audience may hear that filler as weak talent. The audit instead hears it as a property of the slip. Separating performer skill from prompt difficulty is the core methodological move. Without that separation, every result is over-interpreted as personal merit.\n\nCreativity research complicates any simple wish to remove hard words. Haught-Tromp found that a required, unrelated noun raised rated creativity in rhymes [4]. Constraint pushed writers away from their first, predictable associations. Acar and colleagues review constraints as helpful up to a point, then harmful [12]. The relationship resembles an inverted curve rather than a straight line. Too little constraint invites cliche, and too much constraint invites collapse. A theme slip sits exactly on that curve. A very familiar word may produce fluent but predictable bars. A very unfamiliar word may produce either novelty or breakdown. The interesting zone lies between comfort and impossibility. Balanced strata aim to keep draws inside that productive zone. Pure randomness sometimes lands there and sometimes falls off either edge. Choice regimes let MCs retreat toward comfort, which protects fluency. The theory therefore predicts trade-offs, not a single perfect format. Any honest audit must report several goods at once.\n\nGenre also matters, because a battle is literature performed as contest. The verse is judged as poem, argument, joke, and reply at the same time. A theme word that supports argument may not support humour. A word rich in images may be poor in rhyme endings. Portuguese rhyme families differ sharply across word endings. Words ending in common verb forms offer many partners. Words ending in rare consonant clusters offer very few. Familiarity and rhyme neighbourhood can therefore pull in opposite directions. The audit codes them separately for exactly that reason. It also codes semantic openness, meaning how many directions a word allows. A concrete unfamiliar object can be surprisingly open once visualised. An abstract familiar word can be narrow because everyone uses it the same way. These distinctions keep the model literary rather than merely lexical. The slip is treated as a tiny genre instruction, not just a vocabulary item.\n\nA further distinction separates theme difficulty from opponent difficulty. Battle verses usually answer the rival as well as the theme. An MC must diss, reply, and stay on the drawn word. Each task competes for the same few seconds of attention. A familiar theme frees attention for listening and replying. A hard theme consumes attention that reply would have used. The rival then appears wittier by comparison, partly through the slip. Judges rarely separate these interacting causes in real time. The model separates them by coding the slip before the pairing. That coding follows a basic principle of fair comparison. Comparable inputs should precede confident rankings of performers. The principle appears in examinations, auditions, and sporting draws alike. Literature is not exempt merely because its judging is oral. Indeed, oral judging needs the principle more, not less. Memory of a fluent verse easily overwhelms memory of its prompt. Written scorecards can record the drawn word beside each score. That single habit would change post-battle argument for the better. Losers could point to difficulty without inventing excuses. Winners could show achievement against a hard word with pride. The archive of words and scores would also reveal format drift. If hard slips cluster in early rounds, beginners exit too soon. If easy slips cluster in finals, champions look inflated. Theory thus becomes bookkeeping, and bookkeeping becomes fairness."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite model, built for audit rather than fieldwork. Every MC, slip, crowd reaction, latency, and score below is invented. The model combines features from ordinary square battles and sarau practices. It does not describe a real event, organiser, or neighbourhood. Twenty-four theme slips form the hat in the model. Six slips are familiar local words, such as bus, rent, and water tank. Six are familiar abstract words, such as respect, future, and freedom. Six are unfamiliar concrete words, such as astrolabe, quarry, and lighthouse. Six are bureaucratic technical words, such as protocol, deadline form, and registry. The Portuguese originals are imagined, and the English glosses are explanatory. Each category is scored before any draw regime is applied. That order prevents the regime from hiding the difficulty of its inputs.\n\nFour properties describe each slip category in the model. Familiarity rates everyday availability in square speech, from zero to five. Rhyme options count usable Portuguese rhyme partners an average MC might reach. Semantic openness rates how many distinct verse directions the word allows. Local resonance rates how strongly the word summons shared neighbourhood memory. Two performance outcomes follow from those properties. Start latency counts invented seconds before the first confident line. Completion records the invented share of verses that finish on theme. These values are coding decisions, not measurements of real performers. Their role is to make assumptions visible and arguable. A reader who disputes a value can substitute another and recompute. That reproducibility is the method, in the spirit of transparent audit. The model follows the constraint logic reviewed by Acar and colleagues [12]. It assumes moderate difficulty helps, while extreme difficulty harms performance.\n\nThree draw regimes are then compared on the same twenty-four slips. In the pure draw regime, all slips mix in one hat. Each MC draws blindly, and the word is final. In the balanced strata regime, slips are grouped by familiarity band. Each round draws from one announced band, rotating across rounds. Both MCs in a pairing therefore face comparable difficulty. In the draw-two-choose-one regime, each MC draws two slips privately. The MC chooses one word and returns the other unseen. The crowd hears only the chosen word, as in some informal formats. Each regime is coded on five literary and fairness goods. The goods are fairness perception, novelty, local resonance, fluency, and equity. Equity here means comparable difficulty across the two MCs in a pairing. Completion is reported separately as a percentage. Composite means average the five zero-to-five goods without weighting. Equal weighting is itself a declared choice, not a natural law.\n\nSeveral guardrails keep the model honest about its limits. First, no score claims to measure talent, worth, or authenticity. Second, familiarity is treated as local and historical, never universal. A word familiar in one square may be foreign in another. Third, the model ignores beat quality, microphone access, and judging bias. Those factors matter greatly, but they belong to other audits. Fourth, gender, age, and schooling differences among MCs are not modelled. A real organiser should ask who the hat quietly advantages. Fifth, the crowd is treated as one audience, not as factions. Real crowds contain friends, rivals, elders, and children. Their reactions do not weigh equally in every square. The model is therefore a lens, not a photograph. It sharpens one decision, the composition of the hat. It deliberately leaves the rest of the battle in softer focus.\n\nThe coding also follows a simple rule about first citations and evidence. Claims about marginal literature rest on Paula and Pardue [1][2]. Claims about improvisation rest on Liu and colleagues and on Cross and Fujioka [3][11]. Claims about constraint rest on Haught-Tromp and on Acar and colleagues [4][12]. Claims about word frequency rest on Brysbaert and New [10]. The invented numbers never borrow authority from those sources. They are arithmetic illustrations of the theory, clearly labelled as composite. That separation protects both the literature and the model. Readers can accept the theory while rejecting a particular score. They can also accept a score while questioning the theory behind it. Either disagreement improves the next version of the hat. An audit that cannot be argued with would be useless in a square. Argument, after all, is the native medium of the battle itself.\n\nTwo worked examples show how the coding is meant to be read. The word for water tank is familiar, local, and image-rich. It suggests rooftops, hoses, queues, and the dry season. Its rhyme neighbourhood in Portuguese is imagined as generous. Latency is short because the first line is almost supplied. Completion is high because the theme sustains several bars. The word for protocol is unfamiliar in square speech. It suggests offices, stamps, queues of another kind, and delay. Its rhyme neighbourhood is imagined as narrow and awkward. Latency is long because the MC must first domesticate the word. Completion is low because the theme resists narrative development. Neither example claims that real MCs always behave this way. A comic MC might turn protocol into the evening's best joke. A tired MC might waste even the water tank. The model describes central tendencies inside an invented composite. Exceptions are expected, and they often produce the memorable verse. Audit language must leave room for that exception. Otherwise the model becomes a cage rather than a lens. Organisers should therefore review slips with performers, not above them. Performers know which words carry local charge and which fall flat. Their knowledge is evidence, even when it arrives as anecdote. The model gives that anecdote a structure for comparison.\n\nSensitivity checks were also built into the reading of results. If novelty were weighted double, balanced strata would lead by more. If fluency were weighted double, choice would nearly catch balanced strata. If fairness perception were weighted double, pure draw would rise. It would still trail on equity and completion, however. No single weighting makes pure draw the composite winner. That robustness matters more than any exact decimal in the tables. Decimals invite false precision about invented scores. Rankings under varied weights invite discussion about values. A square that prizes ceremony may accept lower equity knowingly. A qualifying circuit should not accept it unknowingly. The approach therefore reports goods separately before averaging them. Readers can rebuild the composite with their own weights. That rebuild is a feature, not a failure of the method. It mirrors how squares actually argue after a battle. People rarely dispute that a verse was fluent or novel. They dispute which good should have decided the winner. The audit moves that dispute earlier, into format design. Earlier disputes are cheaper than disputes after prizes are handed out."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The slip categories already show why one mixed hat is not neutral. Familiar local words score highest on familiarity, at 4.8 of five. They also offer the largest rhyme neighbourhood, with eighteen options. Their invented start latency is only three seconds. Their completion rate reaches ninety-two percent in the model. Familiar abstract words follow, with familiarity of 4.4. They offer twelve rhyme options and finish eighty-three percent of verses. Unfamiliar concrete words drop to 2.1 on familiarity. Yet their semantic openness is the highest, at 4.5. A lighthouse or a quarry can be pictured, narrated, and compared. Their completion rate is sixty-seven percent, despite slower starts. Bureaucratic technical words sit at the hard edge of the hat. Familiarity falls to 1.6, and rhyme options shrink to three. Latency stretches to fourteen seconds, and completion falls to forty-two percent. The gap between easiest and hardest categories is fifty percentage points. No honest reading can call that gap a pure test of MC skill.\n\nThat gap is the audit's first finding, and it is structural. In a pure draw, one MC may receive rent while the rival receives registry. The first verse starts inside shared memory and many rhyme partners. The second verse starts inside paperwork and almost no rhyme partners. The crowd hears fluency on one side and hesitation on the other. It naturally credits the fluent MC with greater talent. Some of that credit may be deserved, but the slip supplied part of it. Word frequency research predicts exactly this retrieval advantage [10]. Oral formula theory predicts the same advantage through stored phrases [6]. The battle format, however, rarely announces the advantage aloud. Silence about prompt difficulty converts luck into reputation. Over many battles, reputation decides invitations, prizes, and recording chances. A small folded slip can therefore shape a career more than it should. Naming the slip effect is a modest act of distributive justice. It returns part of the result to chance, where it belongs.\n\nThe three regimes redistribute that chance in different ways. Pure draw scores highest on fairness perception, at 4.6. Nobody chose the words, so nobody is blamed for them. Its composite mean, however, is the lowest, at 3.68. Equity across pairings falls to 2.9, the weakest score in the table. Completion sits at seventy-one percent, matching the category average. Balanced strata score slightly lower on perceived fairness, at 4.3. Somebody visibly designed the bands, and design invites suspicion. Yet balanced strata lead the composite mean, at 4.26. Equity rises to 4.3, and local resonance reaches 4.4. Novelty also peaks under balanced strata, at 4.2. Completion climbs to eighty-four percent without removing surprise. Draw-two-choose-one produces the highest completion, at eighty-eight percent. Fluency peaks there as well, at 4.5 of five. But novelty drops to 3.4, the lowest novelty score. MCs protect themselves by choosing the safer slip. The crowd gets smoother verses and fewer genuine risks.\n\nThese trade-offs match the constraint literature in a satisfying way. Required words can raise creativity when difficulty stays manageable [4]. Constraints help until they become excessive, then they stifle output [12]. Balanced strata keep most draws inside the manageable zone. Pure draw sometimes overshoots into bureaucratic impossibility. It also sometimes undershoots into over-familiar cliche. Choice regimes let performers manage difficulty privately. That privacy protects fluency but hides the management from the crowd. The audience cannot tell whether a smooth verse was brave or merely safe. In literary terms, choice converts a public constraint into a private edit. Editing is a real skill, but it is not the skill the format advertises. A battle that advertises improvisation should show its constraints. Balanced strata show the band while hiding the exact word. That combination preserves both honesty and suspense. The crowd knows the difficulty class before the verse begins. It can therefore judge achievement against a visible standard.\n\nLocal resonance deserves separate attention, because it is not mere comfort. A word like water tank summons queues, rooftops, and dry-season memory. Verses on such words can archive neighbourhood experience in rhyme. Paula's account of peripheral enunciation helps explain that archival value [1]. The square hears its own life returned in patterned language. That return is a literary good distinct from novelty or fluency. Pure draw sometimes supplies it and sometimes replaces it with paperwork. Balanced strata can schedule resonance without making every round identical. One round can draw from local words, the next from unfamiliar concrete words. The battle then alternates recognition and discovery across the evening. Elders hear their world named, and younger MCs meet new objects. The hat becomes a small curriculum rather than a lottery. That curriculum should be designed with the square, not for it. Residents can propose slips, veto words, and retire exhausted themes. Participation in hat design extends the enunciation the literature claims. The MC is no longer the only author in the circle.\n\nPractical recommendations follow, each modest and reversible. First, publish the slip categories before the battle begins. Transparency costs nothing and raises trust in the result. Second, retire or rewrite bureaucratic slips that repeatedly stall verses. A word that defeats everyone tests the hat, not the MCs. Third, pair MCs within the same familiarity band each round. Comparable difficulty makes judging defensible to losers and crowd alike. Fourth, keep one pure-draw round as a festival of luck. Chance has theatrical value when it is labelled as chance. Fifth, if choice is allowed, reveal the rejected slip afterwards. The reveal restores honesty and often draws a second laugh. Sixth, rotate who writes the slips across events. Different writers bring different vocabularies into the hat. Seventh, record which words produced memorable verses. That record becomes the square's own literary archive over time. None of these steps requires money, software, or outside permission. Each step treats the slip as part of the poem's conditions. Conditions of production are a classic literary concern, not bureaucratic fuss.\n\nLimits remain, and they should temper every recommendation above. The model is invented, so its numbers illustrate rather than prove. A real square might find bureaucratic words hilarious rather than stalling. Comedy can rescue a hard slip when the MC mocks the paperwork. Expertise also varies, and veterans may welcome the hardest words. Cross and Fujioka show experts process rhyme with integrated efficiency [11]. A veterans' showcase might therefore keep the pure hat proudly. Beginners, by contrast, may need balanced bands to stay in the circle. Format should follow the community's purpose, not a universal rule. The audit's contribution is a vocabulary for that decision. Familiarity, rhyme neighbourhood, openness, resonance, and equity can now be discussed. Organisers can argue about weights instead of trading impressions. MCs can challenge a hat without sounding afraid of competition. That argumentative clarity is itself a literary achievement. The square gains a way to talk about its own form.\n\nThe discussion should also consider who writes the slips in practice. Often one organiser writes every word the night before. That person's schooling, humour, and reading quietly govern the hat. Words from books may crowd out words from bus stops. Words from one generation may puzzle another generation in the circle. Rotating slip writers is therefore a governance reform, not decoration. Elders can contribute proverbs, place names, and vanished trades. Teenagers can contribute slang, games, and current neighbourhood events. Workers can contribute tools, shifts, routes, and union vocabulary. Each contribution widens the archive the battle can draw upon. The hat then resembles an anthology assembled by the square itself. Anthologies always raise questions of inclusion and exclusion. Making those questions public is healthier than hiding them in a cap. A short reading of categories before the battle suffices. The exact words remain secret, so suspense survives. What becomes public is the editorial principle behind the secret. That principle can be debated, amended, and remembered. Over time, the square develops a poetics of its own prompts. Such a poetics is a literary achievement in its own right. It deserves recording alongside the verses it made possible.\n\nGender and age deserve explicit mention, even inside an invented model. Battle circles can be male-dominated, and prompts can reinforce that dominance. Words drawn only from football, cars, and street confrontation narrow the stage. Words from care work, markets, school, and church widen it. Widening is not a favour granted to women or elders. It is a correction to an artificially narrow definition of the local. Paula's periphery is a whole social world, not one masculine corner [1]. Pardue likewise treats marginality as lived across race, class, and territory [2]. A hat that samples the whole world tests broader literary skill. It also invites more residents to imagine themselves inside the circle. Invitation matters where public performance carries social risk. A girl who hears her daily vocabulary honoured may enter next month. An elder who hears a vanished trade named may stay to judge. These effects exceed the arithmetic of any single evening. They concern who counts as a literary subject in the square. Slip design is thus quietly constitutional for the event. It defines the people whose language the battle recognises. Auditing that definition is central, not peripheral, to the genre."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The theme slip is a small object with outsized literary consequences. It selects the semantic ground, the rhyme neighbourhood, and the memory field. It does so before the beat drops and before any talent is displayed. A pure random draw feels fair, and that feeling deserves respect. Yet the model shows unequal difficulty hiding inside equal chance. Verses built on familiar local prompts finish on theme in ninety-two percent of modelled cases. Prompts drawn from bureaucratic technical vocabulary reach completion in only forty-two percent. That fifty-point gap cannot be credited to performers alone. Balanced strata narrow the gap while preserving surprise and novelty. Their composite mean of 4.26 leads the three regimes audited. Draw-two-choose-one maximises fluency and completion, at eighty-eight percent. It also minimises novelty, because MCs rationally choose safety. Each regime therefore serves a different idea of a good battle. The organiser's task is to choose that idea openly. The crowd's task is to judge against the announced standard. The MC's task remains the oldest one in oral poetry. It is to make patterned language live in front of neighbours [7].\n\nFor marginal literature in the square, the stakes exceed one evening's prize. Peripheral writing claims the right to name its own world [1]. Hip hop performance mediates marginality before an audience that recognises it [2]. A hat full of alien paperwork quietly taxes that claim. A hat designed with residents extends it into the format itself. Constraint, handled well, is not the enemy of creativity [4][12]. It is the frame that lets improvisation become visible as craft. The slip should therefore be audited like any other literary device. Who wrote it, who drew it, and how hard was it? Those three questions belong in every battle report. Answering them protects losers from false verdicts on their talent. It also protects winners, whose victories become more believable. Fairness in the hat is finally a form of respect. It respects the MC, the crowd, and the word itself. A square that audits its slips is already writing its literature.\n\nA final image returns the argument to the folded paper itself. The slip is tiny, cheap, and usually thrown away after reading. Yet it carries the organiser's vocabulary, the square's memory, and the MC's risk. Throwing it away without record wastes evidence about the format. Keeping the slips costs an envelope and a date written in pencil. After several battles, that envelope becomes a local literary archive. It shows which words the square asked its poets to carry. It shows which words produced silence and which produced choruses. Future organisers can learn from that record without repeating mistakes. Future MCs can study the archive as a map of expectations. Researchers can read it as marginal literature in miniature. The audit therefore ends with a plea for modest documentation. Write the categories down, keep the slips, note the winners. Respect for ephemeral performance requires such small acts of care. Oral poetry has always depended on memory to survive [5][7]. A square that remembers its prompts remembers itself more completely. The word in the hat then stops being mere chance. It becomes a chosen constraint, publicly owned and fairly drawn."
+    }
+  ],
+  "slug": "periphery-rhyme-battle-theme-slip-word-familiarity-draw-audit-literature",
+  "tables": [
+    {
+      "caption": "Table 1. Theme-slip categories in the declared invented composite model.",
+      "rows": [
+        [
+          "Category",
+          "Familiarity (0-5)",
+          "Rhyme options",
+          "Semantic openness (0-5)",
+          "Local resonance (0-5)",
+          "Start latency (s)",
+          "Completion (%)"
+        ],
+        [
+          "Familiar local",
+          "4.8",
+          "18",
+          "4.2",
+          "4.9",
+          "3",
+          "92"
+        ],
+        [
+          "Familiar abstract",
+          "4.4",
+          "12",
+          "3.6",
+          "3.8",
+          "5",
+          "83"
+        ],
+        [
+          "Unfamiliar concrete",
+          "2.1",
+          "7",
+          "4.5",
+          "2.2",
+          "9",
+          "67"
+        ],
+        [
+          "Bureaucratic technical",
+          "1.6",
+          "3",
+          "2.4",
+          "1.4",
+          "14",
+          "42"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    },
+    {
+      "caption": "Table 2. Draw regimes in the declared invented composite model (0-5 unless stated).",
+      "rows": [
+        [
+          "Measure",
+          "Pure draw",
+          "Balanced strata",
+          "Draw two, choose one"
+        ],
+        [
+          "Fairness perception",
+          "4.6",
+          "4.3",
+          "4.1"
+        ],
+        [
+          "Novelty",
+          "3.9",
+          "4.2",
+          "3.4"
+        ],
+        [
+          "Local resonance",
+          "3.8",
+          "4.4",
+          "4.0"
+        ],
+        [
+          "Fluency",
+          "3.2",
+          "4.1",
+          "4.5"
+        ],
+        [
+          "Equity across pairings",
+          "2.9",
+          "4.3",
+          "3.7"
+        ],
+        [
+          "Composite mean",
+          "3.68",
+          "4.26",
+          "3.94"
+        ],
+        [
+          "Completion (%)",
+          "71",
+          "84",
+          "88"
+        ]
+      ],
+      "source": "Author's coding of the declared invented composite model."
+    }
+  ],
+  "title": "The Word in the Hat: A Theme-Slip Familiarity and Draw-Regime Audit of a Periphery Rhyme Battle"
+}
